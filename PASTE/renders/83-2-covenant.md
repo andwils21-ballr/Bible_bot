@@ -2,6 +2,39 @@
 
 Reports on newly rendered chapters, newest at the top. Format: CLAUDE.md, section 5.
 
+## 2nd Book of the Covenant 61–62 — rendered 2026-11-29, 1:08 AM CST
+
+**Landed:** chapters 61 and 62. **The 2nd Book of the Covenant is finished**: all 62 chapters. The same cycle went on into Te'ezaz (its own report in `PASTE/renders/85-teezaz.md`). Progress 1,686 → **1,691 of 1,989 (85.0%)** for the cycle. Esther 11–16 is still held on the October choice.
+
+**Source:** Guerrier's French of the **Ethiopic** (1913), with James's English (1924) beside it; the French governs. Lines of Ge'ez read as Latin letters are left out of 61:1 and 61:5. 62:2 is the manuscript's closing line, kept as text and noted.
+
+**Form kept:** no sentence starts with *And*. Capital pronouns for the Lord. The angels' *O Priest* (62:1) capitalized, as a name of the Son.
+
+**Echoes in the notes, checked against this project's English:** Acts 1:9; Hebrews 7:17.
+
+**The checker** found 0 errors and nothing to look at.
+
+**What these chapters are:** those who love Him and rebuke the wicked will be hated, and counted as martyrs; false doctrine will come among a few; and the ascension: thunder, the heavens torn open, a bright cloud, angels singing *Gather us to You, O Priest*, and His last word, *Go back in peace*.
+
+### 2nd Book of the Covenant 61: The Wicked Against the Righteous
+
+| Verse | Word-for-word (Guerrier's French) | In the text now |
+|---|---|---|
+| 1 | *il y aura ligue contre ceux qui m'aimeront* | there will be a league against those who love Me |
+| 1 | *ce n'est pas du zèle de la perdition* | theirs was not the zeal of destruction |
+| 5 | *une doctrine étrangère et des polémiques* | a foreign doctrine, and disputes |
+
+### 2nd Book of the Covenant 62: The Ascension
+
+| Verse | Word-for-word (Guerrier's French) | In the text now |
+|---|---|---|
+| 1 | *dans trois jours et trois heures* | In three days and three hours (note: James, *on the third day and at the third hour*) |
+| 1 | *Groupe-nous (vers toi), Prêtre* | Gather us to You, O Priest (note) |
+| 1 | *Retournez en paix* | Go back in peace |
+| 2 | *qu'il protège son serviteur 'Abeselom* | May He protect His servant Abeselom (note) |
+
+**Choices for you:** none new.
+
 ## 2nd Book of the Covenant 55–60 — rendered 2026-11-28, 7:07 PM CST
 
 **Landed:** chapters 55, 56, 57, 58, 59 and 60. Progress 1,680 → **1,686 of 1,989 (84.8%)**. Esther 11–16 is still held on the October choice.
