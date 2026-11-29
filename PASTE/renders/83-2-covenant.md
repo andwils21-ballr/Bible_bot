@@ -2,6 +2,67 @@
 
 Reports on newly rendered chapters, newest at the top. Format: CLAUDE.md, section 5.
 
+## 2nd Book of the Covenant 55–60 — rendered 2026-11-28, 7:07 PM CST
+
+**Landed:** chapters 55, 56, 57, 58, 59 and 60. Progress 1,680 → **1,686 of 1,989 (84.8%)**. Esther 11–16 is still held on the October choice.
+
+**Source:** Guerrier's French of the **Ethiopic** (1913), with James's English (1924) beside it; the French governs. Words lost in the French are given from James and noted: 56:1, 59:1, 60:1. 58:1 breaks off (*to the one who is —*), kept and noted. From 59 the Coptic is defective, so James follows the Ethiopic.
+
+**Form kept:** no sentence starts with *And*. Capital pronouns for the Lord and the Bridegroom. The prophet's words (58:1) and the Scripture quoted (60:1) in italics. *A Gentile and a tax collector*, as Matthew 18:17 reads here, is kept as *a pagan and a tax collector* for Guerrier's *païen*.
+
+**Echoes in the notes, checked against this project's English:** Galatians 6:1–2; Matthew 15:14; Isaiah 5:23; Philippians 3:19; Matthew 18:15–17; Matthew 3:12.
+
+**The checker** found 0 errors and nothing to look at.
+
+**What these chapters are:** the end of the parable: outside the fold the wolf devours, and the wise grieve for their sisters, all ten *daughters of the Lord*; preach without fear of the rich; correcting the neighbor who sins, and the blind who lead the blind; the brother rebuked alone, then before two or three; and slander, and why there must be strife among believers, so that the wheat may be gathered and the chaff burned.
+
+### 2nd Book of the Covenant 55: Outside the Fold There Is No Salvation
+
+| Verse | Word-for-word (Guerrier's French) | In the text now |
+|---|---|---|
+| 1 | *bien qu'il ait entendu (la prédication comme les autres)* | though he heard the preaching like the others |
+| 1 | *le support (des adversités)* | the weight of adversity |
+
+### 2nd Book of the Covenant 56: The Joy of the Wise Virgins
+
+| Verse | Word-for-word (Guerrier's French) | In the text now |
+|---|---|---|
+| 1 | [lost] *(choses)* | Lord, You have revealed all these things to us well (from James; note) |
+| 4 | *il appartient à ta majesté* | it belongs to Your majesty |
+| 5 | *Cette parole n'est pas de votre rôle* | That word is not yours to speak (note) |
+
+### 2nd Book of the Covenant 57: Counsel to the Apostles
+
+| Verse | Word-for-word (Guerrier's French) | In the text now |
+|---|---|---|
+| 1 | *qui fêtent avec leurs richesses* | make merry with their riches |
+| 3 | *(en vain) sera-t-il appelé bienfaiteur par les bons* | ***KEPT AS IS*** it is in vain that the good will call him a benefactor: the Ethiopic differs from the Coptic (note) |
+
+### 2nd Book of the Covenant 58: On Sins Against One's Neighbor
+
+| Verse | Word-for-word (Guerrier's French) | In the text now |
+|---|---|---|
+| 1 | *en péchant et en le maltraitant* | by sinning and mistreating him |
+| 1 | *qui absolvent le pécheur par soudoiement* | who acquit the sinner for a bribe (note) |
+| 1 | *je n'avilirai pas… celui qui n'est* | ***KEPT AS IS*** I will not shame… to the one who is —: the verb is uncertain and the text breaks off (note) |
+
+### 2nd Book of the Covenant 59: Offense, and Correcting a Brother
+
+| Verse | Word-for-word (Guerrier's French) | In the text now |
+|---|---|---|
+| 1 | *toi seul reprends-le* | rebuke him alone |
+| 1 | *comme un païen* [broken] | as a pagan and a tax collector (*and a tax collector* from James; note) |
+
+### 2nd Book of the Covenant 60: Do Not Slander
+
+| Verse | Word-for-word (Guerrier's French) | In the text now |
+|---|---|---|
+| 1 | *Ne prête pas l'oreille contre ton frère* | *Do not lend your ear against your brother* |
+| 1 | *et ne feront acception de personne* | and show partiality to no one (James: *respect the person of them that sin*) |
+| 2 | *le grenier (du Père)* | the Father's barn (note) |
+
+**Choices for you:** none new.
+
 ## 2nd Book of the Covenant 49–54 — rendered 2026-11-28, 2:08 PM CST
 
 **Landed:** chapters 49, 50, 51, 52, 53 and 54. Progress 1,674 → **1,680 of 1,989 (84.5%)**. Esther 11–16 is still held on the October choice.
