@@ -2,6 +2,63 @@
 
 Reports on newly rendered chapters, newest at the top. Format: CLAUDE.md, section 5.
 
+## Te'ezaz 5–10 — rendered 2026-11-29, 2:07 PM CST
+
+**Landed:** chapters 5, 6, 7, 8, 9 and 10. Progress 1,691 → **1,697 of 1,989 (85.3%)**. Esther 11–16 is still held on the October choice.
+
+**Source:** Horner's English of the **Ethiopic** (1904), as for 1–4.
+
+**Form kept:** *you shall not* in the commands, as in 4. *Thou* is *you*; *O my son* is *My son*. No sentence starts with *And*. The apostles' names in their English forms (Horner's *Endreyas, Filepos, Seme'on, Ya'ekob, Natnaēl, Yehuda*). *The meek* (10:1) for Horner's *the gentle*, as Matthew 5:5 reads here, since the line quotes the beatitude.
+
+**Echoes in the notes, checked against this project's English:** Matthew 5:21–22; Matthew 12:45; Ephesians 4:26–27; Matthew 5:5.
+
+**The checker** found 0 errors and nothing to look at.
+
+**What these chapters are:** the apostles go on in turn, each tracing a sin to the one it leads to: anger to murder (Andrew); lust to adultery, and the unclean spirit that brings others with it (Philip); evil speech and a proud look (Simon); omens to idolatry (James); lying to theft (Nathanael); grumbling to cursing, and the meek who inherit the kingdom (Judas).
+
+### Te'ezaz 5: Flee from Anger
+
+| Verse | Word-for-word (Horner) | In the text now |
+|---|---|---|
+| 1 | *irascible* | quick-tempered |
+| 1 | *this depraves and causes to inherit evil* | this corrupts and makes a man inherit evil |
+
+### Te'ezaz 6: Flee from Lust
+
+| Verse | Word-for-word (Horner) | In the text now |
+|---|---|---|
+| 1 | *If he finds a little (place)* | If he finds a little place |
+| 1 | *that ye may cool and delay anger after your anger* | so that you may cool down and put off anger after you are angry |
+| 1 | *lest Satan cast you* | otherwise Satan will throw you |
+
+### Te'ezaz 7: Evil Speech and a Proud Look
+
+| Verse | Word-for-word (Horner) | In the text now |
+|---|---|---|
+| 1 | *nor of lofty look* | nor have a proud look |
+
+### Te'ezaz 8: Omens and Idolatry
+
+| Verse | Word-for-word (Horner) | In the text now |
+|---|---|---|
+| 1 | *one who interprets prodigies* | one who interprets portents |
+| 1 | *a chooser of hours, or a chooser of days* | one who chooses hours or chooses days |
+
+### Te'ezaz 9: Lying Leads to Theft
+
+| Verse | Word-for-word (Horner) | In the text now |
+|---|---|---|
+| 1 | *a lover of vainglory* | a lover of empty glory |
+
+### Te'ezaz 10: The Meek Will Inherit the Kingdom
+
+| Verse | Word-for-word (Horner) | In the text now |
+|---|---|---|
+| 1 | *the gentle shall inherit the kingdom of the heavens* | the meek will inherit the kingdom of heaven (note) |
+| 1 | *nor put thyself with the great* | nor set yourself among the great |
+
+**Choices for you:** none new.
+
 ## Te'ezaz 2–4 — rendered 2026-11-29, 1:08 AM CST
 
 **Landed:** chapters 2, 3 and 4, after the 2nd Book of the Covenant 61–62 in the same cycle. Progress for the cycle 1,686 → **1,691 of 1,989 (85.0%)**. Book 84, Sirate Tsion, is tier `none` (no text found) and has no chapters to render, so the books go on from 83 to 85.
