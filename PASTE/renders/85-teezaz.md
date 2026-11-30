@@ -2,6 +2,68 @@
 
 Reports on newly rendered chapters, newest at the top. Format: CLAUDE.md, section 5.
 
+## Te'ezaz 11–16 — rendered 2026-11-29, 7:07 PM CST
+
+**Landed:** chapters 11, 12, 13, 14, 15 and 16. Progress 1,697 → **1,703 of 1,989 (85.6%)**. Esther 11–16 is still held on the October choice.
+
+**Source:** Horner's English of the **Ethiopic** (1904), as for 1–10. Horner's *Statute 14. Concerning the ordination of a Bishop* and the like keep their *Concerning…* line as the verse's opening, since it is part of his text.
+
+**Form kept:** *you shall not* in the commands. No sentence starts with *And*. The Scripture the apostles quote is in italics, in this project's wording where it is the same saying (*the worker deserves his wages*, *you shall not muzzle an ox while it is threshing*, 11:1, as 1 Timothy 5:18; *by the mouth of two or three witnesses*, 16:1, as Matthew 18:16).
+
+**Echoes in the notes, checked against this project's English:** 1 Timothy 5:18; 1 Corinthians 9:7; Acts 4:32; Deuteronomy 4:2; Revelation 22:12; Revelation 4:4; 5:8; Deuteronomy 19:15; Matthew 18:16.
+
+**The checker** found 0 errors and nothing to look at.
+
+**What these chapters are:** the last of the apostles' sayings: honor and support those who taught you the word (Thomas); judge without partiality and give without doubting (Cephas); do not add to or take from what you were taught (Bartholomew); then Peter is given the word, and the statutes turn to the Church's order: the ordination of a bishop, and his presbyters, twenty-four like the elders around the throne; of a reader; and of deacons.
+
+### Te'ezaz 11: Honor Those Who Teach You
+
+| Verse | Word-for-word (Horner) | In the text now |
+|---|---|---|
+| 1 | *honour him as God most high* | ***KEPT AS IS*** honor him as God Most High: so Horner |
+| 1 | *he who approaches to the holy will become holy like them* | whoever comes near the holy will become holy like them |
+| 1 | *'the labourer is worthy of his hire'* | *the worker deserves his wages* (note) |
+
+### Te'ezaz 12: Judge Justly, Give Freely
+
+| Verse | Word-for-word (Horner) | In the text now |
+|---|---|---|
+| 1 | *nor intercede for him with a writing* | nor plead for him in writing |
+| 1 | *think (well) what thou desirest* | think well what you desire |
+| 1 | *Nor shalt thou be one who thinkest when thou openest thy hand…* | ***KEPT AS IS*** You shall not be one who thinks, when you open your hand, of what you will gain…: so Horner |
+
+### Te'ezaz 13: Do Not Add or Take Away
+
+| Verse | Word-for-word (Horner) | In the text now |
+|---|---|---|
+| 1 | *while ye have good time* | while you have the time |
+| 1 | *diminish from it* | take away from it (note) |
+
+### Te'ezaz 14: The Ordination of a Bishop
+
+| Verse | Word-for-word (Horner) | In the text now |
+|---|---|---|
+| 1 | *nor lover of the greater share for himself, nor a railer* | nor one who loves the larger share for himself, nor a slanderer |
+| 2 | *who have passed the time of intercourse with wives* | past the time of relations with women |
+| 2 | *the cups from the Archangels* | the cups from the archangels (note) |
+| 2 | *be controlled with all control* | are kept in all good order |
+
+### Te'ezaz 15: The Ordination of a Reader
+
+| Verse | Word-for-word (Horner) | In the text now |
+|---|---|---|
+| 1 | *the duty (lit. place) of him who reads* | the duty of the one who reads |
+| 1 | *who fills the ear of others with his word* | The one who fills the ears of others with his word |
+
+### Te'ezaz 16: The Ordination of Deacons
+
+| Verse | Word-for-word (Horner) | In the text now |
+|---|---|---|
+| 1 | *By the testimony of two and three every word shall be established* | *By the mouth of two or three witnesses every word shall be established* (note) |
+| 1 | *the beauty of the consolation* | ***KEPT AS IS*** the beauty of the comfort: so Horner |
+
+**Choices for you:** none new.
+
 ## Te'ezaz 5–10 — rendered 2026-11-29, 2:07 PM CST
 
 **Landed:** chapters 5, 6, 7, 8, 9 and 10. Progress 1,691 → **1,697 of 1,989 (85.3%)**. Esther 11–16 is still held on the October choice.

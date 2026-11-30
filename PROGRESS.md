@@ -1,6 +1,6 @@
 # Progress
 
-**1697 of 1989 chapters rendered (85.3%).**
+**1703 of 1989 chapters rendered (85.6%).**
 
 Next up: **Esther 11**
 
@@ -90,7 +90,7 @@ Next up: **Esther 11**
 | 82 | 1st Book of the Covenant | english-only | done |
 | 83 | 2nd Book of the Covenant | english-only | done |
 | 84 | Sirate Tsion | none | — |
-| 85 | Te'ezaz | english-only | 10/72 |
+| 85 | Te'ezaz | english-only | 16/72 |
 | 86 | Gitzew | english-only | 1/57 |
 | 87 | Abtilis | english-only | 1/85 |
 | 88 | Didascalia | english-only | 1/43 |
