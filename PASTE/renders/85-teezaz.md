@@ -2,6 +2,68 @@
 
 Reports on newly rendered chapters, newest at the top. Format: CLAUDE.md, section 5.
 
+## Te'ezaz 23–28 — rendered 2026-11-30, 2:07 PM CST
+
+**Landed:** chapters 23, 24, 25, 26, 27 and 28. Progress 1,709 → **1,715 of 1,989 (86.2%)**. Esther 11–16 is still held on the October choice.
+
+**Source:** Horner's English of the **Ethiopic** (1904), as for 1–22.
+
+**Form kept:** *shall* in the rules, as law. Capital pronouns for God and the Son in the prayers. Horner's *now, etc.* at the close of a prayer is *now…*, as at 22:11–12. No sentence starts with *And*. These statutes run close to the 1st Book of the Covenant (worked from the Syriac), and the notes point to the parallels.
+
+**Echoes in the notes, checked against this project's English:** Numbers 11:17; the 1st Book of the Covenant 30:3, 38:1, 47:1–48:9.
+
+**The checker** found 0 errors and nothing to look at.
+
+**What these chapters are:** the ordination of presbyters, with the prayer recalling Moses' seventy elders; of deacons, by the bishop's hand alone, and why; the confessors; widows, appointed by word and not sealed, for their duty is prayer; readers, virgins and subdeacons, with no laying on of hands, and the gift of healing proved by deeds; and those who come to be baptized: their examination, and the trades they must give up.
+
+### Te'ezaz 23: The Ordination of Presbyters
+
+| Verse | Word-for-word (Horner) | In the text now |
+|---|---|---|
+| 1 | *commandedst Moses to choose presbyters* | commanded Moses to choose elders (note) |
+| 1 | *preserving to us the spirit of thy favour* | keeping for us the spirit of Your favor |
+| 2 | *Amēn and Amēn. He is worthy of it.* | Amen and amen. He is worthy of it. |
+
+### Te'ezaz 24: The Ordination of Deacons
+
+| Verse | Word-for-word (Horner) | In the text now |
+|---|---|---|
+| 1 | *the great Spirit of which the presbyters partake* | the great Spirit in which the presbyters share |
+| 2 | *thine ordained Chief Priests* | Your ordained high priests |
+| 2 | *having served the degrees of ordination* | having served the ranks of ordination |
+
+### Te'ezaz 25: The Confessors
+
+| Verse | Word-for-word (Horner) | In the text now |
+|---|---|---|
+| 1 | *for that is the honour of a deacon* | ***KEPT AS IS*** for that is the honor of a deacon: so Horner |
+| 1 | *use (make) a grand and elevated prayer* | make a grand and lofty prayer |
+
+### Te'ezaz 26: The Ordination of Widows
+
+| Verse | Word-for-word (Horner) | In the text now |
+|---|---|---|
+| 1 | *she shall not be sealed, but be made by the name* | she shall not be sealed, but appointed by the name |
+| 1 | *lust will contend with those who are ordained to a place* | ***KEPT AS IS*** lust will contend with those who are ordained to a place: so Horner |
+
+### Te'ezaz 27: Readers, Virgins and Subdeacons
+
+| Verse | Word-for-word (Horner) | In the text now |
+|---|---|---|
+| 1 | *he shall make (mention) over them of the name* | he shall name them over them |
+| 1 | *until his deed make evident that he is trustworthy* | until his deeds show that he is trustworthy |
+
+### Te'ezaz 28: Those Who Come to Be Baptized
+
+| Verse | Word-for-word (Horner) | In the text now |
+|---|---|---|
+| 1 | *a man who had a devil* | a man who has a demon |
+| 1 | *a pander* | a pimp |
+| 1 | *one who caused to go to the Circus* | one who sends people to the circus |
+| 1 | *A soldier of the prince* | A soldier of the ruler |
+
+**Choices for you:** none new.
+
 ## Te'ezaz 17–22 — rendered 2026-11-30, 1:08 AM CST
 
 **Landed:** chapters 17, 18, 19, 20, 21 and 22. Progress 1,703 → **1,709 of 1,989 (85.9%)**. Esther 11–16 is still held on the October choice.
