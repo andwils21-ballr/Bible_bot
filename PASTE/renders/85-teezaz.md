@@ -2,6 +2,72 @@
 
 Reports on newly rendered chapters, newest at the top. Format: CLAUDE.md, section 5.
 
+## Te'ezaz 17–22 — rendered 2026-11-30, 1:08 AM CST
+
+**Landed:** chapters 17, 18, 19, 20, 21 and 22. Progress 1,703 → **1,709 of 1,989 (85.9%)**. Esther 11–16 is still held on the October choice.
+
+**Source:** Horner's English of the **Ethiopic** (1904), as for 1–16. Chapter 22 is the first of the long liturgical statutes: Horner's paragraphs are kept as verses, with two section headings.
+
+**Form kept:** *shall* in the rubrics of the service, as Horner has them (*The deacon shall say*), the register of law. Capital pronouns for God and the Son in the prayers. *Father of compassion* (22:1), as at 2 Corinthians 1:3 and the 1st Book of the Covenant 21:6. *Soothing aroma* (22:1), the fixed term. *Sheol* for Horner's *Siola*. *My body… My blood*, lowercase, as in the other books.
+
+**Echoes in the notes, checked against this project's English:** Matthew 25:35; 1 Corinthians 11:29; 1 Corinthians 14:34; 1 Corinthians 11:25; the 1st Book of the Covenant 16:1 and 23:31–32.
+
+**The checker** found one sentence starting with *And* (22:6, *And again we beg You*), fixed; then 0 errors and nothing to look at.
+
+**What these chapters are:** the three widows and their work; deacons who do good works by night and by day; the lay people; the Offering, which is the body and blood of Christ, with Martha and Mary among the apostles; women in the church, and Peter's charge closing the apostles' sayings; and the ordination of a bishop, with the prayer over him and the whole order of the Offering that follows, from *Lift up your hearts* to *Go out in peace*.
+
+### Te'ezaz 17: The Widows
+
+| Verse | Word-for-word (Horner) | In the text now |
+|---|---|---|
+| 1 | *that she may further their recovery* | to help them recover |
+| 1 | *lest she leave off her work* | or she will leave off her work |
+
+### Te'ezaz 18: Deacons Are to Do Good Works
+
+| Verse | Word-for-word (Horner) | In the text now |
+|---|---|---|
+| 1 | *I was hungry (and) ye fed me* | *I was hungry and you fed Me* (note) |
+
+### Te'ezaz 19: The Lay People
+
+| Verse | Word-for-word (Horner) | In the text now |
+|---|---|---|
+| 1 | *ye shall not learn enmity one with another* | You shall not learn enmity toward one another |
+| 1 | *Even the angels do not overstep that which is defined for them* | Even the angels do not overstep what is set for them |
+
+### Te'ezaz 20: The Offering Is the Body of Christ
+
+| Verse | Word-for-word (Horner) | In the text now |
+|---|---|---|
+| 1 | *that they should treat those as common things* | that they be treated as common things (note) |
+| 1 | *It is good that the sick should be healed by the whole.,* | ***KEPT AS IS*** It is good that the sick should be healed by the whole: so Horner; the sense is not clear |
+
+### Te'ezaz 21: Women in the Church; the Apostles' Charge
+
+| Verse | Word-for-word (Horner) | In the text now |
+|---|---|---|
+| 1 | *How can they order for women a ministry of the Mystery, but only this ministry* | How can they appoint women to a ministry of the Mystery? Only this ministry |
+| 1 | *the charitable action which a man does* | the kindness a man does |
+
+### Te'ezaz 22: The Ordination of Bishops and the Order of the Offering
+
+| Verse | Word-for-word (Horner) | In the text now |
+|---|---|---|
+| 1 | *Father of mercies and Lord of all comforts* | Father of compassion and Lord of all comfort |
+| 1 | *who dwelt with the lofty and (yet) sees the humble* | who dwell on high and yet see the lowly |
+| 1 | *the plough of thy Cross* | ***KEPT AS IS*** the plow of Your cross: the prayer's own image |
+| 1 | *the pontificate* | the high priesthood |
+| 2 | *Perfectly with thy Spirit may he be* | May He be fully with your spirit |
+| 2 | *Right, it is meet, and just* | It is right, it is fitting and just |
+| 3 | *trample on Siola* | trample on Sheol |
+| 3 | *make a memorial of me* | make a memorial of Me (note) |
+| 10 | *Holiness to holy ones* | Holiness to the holy ones |
+| 11, 12 | *through, etc.* | through… (note) |
+| 16 | *the Keddasē* | the Keddase (note) |
+
+**Choices for you:** none new.
+
 ## Te'ezaz 11–16 — rendered 2026-11-29, 7:07 PM CST
 
 **Landed:** chapters 11, 12, 13, 14, 15 and 16. Progress 1,697 → **1,703 of 1,989 (85.6%)**. Esther 11–16 is still held on the October choice.
