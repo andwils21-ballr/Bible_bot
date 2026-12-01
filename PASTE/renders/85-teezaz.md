@@ -2,6 +2,62 @@
 
 Reports on newly rendered chapters, newest at the top. Format: CLAUDE.md, section 5.
 
+## Te'ezaz 35–39 — rendered 2026-12-01, 1:08 AM CST
+
+**Landed:** chapters 35, 36, 37, 38 and 39. Progress 1,721 → **1,726 of 1,989 (86.8%)**. Esther 11–16 is still held on the October choice. Five chapters: 35 is the whole order of baptism (about 1,500 words) and 37 the common meal (about 1,000). Chapter 40 in the text held here runs to some 6,000 words and carries two headings *Statute 40*; it is left for the next cycle to look at whole.
+
+**Source:** Horner's English of the **Ethiopic** (1904), as for 1–34.
+
+**Form kept:** *shall* in the rules. No sentence starts with *And*. Capital pronouns for God and the Son. *The Eulogia* kept, as the book names the bread of blessing and sets it against the Offering (36:1, 37:1–3, 38:1). *Hallelujah* in italics. *The oil of the mystery* for Horner's *mystic oil*. *Pontius Pilate* for *Pilatos Pantēnawi* (35:1). *The Sabbath* as before.
+
+**Echoes in the notes, checked against this project's English:** Exodus 3:8; Revelation 2:17; Matthew 5:13.
+
+**The checker** found one sentence starting with *And* (37:3) and one *come into his house* (37:1), both fixed; then 0 errors and nothing to look at.
+
+**What these chapters are:** the order of baptism at cockcrow: renouncing Satan, the anointing, the creed and the three dippings, the bishop's hand and the seal, and the first Offering with milk and honey, *the food of little children*; when the bishop fasts, and the bread of blessing that is not the Offering; the common supper in a believer's house, eaten with restraint, the evening lamp and the psalms; silence when the bishop speaks; and the widows' meal.
+
+### Te'ezaz 35: The Order of Baptism
+
+| Verse | Word-for-word (Horner) | In the text now |
+|---|---|---|
+| 1 | *the tank of baptism* | the font of baptism |
+| 1 | *mystic oil* | the oil of the mystery |
+| 1 | *Pilatos Pantēnawi* | Pontius Pilate |
+| 1 | *the full (lit. elder) Christians* | the full Christians |
+| 1 | *a trinity this is therefore that it shall be* | ***KEPT AS IS*** so it shall be a trinity: three *Amens*, as Horner gives it |
+| 1 | *which Yuhanes speaks of* | of which John speaks (note) |
+
+### Te'ezaz 36: Fasting, and the Bread of Blessing
+
+| Verse | Word-for-word (Horner) | In the text now |
+|---|---|---|
+| 1 | *It is Eulogia (awlogiya)* | It is the Eulogia (note) |
+| 1 | *because if they bring that which is proper… and no (one) can be refused* | ***KEPT AS IS*** for if they bring what is proper… no one can be refused: Horner's sentence is broken |
+
+### Te'ezaz 37: The Common Meal
+
+| Verse | Word-for-word (Horner) | In the text now |
+|---|---|---|
+| 1 | *eat with caution (lit. fear) and moderation* | eat with reverence and restraint |
+| 1 | *Behold, he gave to you the last of them all with him* | ***KEPT AS IS*** He gave you the last of them all with Him: so Horner |
+| 1 | *the leavings of the holy ones* | the leavings of the holy ones |
+| 3 | *the mingled cup of the Presfora* | the mixed cup of the offering |
+| 3 | *Halē luya* | *Hallelujah* |
+
+### Te'ezaz 38: Silence When the Bishop Speaks
+
+| Verse | Word-for-word (Horner) | In the text now |
+|---|---|---|
+| 1 | *And if (not) the bishop but only the Faithful are present* | If only the faithful are present at the meal, without the bishop |
+
+### Te'ezaz 39: The Widows' Meal
+
+| Verse | Word-for-word (Horner) | In the text now |
+|---|---|---|
+| 1 | *he shall satisfy them (with food)* | he shall feed them well |
+
+**Choices for you:** none new.
+
 ## Te'ezaz 29–34 — rendered 2026-11-30, 7:07 PM CST
 
 **Landed:** chapters 29, 30, 31, 32, 33 and 34. Progress 1,715 → **1,721 of 1,989 (86.5%)**. Esther 11–16 is still held on the October choice.
