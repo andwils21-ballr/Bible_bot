@@ -360,13 +360,7 @@ Reports on newly rendered chapters, newest at the top. Format: CLAUDE.md, sectio
 | 1 | *the gentle shall inherit the kingdom of the heavens* | the meek will inherit the kingdom of heaven (note) |
 | 1 | *nor put thyself with the great* | nor set yourself among the great |
 
-**Choices for you:**
-
-- **7:1, *of lofty look*** (found by the spot check of 2026-11-29)
-  - (a) **nor have a proud look** (now): pride, the *haughty eyes* of Proverbs 6:17.
-  - (b) **nor look with lofty eyes**: keeps both pride and the eyes raised in desire (*his master's wife lifted her eyes to Joseph*, Genesis 39:7), with a note.
-  - (c) **nor let your eyes wander**: desire only (Matthew 5:28).
-  - Recommend (b): the reason the verse gives is adultery, which points to desire, and Horner's English leaves both open.
+**Choices for you:** all decided; moved to `PASTE/decided/85-teezaz.md`.
 
 ## Te'ezaz 2–4 — rendered 2026-11-29, 1:08 AM CST
 
