@@ -2,6 +2,63 @@
 
 Reports on newly rendered chapters, newest at the top. Format: CLAUDE.md, section 5.
 
+## Te'ezaz 29–34 — rendered 2026-11-30, 7:07 PM CST
+
+**Landed:** chapters 29, 30, 31, 32, 33 and 34. Progress 1,715 → **1,721 of 1,989 (86.5%)**. Esther 11–16 is still held on the October choice.
+
+**Source:** Horner's English of the **Ethiopic** (1904), as for 1–28.
+
+**Form kept:** *shall* in the rules. No sentence starts with *And*. *Concubine*, as at the 1st Book of the Covenant 48:7, 9 (a woman living with a man without marriage; *secondary wife*, the fixed term for the Hebrew *pilegesh*, would make her a wife). *The Sabbath* for Horner's *Saturday* (34:1), as in the books before.
+
+**Echoes in the notes, checked against this project's English:** the 1st Book of the Covenant 51:3.
+
+**The checker** found 0 errors and nothing to look at.
+
+**What these chapters are:** more who must give up their work or be rejected (magistrates with the sword, those clothed in red, makers of potions); concubines; three years of instruction, shortened for good conduct; the catechumens' separate prayer and the kiss of peace; the catechumen killed for the Name, *baptized in his own blood*; and the days before baptism: the oath, the washing on the fifth day, the fast on Friday, and the exorcism on the Sabbath.
+
+### Te'ezaz 29: Others Who Must Give Up Their Work
+
+| Verse | Word-for-word (Horner) | In the text now |
+|---|---|---|
+| 1 | *he who is clad in red* | ***KEPT AS IS*** one who is clothed in red: an official's dress; Horner does not explain it |
+| 1 | *who puts on clothes for lascivious ornament* | one who puts on clothes for lewd display |
+
+### Te'ezaz 30: Concubines
+
+| Verse | Word-for-word (Horner) | In the text now |
+|---|---|---|
+| 1 | *if she did not come near another man beside him* | has not been with another man besides him |
+| 1 | *let him desist* | let him give her up |
+
+### Te'ezaz 31: How Long They Shall Be Taught
+
+| Verse | Word-for-word (Horner) | In the text now |
+|---|---|---|
+| 1 | *if he was a good scholar* | if one is a good learner |
+
+### Te'ezaz 32: The Prayer and the Kiss
+
+| Verse | Word-for-word (Horner) | In the text now |
+|---|---|---|
+| 1 | *with a pallium or with a mantle, and not with sindon only* | with a cloak or a mantle, and not with a linen cloth only |
+
+### Te'ezaz 33: The Laying On of the Hand on the Catechumen
+
+| Verse | Word-for-word (Horner) | In the text now |
+|---|---|---|
+| 1 | *he shall not be doubtful about the testimony* | let him not waver in the witness he gives |
+
+### Te'ezaz 34: Those Who Are to Be Baptized
+
+| Verse | Word-for-word (Horner) | In the text now |
+|---|---|---|
+| 1 | *the bishop binds every one of them by oath* | the bishop puts each of them under oath |
+| 1 | *to baptise (lit. do to) an utter alien* | to baptize one who is wholly a stranger |
+| 1 | *on the fifth day of the week (sabbath)* | on the fifth day of the week |
+| 1 | *on Saturday* | on the Sabbath |
+
+**Choices for you:** none new.
+
 ## Te'ezaz 23–28 — rendered 2026-11-30, 2:07 PM CST
 
 **Landed:** chapters 23, 24, 25, 26, 27 and 28. Progress 1,709 → **1,715 of 1,989 (86.2%)**. Esther 11–16 is still held on the October choice.
