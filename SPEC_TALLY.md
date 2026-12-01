@@ -1,0 +1,26 @@
+# Spec tally
+
+Which parts of `RENDERING_SPEC.md` Part 1 catch real errors (Andrew, 2026-12-01). When a budget is full, the parts that catch least are the first offered to Andrew for cutting; nothing is cut without his word. Bible 2 adds a count for each fix made by a daily source check, a spot check or one of Andrew's requests, under the part whose rule the fix enforces. Counts start 2026-11-23. A rule the checker enforces, or one followed without fail, also shows 0: a low count says where to look, not what to cut.
+
+| Part | Words | Catches |
+|---|---|---|
+| Style | 229 | 0 |
+| File format | 43 | 0 |
+| Banned in the rendered text | 69 | 0 |
+| *And it came to pass* (*va-yehi*) (Andrew, 2026-10-07) | 504 | 0 |
+| No *here —* or *look —* for *hinneh* / *idou* (Andrew, 2026-09-28) | 164 | 0 |
+| Pronouns for God and for Jesus (Andrew, 2026-09-28) | 126 | 1 (2 Covenant 30:24) |
+| No "And" at the start of a sentence (Andrew, 2026-09-25) | 354 | 0 |
+| Already ruled | 345 | 0 |
+| The readability pass (Andrew, 2026-09-25) | 819 | 5 (item 5: Judges 9:2, 3, 18; item 7: Judges 9:15–19, 15:7) |
+| Fixed terms | 401 | 0 |
+| Names | 92 | 0 |
+| Versification | 56 | 0 |
+| Sources and tiers | 116 | 0 |
+| Written and read forms (Andrew, 2026-09-26) | 53 | 0 |
+| When the witnesses differ (Andrew's rule, 2026-09-23) | 152 | 0 |
+| The notes standard | 211 | 0 |
+| Honesty rules | 85 | 5 (a word or tense the source does not have: 1 Covenant 20:1, 23:46; Te'ezaz 6:1, 37:1, 39:1) |
+| Two kinds of example (Andrew, 2026-10-03) | 325 | 0 |
+| The checker | 52 | 0 |
+| Pace | 25 | 0 |

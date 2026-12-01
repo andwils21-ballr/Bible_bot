@@ -238,10 +238,15 @@ had to flag by hand; the reader should never meet one.
    altar* → *on the wood burning on the altar*; *for he had said* → *because he
    said*; *this thing* → *this*; *This and this is what I did* → *This is what I
    did*; *the name of that place is called* → *that place is called*.
-5. **Who is doing it.** When two people are in the scene (priest and worshipper,
-   owner and buyer) and *he* could be either, name the one who acts. A people
-   called by its ancestor's name is the people: *Amalek came* → *the Amalekites
-   came*.
+5. **Who is who, who speaks, who acts** (Andrew, 2026-12-01). The reader must
+   always know who is speaking, to whom, and who is doing what; a story that
+   leaves this unclear has failed. When *he* could be two people, name the one
+   who acts. A people called by its
+   ancestor's name is the people (*Amalek came* → *the Amalekites came*), and
+   a town that acts is its people (*the leading men of Shechem*). A kinship
+   word used loosely says what it means: *achinu hu* of a townsman is *He is
+   one of us* (Judges 9:3); *brother* stays for brothers. Read each story
+   chapter as a newcomer, checking every speech and every *he*.
 6. **Hand, face and back idioms.** *his hand cannot reach* → *he cannot afford*;
    *favor the face of the poor* → *show favor to the poor*; *by the mouth of the
    sword* → *with the sword*; *from before the gate* → *from the gate*;
@@ -432,19 +437,14 @@ apart:
   own source text, kept where the general rule would smooth it out. Each is
   Andrew's ruling:
   - **Genesis:** every *And it came to pass*. In the book of beginnings it marks
-    each turn of time as part of one story. Genesis is not swept to the
-    general rule.
+    each turn of time as part of one story.
   - **Judges:** the refrain *The sons of Israel did evil in the eyes of the
     LORD*, the same words each time.
   - **Ezra:** *the hand of the LORD his God was on him* (7:6, 9, 28; 8:18,
     22, 31), the same words each time.
   - **Nehemiah:** *Remember me, my God* (5:19; 13:14, 22, 31), the same
     opening each time; what follows is rendered as each verse has it.
-  - **Ecclesiastes:** *hevel* is **vanity** every time. Chapter 1 has this note
-    on v2: **v2 "Vanity"** — *hevel*, the word that was Abel's name (Genesis
-    4:2). There it names a man; here it is a word in the sentence.
-  - **Matthew:** *And it came to pass, when Jesus had finished these words*,
-    closing each of the five speeches (7:28; 11:1; 13:53; 19:1; 26:1).
+  - **Ecclesiastes:** *hevel* is **vanity** every time.
 
 ## The checker
 

@@ -77,6 +77,8 @@ Bible Main renders.
 3. Fix those in the chapter, log each in the book's `PASTE/changes/` file
    (`Where | Before | After`), and add any choice of meaning to the book's
    `PASTE/renders/` file. Words kept the same or not go to the council.
+   Count each fix in `SPEC_TALLY.md` under the spec part it enforces; do the
+   same for a spot check's fixes and for Andrew's requests.
 4. `python3 check_chapters.py`, `python3 build_site.py && python3 progress.py`,
    commit `Source check <Book> <chapters>`, pull --rebase, push.
 5. No message to Andrew unless something needs him.

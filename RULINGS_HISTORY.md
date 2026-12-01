@@ -4,6 +4,7 @@ Where the rules in `RENDERING_SPEC.md` came from and what they replaced.
 **Nothing here is a rule**; the spec is. Read this only to learn why a rule is
 worded as it is, or when an older chapter predates a rule. Newest at the top.
 
+- **2026-12-01, who is who.** Andrew, after Judges 9 (*brother* for kin, *the lords of Shechem*, *your bone and your flesh*) and 15:7: confusion over who is related to whom, who speaks and who acts is a theme of the errors, and clarity is a point of emphasis. Readability item 5, *Who is doing it*, became *Who is who, who speaks, who acts*, and `CLAUDE.md` §2 points to it. To stay within the budget, two lines that repeated a rule were cut from the books' own marks: Ecclesiastes' example note on *hevel* (the note stands in Ecclesiastes 1), and Matthew's refrain, which the *va-yehi* rule already lists (item 4). `SPEC_TALLY.md` was started to count which parts of the spec catch real errors.
 - **2026-11-24, spec Part 1 tightened.** At Andrew's word, Part 1 of
   `RENDERING_SPEC.md` was cut from 4,750 words to under its 4,400 budget with
   no ruling dropped: the notes standard, the two kinds of example, Names,

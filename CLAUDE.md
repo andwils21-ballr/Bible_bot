@@ -37,7 +37,8 @@ stumbling. The recurring patterns:
   word-for-word equivalence (Andrew, 2026-10-06). The fixed terms in the spec
   are his rulings, one by one, and stand.
 - **The readability pass** in `RENDERING_SPEC.md`: ten patterns from Andrew's
-  rulings. Run it on every chapter before committing.
+  rulings, above all who is who (item 5). Run it on every chapter before
+  committing.
 
 **Clean up in the text's own style.** Remove friction, never force. No casual
 words the text would never use (*get me out* is wrong, *take me out* is right).
