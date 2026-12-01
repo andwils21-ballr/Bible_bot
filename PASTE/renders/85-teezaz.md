@@ -2,6 +2,44 @@
 
 Reports on newly rendered chapters, newest at the top. Format: CLAUDE.md, section 5.
 
+## Te'ezaz 40 — rendered 2026-12-01, 2:08 PM CST
+
+**Landed:** chapter 40 alone. Progress 1,726 → **1,727 of 1,989 (86.8%)**. Esther 11–16 is still held on the October choice. One chapter, because it is the length of six: about 5,100 words, the whole second order of baptism with all its prayers, and the first fruits after it.
+
+**Source:** Horner's English of the **Ethiopic** (1904), as for 1–39. Horner prints two statutes numbered 40 (SOURCES.md); both stand in this chapter, vv1–35 and vv36–37, and the first note says so. The paragraph filed as v7 is one of his footnotes, so there is no v7; v6 breaks off at *with* and v8 takes the sentence up.
+
+**Form kept:** *shall* in the rubrics. No sentence starts with *And*. Capital pronouns for God and the Son in the prayers. *The Jordan* for Horner's *Yurdanos*, the baptismal water; *the Offering* for his *Presfora*; *the Patriarch* for *Patriarch (papas)*; *the high priest* for *Chief Priest*, as at 24:2. Horner's *now, etc.* and *through whom, etc.* are *now…* and *through whom…*, as at 22:11. The section headings are added for the reader; the rubric lines are Horner's.
+
+**Echoes in the notes, checked against this project's English:** John 3:5; Romans 11:17; 1 Peter 2:2.
+
+**The checker** found one *come into the baptistery* (v1), now *enter*; then 0 errors and one thing to look at: no verse 7, which stands for the reason above.
+
+**What this chapter is:** the second, fuller order of baptism: the names given and the sponsors, the prayers for those who gave their names, the blessing of bread, water and oil in the forty days; renouncing Satan facing west; the prayers over the water (*water and Spirit for rebirth*), the baptism in *the Jordan* with the threefold name; the prayers over the oils and the chrism, the anointings, the creed; the first Offering, with the thanksgiving over the milk and honey, *which flows from the holy Church, our mother*; and the blessing of first fruits, with the list of fruits that may be offered.
+
+### Te'ezaz 40: The Order of Baptism, and the First Fruits
+
+| Verse | Word-for-word (Horner) | In the text now |
+|---|---|---|
+| 1 | *according to the orthodox statement (lit. word)* | according to the right teaching |
+| 1 | *that which had gone astray in type* | ***KEPT AS IS*** what had gone astray in a figure: Horner's sentence, not clear |
+| 1 | *thou art able—remove it and take it away* | ***KEPT AS IS*** You are able. Remove it and take it away: so Horner |
+| 5 | *the holy forty (days)* | the holy forty days |
+| 5 | *who alone hast made oblation* | who alone have made the offering |
+| 6 | *with* [footnote] | ***KEPT AS IS*** with —: the sentence breaks and is taken up at v8 |
+| 8 | *he shall anathematise* | He shall renounce |
+| 11 | *the holy waters of the Yurdanos* | the holy waters of the Jordan |
+| 12 | *and not afterwards as to all?* | left out: Horner marks it uncertain |
+| 13 | *the catechumens (lit. new ones)* | the newly baptized |
+| 14 | *a breastplate of the faith* | a breastplate of faith |
+| 15, 19 | *Right and just, it is meet* | It is right and just; it is fitting |
+| 24 | *the living character* | the living image |
+| 29 | *the Patriarch (papas)* | the Patriarch |
+| 30 | *Kiss one another with a kiss of holiness* | Kiss one another with a holy kiss |
+| 32 | *for measure of stature* | ***KEPT AS IS*** for the measure of stature: so Horner |
+| 37 | *except flowers of rose* | except the flowers of the rose |
+
+**Choices for you:** none new.
+
 ## Te'ezaz 35–39 — rendered 2026-12-01, 1:08 AM CST
 
 **Landed:** chapters 35, 36, 37, 38 and 39. Progress 1,721 → **1,726 of 1,989 (86.8%)**. Esther 11–16 is still held on the October choice. Five chapters: 35 is the whole order of baptism (about 1,500 words) and 37 the common meal (about 1,000). Chapter 40 in the text held here runs to some 6,000 words and carries two headings *Statute 40*; it is left for the next cycle to look at whole.
