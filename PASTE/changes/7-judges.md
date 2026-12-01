@@ -2,6 +2,21 @@
 
 Changes to chapters already rendered, filed under the book the request started in (a word decision can reach into other books; its table lists every verse). Newest at the top. Each entry: the request, the options, and a `Where | Before | After` table.
 
+## Judges 15:7, "I will stop" (Andrew, 2026-12-01, 10:20 AM CST)
+
+**Request:** Andrew, 2026-12-01: *I will stop* seems to leave something out. The Hebrew, *im ta'asun kazot, ki im nikamti vakhem, ve'achar echdal*: *im* here is **since** (they have already burned his wife), *ki im* is the oath **I swear**, and *ve'achar echdal* is **and after that I will stop**, once he is paid back (v11).
+
+- **15:7, *ki im nikamti vakhem ve'achar echdal***
+  - ✅ Decided 2026-12-01: (a).
+  - (a) **"Since this is what you do, I swear I will not stop until I have taken revenge on you."**
+  - (b) **"Since this is what you do, I swear I will take revenge on you, and then I will be done."**
+
+| Where | Before | After |
+|---|---|---|
+| Judges 15:7 | "If you act like this, I will take revenge on you, and after that I will stop." | "Since this is what you do, I swear I will not stop until I have taken revenge on you." |
+
+**Choices for you:** all decided.
+
 ## Judges 9: *one of us* for *kinsman*; *in good faith* for *in truth* (Andrew, 2026-11-28, 8:53 AM CST)
 
 **Request:** Andrew, 2026-11-23: *your brother* in 9:18 reads as if the Shechemites were Abimelech's siblings, and *in truth* in Jotham's challenge is hard going. After the kinsman ruling of 2026-11-24, Andrew: "Kin still strongly insinuates blood family."
