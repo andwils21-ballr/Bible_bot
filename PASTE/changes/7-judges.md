@@ -2,6 +2,21 @@
 
 Changes to chapters already rendered, filed under the book the request started in (a word decision can reach into other books; its table lists every verse). Newest at the top. Each entry: the request, the options, and a `Where | Before | After` table.
 
+## Judges 9:2, *your bone and your flesh* (Andrew, 2026-12-01, 10:23 AM CST)
+
+**Request:** Andrew, 2026-12-01: Abimelech is not flesh and blood with all of Shechem, so the phrase reads wrong. *Atsmekhem u-vesarkhem*, **your bone and your flesh**, says one of the same people, not only close family: all the tribes say it to David (2 Samuel 5:1). The city answers in the same terms (v3, *He is one of us*).
+
+- **9:2, *atsmekhem u-vesarkhem***
+  - ✅ Decided 2026-12-01: (b).
+  - (a) **your bone and your flesh**: word for word.
+  - (b) **one of your own**: as vv3, 18.
+
+| Where | Before | After |
+|---|---|---|
+| Judges 9:2 | Remember also that I am your bone and your flesh. | Remember also that I am one of your own. |
+
+**Choices for you:** all decided.
+
 ## Judges 15:7, "I will stop" (Andrew, 2026-12-01, 10:20 AM CST)
 
 **Request:** Andrew, 2026-12-01: *I will stop* seems to leave something out. The Hebrew, *im ta'asun kazot, ki im nikamti vakhem, ve'achar echdal*: *im* here is **since** (they have already burned his wife), *ki im* is the oath **I swear**, and *ve'achar echdal* is **and after that I will stop**, once he is paid back (v11).
