@@ -2,6 +2,60 @@
 
 Reports on newly rendered chapters, newest at the top. Format: CLAUDE.md, section 5.
 
+## Te'ezaz 47–51 — rendered 2026-12-02, 1:08 AM CST
+
+**Landed:** chapters 47, 48, 49, 50 and 51. Progress 1,733 → **1,738 of 1,989 (87.4%)**. Esther 11–16 is still held on the October choice. Five chapters: 48 and 49 run to about 1,300 and 1,500 words.
+
+**Source:** Horner's English of the **Ethiopic** (1904), as for 1–46. The paragraph filed as 50:3 is the running head of his page (*Translation of the Ethiopic Text 191*), so there is no 50:3; v4 finishes the sentence of v2, and the note says so.
+
+**Form kept:** *shall* in the rules. No sentence starts with *And*. Capital pronouns for God and the Son. Horner's Ethiopic forms of names given in English: *Jannes and Jambres* (*Iyanēs and Iyanbarēs*), *Annas and Caiaphas* (*Hana and Kayafa*), *Joshua the son of Nun* (*Nēwē Iyasu*), *Gibeon*, *Aijalon*, *Phinehas*, *Elijah*, *Elisha*, *Obadiah* (*Abdeyu*), *Balaam the son of Beor*. The Lord's words are in italics, in this project's wording where the words are the same.
+
+**Echoes in the notes, checked against this project's English:** the 1st Book of the Covenant 70:2–4; John 19:34; Matthew 25:6; 24:42; Exodus 12:7; Mark 16:17–18; Luke 10:20; 1 Corinthians 14:21; 2 Timothy 3:8; John 11:51.
+
+**The checker** found 0 errors and one thing to look at: no verse 3 in chapter 50, which stands for the reason above.
+
+**What these chapters are:** the common grave for the poor; the hours of prayer (dawn, the third, sixth and ninth hours, evening, midnight and cockcrow), each tied to the Passion, and the sign of the cross on the forehead, read as the Passover blood on the doorposts; gifts and signs are for unbelievers, and those who work wonders must not boast, as Moses, Joshua, Samuel and Elijah did not; the king and the bishops must not despise those below them; and not everyone who prophesies is righteous, as Balaam and Caiaphas show.
+
+### Te'ezaz 47: The Common Grave
+
+| Verse | Word-for-word (Horner) | In the text now |
+|---|---|---|
+| 1 | *No man shall compel by his command to bury* | No one shall be compelled by command to bury |
+
+### Te'ezaz 48: The Hours of Prayer, and the Sign of the Cross
+
+| Verse | Word-for-word (Horner) | In the text now |
+|---|---|---|
+| 1 | *the place wherein the Holy Spirit rises (like the sun)* | the place where the Holy Spirit rises like the sun |
+| 1 | *seal thee with thy spittle* | seal yourself with the moisture that comes from your mouth |
+| 1 | *the stars and the plants stand up, and the waters stand up* | ***KEPT AS IS*** so Horner: the teaching *the presbyters handed down* |
+| 1 | *at this hour, cock-crow, the children of Esraēl denied our Lord* | ***KEPT AS IS*** at that hour, cockcrow, the children of Israel denied our Lord: so Horner |
+| 1 | *Musē* | Moses |
+
+### Te'ezaz 49: Gifts and Signs
+
+| Verse | Word-for-word (Horner) | In the text now |
+|---|---|---|
+| 1 | *Holy Father, the world indeed knoweth thee not* | *Holy Father, the world does not know You* (John 17:25 has *Righteous Father* in this project) |
+| 4 | *Iyanēs and Iyanbarēs opposed that one, and this also Hana and Kayafa insulted* | Jannes and Jambres opposed the one, and Annas and Caiaphas insulted the other (note) |
+| 5 | *the word of prescient instruction* | the word of instruction that knows beforehand |
+| 6 | *Neither did Elyassa despise Abdeyu* | Nor did Elijah despise Obadiah |
+
+### Te'ezaz 50: Let No One Despise Those Below Him
+
+| Verse | Word-for-word (Horner) | In the text now |
+|---|---|---|
+| 2 | *because of them consists the constitution of the assembly* | for of them the order of the assembly is made |
+
+### Te'ezaz 51: Not Everyone Who Prophesies Is Righteous
+
+| Verse | Word-for-word (Horner) | In the text now |
+|---|---|---|
+| 1 | *Kayafas with false name of Chief Priest* | Caiaphas, falsely called high priest (note) |
+| 2 | *like the teaching of laughter* | ***KEPT AS IS*** like a teaching that is laughable: Horner's phrase is unclear |
+
+**Choices for you:** none new.
+
 ## Te'ezaz 41–46 — rendered 2026-12-01, 7:08 PM CST
 
 **Landed:** chapters 41, 42, 43, 44, 45 and 46. Progress 1,727 → **1,733 of 1,989 (87.1%)**. Esther 11–16 is still held on the October choice.
