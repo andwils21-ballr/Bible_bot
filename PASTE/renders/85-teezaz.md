@@ -2,6 +2,66 @@
 
 Reports on newly rendered chapters, newest at the top. Format: CLAUDE.md, section 5.
 
+## Te'ezaz 52–56 — rendered 2026-12-02, 2:08 PM CST
+
+**Landed:** chapters 52, 53, 54, 55 and 56. Progress 1,738 → **1,743 of 1,989 (87.6%)**. Esther 11–16 is still held on the October choice. Five chapters: 52 runs to about 1,800 words and 53 to about 1,100.
+
+**Source:** Horner's English of the **Ethiopic** (1904), as for 1–51.
+
+**Form kept:** *shall* in the rules. No sentence starts with *And*. Capital pronouns for God and the Son. Horner's Ethiopic forms of names given in English: *Hananiah and Shemaiah* (*Ananyas and Samyas*), *Zedekiah and Ahab* (*Sēdēkyas and Akiya*, *Sadēka and Akiya*), *Baal of Peor*, *Sceva*, *Agabus*, *Huldah* (*Ela*), *Josiah*, *Elizabeth*, *Eli* (*Ela*, 53:6). *The Qurban* for *Kuerban* (53:1); *the Paraclete*; *fans* for *flabella*. The Scripture the apostles quote is in italics.
+
+**Echoes in the notes, checked against this project's English:** Jeremiah 29:22; Acts 19:14; James 4:6; Acts 21:9; Luke 10:16; Leviticus 10:1–2; 1 Samuel 2:17; 2 Corinthians 13:14; Psalm 32:9.
+
+**The checker** found 0 errors and nothing to look at.
+
+**What these chapters are:** bishops and prophets with false names, and their punishment; true prophecy, and the women who prophesied, from Miriam to the daughters of Philip; how to receive travelling apostles and prophets, the first fruits, and the fasts; where each sits in the church, with a place for the poor even if the presbyter sits on the ground; the ordination of a bishop, three times asked *Is he worthy?*, and the Offering that follows; the ordination of presbyters and deacons; the confessors; and virgins and widows.
+
+### Te'ezaz 52: False Bishops, True Prophets, and the Order of the Church
+
+| Verse | Word-for-word (Horner) | In the text now |
+|---|---|---|
+| 2 | *Kayafa at last was a self-murderer* | ***KEPT AS IS*** Caiaphas at last killed himself: the book's own word (note) |
+| 2 | *Sadēka and Akiya whom the king of Babilon roasted* | Zedekiah and Ahab, whom the king of Babylon roasted (note) |
+| 3 | *Ela, Astēr, and Yudit: the one was with Yusyes and the other with Daryus* | Huldah, Esther and Judith, the one in the days of Josiah and the other in the days of Darius |
+| 3 | *God resisteth the boastful* | *God opposes the boastful* (note) |
+| 4 | *a bone shall not be broken* | ***KEPT AS IS*** a bone shall not be broken: so Horner |
+| 11 | *for ye have wisdom, and so (to speak) on the right hand and on the left* | for you have wisdom, to tell right hand from left, so to speak |
+| 12 | *fast on the fourth and the sixth (lit. the evening)* | Fast on the fourth and the sixth |
+| 13 | *they ruminate* | they chew the cud |
+
+### Te'ezaz 53: The Ordination of a Bishop, and the Offering
+
+| Verse | Word-for-word (Horner) | In the text now |
+|---|---|---|
+| 1 | *the Oblation (Kuerban)* | the Offering (the Qurban) |
+| 3 | *from the mouth of two or (lit. and) three* | *By the mouth of two or three* |
+| 3 | *the bishop who was sealed* | the bishop who was sealed |
+| 4 | *the flabella* | fans |
+| 4 | *lest their days should be few* | ***KEPT AS IS*** so that their days are not few: so Horner |
+| 6 | *the children of Ela* | the sons of Eli (note) |
+
+### Te'ezaz 54: Presbyters, Deacons and Others
+
+| Verse | Word-for-word (Horner) | In the text now |
+|---|---|---|
+| 3 | *female Readers* | women readers |
+
+### Te'ezaz 55: The Confessors
+
+| Verse | Word-for-word (Horner) | In the text now |
+|---|---|---|
+| 1 | *If he did not finish (his course)* | If he did not finish his course |
+
+### Te'ezaz 56: Virgins and Widows
+
+| Verse | Word-for-word (Horner) | In the text now |
+|---|---|---|
+| 1 | *it is concerned with the character of a man* | it concerns a person's way of life |
+| 1 | *but that he may have time* | but that she may have time |
+| 1 | *the horse indeed and the mule are not controlled except by a strong rein* | The horse and the mule are not held in except by a strong rein (note) |
+
+**Choices for you:** none new.
+
 ## Te'ezaz 47–51 — rendered 2026-12-02, 1:08 AM CST
 
 **Landed:** chapters 47, 48, 49, 50 and 51. Progress 1,733 → **1,738 of 1,989 (87.4%)**. Esther 11–16 is still held on the October choice. Five chapters: 48 and 49 run to about 1,300 and 1,500 words.
