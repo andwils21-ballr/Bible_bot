@@ -2,6 +2,61 @@
 
 Reports on newly rendered chapters, newest at the top. Format: CLAUDE.md, section 5.
 
+## Te'ezaz 41–46 — rendered 2026-12-01, 7:08 PM CST
+
+**Landed:** chapters 41, 42, 43, 44, 45 and 46. Progress 1,727 → **1,733 of 1,989 (87.1%)**. Esther 11–16 is still held on the October choice.
+
+**Source:** Horner's English of the **Ethiopic** (1904), as for 1–40.
+
+**Form kept:** *shall* in the rules. No sentence starts with *And*. *Pascha* for Horner's *Pascha (Fasika)*, *Pentecost* for *Pentakoste*, *the Sabbath* as before. Horner's *Concerning that it is seemly…* headings are *Concerning the rule that…*, so they read as English.
+
+**Echoes in the notes, checked against this project's English:** Mark 16:18; 1 Corinthians 11:27.
+
+**The checker** found 0 errors and nothing to look at.
+
+**What these chapters are:** the Pascha fast, and those excused from it or keeping it late; the deacons telling the bishop of the sick; prayer on waking, and going where the word is taught; receiving the Eucharist before eating anything; guarding the Mystery so that nothing falls or is spilled; and the deacons and presbyters gathering daily with the bishop.
+
+### Te'ezaz 41: The Pascha Fast
+
+| Verse | Word-for-word (Horner) | In the text now |
+|---|---|---|
+| 1 | *the fasts of the Pascha (Fasika)* | the fasts of the Pascha |
+| 1 | *after Pentakoste he shall fast in compensation* | he shall fast after Pentecost to make it up |
+| 1 | *he shall do it knowing the certainty* | he shall keep it, knowing the right time |
+
+### Te'ezaz 42: Deacons Tell the Bishop of the Sick
+
+| Verse | Word-for-word (Horner) | In the text now |
+|---|---|---|
+| 1 | *if the Chief Priest visits the sick* | if the high priest visits the sick |
+
+### Te'ezaz 43: When to Pray
+
+| Verse | Word-for-word (Horner) | In the text now |
+|---|---|---|
+| 1 | *they shall choose to go thither where is the word of instruction* | they shall choose to go where the word of instruction is |
+
+### Te'ezaz 44: Receive Before Tasting Anything
+
+| Verse | Word-for-word (Horner) | In the text now |
+|---|---|---|
+| 1 | *if one gave to him deadly poison it shall not hurt him* | even if someone gave him deadly poison, it would not harm him (note) |
+
+### Te'ezaz 45: Guard the Mystery
+
+| Verse | Word-for-word (Horner) | In the text now |
+|---|---|---|
+| 1 | *lest an alien spirit lick it up* | so that no alien spirit licks it up |
+| 1 | *thou shalt find judgment in that thing with which he redeemed thee* | you will find judgment in the very thing with which He redeemed you (note) |
+
+### Te'ezaz 46: Deacons and Presbyters Gather with the Bishop
+
+| Verse | Word-for-word (Horner) | In the text now |
+|---|---|---|
+| 1 | *that he may command them according to order* | so that he may give them orders as is right |
+
+**Choices for you:** none new.
+
 ## Te'ezaz 40 — rendered 2026-12-01, 2:08 PM CST
 
 **Landed:** chapter 40 alone. Progress 1,726 → **1,727 of 1,989 (86.8%)**. Esther 11–16 is still held on the October choice. One chapter, because it is the length of six: about 5,100 words, the whole second order of baptism with all its prayers, and the first fruits after it.
