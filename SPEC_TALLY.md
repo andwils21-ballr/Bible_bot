@@ -19,7 +19,7 @@ Which parts of `RENDERING_SPEC.md` Part 1 catch real errors (Andrew, 2026-12-01)
 | Sources and tiers | 116 | 0 |
 | Written and read forms (Andrew, 2026-09-26) | 53 | 0 |
 | When the witnesses differ (Andrew's rule, 2026-09-23) | 152 | 0 |
-| The notes standard | 211 | 0 |
+| The notes standard | 211 | 1 (a note misquoting the verse it cites: Te'ezaz 48:1) |
 | Honesty rules | 85 | 5 (a word or tense the source does not have: 1 Covenant 20:1, 23:46; Te'ezaz 6:1, 37:1, 39:1) |
 | Two kinds of example (Andrew, 2026-10-03) | 325 | 0 |
 | The checker | 52 | 0 |

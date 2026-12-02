@@ -2,6 +2,14 @@
 
 Changes to chapters already rendered, newest at the top. Format: CLAUDE.md, section 5.
 
+## Daily source check, chapters 40–51 (Bible 2, 8:57 AM CST, 2026-12-02)
+
+**Request:** the daily check of the previous day's renders against Horner. The note on 48:1 put the chapter's own words in John's mouth; this project's John 19:34 reads *at once blood and water came out*.
+
+| Where | Before | After |
+|---|---|---|
+| 48, note v1 | the side pierced, *and blood and water flowed out* (John 19:34) | the side pierced, when *at once blood and water came out* (John 19:34) |
+
 ## Te'ezaz 7:1, *of lofty look* (Andrew, 2026-12-01, 10:18 AM CST)
 
 **Request:** the choice raised by the spot check of 2026-11-29. Andrew: *prideful* sounds better; it is fine to be proud, but appearing prideful is plainly the fault.
