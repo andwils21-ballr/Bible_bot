@@ -2,6 +2,31 @@
 
 Reports on newly rendered chapters, newest at the top. Format: CLAUDE.md, section 5.
 
+## Didascalia 32 — rendered 2026-12-02, 10:59 PM CST
+
+**Landed:** chapter 32 (about 1,800 words). Progress 1,929 → **1,930 of 1,989 (97.0%)**.
+
+**Source:** Harden's English of the **Ethiopic** (1920). References and footnote marks dropped. Harden's bracketed insertions in vv3 and 6 (*and others that they are gathered together…*; *that they have no reason or soul*) are left out as his own glosses.
+
+**Form kept:** Peter's and Simon's words in quotation marks. Received English names: *Gitta* for Harden's *Gitthae*, *Saturninus* for *Saturnilus*. No sentence starts with *And*.
+
+**Echoes in the notes, checked against this project's English:** Acts 8:24.
+
+**The checker** found 0 errors and nothing to look at.
+
+**What this chapter is:** Satan's first division in the Church: Simon the sorcerer, baptized in Samaria, tries to buy the Spirit (Acts 8); his followers and the early heretics by name; Peter defeats him at Caesarea, and at Rome Simon flies by the demons' power until Peter's prayer brings him down; then the false teachers who deny the Creator, forbid marriage and meat, or teach lust.
+
+### Didascalia 32
+
+| Verse | Word-for-word (Harden) | In the text now |
+|---|---|---|
+| 3 | *they removed him from his place* | ***KEPT AS IS*** *pushed him out of his place*: so Harden; who is removed is unclear |
+| 3 | *others who deny (?) the law* | others reject the law: Harden marks it uncertain |
+| 5 | *was bruised with a great [amazement]* | fell to the ground with a great crash |
+| 6 | *the soul will return to its nature* | the soul will return to its own nature |
+
+**Choices for you:** none new.
+
 ## Didascalia 31 — rendered 2026-12-02, 10:58 PM CST
 
 **Landed:** chapter 31 (about 1,800 words). Progress 1,928 → **1,929 of 1,989 (97.0%)**.
