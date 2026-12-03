@@ -2,6 +2,34 @@
 
 Reports on newly rendered chapters, newest at the top. Format: CLAUDE.md, section 5.
 
+## Didascalia 12 — rendered 2026-12-02, 10:47 PM CST
+
+**Landed:** chapter 12 (about 4,300 words). Progress 1,909 → **1,910 of 1,989 (96.0%)**.
+
+**Source:** Harden's English of the **Ethiopic** (1920). References and footnote marks dropped.
+
+**Form kept:** subheads added for the reader at vv4 and 6. Scripture in italics. *High priest* for Harden's *chief priest*, as in chapter 8. Lowercase *flesh* and *blood* in the eucharistic words. No sentence starts with *And*.
+
+**Echoes in the notes, checked against this project's English:** Psalm 63:1; Psalm 141:2.
+
+**The checker** found 0 errors and nothing to look at.
+
+**What this chapter is:** a bishop must have peace in himself to give it; God has always sent teachers, from Abel to the apostles; do not scatter the flock the apostles gathered at such cost. Then a full picture of the church at worship: the building facing east like a ship, the bishop as captain and the deacons as sailors, who sits where, the order of the readings, the dismissal of those under instruction, the kiss of peace, the prayers, the blessing and communion; welcoming visiting clergy, strangers and the poor; and a call never to stay away from church, above all on the day of the resurrection.
+
+### Didascalia 12
+
+| Verse | Word-for-word (Harden) | In the text now |
+|---|---|---|
+| 3 | *by the preaching of tongues* | by preaching in many tongues |
+| 4 | *with their garments girt up like sailors* | with their robes tucked up like sailors |
+| 4 | *the fifteen prophets* | ***KEPT AS IS***: so Harden |
+| 4 | *the catechumens and those that are under penance* | those under instruction and those doing penance |
+| 5 | *if, by reason of fear, he refuseth* | if out of reverence he refuses |
+| 7 | *The foolish people are better than you* | ***KEPT AS IS***: so Harden; the source of the saying is unclear |
+| 8 | *O Lord, I have not sat on the seat of judgment with injustice* | ***KEPT AS IS***: so Harden, though Jeremiah 15:17 reads differently |
+
+**Choices for you:** none new.
+
 ## Didascalia 11 — rendered 2026-12-02, 10:46 PM CST
 
 **Landed:** chapter 11 (about 400 words). Progress 1,908 → **1,909 of 1,989 (96.0%)**.
