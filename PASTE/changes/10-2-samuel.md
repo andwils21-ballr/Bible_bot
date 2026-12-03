@@ -2,6 +2,22 @@
 
 Changes to chapters already rendered, newest at the top. Format: CLAUDE.md, section 5.
 
+## Andrew's ruling on 5:1, carried to 19:12–13 and 1 Chronicles 11:1 (Bible 2, 7:35 AM CST, 2026-12-03)
+
+**Request:** Andrew, 2026-12-03: 5:1 (b), and this "was supposed to have been done already": his ruling on the same words at Judges 9:2 (*one of your own*) should have been carried here. The choice is in `PASTE/decided/10-2-samuel.md`. The same words, *your bone and your flesh*, stand at 19:12–13 and 1 Chronicles 11:1. Where the speakers are not family (5:1; 1 Chronicles 11:1) they read *your own people*; where they are (19:12, the elders of David's own tribe; 19:13, Amasa, son of David's sister Abigail, 1 Chronicles 2:16–17) they read *my own flesh and blood*, which says the same thing in English. Job 2:5, *his bone and his flesh*, is his body and stays.
+
+- (a) **We are your bone and your flesh**: word for word.
+- (b) **We are your own people**: what the tribes mean, as at Judges 9:2.
+
+| Where | Before | After |
+|---|---|---|
+| 2 Samuel 5:1 | "We are your bone and your flesh. | "We are your own people. |
+| 2 Samuel 5, note v1 | (none) | "We are your own people" — *atsmekha u-vesarekha anachnu*… (Judges 9:2). |
+| 2 Samuel 19:12 | You are my brothers; you are my bone and my flesh. | You are my kinsmen; you are my own flesh and blood. |
+| 2 Samuel 19:13 | 'Are you not my bone and my flesh? | 'Are you not my own flesh and blood? |
+| 1 Chronicles 11:1 | "We are your bone and your flesh. | "We are your own people. |
+| 1 Chronicles 11, note v1 | (none) | "We are your own people" — … as at 2 Samuel 5:1. |
+
 ## Review, 2 Samuel 16–21 (Bible 2, 6:54 AM CST, 2026-12-03)
 
 **Request:** the review runs, readability item 5 (who is speaking). 18:23 opened with Ahimaaz's words and no speaker, then *he said to him* for Joab's answer.

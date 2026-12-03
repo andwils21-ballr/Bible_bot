@@ -2,6 +2,18 @@
 
 Choices Andrew has ruled on, moved here from `PASTE/renders/4-numbers.md` once marked ✅, under the heading of the run that raised them. Newest at the top. Format: CLAUDE.md, section 5.
 
+## Numbers 27–30 (routine fired 7:45 AM Central, 2026-09-26)
+
+- ✅ Decided 2026-12-03: (a), as the text has it: *his* stays open. **27:21, *al piv*** (found by the review of 2026-12-03)
+  - (a) **"At his word they shall go out"** (now): *his* left open, Joshua's or Eleazar's.
+  - (b) **"At Eleazar's word"**: the priest who asks by the Urim, named just before; Joshua leads, but goes out at the answer the priest brings from the LORD.
+  - (c) **"At Joshua's word"**: the leader the chapter is about.
+  - Recommend (b): the nearest *he* is Eleazar, and the verse is about how Joshua will be guided; a note can say the Hebrew leaves *his* open.
+
+## Numbers 11–14 (routine fired 7:46 AM Central, 2026-09-25)
+
+- ✅ Decided 2026-12-03: (b) **they came**, the Greek; applied (`PASTE/changes/4-numbers.md`). **13:22** "he came to Hebron": the verb is singular in the Hebrew.
+
 ## Numbers 19–22 (routine fired 6:01 PM Central, 2026-09-25)
 
 - ✅ Decided 2026-11-22 (settled by the council, item 108): (a), as the text has it. **19:9, 13, 20, 21, *mei niddah***

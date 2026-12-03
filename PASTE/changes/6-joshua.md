@@ -3,6 +3,18 @@
 Changes to chapters already rendered, filed under the book the request started in (a word decision can reach into other books; its table lists every verse). Newest at the top. Each entry: the request, the options, and a `Where | Before | After` table.
 
 
+## Andrew's ruling on 24:14 (Bible 2, 7:35 AM CST, 2026-12-03)
+
+**Request:** Andrew, 2026-12-03: 24:14 (b), and this "was supposed to have been done already": his ruling on the same pair at Judges 9:16, 19 should have been carried here. The choice is in `PASTE/decided/6-joshua.md`.
+
+- (a) **in wholeness and in truth**: word for word.
+- (b) **with integrity and in good faith**: Andrew's words for the same pair at Judges 9:16, 19, spoken at the same town.
+
+| Where | Before | After |
+|---|---|---|
+| Joshua 24:14 | serve Him in wholeness and in truth. | serve Him with integrity and in good faith. |
+| Joshua 24, note v14 | (none) | "with integrity and in good faith" — *be-tamim u-ve-emet*… (Judges 9:16, 19). |
+
 ## Review, Joshua 19–24 (Bible 2, 6:49 AM CST, 2026-12-03)
 
 **Request:** the review runs, readability item 5 (who is speaking). 24:23 began a quotation with no speaker, straight after the people's *We are witnesses* (v22); the speaker is Joshua, as the Hebrew's *ve-attah*, **and now**, picks up his v14. The choice at 24:14 is filed in `PASTE/renders/6-joshua.md`.

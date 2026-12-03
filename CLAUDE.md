@@ -108,6 +108,9 @@ writing notes.
   When it does not fit, say why, with the facts, and offer what does. Never
   argue without a reason. Test your own changes the same way, and undo any that
   lose meaning, feeling or context.
+- **A ruling covers the same words everywhere** (Andrew, 2026-12-03): apply it
+  wherever the source uses them the same way, and log each change; never raise
+  those as new choices.
 - **A question from him gets an answer, not an edit.** Change files only when he
   asks for a change.
 - He is a math teacher, not a coder: plain language, no jargon.
@@ -158,8 +161,7 @@ removed:
     - Recommend (a): Chronicles names the census tax in this same repair.
   ```
 
-  The option the text has now is marked *(now)*; there is no separate *Now*
-  line, since Andrew reads the verse in the text (Andrew, 2026-10-16). A
+  The option the text has now is marked *(now)* (Andrew, 2026-10-16). A
   choice is raised once, in the
   report of the run that found it; later reports do not repeat it. When
   Andrew rules, the first line starts `✅ Decided <date>: <ruling>.`
@@ -216,8 +218,7 @@ removed:
 - `RENDERING_SPEC.md`: how to write (format, word rules, witnesses, notes
   standard). Before rendering, read it in full down to Part 2, and the part of
   Part 2 for the book, if it has one.
-- `RULINGS_HISTORY.md`: where each ruling came from and what it replaced. Not
-  rules; read it only to learn why.
+- `RULINGS_HISTORY.md`: where each ruling came from; not rules.
 - `ROUTINE_PROMPT.md`: the render Routine's prompt, word for word.
 - `HANDOFF.md`: recovery, the Routine, hard-won technical facts.
 - `NOTES_FOR_ANDREW.md`: findings for Andrew.
@@ -233,7 +234,7 @@ removed:
   section each session.
 - `REVIEW_LOOP.md`: how Bible 2 and Bible 3 review finished chapters for
   cleanups that do not need Andrew (Andrew, 2026-10-10).
-- `archive/`: finished loops and one-off files. Nothing in it is a rule.
+- `archive/`: finished loops and one-off files; not rules.
 
 ## 8. Keeping the instruction files clean (Andrew, 2026-10-17)
 

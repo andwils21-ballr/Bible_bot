@@ -2,6 +2,13 @@
 
 Choices Andrew has ruled on, moved here from `PASTE/renders/10-2-samuel.md` once marked ✅, under the heading of the run that raised them. Newest at the top. Format: CLAUDE.md, section 5.
 
+## 2 Samuel 5–8 (loop, cycle 12, 1:00 PM Central, 2026-09-30)
+
+- ✅ Decided 2026-12-03: (b) **We are your own people**; applied, with 19:12–13 and 1 Chronicles 11:1 (`PASTE/changes/10-2-samuel.md`). **5:1, *hinnenu atsmekha u-vesarkha*** (found by the review of 2026-12-03)
+  - (a) **"We are your bone and your flesh"** (now): word for word.
+  - (b) **"We are your own people"**: the tribes are not David's family; the phrase says they belong to one people with him, the claim Abimelech made at Judges 9:2, which Andrew had rendered *one of your own*.
+  - Recommend (b): it says what the tribes mean, as at Judges 9:2; a note can give the Hebrew and the link to Genesis 2:23 and 29:14, where the words are used of real family.
+
 ## 2 Samuel 21–24 (loop, cycle 16, 1:30 PM Central, 2026-09-30)
 
 - ✅ Decided 2026-11-22 (settled by the council, item 108): (a), as the text has it. **21:19, who killed Goliath**

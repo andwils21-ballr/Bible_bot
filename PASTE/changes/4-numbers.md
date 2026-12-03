@@ -5,6 +5,19 @@ Changes to chapters already rendered, newest at the top. Format: CLAUDE.md, sect
 
 
 
+## Andrew's rulings on 13:22 and 27:21 (Bible 2, 7:35 AM CST, 2026-12-03)
+
+**Request:** Andrew, 2026-12-03: 13:22 (b), 27:21 (a). The choices are in `PASTE/decided/4-numbers.md`.
+
+- (a) **and he came to Hebron**: the Hebrew's singular, no one named.
+- (b) **and they came to Hebron**: the Greek, *ēlthon*, the scouts of the same verse.
+- 27:21 (a): *At his word* stays, *his* left open.
+
+| Where | Before | After |
+|---|---|---|
+| Numbers 13:22 | into the Negev, and he came to Hebron. | into the Negev, and they came to Hebron. |
+| Numbers 13, note v22 | "and he came to Hebron" — the verb is singular… is the one it is usually taken to mean. | "and they came to Hebron" — the Hebrew has *va-yavo*, **and he came**… The text follows the Greek, *ēlthon*, **they came**: the scouts who *went up* in the same verse. |
+
 ## Review, Numbers 31–36 (Bible 2, 6:47 AM CST, 2026-12-03)
 
 **Request:** the review runs. 32:16 *come near* to a person is *came up to* (readability item 10); 32:32 the Gadites' and Reubenites' own promise takes *will* (item 10); 35:16 opened a second quotation inside the LORD's speech that begins at v10.

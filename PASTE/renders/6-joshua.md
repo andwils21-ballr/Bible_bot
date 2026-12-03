@@ -52,12 +52,7 @@ Reports on newly rendered chapters, newest at the top. Format: CLAUDE.md, sectio
 - 24:7 moves from *I* to *He* and back. ***KEPT AS IS***: the Hebrew does this, and the note says so.
 - 24:31–33: the Greek adds the flint knives buried with Joshua and a closing paragraph (Phinehas, Astarte, Eglon). ***KEPT AS IS***: the text follows the Hebrew and the note gives the Greek, as with Deuteronomy 32.
 
-**Choices for you:**
-
-- **24:14, *be-tamim u-ve-emet*** (found by the review of 2026-12-03)
-  - (a) **"serve Him in wholeness and in truth"** (now).
-  - (b) **"serve Him with integrity and in good faith"**: the words Andrew chose for the same pair at Judges 9:16, 19 (*be-emet u-ve-tamim*, the order reversed). Both speeches are made at Shechem: Joshua calls Israel to serve the LORD with these words, and Jotham, on Mount Gerizim above Shechem, throws them back at the men who made Abimelech king.
-  - Recommend (b), with a note on the echo: the pair is rare, both times at Shechem, and the reader can then hear Jotham answering Joshua.
+**Choices for you:** all decided; moved to `PASTE/decided/6-joshua.md`.
 
 ## Joshua 20–21 (OT loop, run 25, 8:10 PM Central, 2026-09-28)
 
