@@ -2,6 +2,34 @@
 
 Reports on newly rendered chapters, newest at the top. Format: CLAUDE.md, section 5.
 
+## Didascalia 8 — rendered 2026-12-02, 10:44 PM CST
+
+**Landed:** chapter 8 (about 1,900 words). Progress 1,905 → **1,906 of 1,989 (95.8%)**.
+
+**Source:** Harden's English of the **Ethiopic** (1920). References and footnote marks dropped.
+
+**Form kept:** one subhead added for the reader: *Nothing Without the Bishop* (v2). Scripture in italics. No sentence starts with *And*.
+
+**Echoes in the notes, checked against this project's English:** Matthew 5:18; Exodus 22:28 (and its note on the Greek *gods*); Psalm 82:6; Exodus 7:1.
+
+**The checker** found 0 errors and nothing to look at.
+
+**What this chapter is:** the Church as the new holy people; offerings once brought to the Levites now go to the bishop, who shares them out; the order of the clergy under the bishop, *your god on earth under the true God*; nothing done without him (Saul, Uzziah, Korah, the budding rod); the portions at a meal for widows, deacons, presbyters, readers and doorkeepers; the bishop as Moses and the deacon as Aaron.
+
+### Didascalia 8
+
+| Verse | Word-for-word (Harden) | In the text now |
+|---|---|---|
+| 1 | *your god on earth under the true God* | ***KEPT AS IS***: the book's own claim, noted |
+| 1 | *The beginning of the name of Jesus is iota, by number, ten* | *The name of Jesus begins with iota, and as a number iota is ten*: noted |
+| 1 | *founded on iota, which was manifested in the law* | *founded on the iota that was shown in the law* |
+| 2 | *his work (?) is idle and vain* | does idle, empty, useless work |
+| 2 | *thou art his priest for ever* | ***KEPT AS IS*** *You are His priest forever*: so Harden |
+| 3 | *the shepherd* | ***KEPT AS IS***: the bishop, as the book calls him |
+| 3 | *the first fathers and the bishops are the mouth of God* | ***KEPT AS IS***: so Harden |
+
+**Choices for you:** none new.
+
 ## Didascalia 7 — rendered 2026-12-02, 10:42 PM CST
 
 **Landed:** chapter 7 (about 3,600 words). Progress 1,904 → **1,905 of 1,989 (95.8%)**.
