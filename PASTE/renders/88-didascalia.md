@@ -2,6 +2,39 @@
 
 Reports on newly rendered chapters, newest at the top. Format: CLAUDE.md, section 5.
 
+## Didascalia 39–43 — rendered 2026-12-02, 11:05 PM CST
+
+**Landed:** chapters 39 to 43 (about 2,300 words together). **The Didascalia is finished.** Progress 1,936 → **1,941 of 1,989 (97.6%)**.
+
+**Source:** Harden's English of the **Ethiopic** (1920). References and footnote marks dropped. In 41:2 *wood* is an OCR slip for *good*. Chapter 42 has no title in Harden, so none is given.
+
+**Form kept:** subhead at 39:3. The renunciation, the confession and the prayers in quotation marks; 40:2 ends with *and say:*, and the words follow in 41:1, as in the source. Names in the bishops' list as Harden gives them, with the received English forms where there is one (*Pergamum*, *Colossae*, *Beroea*). The colophon's names, *Bakafla* and *Wald Saala*, as Harden spells them. No sentence starts with *And*.
+
+**The checker** found 0 errors and nothing to look at.
+
+**What these chapters are:** 39, what a candidate must be taught before baptism, the renunciation of Satan and the creed confessed at the font, and the prayer over the oil; 40, the prayer over the water; 41, the prayer over the chrism; 42, the prayer of the newly baptized; 43, the bishops the apostles ordained city by city, a closing blessing, and the copyist's colophon.
+
+### Didascalia 39
+
+| Verse | Word-for-word (Harden) | In the text now |
+|---|---|---|
+| 3 | *was strong (?) through the Son* | was made strong through the Son: Harden marks it uncertain |
+| 4 | *a pledge (?) for this baptism* | a pledge of this baptism: Harden marks it uncertain |
+
+### Didascalia 41
+
+| Verse | Word-for-word (Harden) | In the text now |
+|---|---|---|
+| 1 | *the efficacy of this chrism as a mystery (?)* | the power of this chrism as a mystery: Harden marks it uncertain |
+
+### Didascalia 43
+
+| Verse | Word-for-word (Harden) | In the text now |
+|---|---|---|
+| 5 | *Bakafla… Wald Saala* | ***KEPT AS IS***: Harden's spelling; noted as the copyist's colophon |
+
+**Choices for you:** none new.
+
 ## Didascalia 38 — rendered 2026-12-02, 11:04 PM CST
 
 **Landed:** chapter 38 (about 1,700 words). Progress 1,935 → **1,936 of 1,989 (97.3%)**.
