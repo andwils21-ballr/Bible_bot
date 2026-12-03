@@ -2,6 +2,19 @@
 
 Changes to chapters already rendered, newest at the top. Format: CLAUDE.md, section 5.
 
+## Review, 2 Samuel 9–15 (Bible 2, 6:53 AM CST, 2026-12-03)
+
+**Request:** the review runs, readability item 5. Where David and Absalom, or Absalom and Joab, share one *he*, the one meant is named (11:13 Uriah; 13:25, 27; 14:29, 33). 15:20: Ittai's *achekha* are the men of Gath who came with him (v18), not his brothers.
+
+| Where | Before | After |
+|---|---|---|
+| 2 Samuel 11:13 | In the evening he went out | In the evening Uriah went out |
+| 2 Samuel 13:25 | He pressed him, but he would not go | Absalom pressed him, but the king would not go |
+| 2 Samuel 13:27 | and he sent Amnon | and the king sent Amnon |
+| 2 Samuel 14:29 | but he would not come to him. He sent again a second time, but he would not come. | but Joab would not come to him. Absalom sent again a second time, but Joab would not come. |
+| 2 Samuel 14:33 | He called Absalom | The king called Absalom |
+| 2 Samuel 15:20 | take your brothers with you | take your own people with you |
+
 ## Review, 2 Samuel 1–8 (Bible 2, 6:53 AM CST, 2026-12-03)
 
 **Request:** the review runs, readability item 5. A *he* with two men in the scene is named: David in 3:13, 22 and 8:10. 4:1 *Saul's son*, with no name in the Hebrew, is Ish-bosheth (v5), not Jonathan's son of v4. 8:2: Moab the people, measured with a line, are the Moabites. The choice at 5:1 is filed in `PASTE/renders/10-2-samuel.md`.
