@@ -2,6 +2,44 @@
 
 Reports on newly rendered chapters, newest at the top. Format: CLAUDE.md, section 5.
 
+## Didascalia 21–23 — rendered 2026-12-02, 10:52 PM CST
+
+**Landed:** chapters 21, 22 and 23 (about 1,700 words together). Progress 1,918 → **1,921 of 1,989 (96.6%)**.
+
+**Source:** Harden's English of the **Ethiopic** (1920). References and footnote marks dropped.
+
+**Form kept:** Scripture in italics. No sentence starts with *And*.
+
+**Echoes in the notes, checked against this project's English:** 1 Kings 13.
+
+**The checker** found 0 errors and nothing to look at.
+
+**What these chapters are:** 21, the bishop must refuse offerings from drink-sellers, moneylenders, oppressors, robbers and the like, as Elisha, Ahijah and the apostles refused Hazael, Jeroboam and Simon the sorcerer, and go hungry rather than take them; 22, fathers should teach their children a trade, discipline them, teach them to read Scripture, and see them married; 23, servants serve their masters, believing or not, and masters love believing servants as sons.
+
+### Didascalia 21
+
+| Verse | Word-for-word (Harden) | In the text now |
+|---|---|---|
+| 1 | *Adonias* | ***KEPT AS IS***: the book's name for the unnamed man of God in 1 Kings 13; noted |
+| 1 | *God trieth the heart and reins* | God tests the heart and the mind |
+| 1 | *when they pray He will not hear their prayer for them that do such things* | When the widows pray for those who do such things, He will not hear their prayer |
+| 3 | *if ye do thus it shall become sin unto you* | then to do so becomes sin for you |
+
+### Didascalia 22
+
+| Verse | Word-for-word (Harden) | In the text now |
+|---|---|---|
+| 1 | *Now they will be puffed up in spirit* | otherwise they will grow proud |
+
+### Didascalia 23
+
+| Verse | Word-for-word (Harden) | In the text now |
+|---|---|---|
+| 1 | *fear him as God* | ***KEPT AS IS***: so Harden, as the book says of the bishop |
+| 2 | *Make for yourselves no excuses (?)* | Make no excuses for yourselves: Harden marks it uncertain |
+
+**Choices for you:** none new.
+
 ## Didascalia 18–20 — rendered 2026-12-02, 10:51 PM CST
 
 **Landed:** chapters 18, 19 and 20 (about 1,000 words together). Progress 1,915 → **1,918 of 1,989 (96.4%)**.
