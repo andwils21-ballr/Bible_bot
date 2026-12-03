@@ -2,6 +2,58 @@
 
 Reports on newly rendered chapters, newest at the top. Format: CLAUDE.md, section 5.
 
+## Qalementos 20–21 — rendered 2026-12-02, 11:18 PM CST
+
+**Landed:** Qalementos 20 (Babel and the First Kings) and 21 (How Idol Worship Began). Progress 1,961 of 1,989.
+
+**Source:** Grébaut's French (*ROC* 17–18). The scan breaks up many of the place names, so each is given as best it can be read and flagged below. These were removed:
+- Editor's footnotes run into the text: at the end of 20; at 20:4, "word for word: he was sad"; at 21:10, three Ethiopic glosses.
+- A running head at the end of 21.
+
+**Form kept:**
+- Biblical names are in this project's Genesis spelling: Shelah, Eber, Reu, Serug, Nahor, Terah, Nimrod, Gihon.
+- The others keep Grébaut's letters.
+- "Les mages" is "the magi" (Persian priests).
+
+**Echoes in the notes, checked against this project's English:** no notes beyond the source line.
+
+**The checker:** 0 errors. "Came into the town" (21:9) was changed to "arrived in".
+
+**What this chapter is:**
+- **Chapter 20:** The generations after Shem, each buried in a town he built. The book claims Adam's language was Syriac, not Hebrew. Then Babel, the first kings, and Nimrod's crown, which he had a goldsmith copy from one he saw in the sky.
+- **Chapter 21:** How idols began:
+  - Statues on tombs.
+  - A golden statue through which Satan talks a grieving son into sacrificing his own child.
+  - Fire worship and horse worship among the magi.
+  - Incest taught by Satan.
+  - Against these, Nimrod's star-reckoning learned from Bonitor son of Noah, which is lawful.
+
+### Qalementos 20
+
+| Verse | Word-for-word (Grébaut) | In the text now |
+|---|---|---|
+| 1 | 'Ernâsâwit, Sankorêb | 'Ernâsâwit, Sankorêb ***KEPT AS IS***: names as printed |
+| 2 | Nesqobque'â | Nesqobque'â ***KEPT AS IS***: name as printed |
+| 2 | le dialecte chaldéen | the Chaldean dialect |
+| 4 | M'etâros [scan] | M'etâros ***KEPT AS IS***: unclear in the scan |
+| 4 | une charte noire et une couronne verte | a black charter and a green crown ***KEPT AS IS***: Grébaut's word; the image is unclear |
+| 4 | Il mourut dans les jours de Sêroh, (que les hommes) avaient mis (jadis) sur eux | He died in the days of Serug. ***KEPT AS IS***: Grébaut's bracketed guess "whom men had set over themselves" left out. It seems to belong to the next sentence, where the Egyptians set a king over themselves |
+| 4 | Il régna sur eux pendant [blank] | who reigned over them for — years (the number is missing) |
+
+### Qalementos 21
+
+| Verse | Word-for-word (Grébaut) | In the text now |
+|---|---|---|
+| 1 | sans avoir ni maître, ni législateur, ni chef | with no teacher, no lawgiver and no leader |
+| 5 | parla au gardien dans la langue du mort | spoke to the guard in the dead man's voice |
+| 6 | qui sont sur [text breaks off] | on the earth ***KEPT AS IS***: the scan breaks off after "on"; "the earth" completes it |
+| 8 | Châch… 'Adrigân | Châch… 'Adrigân ***KEPT AS IS***: names as printed |
+| 9 | la ville de ferâives [scan] | the town of Ferâives ***KEPT AS IS***: unclear in the scan |
+| 9 | fils de Noé, à la quatrième génération | a son of Noah in the fourth generation |
+| 11 | Gedâbnôr, 'Elnrasou, Salew, Qal'clounor, 'Ardgin… 'Adrihgân, Tahlûn | as printed ***KEPT AS IS***: several are garbled in the scan; best reading |
+
+**Choices for you:** none new.
+
 ## Qalementos 18–19 — rendered 2026-12-02, 11:16 PM CST
 
 **Landed:** Qalementos 18 (Noah's Charge to Shem) and 19 (Shem and Melchizedek at Golgotha). Progress 1,959 of 1,989.
