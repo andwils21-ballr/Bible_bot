@@ -2,6 +2,35 @@
 
 Reports on newly rendered chapters, newest at the top. Format: CLAUDE.md, section 5.
 
+## Didascalia 4 — rendered 2026-12-02, 10:36 PM CST
+
+**Landed:** chapter 4 alone (about 3,900 words). Progress 1,901 → **1,902 of 1,989 (95.6%)**.
+
+**Source:** Harden's English of the **Ethiopic** (1920). His references to the *Apostolic Constitutions* (*[ii., 1.]* to *[ii., 14.]*) and his footnote marks are left out.
+
+**Form kept:** the long Scripture passages the book quotes (Ezekiel 33 and 14, Proverbs 6, the Beatitudes) are given in plain English in italics, as the Ethiopic has them. *Thou* is *you*. No sentence starts with *And*.
+
+**Echoes in the notes, checked against this project's English:** Ezekiel 33:2–9; Matthew 18:18; Ezekiel 14:13–20; Acts 8:18–24.
+
+**The checker** found one *And* starting a sentence in the Ezekiel quotation (v11), fixed; then 0 errors and nothing to look at.
+
+**What this chapter is:** what a bishop must be (fifty years old, or younger where the city is small and he is proven), the Beatitudes as his rule; one wife, a well-ordered house; no partiality, no feasting; the bishop as Ezekiel's watchman, the Gospel his trumpet; the bad bishop, like Eli and Saul; binding and loosing; receiving the penitent, for God does not want the sinner to die; and each repaid for his own deeds, not his father's or his friend's, with Noah, Lot and Rahab spared and Judas and Simon the sorcerer brought down.
+
+### Didascalia 4
+
+| Verse | Word-for-word (Harden) | In the text now |
+|---|---|---|
+| 1 | *who is full fifty years old, who hath passed the strength of youth* | a full fifty years old, past the heat of youth |
+| 2 | *let him be master even as it is written* | let him be the master, as it is written |
+| 4 | *as an evil messenger cometh poverty upon thee* | poverty will come on you like an evil messenger |
+| 5 | *The food of the bishop ought to be meat seasoned with moderation* | ***KEPT AS IS*** The bishop's food should be meat seasoned with restraint: so Harden |
+| 9 | *as Achan* (marked doubtful by Harden) | as on Achan |
+| 12 | *For there is none in death who remembereth thee, and in Sheol who will confess to thee?* | *For in death no one remembers You; in Sheol who will give You thanks?* |
+| 13 | *break the strength of bread* | break its supply of bread |
+| 13 | *Simon flew up (into the air) and was dashed upon the ground* | Simon flew up into the air and was dashed to the ground (note) |
+
+**Choices for you:** none new.
+
 ## Didascalia 2–3 — rendered 2026-12-02, 10:35 PM CST
 
 **Landed:** chapters 2 and 3. Progress 1,899 → **1,901 of 1,989 (95.6%)**. Esther 11–16 is still held on the October choice. Two chapters here; chapter 4, next, runs to about 3,900 words and has its own report.
