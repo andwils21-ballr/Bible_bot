@@ -2,6 +2,42 @@
 
 Reports on newly rendered chapters, newest at the top. Format: CLAUDE.md, section 5.
 
+## Qalementos 18–19 — rendered 2026-12-02, 11:16 PM CST
+
+**Landed:** Qalementos 18 (Noah's Charge to Shem) and 19 (Shem and Melchizedek at Golgotha). Progress 1,959 of 1,989.
+
+**Source:** Grébaut's French (*ROC* 17). Clean apart from folio marks.
+
+**Form kept:** Biblical names are in this project's Genesis spelling: Arpachshad, Peleg, Melchizedek. The non-biblical names keep Grébaut's spelling: 'Iyosêdêq, Loutâdiyê. The month is Ter.
+
+**Echoes in the notes, checked against this project's English:** Hebrews 7:3, "without father or mother or genealogy"; Matthew 27:33, "Place of a Skull"; Psalm 110:4, "You are a priest forever after the order of Melchizedek".
+
+**The checker:** 0 errors, 0 flags.
+
+**What this chapter is:**
+- **Chapter 18:** Noah secretly tells Shem to take Adam's body out of the ark and carry it, with the boy Melchizedek, to Golgotha, the center of the earth. There the four corners of the world will become one.
+- **Chapter 19:** The earth opens like a door and takes Adam's body. Golgotha is named for Adam's skull. Shem leaves Melchizedek there as a priest forever, with the rule of bread and wine, and tells the boy's family he died on the road.
+
+### Qalementos 18
+
+| Verse | Word-for-word (Grébaut) | In the text now |
+|---|---|---|
+| 1 | Noé vécut, après qu'il fut sorti de l'arche, 750 ans | Noah lived seven hundred and fifty years after he came out of the ark ***KEPT AS IS***: Genesis 9:28 has 350 |
+| 1 | les quatre angles du monde deviendront un seul angle | the four corners of the world will become one corner |
+| 1 | les tablettes de pierre que Moïse a prises… et qu'il a brisées | the tablets of stone that Moses received… and broke |
+
+### Qalementos 19
+
+| Verse | Word-for-word (Grébaut) | In the text now |
+|---|---|---|
+| 1 | Va dans une terre élevée | Go to a high land |
+| 2 | afin qu'il me console dans la route | to keep me company on the road |
+| 3 | Loutâdiyê [scan: Loiitàdiyè] | Loutâdiyê ***KEPT AS IS***: the name is unclear in the scan; read as printed |
+| 4 | du vin, extrait de fruits de vigne immaculés | wine from spotless grapes |
+| 5 | Lorsque Sem le Juste fut âgé de 700 ans | When Shem the Righteous was seven hundred years old ***KEPT AS IS***: Genesis 11:10–11 has 600 |
+
+**Choices for you:** none new.
+
 ## Qalementos 16–17 — rendered 2026-12-02, 11:16 PM CST
 
 **Landed:** Qalementos 16 (The Flood) and 17 (Noah's Drunkenness). Progress 1,957 of 1,989.
