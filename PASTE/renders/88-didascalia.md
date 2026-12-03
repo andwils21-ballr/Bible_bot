@@ -2,6 +2,34 @@
 
 Reports on newly rendered chapters, newest at the top. Format: CLAUDE.md, section 5.
 
+## Didascalia 9 — rendered 2026-12-02, 10:44 PM CST
+
+**Landed:** chapter 9 (about 1,800 words). Progress 1,906 → **1,907 of 1,989 (95.8%)**.
+
+**Source:** Harden's English of the **Ethiopic** (1920). References and footnote marks dropped.
+
+**Form kept:** subheads added for the reader at vv4 and 6. Scripture in italics. *The First Book of Kings* kept for 1 Samuel, the Ethiopian and Greek name, as *the Fourth Book of Kings* stood in chapter 7. Lowercase *body* and *blood* in the eucharistic words. No sentence starts with *And*.
+
+**Echoes in the notes, checked against this project's English:** Psalm 2:7.
+
+**The checker** found 0 errors and nothing to look at.
+
+**What this chapter is:** the deacon is the bishop's messenger and does nothing behind his back, not even almsgiving; to speak against the bishop is to speak against God, as the grumbling against Moses was; the bishop gives new birth in baptism and is to be honored as a father, feared as a king, trusted as God; the people bring their firstfruits and do not question how he spends them; and judgment belongs to the priests, not to laymen.
+
+### Didascalia 9
+
+| Verse | Word-for-word (Harden) | In the text now |
+|---|---|---|
+| 2 | *imputeth (unto him) neglect and sloth* | makes him look careless and lazy |
+| 3 | *Ye are my sons, and to-day I have begotten you* | *You are My sons; today I have fathered you*: noted |
+| 4 | *for this thou shalt find good* | *it will go well with you* |
+| 4 | *they have been granted life from God* | ***KEPT AS IS***: so Harden |
+| 5 | *trust in him as (in) God* | ***KEPT AS IS*** *trust him as God*: the book's own claim, as in chapter 8 |
+| 7 | *other creatures (?)* | other things |
+| 7 | *Be of understanding and judge the great ones of the people* | ***KEPT AS IS***: so Harden; the source of the saying is unclear |
+
+**Choices for you:** none new.
+
 ## Didascalia 8 — rendered 2026-12-02, 10:44 PM CST
 
 **Landed:** chapter 8 (about 1,900 words). Progress 1,905 → **1,906 of 1,989 (95.8%)**.
