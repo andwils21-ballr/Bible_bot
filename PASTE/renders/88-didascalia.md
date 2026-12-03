@@ -2,6 +2,27 @@
 
 Reports on newly rendered chapters, newest at the top. Format: CLAUDE.md, section 5.
 
+## Didascalia 16 — rendered 2026-12-02, 10:50 PM CST
+
+**Landed:** chapter 16 (about 250 words). Progress 1,913 → **1,914 of 1,989 (96.2%)**.
+
+**Source:** Harden's English of the **Ethiopic** (1920). References and footnote marks dropped.
+
+**Form kept:** no sentence starts with *And*.
+
+**The checker** found 0 errors and nothing to look at.
+
+**What this chapter is:** laymen may not offer incense, baptize, lay on hands or bless; only bishops and presbyters baptize; only bishops ordain.
+
+### Didascalia 16
+
+| Verse | Word-for-word (Harden) | In the text now |
+|---|---|---|
+| 1 | *the bread of the blessing* | the bread of blessing (the Eulogia) |
+| 3 | *and above all widows* | ***KEPT AS IS*** *and above all the widows who do so*: the sense of the clipped phrase, which points back to chapter 15 |
+
+**Choices for you:** none new.
+
 ## Didascalia 15 — rendered 2026-12-02, 10:49 PM CST
 
 **Landed:** chapter 15 (about 300 words). Progress 1,912 → **1,913 of 1,989 (96.1%)**.
