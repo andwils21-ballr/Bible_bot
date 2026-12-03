@@ -488,7 +488,12 @@ Reports on newly rendered chapters, newest at the top. Format: CLAUDE.md, sectio
 
 **Left standing on purpose:** marked ***KEPT AS IS*** above.
 
-**Choices for you:** none new.
+**Choices for you:**
+
+- **5:1, *hinnenu atsmekha u-vesarkha*** (found by the review of 2026-12-03)
+  - (a) **"We are your bone and your flesh"** (now): word for word.
+  - (b) **"We are your own people"**: the tribes are not David's family; the phrase says they belong to one people with him, the claim Abimelech made at Judges 9:2, which Andrew had rendered *one of your own*.
+  - Recommend (b): it says what the tribes mean, as at Judges 9:2; a note can give the Hebrew and the link to Genesis 2:23 and 29:14, where the words are used of real family.
 
 ## 2 Samuel 1–4 (loop, cycle 11, 12:54 PM Central, 2026-09-30)
 

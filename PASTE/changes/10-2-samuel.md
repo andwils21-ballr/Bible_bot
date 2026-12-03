@@ -2,6 +2,18 @@
 
 Changes to chapters already rendered, newest at the top. Format: CLAUDE.md, section 5.
 
+## Review, 2 Samuel 1–8 (Bible 2, 6:53 AM CST, 2026-12-03)
+
+**Request:** the review runs, readability item 5. A *he* with two men in the scene is named: David in 3:13, 22 and 8:10. 4:1 *Saul's son*, with no name in the Hebrew, is Ish-bosheth (v5), not Jonathan's son of v4. 8:2: Moab the people, measured with a line, are the Moabites. The choice at 5:1 is filed in `PASTE/renders/10-2-samuel.md`.
+
+| Where | Before | After |
+|---|---|---|
+| 2 Samuel 3:13 | He said, "Good. I will make a covenant with you. | David said, "Good. I will make a covenant with you. |
+| 2 Samuel 3:22 | for he had sent him away | for David had sent him away |
+| 2 Samuel 4:1 | When Saul's son heard | When Ish-bosheth, Saul's son, heard |
+| 2 Samuel 8:2 | He struck Moab and measured them | He struck the Moabites and measured them |
+| 2 Samuel 8:10 | because he had fought against Hadadezer | because David had fought against Hadadezer |
+
 ## Fidelity audit against the Hebrew, 2 Samuel 1–24 (Bible 3, 2026-11-18, 10:30 PM to 12:15 AM CST)
 
 **Request:** Andrew, 2026-11-18: audit the finished books against the source from Leviticus on. 2 Samuel 1–24 read verse by verse beside the Hebrew, and every quotation and count in the notes checked against this repo's own text. No verse was changed; ten note quotations and one verse reference were put into the wording and numbering of the verses they cite.
