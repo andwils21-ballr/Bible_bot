@@ -2,6 +2,36 @@
 
 Reports on newly rendered chapters, newest at the top. Format: CLAUDE.md, section 5.
 
+## Gitzew 43–57 — rendered 2026-12-02, 10:29 PM CST
+
+**Landed:** chapters 43 to 57. **Gitzew is finished**: all 57 canons. Progress 1,800 → **1,815 of 1,989 (91.3%)**.
+
+**Source:** Schodde's English of the **Ethiopic** (1885). 55:1 ends *These are the books of the Old Testament:* and 56 gives the list, as Schodde divides them.
+
+**Form kept:** as before. *Kufale* kept (56:1), the book's own name, with a note that it is Jubilees. Scripture quoted in italics. No sentence starts with *And*.
+
+**Echoes in the notes, checked against this project's English:** Acts 15:29; Deuteronomy 22:29; Deuteronomy 19:15; 1 Timothy 3:6; Philemon 1:10; Matthew 22:21.
+
+**The checker** found one note line beginning *The list runs close to the canon this project renders*, reworded to say only what the list names; then 0 errors and nothing to look at.
+
+**What these canons are:** meat with blood; no fasting on the Lord's day or the Sabbath; praying in the synagogue or with heretics; manslaughter, and the man who forces a virgin; a second ordination; the fasts of the forty days and the fourth and sixth days; feasting with the Jews; stealing the church's oil and wax; a bishop accused, summoned three times; witnesses against a bishop, and no inheriting the office; the newly baptized, wealth, and a slave ordained with his master's leave, like Onesimus; clergy in the army; the list of the books of the Old and New Law; and the closing charge, sent by Clement.
+
+### Gitzew 43–57
+
+| Verse | Word-for-word (Schodde) | In the text now |
+|---|---|---|
+| 43:1 | *of which an animal has been biting* | that an animal has torn |
+| 44:1 | *the great Sabbath day alone which is the Passah* | the one great Sabbath of the Pascha |
+| 46:1 | *even if she is poor and deformed* | even if she is poor and plain |
+| 47:1 | *will become believers [i.e., church members] or clergy* | can be counted as believers or as clergy |
+| 49:1 | *leaven or whatever is like it* | ***KEPT AS IS*** unleavened bread or anything like it: Schodde's *leaven* is the Passover gift; *unleavened bread* is the Passover's own |
+| 50:1 | *Silver vessels and clothes, if they have been seen a few days* | ***KEPT AS IS*** once they have been set apart: Schodde's phrase is unclear |
+| 52:1 | *less the property of the church be scattered* | so that the church's property is not scattered |
+| 53:1 | *for in this way the families are diminished* | for so households are made smaller |
+| 56:1 | *three books of Kufalé [Book of Jubilees]* | three books of Kufale (note) |
+
+**Choices for you:** none new.
+
 ## Gitzew 28–42 — rendered 2026-12-02, 10:28 PM CST
 
 **Landed:** chapters 28 to 42, fifteen short canons. Progress 1,785 → **1,800 of 1,989 (90.5%)**.
