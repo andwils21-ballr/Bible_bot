@@ -2,6 +2,27 @@
 
 Reports on newly rendered chapters, newest at the top. Format: CLAUDE.md, section 5.
 
+## Didascalia 11 — rendered 2026-12-02, 10:46 PM CST
+
+**Landed:** chapter 11 (about 400 words). Progress 1,908 → **1,909 of 1,989 (96.0%)**.
+
+**Source:** Harden's English of the **Ethiopic** (1920). References and footnote marks dropped.
+
+**Form kept:** the gap after *Jeremiah the prophet says* marked with a dash and noted. No sentence starts with *And*.
+
+**The checker** found 0 errors and nothing to look at.
+
+**What this chapter is:** forgive seventy times seven, or your prayer cannot rise; before the prayers the deacon calls out for anyone holding a grudge to be reconciled; greet every house with peace.
+
+### Didascalia 11
+
+| Verse | Word-for-word (Harden) | In the text now |
+|---|---|---|
+| 1 | *loose every band of sin* | untie every knot of sin |
+| 1 | *hear what Jeremiah the prophet saith...* | ***KEPT AS IS*** with a dash: the saying is not given; noted |
+
+**Choices for you:** none new.
+
 ## Didascalia 10 — rendered 2026-12-02, 10:45 PM CST
 
 **Landed:** chapter 10 (about 4,700 words). Progress 1,907 → **1,908 of 1,989 (95.9%)**.
