@@ -2,6 +2,38 @@
 
 Reports on newly rendered chapters, newest at the top. Format: CLAUDE.md, section 5.
 
+## Didascalia 18–20 — rendered 2026-12-02, 10:51 PM CST
+
+**Landed:** chapters 18, 19 and 20 (about 1,000 words together). Progress 1,915 → **1,918 of 1,989 (96.4%)**.
+
+**Source:** Harden's English of the **Ethiopic** (1920). References and footnote marks dropped.
+
+**Form kept:** Scripture in italics. No sentence starts with *And*.
+
+**The checker** found 0 errors and nothing to look at.
+
+**What these chapters are:** 18, childless Christians should adopt orphans and marry their sons to orphan girls; 19, bishops give orphans and widows their inheritance and care for every kind of need, and whoever takes alms he does not need robs the poor; 20, widows should receive what is given them with thanks to God, who feeds the birds.
+
+### Didascalia 18
+
+| Verse | Word-for-word (Harden) | In the text now |
+|---|---|---|
+| 1 | *What the saints have not eaten, the Syrians shall eat* | ***KEPT AS IS***: so Harden; the source of the saying is unclear |
+
+### Didascalia 19
+
+| Verse | Word-for-word (Harden) | In the text now |
+|---|---|---|
+| 2 | *he is an altar of God* | ***KEPT AS IS***: the book's own image |
+
+### Didascalia 20
+
+| Verse | Word-for-word (Harden) | In the text now |
+|---|---|---|
+| 1 | *Which of you is there that eateth and drinketh in moderation?* | ***KEPT AS IS***: so Harden |
+
+**Choices for you:** none new.
+
 ## Didascalia 17 — rendered 2026-12-02, 10:50 PM CST
 
 **Landed:** chapter 17 (about 1,900 words). Progress 1,914 → **1,915 of 1,989 (96.2%)**.
