@@ -2,6 +2,19 @@
 
 Changes to chapters already rendered, newest at the top. Format: CLAUDE.md, section 5.
 
+## Review, 1 Kings 12–13 (Bible 2, 6:55 AM CST, 2026-12-03)
+
+**Request:** the review runs, readability item 5. In 13:14–24 two prophets, the man of God from Judah and the old prophet of Bethel, share every *he*; at each change of speaker or actor the one meant is named.
+
+| Where | Before | After |
+|---|---|---|
+| 1 Kings 13:14 | He went after the man of God… He said, "I am." | The old prophet went after the man of God… The man of God said, "I am." |
+| 1 Kings 13:16 | He said, "I may not return with you | The man of God said, "I may not return with you |
+| 1 Kings 13:18 | He said to him, "I too am a prophet | The old prophet said to him, "I too am a prophet |
+| 1 Kings 13:19 | So he went back with him | So the man of God went back with him |
+| 1 Kings 13:23 | he saddled the donkey for him, for the prophet whom he had brought back | the old prophet saddled the donkey for him, the prophet he had brought back |
+| 1 Kings 13:24 | He went away | The man of God went away |
+
 ## Review, 1 Kings 1–7 (Bible 2, 6:54 AM CST, 2026-12-03)
 
 **Request:** the review runs, readability item 5. In 2:25 and 2:46 *he struck him down* has Benaiah and the man he kills in one clause; the one killed is named.
