@@ -177,7 +177,13 @@ Reports on newly rendered chapters, newest at the top. Format: CLAUDE.md, sectio
 - **28:4, 8** "between the evenings": the fixed phrase of Exodus 12:6 and 29:41.
 - **30:14** "from day to day": the husband's silence runs past the day he heard.
 
-**Choices for you:** none new.
+**Choices for you:**
+
+- **27:21, *al piv*** (found by the review of 2026-12-03)
+  - (a) **"At his word they shall go out"** (now): *his* left open, Joshua's or Eleazar's.
+  - (b) **"At Eleazar's word"**: the priest who asks by the Urim, named just before; Joshua leads, but goes out at the answer the priest brings from the LORD.
+  - (c) **"At Joshua's word"**: the leader the chapter is about.
+  - Recommend (b): the nearest *he* is Eleazar, and the verse is about how Joshua will be guided; a note can say the Hebrew leaves *his* open.
 
 **Logged in NOTES_FOR_ANDREW.md:** English 29:40 is Hebrew 30:1, and English 30:1–16 is Hebrew 30:2–17. Swete's Greek follows the Hebrew numbering here.
 
