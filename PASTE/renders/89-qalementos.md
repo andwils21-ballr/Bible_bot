@@ -2,6 +2,44 @@
 
 Reports on newly rendered chapters, newest at the top. Format: CLAUDE.md, section 5.
 
+## Qalementos 12–13 — rendered 2026-12-02, 11:14 PM CST
+
+**Landed:** Qalementos 12 (Jared and Enoch) and 13 (Noah Builds the Ark). Progress 1,953 of 1,989.
+
+**Source:** Grébaut's French (*ROC* 17). In the source file, Grébaut's second section of 12, "The Stones of Fire", is run into line 1. It is given its own verse here (12:2), so 12 has four verses. A footnote run-in ("A,nyft") and a running head at the end of 13 were removed.
+
+**Form kept:** Biblical names are in their usual English form: Noah, Shem, Ham, Japheth. The non-biblical names keep Grébaut's spelling: Haykal, Nâmous, Libânos.
+
+**Echoes in the notes, checked against this project's English:** Genesis 5:23–24; Hebrews 11:5, "Enoch was taken up so that he did not see death".
+
+**The checker:** 0 errors. One flag: "the Flood would come into the world" (13:2). Kept: an idiom.
+
+**What this chapter is:**
+- **Chapter 12:** Seth's men go down to Cain's daughters. The mountain's stones turn to fire behind them, so they cannot go back. Jared dies, ordering that Adam's body and the three gifts be carried down when the people leave. Enoch is taken up alive.
+- **Chapter 13:** Only Methuselah, Lamech and Noah are left on the mountain. Noah builds the ark with three decks and blows a wooden trumpet three times a day for the workers.
+
+### Qalementos 12
+
+| Verse | Word-for-word (Grébaut) | In the text now |
+|---|---|---|
+| 1 | s'avilirent eux-mêmes | degraded themselves |
+| 3 | âgé de 072 ans [scan] | nine hundred and seventy-two years old ***KEPT AS IS***: the scan's first digit is garbled; read as 972. Genesis 5:20 has 962 |
+| 3 | à trois heures | at the third hour |
+| 3 | Mâtousâlâ était âgé de 365 ans | Methuselah was three hundred and sixty-five years old ***KEPT AS IS***: the book's own count |
+| 4 | fut ravi dans la vie (éternelle) | was caught up into eternal life |
+| 4 | autour du paradis | near paradise |
+
+### Qalementos 13
+
+| Verse | Word-for-word (Grébaut) | In the text now |
+|---|---|---|
+| 2 | une fenêtre, réduite à une coudée de largeur en haut | a window narrowed to one cubit wide at the top |
+| 2 | trois demeures | three decks |
+| 2 | une trompette de bois de Libânos | a trumpet of Libânos wood |
+| 2 | Noé écouta le commandement du Seigneur, et épousa une femme | Noah obeyed the Lord's command and married ***KEPT AS IS***: the text repeats the marriage from v1 |
+
+**Choices for you:** none new.
+
 ## Qalementos 10–11 — rendered 2026-12-02, 11:12 PM CST
 
 **Landed:** Qalementos 10 (The Death of Cain, and the Fathers After Seth) and 11 (The Children of Seth Go Down to the Children of Cain). Progress 1,951 of 1,989.
