@@ -2,6 +2,33 @@
 
 Reports on newly rendered chapters, newest at the top. Format: CLAUDE.md, section 5.
 
+## Didascalia 10 — rendered 2026-12-02, 10:45 PM CST
+
+**Landed:** chapter 10 (about 4,700 words). Progress 1,907 → **1,908 of 1,989 (95.9%)**.
+
+**Source:** Harden's English of the **Ethiopic** (1920). References and footnote marks dropped.
+
+**Form kept:** subheads added for the reader at vv3, 6, 11 and 15. Scripture in italics; the prodigal son (Luke 15) given whole, as the book gives it. No notes beyond the source line: nothing here departs from the usual sense in a way that changes the reading. No sentence starts with *And*.
+
+**The checker** found 0 errors and nothing to look at.
+
+**What this chapter is:** how a bishop judges: correct in private, then before two or three, then before the Church (Matthew 18); receive the penitent and eat with sinners, as Matthew and Zacchaeus were received; the prodigal son as the pattern for receiving converts at baptism; a bishop as a doctor with a lancet, not a saw or an axe; no bribes, no hearing one side alone, no false witnesses (Susanna, Naboth, Stephen); no lawsuits before unbelievers; reconcile before bringing your gift to the altar.
+
+### Didascalia 10
+
+| Verse | Word-for-word (Harden) | In the text now |
+|---|---|---|
+| 1 | *favour not the sinner, neither slay the just* | *Do not favor the sinner, and do not put the innocent to death* |
+| 2 | *gained himself* | won himself back |
+| 4 | *clap your hands and dance (with) your feet* | *clap your hands and dance* |
+| 5 | *Wherefore hast thou [slain] the sinner?* | *Why have you killed the calf for the sinner?*: Harden marks *slain* as doubtful; the prodigal story just told gives the sense |
+| 5 | *the catechumens* | those under instruction |
+| 11 | *on the Christian Sabbath* | *on the first day of the week, the Christian Sabbath*: the Ethiopian name for Sunday, with the day named so the reader knows which |
+| 15 | *[For let him that stole, steal no more.]* | dropped: Harden brackets it as out of place |
+| 15 | *Hate not any man, but some of them admonish, and some of them teach* | ***KEPT AS IS***: so Harden; not a saying of Scripture |
+
+**Choices for you:** none new.
+
 ## Didascalia 9 — rendered 2026-12-02, 10:44 PM CST
 
 **Landed:** chapter 9 (about 1,800 words). Progress 1,906 → **1,907 of 1,989 (95.8%)**.
