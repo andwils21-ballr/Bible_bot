@@ -2,6 +2,16 @@
 
 Changes to chapters already rendered, filed under the book the request started in (a word decision can reach into other books; its table lists every verse). Newest at the top. Each entry: the request, the options, and a `Where | Before | After` table.
 
+## Review, Judges 11–16 (Bible 2, 6:50 AM CST, 2026-12-03)
+
+**Request:** the review runs. 14:3: *benot acheikha*, **the daughters of your brothers**; Samson is his parents' only child (13:2–24), so these are his relatives (readability item 5). 14:4: the chapter's note says *it is the LORD who is seeking it*, and the text had *he*; capital pronouns for God. 15:10: the second *They said* is the Philistines answering the men of Judah.
+
+| Where | Before | After |
+|---|---|---|
+| Judges 14:3 | among the daughters of your brothers | among the daughters of your relatives |
+| Judges 14:4 | for he was seeking an occasion | for He was seeking an occasion |
+| Judges 15:10 | They said, "We have come up to bind Samson | The Philistines said, "We have come up to bind Samson |
+
 ## Review, Judges 5–10 (Bible 2, 6:49 AM CST, 2026-12-03)
 
 **Request:** the review runs, readability item 5. In 8:24 *they had gold earrings, because they were Ishmaelites* followed Gideon's words to the men of Israel; the *they* are the defeated Midianites.

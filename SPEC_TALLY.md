@@ -9,10 +9,10 @@ Which parts of `RENDERING_SPEC.md` Part 1 catch real errors (Andrew, 2026-12-01)
 | Banned in the rendered text | 69 | 0 |
 | *And it came to pass* (*va-yehi*) (Andrew, 2026-10-07) | 504 | 0 |
 | No *here —* or *look —* for *hinneh* / *idou* (Andrew, 2026-09-28) | 164 | 0 |
-| Pronouns for God and for Jesus (Andrew, 2026-09-28) | 126 | 1 (2 Covenant 30:24) |
+| Pronouns for God and for Jesus (Andrew, 2026-09-28) | 126 | 2 (2 Covenant 30:24; Judges 14:4) |
 | No "And" at the start of a sentence (Andrew, 2026-09-25) | 354 | 0 |
 | Already ruled | 345 | 0 |
-| The readability pass (Andrew, 2026-09-25) | 819 | 32 (item 5: Judges 9:2, 3, 18; Numbers 13:27, 20:10, 23:6, 14, 17, 25:6, Joshua 2:7, 7:17, 18, 8:22, 9:14, 16, 13:14, 14:8, 15:13, 17, 17:4, 24:23, Judges 1:13, 19, 24, 3:22, 4:3, 8:24; item 7: Judges 9:15–19, 15:7; item 10: Numbers 22:38, 32:16, 32) |
+| The readability pass (Andrew, 2026-09-25) | 819 | 34 (item 5: Judges 9:2, 3, 18; Numbers 13:27, 20:10, 23:6, 14, 17, 25:6, Joshua 2:7, 7:17, 18, 8:22, 9:14, 16, 13:14, 14:8, 15:13, 17, 17:4, 24:23, Judges 1:13, 19, 24, 3:22, 4:3, 8:24, 14:3, 15:10; item 7: Judges 9:15–19, 15:7; item 10: Numbers 22:38, 32:16, 32) |
 | Fixed terms | 401 | 0 |
 | Names | 92 | 0 |
 | Versification | 56 | 0 |
