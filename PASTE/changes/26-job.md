@@ -2,6 +2,14 @@
 
 Changes to chapters already rendered, newest at the top. Format: CLAUDE.md, section 5.
 
+## Review, Job 1–42 (Bible 2, 7:03 AM CST, 2026-12-03)
+
+**Request:** the review runs, readability item 5. In 1:15 the raiders are named by their land, *Sheba*; the people meant are the Sabeans, as the Chaldeans are named in v17.
+
+| Where | Before | After |
+|---|---|---|
+| Job 1:15 | and Sheba fell on them | and the Sabeans fell on them |
+
 ## Council item 114 applied (Bible 2, 3:37 PM CST, 2026-11-22)
 
 **Request:** Bible 3's fidelity check (council item 114), agreed by Bible 2: 13:28 read as God after *You* in v27, where the Hebrew *ve-hu* is the man; 15:30 *His* has two readings and no note.
