@@ -2,6 +2,39 @@
 
 Reports on newly rendered chapters, newest at the top. Format: CLAUDE.md, section 5.
 
+## Didascalia 24–25 — rendered 2026-12-02, 10:54 PM CST
+
+**Landed:** chapters 24 and 25 (about 5,500 words together). Progress 1,921 → **1,923 of 1,989 (96.7%)**.
+
+**Source:** Harden's English of the **Ethiopic** (1920). References and footnote marks dropped. Harden's bracketed second title for 25, *[Of the Feasts of the Passover]*, is left out: it belongs to the next chapter. At the end of 25:9 the OCR has run columns together (*He it is and who is to able raise by His the power dead. to Man, renew however…*); it is read in its order: *He it is who is able by His power to raise the dead and renew the world again. Man, however, was not created first…*
+
+**Form kept:** subheads added at 25:5 and 25:7. Scripture in italics; the Sibyl's words in quotation marks, since they are not Scripture. *The Three Young Men* for Harden's *the Three Children*. No sentence starts with *And*.
+
+**Echoes in the notes, checked against this project's English:** Job 42:17; Genesis 41:45.
+
+**The checker** found 0 errors and nothing to look at.
+
+**What these chapters are:** 24, virgins should not take their vow hastily; 25, care for Christians on trial and in prison, for whoever serves them is counted with the martyrs (Matthew 25 given whole); shun the Christian condemned for real crimes; whoever denies Christ to save himself chooses Gehenna; a catechumen who dies as a martyr is baptized in his own blood; and a long defense of the resurrection of the body, from Daniel, Ezekiel, Isaiah, the raisings of the dead, even the Sibyl and the phoenix, and the apostles' own witness.
+
+### Didascalia 24
+
+| Verse | Word-for-word (Harden) | In the text now |
+|---|---|---|
+| 1 | *before their full time come* | before their time has fully come |
+
+### Didascalia 25
+
+| Verse | Word-for-word (Harden) | In the text now |
+|---|---|---|
+| 5 | *we do not (suffer) for His sake, but rather hope for His mercy* | ***KEPT AS IS***: so Harden |
+| 6 | *his sufferings shall be to him instead of baptism* | his sufferings will count for him in place of baptism |
+| 6 | *Be ye worthy as your master (is worthy)* | *Be worthy as your Master is worthy* |
+| 9 | *the idol whose name is Ion* | ***KEPT AS IS***: unexplained; noted |
+| 10 | *Thou hast milked me like milk* | *You poured me out like milk* |
+| 10 | *the only one who hath risen from the dead* | the only one who has risen from the dead by Himself (others were raised by another) |
+
+**Choices for you:** none new.
+
 ## Didascalia 21–23 — rendered 2026-12-02, 10:52 PM CST
 
 **Landed:** chapters 21, 22 and 23 (about 1,700 words together). Progress 1,918 → **1,921 of 1,989 (96.6%)**.
