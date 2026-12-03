@@ -2,6 +2,41 @@
 
 Reports on newly rendered chapters, newest at the top. Format: CLAUDE.md, section 5.
 
+## Qalementos 4–5 — rendered 2026-12-02, 11:08 PM CST
+
+**Landed:** Qalementos 4 (The Fall and the Promise) and 5 (The Cave of Treasures). Progress 1,945 of 1,989.
+
+**Source:** Grébaut's French of the Ethiopic (*ROC* 16–17). The first lines of 4:1 are damaged in the scan: table-of-contents words run into the text. Only the legible clause "all the grace the Lord had given them" is kept, and a dash marks the gap.
+
+**Form kept:** Peter is speaking to Clement, so each section opens with a quotation mark. Grébaut's subtitles are H2 subheads. "À trois heures… à neuf heures" becomes "the third hour… the ninth hour" (hours counted from dawn).
+
+**Echoes in the notes, checked against this project's English:** 5:2 quotes Matthew 2:11 as it stands, "gold, frankincense and myrrh".
+
+**The checker:** 0 errors. One flag: "when He comes into the world" (5:2). Kept: an idiom, not motion into a place.
+
+**What this chapter is:** Satan, too ugly to be looked at, hides in the serpent, the way a man teaches a parrot to talk from behind a mirror. Eve is led astray, then Adam. Their robe of light is lost, and the garment of skin is our own flesh. God promises Adam a Son born of a virgin named Mary. Adam is to be buried in the Cave of Treasures, and he gives Eve gold, frankincense and myrrh as a dowry kept for that Son.
+
+### Qalementos 4
+
+| Verse | Word-for-word (Grébaut) | In the text now |
+|---|---|---|
+| 1 | [OCR run-in] … toute la grâce que le Seigneur leur avait donnée | — all the grace the Lord had given them ***KEPT AS IS***: the opening is lost in the scan |
+| 1 | la première créature… avait la forme du chameau | that first creature… was shaped like a camel |
+| 2 | la femme, en tant que créature, est faible | woman as a creature is weak |
+| 3 | à trois heures… à neuf heures | at the third hour… at the ninth hour |
+| 3 | vêtement de peau, c'est-à-dire la peau qui recouvre notre chair | a garment of skin, that is, the skin that covers our flesh |
+| 4 | quand tu auras accompli ton sort | when you have completed your lot |
+
+### Qalementos 5
+
+| Verse | Word-for-word (Grébaut) | In the text now |
+|---|---|---|
+| 2 | un ange de feu ayant un glaive de feu | an angel of fire with a sword of fire |
+| 2 | environ cent didrachmes | about a hundred didrachmas |
+| 2 | le signe de la nature de sa divinité | the sign of the nature of His Godhead |
+
+**Choices for you:** none new.
+
 ## Qalementos 2–3 — rendered 2026-12-02, 11:06 PM CST
 
 **Landed:** chapters 2 and 3 (about 1,900 words together). Progress 1,941 → **1,943 of 1,989 (97.7%)**.
