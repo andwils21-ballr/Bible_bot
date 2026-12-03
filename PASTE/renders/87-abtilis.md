@@ -2,6 +2,34 @@
 
 Reports on newly rendered chapters, newest at the top. Format: CLAUDE.md, section 5.
 
+## Abtilis 63–85 — rendered 2026-12-02, 10:33 PM CST
+
+**Landed:** chapters 63 to 85. **Abtilis is finished**: all 85 canons in Tattam's numbering, with 13, 19, 22 and 47–50 as stubs. Progress 1,876 → **1,899 of 1,989 (95.5%)**.
+
+**Source:** Tattam's English of the **Coptic** (1848). He prints 66 between 63 and 64; it is kept as 66 and noted. The closing blessing is part of 85; the scribe's colophon is left out of the source file.
+
+**Form kept:** as before. *The Sabbath* for Tattam's *Saturday* (66:1). *Unleavened bread* (70:1), as Tattam has it here. No sentence starts with *And*.
+
+**Echoes in the notes, checked against this project's English:** Acts 15:29; Deuteronomy 22:29; Deuteronomy 19:15; Matthew 18:16; 1 Timothy 3:6; Matthew 6:24; Philemon 1:10; Matthew 22:21; Gitzew 56.
+
+**The checker** found 0 errors and nothing to look at.
+
+**What these canons are:** the Coptic form of Gitzew 43–57: meat with blood; synagogue and heretics; manslaughter; no fasting on the Lord's day or Sabbath; the virgin forced; a second ordination; the fasts; feasting with the Jews; stealing from the church and holy vessels; a bishop accused; witnesses; no inheriting the office; defects of body; the newly baptized; no public office; slaves ordained; clergy in the army; reviling the king; the list of holy books; and the closing charge and blessing.
+
+### Abtilis 63–85
+
+| Verse | Word-for-word (Tattam) | In the text now |
+|---|---|---|
+| 67:1 | *he shall remain with her whom he has humbled* | shall stay with the one he has humbled |
+| 74:1 | *that he may not appear as he who has gained* | so that he does not seem to have gained |
+| 76:1 | *gratifying human affections with the things of God* | pleasing human affection with the things of God |
+| 77:1 | *but it is the pollution of the soul* | but the defilement of the soul does |
+| 82:1 | *that their makers be not grieved* | so that their owners are not grieved |
+| 83:1 | *to retain the magistracy of the Romans* | keeping a Roman office |
+| 85:5 | *the universal quickener* | the Giver of life to all |
+
+**Choices for you:** none new.
+
 ## Abtilis 39–62 — rendered 2026-12-02, 10:32 PM CST
 
 **Landed:** chapters 39 to 62, with 47–50 stubs: those canons are not in the Coptic, as Tattam notes. Progress 1,852 → **1,876 of 1,989 (94.3%)**.
