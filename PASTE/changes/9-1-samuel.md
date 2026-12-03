@@ -2,6 +2,20 @@
 
 Changes to chapters already rendered, newest at the top. Format: CLAUDE.md, section 5.
 
+## Review, 1 Samuel 11–17 (Bible 2, 6:52 AM CST, 2026-12-03)
+
+**Request:** the review runs, readability item 5. *Amalek* the people, in narrative and in Saul's report, is *the Amalekites* (14:48; 15:7, 20); the LORD's words in 15:2–3, which speak of Amalek and Israel as two men, stay. Where two men share one *he*, the speaker is named: Saul in 15:16; Samuel and Jesse in 16:8, 9, 11. In 17:54 the weapons are Goliath's and the tent is David's.
+
+| Where | Before | After |
+|---|---|---|
+| 1 Samuel 14:48 | struck Amalek | struck the Amalekites |
+| 1 Samuel 15:7 | Saul struck Amalek from Havilah | Saul struck the Amalekites from Havilah |
+| 1 Samuel 15:20 | I destroyed Amalek completely | I destroyed the Amalekites completely |
+| 1 Samuel 15:16 | He said to him, "Speak." | Saul said to him, "Speak." |
+| 1 Samuel 16:8, 9 | He said, "The LORD has not chosen this one either." | Samuel said, "The LORD has not chosen this one either." |
+| 1 Samuel 16:11 | He said, "There is still the youngest | Jesse said, "There is still the youngest |
+| 1 Samuel 17:54 | he put his weapons in his tent | he put the Philistine's weapons in his own tent |
+
 ## Review, 1 Samuel 1–10 (Bible 2, 6:51 AM CST, 2026-12-03)
 
 **Request:** the review runs, readability item 5 (who is speaking). Where the boy and the old priest, or Saul and his servant, share one *he*, the speaker is named. In 6:4 the Philistines ask and their priests answer; both were *They said*.
