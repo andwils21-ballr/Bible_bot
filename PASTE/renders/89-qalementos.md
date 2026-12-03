@@ -2,6 +2,56 @@
 
 Reports on newly rendered chapters, newest at the top. Format: CLAUDE.md, section 5.
 
+## Qalementos 22–23 — rendered 2026-12-03, 1:07 AM CST
+
+**Landed:** Qalementos 22 (Abraham and Melchizedek) and 23 (Jacob). Progress 1,963 of 1,989.
+
+**Source:** Grébaut's French (*ROC* 18). In the source file, Grébaut's sections 8 and 9 of chapter 22 are run into line 7. They are given verses 8 and 9 here, so 22 runs 1–11. These were removed:
+- Footnotes run into the text: 22:7, "word for word: slaughter, battle" and two Ethiopic glosses; 22:8, an Ethiopic gloss; 23:7, an Ethiopic word; 23:11, a note on a copying error.
+- Running heads.
+
+The manuscript leaves several ages blank (22:1, 22:2, 22:11, 23:3, 23:9), and each is marked with a dash.
+
+**Form kept:**
+- Biblical names are in this project's spelling: Terah, Sarah, Lot, Hagar, Ishmael, Rebekah, Eliezer, Perez, Zerah, Bashan, Damascus, Sodom, Salem, Teman, and the twelve sons.
+- The others keep Grébaut's letters.
+- The book's quotations of John 8:56, Psalm 110:4 and Genesis 28:17 are in italics, in wording close to this project's.
+
+**Echoes in the notes, checked against this project's English:** Genesis 22:2, "the land of Moriah"; 2 Chronicles 3:1, "on Mount Moriah, where the LORD had appeared to David"; Genesis 38:3–5, Er, Onan, Shelah.
+
+**The checker:** 0 errors, 0 flags.
+
+**What this chapter is:**
+- **Chapter 22:** Abraham brings bread and wine to Melchizedek. Isaac is bound on Golgotha at the hour of the crucifixion. The kings of the earth build Jerusalem for Melchizedek. The book insists he was a mortal man, the son of Peleg.
+- **Chapter 23:** Melchizedek foretells Esau and Jacob and the one who will be crucified. Jacob's ladder, the well and Rachel and Leah are each read as figures of Christ, baptism and the Church. The patriarchs die.
+
+### Qalementos 22
+
+| Verse | Word-for-word (Grébaut) | In the text now |
+|---|---|---|
+| 1 | la ville de Nâf/ràn [scan] | the town of Nâgrân ***KEPT AS IS***: name unclear in the scan |
+| 3 | Wârignon… la montagne de Mânos | Wârignon… "the mountain of Mânos" |
+| 3 | d'embellir sa toilette | put on fine clothes |
+| 4 | âgé de 87 ans | eighty-seven years old ***KEPT AS IS***: Genesis 16:16 has 86 |
+| 7 | âgé de 12 ans | twelve years old |
+| 7 | l'arche de Melchisédec | Melchizedek's ark ***KEPT AS IS***: the text says so |
+| 8 | the kings' names | Grébaut's letters, with biblical places in English ***KEPT AS IS***: several are garbled |
+| 11 | Menlrcltà [scan] | Mentreltâ ***KEPT AS IS***: name unclear in the scan |
+| 11 | Isaac fut âgé de 170 ans | Isaac was a hundred and seventy ***KEPT AS IS***: Genesis 25:20 has 40 |
+
+### Qalementos 23
+
+| Verse | Word-for-word (Grébaut) | In the text now |
+|---|---|---|
+| 1 | il s'appellera du nom du Seigneur vivant | he will be called by the name of the living Lord |
+| 4 | une échelle de feu | a ladder of fire |
+| 5 | l'onction de l'Incarnation avec la divinité | the anointing of the incarnate flesh with the Godhead |
+| 8 | celle dont la forme était laide | the one whose form was plain |
+| 10 | âgé de deux cents ans | two hundred years old ***KEPT AS IS***: Grébaut's correction of the manuscript's "2,000" |
+| 13 | âgé de 140 ans | a hundred and forty years old ***KEPT AS IS***: Genesis 47:28 has 147 |
+
+**Choices for you:** none new.
+
 ## Qalementos 20–21 — rendered 2026-12-02, 11:18 PM CST
 
 **Landed:** Qalementos 20 (Babel and the First Kings) and 21 (How Idol Worship Began). Progress 1,961 of 1,989.
