@@ -2,6 +2,49 @@
 
 Reports on newly rendered chapters, newest at the top. Format: CLAUDE.md, section 5.
 
+## Qalementos 14–15 — rendered 2026-12-02, 11:15 PM CST
+
+**Landed:** Qalementos 14 (Methuselah's Charge to Noah) and 15 (Farewell to the Cave of Treasures). Progress 1,955 of 1,989.
+
+**Source:** Grébaut's French (*ROC* 17). A running head at the end of 14:2 was removed.
+
+**Form kept:**
+- Grébaut writes "Montagne Sainte" with capitals from here on, so the text has "Holy Mountain".
+- Grébaut's subtitle for 15:2 is "Explanation of Genesis 6:4", and it is kept as the subhead.
+- Months: Magabit, Maskaram.
+
+**Echoes in the notes, checked against this project's English:** Genesis 14:18, "brought out bread and wine… a priest to God Most High".
+
+**The checker:** 0 errors, 0 flags.
+
+**What this chapter is:**
+- **Chapter 14:** Methuselah's dying orders:
+  - Carry Adam's body in the ark, with the gifts on his breast and the fathers around him.
+  - Keep the men and women apart until the Flood is over.
+  - After Noah, Shem is to bury Adam where salvation will come, and leave one man there as priest. He must offer bread and wine, never animals, and dress in skins.
+- **Chapter 15:** The book says outright that the "sons of God" in Genesis 6 were not angels, since spiritual beings have no bodily lust. Noah's family carries the bodies down and says farewell to paradise, to the Cave of Treasures and to each of the fathers by name.
+
+### Qalementos 14
+
+| Verse | Word-for-word (Grébaut) | In the text now |
+|---|---|---|
+| 1 | Lamech fut âgé de 772 ans | Lamech was seven hundred and seventy-two years old |
+| 2 | Établis une demeure… à l'orient du paradis… à l'occident | Make a dwelling… to the east of paradise… to the west ***KEPT AS IS***: the text says "paradise", though the scene is inside the ark |
+| 2 | de boisson fermentée | strong drink |
+| 2 | du pain pur de fleur de farine et du vin clarifié | pure bread of fine flour and clear wine |
+| 3 | pendant neuf jours | for nine days ***KEPT AS IS***: the other fathers are mourned forty |
+
+### Qalementos 15
+
+| Verse | Word-for-word (Grébaut) | In the text now |
+|---|---|---|
+| 2 | vous tomberez comme l'un des anges | fall like one of the angels ***KEPT AS IS***: in 11:2 the same psalm line reads "princes" |
+| 3 | Sem porta l'offrande et l'or | Shem carried the offering, the gold |
+| 4 | Salut à toi | Farewell |
+| 4 | Prions-(les) | Let us pray to them |
+
+**Choices for you:** none new.
+
 ## Qalementos 12–13 — rendered 2026-12-02, 11:14 PM CST
 
 **Landed:** Qalementos 12 (Jared and Enoch) and 13 (Noah Builds the Ark). Progress 1,953 of 1,989.
