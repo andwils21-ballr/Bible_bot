@@ -2,6 +2,14 @@
 
 Changes to chapters already rendered, filed under the book the request started in (a word decision can reach into other books; its table lists every verse). Newest at the top. Each entry: the request, the options, and a `Where | Before | After` table.
 
+## Review, Nehemiah 1–13 (Bible 2, 7:02 AM CST, 2026-12-03)
+
+**Request:** the review runs, readability item 5. In 4:2 Sanballat speaks before *his brothers*, his fellow officials of Samaria, not his brothers by birth.
+
+| Where | Before | After |
+|---|---|---|
+| Nehemiah 4:2 | He said before his brothers and the army of Samaria | He said before his associates and the army of Samaria |
+
 ## Fidelity audit against the Hebrew, Nehemiah 1–13 (Bible 3, 2026-11-18, 8:35 PM CST)
 
 **Request:** Andrew, 2026-11-18: audit the finished books against the source. Nehemiah 1–13 read verse by verse beside the Hebrew (English 4:1–6 is Hebrew 3:33–38, English 4:7–23 is Hebrew 4:1–17, English 9:38 is Hebrew 10:1, English 10:1–39 is Hebrew 10:2–40, and English 7:68 has no Hebrew), every number checked (the list in chapter 7 adds to 31,089, as its note says), and every quotation in the notes checked against this repo's own text. No verse was changed; 4 notes were put right.

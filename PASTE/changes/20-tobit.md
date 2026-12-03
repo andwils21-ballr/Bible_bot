@@ -2,6 +2,23 @@
 
 Changes to chapters already rendered, newest at the top. Format: CLAUDE.md, section 5.
 
+## Review, Tobit 1–14 (Bible 2, 7:02 AM CST, 2026-12-03)
+
+**Request:** the review runs, readability item 5. In 5:3–17 Tobit, Tobias and the angel trade lines under *he*; each speaker is named at the change. Tobit's *brother* and *sister* for fellow Israelites and for a wife are the book's own way of speaking, which ties to its theme of marrying within the family, and stay.
+
+| Where | Before | After |
+|---|---|---|
+| Tobit 5:3 | So he gave him the signed receipt | So Tobit gave him the signed receipt |
+| Tobit 5:4 | He went to look for a man | Tobias went to look for a man |
+| Tobit 5:5 | He said to him, "Can I go with you | Tobias said to him, "Can I go with you |
+| Tobit 5:8 | He said to him, "Go, and do not be long." | The angel said to him, "Go, and do not be long." |
+| Tobit 5:9 | He said, "Call him to me | Tobit said, "Call him to me |
+| Tobit 5:10 | So he called him | So Tobias called him |
+| Tobit 5:12 | He said to him, "Are you looking for a tribe | The angel said to him, "Are you looking for a tribe |
+| Tobit 5:17 | Then he said to Tobias | Then Tobit said to Tobias |
+| Tobit 7:10 | So he passed the word to Raguel. | So Raphael passed the word to Raguel. |
+| Tobit 10:8 | His father-in-law said to him | Raguel, his father-in-law, said to Tobias |
+
 ## Council item 113 applied (Bible 2, 3:37 PM CST, 2026-11-22)
 
 **Request:** Bible 3's fidelity check (council item 113), agreed by Bible 2: the Greek has *exadelphos mou*, **my cousin**, in v22, and *my brother's son* in v21; the English now gives both as the Greek does, with a note.
