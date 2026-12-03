@@ -2,6 +2,17 @@
 
 Changes to chapters already rendered, filed under the book the request started in (a word decision can reach into other books; its table lists every verse). Newest at the top. Each entry: the request, the options, and a `Where | Before | After` table.
 
+## Review, Judges 17–21 (Bible 2, 6:50 AM CST, 2026-12-03)
+
+**Request:** the review runs, readability item 5, with Andrew's questions on chapters 18–20 (2026-12-03) in mind. 18:8, 14: the Danite scouts' *brothers* are the rest of their tribe. 20:42: those who come out of the cities are the men of Israel, closing the trap on Benjamin. 21:22: *give them to them* had two *them*s for two peoples; the elders mean the men of Shiloh did not give their daughters to the Benjaminites.
+
+| Where | Before | After |
+|---|---|---|
+| Judges 18:8 | They came to their brothers at Zorah and Eshtaol, and their brothers said to them | They came back to their own people at Zorah and Eshtaol, and their people said to them |
+| Judges 18:14 | said to their brothers | said to the other Danites |
+| Judges 20:42 | and those who came out of the cities destroyed them in the middle of them | and the men of Israel who came out of the cities destroyed them, caught in the middle |
+| Judges 21:22 | and you did not give them to them yourselves | and you did not give your daughters to them yourselves |
+
 ## Review, Judges 11–16 (Bible 2, 6:50 AM CST, 2026-12-03)
 
 **Request:** the review runs. 14:3: *benot acheikha*, **the daughters of your brothers**; Samson is his parents' only child (13:2–24), so these are his relatives (readability item 5). 14:4: the chapter's note says *it is the LORD who is seeking it*, and the text had *he*; capital pronouns for God. 15:10: the second *They said* is the Philistines answering the men of Judah.
