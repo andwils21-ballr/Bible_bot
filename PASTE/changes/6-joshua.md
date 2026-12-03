@@ -3,6 +3,14 @@
 Changes to chapters already rendered, filed under the book the request started in (a word decision can reach into other books; its table lists every verse). Newest at the top. Each entry: the request, the options, and a `Where | Before | After` table.
 
 
+## Review, Joshua 1–6 (Bible 2, 6:47 AM CST, 2026-12-03)
+
+**Request:** the review runs, readability item 5. In 2:7 *the men* had meant the two spies in every verse before it (vv1, 4, 5); here they are the king's men chasing them (v3).
+
+| Where | Before | After |
+|---|---|---|
+| Joshua 2:7 | The men pursued them on the road | The king's men pursued them on the road |
+
 ## Fidelity audit against the Hebrew, Joshua 1–24 (Bible 3, 2026-11-18, 5:35 to 7:10 PM CST)
 
 **Request:** Andrew, 2026-11-18: audit the finished books against the source from Leviticus on. Joshua 1–24 read verse by verse beside the Hebrew, and every quotation and count in the notes checked against this repo's own text. No verse was changed; three note quotations were put into the wording of the verses they cite.
