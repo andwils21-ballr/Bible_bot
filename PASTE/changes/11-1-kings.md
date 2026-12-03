@@ -2,6 +2,15 @@
 
 Changes to chapters already rendered, newest at the top. Format: CLAUDE.md, section 5.
 
+## Review, 1 Kings 1–7 (Bible 2, 6:54 AM CST, 2026-12-03)
+
+**Request:** the review runs, readability item 5. In 2:25 and 2:46 *he struck him down* has Benaiah and the man he kills in one clause; the one killed is named.
+
+| Where | Before | After |
+|---|---|---|
+| 1 Kings 2:25 | and he struck him down, and he died | and he struck Adonijah down, and he died |
+| 1 Kings 2:46 | and he went out and struck him down, and he died | and he went out and struck Shimei down, and he died |
+
 ## Fidelity audit against the Hebrew, 1 Kings 1–22 (Bible 3, 2026-11-18, 12:15 to 1:30 AM CST)
 
 **Request:** Andrew, 2026-11-18: audit the finished books against the source from Leviticus on. 1 Kings 1–22 read verse by verse beside the Hebrew (English 4:21–34 is Hebrew 5:1–14, English 5:1–18 is Hebrew 5:15–32, and English 22:44–53 is Hebrew 22:45–54), and every quotation and count in the notes checked against this repo's own text. No verse was changed; six note quotations were put into the wording of the verses they cite.
