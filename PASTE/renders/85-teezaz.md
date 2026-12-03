@@ -2,6 +2,60 @@
 
 Reports on newly rendered chapters, newest at the top. Format: CLAUDE.md, section 5.
 
+## Te'ezaz 57–62 — rendered 2026-12-02, 7:07 PM CST
+
+**Landed:** chapters 57, 58, 59, 60, 61 and 62. Progress 1,743 → **1,749 of 1,989 (87.9%)**. Esther 11–16 is still held on the October choice.
+
+**Source:** Horner's English of the **Ethiopic** (1904), as for 1–56.
+
+**Form kept:** *shall* in the rules. No sentence starts with *And*. *The Eulogia* for *Eulogia (awlogiya)*, and *the blessing* for *the Blessing (barakat)*. *Suspend* for Horner's *inhibit*, the old church word for barring a cleric from his office.
+
+**The checker** found 0 errors and nothing to look at.
+
+**What these chapters are:** a bishop ordained by two or three bishops, not one, unless violence made it impossible; what the bishop, the presbyter and the deacon each may and may not do: bless, ordain, depose, suspend; deaconesses who keep the doors and serve at the baptism of women; first fruits for the priests and tithes for the other clergy, the virgins and the widows; how what is left of the offerings is shared, four parts, three, two and one; and how those who wish to share in the Mystery are first examined.
+
+### Te'ezaz 57: A Bishop Ordained by Bishops
+
+| Verse | Word-for-word (Horner) | In the text now |
+|---|---|---|
+| 2 | *because of the ferocity of men* | because of the violence of men |
+
+### Te'ezaz 58: What Each Order May Do
+
+| Verse | Word-for-word (Horner) | In the text now |
+|---|---|---|
+| 1 | *the Eulogia (awlogiya)* | the Eulogia |
+| 3 | *He shall ordain, but shall not depose* | ***KEPT AS IS*** He shall ordain, but shall not depose: so Horner, though 24:1 says the presbyter alone shall not ordain |
+| 3 | *he shall inhibit those who sin* | He shall also suspend those who sin |
+
+### Te'ezaz 59: Each to His Own Work
+
+| Verse | Word-for-word (Horner) | In the text now |
+|---|---|---|
+| 2 | *they shall keep the gates of the church* | they shall keep the doors of the church |
+| 3 | *the server of the Scripture* | the servant of the Scripture |
+
+### Te'ezaz 60: First Fruits and Tithes
+
+| Verse | Word-for-word (Horner) | In the text now |
+|---|---|---|
+| 1 | *All the first-fruits [and tithes]* | All the first fruits: Horner brackets *and tithes* as not belonging |
+
+### Te'ezaz 61: What Is Left of the Offerings
+
+| Verse | Word-for-word (Horner) | In the text now |
+|---|---|---|
+| 1 | *which is left of the Mystery besides (lit. from) that which they offered* | left over from the Mystery, apart from what was offered |
+| 2 | *there is not in the church one who did a sign, except he performed the ordinance* | ***KEPT AS IS*** There is no one in the church who has worked a sign without carrying out the ordinance: so Horner |
+
+### Te'ezaz 62: Those Who Wish to Share in the Mystery
+
+| Verse | Word-for-word (Horner) | In the text now |
+|---|---|---|
+| 1 | *the cause by which they were called to stand and hear* | the reason they were moved to stand and hear |
+
+**Choices for you:** none new.
+
 ## Te'ezaz 52–56 — rendered 2026-12-02, 2:08 PM CST
 
 **Landed:** chapters 52, 53, 54, 55 and 56. Progress 1,738 → **1,743 of 1,989 (87.6%)**. Esther 11–16 is still held on the October choice. Five chapters: 52 runs to about 1,800 words and 53 to about 1,100.
