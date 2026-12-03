@@ -5,6 +5,26 @@ Changes to chapters already rendered, newest at the top. Format: CLAUDE.md, sect
 **Asmara repair progress** (JUBILEES_REPAIR_LOOP.md): done: 1–50. Complete.
 
 
+## Review, Jubilees 1–50 (Bible 2, 7:01 AM CST, 2026-12-03)
+
+**Request:** the review runs, readability item 5. Where two people trade lines under *He said* (Abram and the Lord, Abraham and Isaac, Isaac and his sons, Judah and the Adullamite), the speaker is named at each change. A *He* that opens a sentence cannot show by its capital whether it is God, so in 14:2–8 Abram and the Lord are named.
+
+| Where | Before | After |
+|---|---|---|
+| Jubilees 12:2 | He said, "What help or profit | Abram said, "What help or profit |
+| Jubilees 14:2 | He said, "Lord, Lord, what will You give me | Abram said, "Lord, Lord, what will You give me |
+| Jubilees 14:3 | He said to him, "This one will not inherit you | The Lord said to him, "This one will not inherit you |
+| Jubilees 14:5 | He looked at the heavens | Abram looked at the heavens |
+| Jubilees 14:8 | He said, "Lord, Lord, how shall I know | Abram said, "Lord, Lord, how shall I know |
+| Jubilees 18:6 | He said to him, "Here is the fire | Isaac said to him, "Here is the fire |
+| Jubilees 18:7 | He said, "The Lord will see to the lamb | Abraham said, "The Lord will see to the lamb |
+| Jubilees 22:11 | He came near and kissed him. He said, "Blessed are you | Jacob came near and kissed him. Abraham said, "Blessed are you |
+| Jubilees 26:19 | He said, "Are you my son Esau?" He said, "I am your son." He said, "Bring it near | Isaac said, "Are you my son Esau?" Jacob said, "I am your son." Isaac said, "Bring it near |
+| Jubilees 26:30 | He said to him, "Your brother came with guile… He said, "Now I know | Isaac said to him, "Your brother came with guile… Esau said, "Now I know |
+| Jubilees 28:2 | he said to him, "Give me my wife | Jacob said to Laban, "Give me my wife |
+| Jubilees 41:15 | He returned and told him… He said, "Get up, let us go | The Adullamite returned and told Judah… Judah said, "Get up, let us go |
+| Jubilees 42:19 | [He said to him, "He will not go with you."] | [Jacob said to him, "He will not go with you."] |
+
 ## Fidelity audit, note quotation check (cross-book, third sweep), Jubilees (Bible 3, 2026-11-18, 11:43 PM CST)
 
 **Request:** Andrew, 2026-11-18: audit the finished books against the source. A last automated pass checked note quotations beside a cited verse where the cite is only a chapter and verse in the same book or a neighbor. No verse was changed; 1 note quotation was put into the wording of the verse cited.
