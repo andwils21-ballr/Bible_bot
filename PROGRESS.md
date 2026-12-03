@@ -1,6 +1,6 @@
 # Progress
 
-**1930 of 1989 chapters rendered (97.0%).**
+**1931 of 1989 chapters rendered (97.1%).**
 
 Next up: **Esther 11**
 
@@ -93,5 +93,5 @@ Next up: **Esther 11**
 | 85 | Te'ezaz | english-only | done |
 | 86 | Gitzew | english-only | done |
 | 87 | Abtilis | english-only | done |
-| 88 | Didascalia | english-only | 32/43 |
+| 88 | Didascalia | english-only | 33/43 |
 | 89 | Qalementos | english-only | 1/43 |

@@ -2,6 +2,35 @@
 
 Reports on newly rendered chapters, newest at the top. Format: CLAUDE.md, section 5.
 
+## Didascalia 33 — rendered 2026-12-02, 11:01 PM CST
+
+**Landed:** chapter 33 (about 8,000 words, the longest in the book). Progress 1,930 → **1,931 of 1,989 (97.1%)**.
+
+**Source:** Harden's English of the **Ethiopic** (1920). References and footnote marks dropped. The OCR has run columns together in several places, each read in its order: vv13–16 (*let him await my second coming. But He received not the sacrifices and offerings which the nations offered…*; *will not receive your incense. And again Isaiah saith…*); the head of v21 (a stray reference line before *not in Christ*); and the end of v22 (*But with the ungodly… who have transgressed the law and the ordinances, the Holy Spirit will not abide. And those that have not the Holy Spirit…*). In v11 a lost word after *he gave them the* is read as *law*. Sentences that run across verse breaks (vv13–14, 20–21, 22–23) are kept across them, as the source has them.
+
+**Form kept:** subheads at vv2, 5, 10, 20, 22 and 24. Peter's and James's speeches and the apostles' letter in quotation marks; Scripture in italics. Harden's long bracketed passages in vv22–23 are kept: they are part of the Ethiopic. No sentence starts with *And*.
+
+**Echoes in the notes, checked against this project's English:** Acts 15:20; Jubilees 1 (Moses).
+
+**The checker** found 0 errors and nothing to look at.
+
+**What this chapter is:** the apostles' creed of the one God, the Son and the Spirit; the council at Jerusalem (Acts 15) told by Peter, with James's ruling and the letter; the twelve and James and Paul gathered to send this teaching; one baptism, never repeated, and infant baptism; warnings against forged books and false teachers; the Law kept and fulfilled by Christ, and the sacrificial laws as bonds laid on Israel after the golden calf; the Spirit not driven away by childbirth or the body's natural cycles; marriage pure, and sexual sin condemned.
+
+### Didascalia 33
+
+| Verse | Word-for-word (Harden) | In the text now |
+|---|---|---|
+| 1 | *whose existence is without cause (?)* | whose being has no cause: Harden marks it uncertain |
+| 5 | *she is thy spirit and thy flesh, for I created them and not another* | ***KEPT AS IS***: so Harden; the source of the saying is unclear |
+| 9 | *to King [Uzziah] he said by [Joel] the prophet* | said to him through the prophet: Harden brackets both names as doubtful, and the words are those spoken to Jehoshaphat (2 Chronicles 19:2) |
+| 11 | *ye shall [not] be bound with the bonds of the commandment* | you will be bound with the bonds of the commandment: Harden brackets *not* as doubtful, and the passage is about the bonds laid on Israel |
+| 13–14 | *He that will come after me, let him await my second coming* | ***KEPT AS IS***: so Harden |
+| 17 | *a rational bloodless offering* | a spiritual, bloodless offering (as in chapter 7) |
+| 22 | *nocturnal pollutions* | emissions in the night |
+| 24 | *Solomon also saith, The union of man and man is abominable* | ***KEPT AS IS***: so Harden; not found in Proverbs |
+
+**Choices for you:** none new.
+
 ## Didascalia 32 — rendered 2026-12-02, 10:59 PM CST
 
 **Landed:** chapter 32 (about 1,800 words). Progress 1,929 → **1,930 of 1,989 (97.0%)**.
