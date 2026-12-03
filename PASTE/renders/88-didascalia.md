@@ -2,6 +2,33 @@
 
 Reports on newly rendered chapters, newest at the top. Format: CLAUDE.md, section 5.
 
+## Didascalia 30 — rendered 2026-12-02, 10:57 PM CST
+
+**Landed:** chapter 30 (about 2,800 words). Progress 1,927 → **1,928 of 1,989 (96.9%)**.
+
+**Source:** Harden's English of the **Ethiopic** (1920). References and footnote marks dropped.
+
+**Form kept:** subheads at vv2 and 4. Scripture in italics; Thomas's words in quotation marks. No sentence starts with *And*.
+
+**Echoes in the notes, checked against this project's English:** Lamentations 4:20; Baruch 3:36–38 and its note on v38; Genesis 19:24.
+
+**The checker** found 0 errors and nothing to look at.
+
+**What this chapter is:** how to reckon Easter (from the equinox on 25 Magabit, never with the Jews, never twice a year), the Holy Week fast on bread, water and salt, the night vigil and baptisms; the octave when Thomas saw the wounds, the Ascension on the fortieth day, Pentecost on the fiftieth; Christ seen throughout the Old Testament (Genesis 19, Jacob, Abraham, Joshua, Psalm 45, Proverbs 8, Isaiah 11, Zechariah 9, Daniel 7); and when to fast and when never to fast.
+
+### Didascalia 30
+
+| Verse | Word-for-word (Harden) | In the text now |
+|---|---|---|
+| 1 | *observe this reckoning until the twenty-first (day)* | ***KEPT AS IS***: so Harden; the reckoning is not explained further |
+| 2 | *let him patiently endure for two days* | let him endure for two days together |
+| 4 | *finished all (His) dispensation* | completed His whole saving work |
+| 5 | *making it seem a mourning for the desolation which Nebuchadnezzar wrought* | making it seem a mourning for the ruin Nebuchadnezzar brought |
+| 6 | *the chief of the hosts of the armies of God* | the commander of the army of God |
+| 8 | *at Pentecost, (that is) until the feast of Pentecost* | in the season until the feast of Pentecost |
+
+**Choices for you:** none new.
+
 ## Didascalia 29 — rendered 2026-12-02, 10:56 PM CST
 
 **Landed:** chapter 29 (about 3,500 words). Progress 1,926 → **1,927 of 1,989 (96.9%)**.
