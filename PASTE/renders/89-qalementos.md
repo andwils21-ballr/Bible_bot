@@ -2,6 +2,34 @@
 
 Reports on newly rendered chapters, newest at the top. Format: CLAUDE.md, section 5.
 
+## Qalementos 32 — rendered 2026-12-03, 1:13 AM CST
+
+**Landed:** Qalementos 32 (Paradise and the Dwellings of the Righteous). Progress 1,972 of 1,989.
+
+**Source:** Grébaut's French (*ROC* 18). These were removed:
+- A running head in 32:6.
+- In 32:13, a footnote run into the text, "word for word: I increase for you".
+- A running head at the end of the chapter.
+
+**Form kept:** Peter's questions and Christ's answers, inside Peter's account. Christ's echoes of Scripture (1 Corinthians 2:9; Matthew 19:28) are in plain type, because they are His own words here.
+
+**Echoes in the notes, checked against this project's English:** no notes beyond the source line.
+
+**The checker:** 0 errors. One flag: "who came into the world" (v1). Kept: an idiom.
+
+**What this chapter is:** Peter asks about paradise. It has three gates, above Golgotha, the Mount of Olives and Sinai. Its trees are angels, and its scent takes away hunger. The Trinity itself is the trees of knowledge and of life. The fig leaves were Adam and Eve's own hands. The righteous rest there until the kingdom of heaven, and the apostles sit on twelve thrones.
+
+| Verse | Word-for-word (Grébaut) | In the text now |
+|---|---|---|
+| 2 | mon corps, que j'ai pris d'Adam | the body I took from Adam |
+| 3 | Les anges, (cela) veut dire les arbres qui sont plantés en lui | By the angels is meant the trees planted in it |
+| 6 | il ne mérite pas le supplice | he does not deserve punishment ***KEPT AS IS***: the text says so |
+| 7 | Nous sommes l'arbre de la science du bien et du mal | We are the tree of the knowledge of good and evil |
+| 8 | ni les ténèbres, ni la splendeur n'entrent | neither darkness nor splendor enters ***KEPT AS IS***: the text says so |
+| 12 | selon leur grandeur | according to his rank |
+
+**Choices for you:** none new.
+
 ## Qalementos 30–31 — rendered 2026-12-03, 1:12 AM CST
 
 **Landed:** Qalementos 30 (Why Adam Was Made) and 31 (The Angels). Progress 1,971 of 1,989.
