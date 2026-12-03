@@ -2,6 +2,14 @@
 
 Changes to chapters already rendered, newest at the top. Format: CLAUDE.md, section 5.
 
+## Review, 2 Samuel 16–21 (Bible 2, 6:54 AM CST, 2026-12-03)
+
+**Request:** the review runs, readability item 5 (who is speaking). 18:23 opened with Ahimaaz's words and no speaker, then *he said to him* for Joab's answer.
+
+| Where | Before | After |
+|---|---|---|
+| 2 Samuel 18:23 | "Come what may, I will run." So he said to him, "Run." | Ahimaaz said, "Come what may, I will run." So Joab said to him, "Run." |
+
 ## Review, 2 Samuel 9–15 (Bible 2, 6:53 AM CST, 2026-12-03)
 
 **Request:** the review runs, readability item 5. Where David and Absalom, or Absalom and Joab, share one *he*, the one meant is named (11:13 Uriah; 13:25, 27; 14:29, 33). 15:20: Ittai's *achekha* are the men of Gath who came with him (v18), not his brothers.
