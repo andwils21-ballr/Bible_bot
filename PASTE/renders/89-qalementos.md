@@ -2,6 +2,45 @@
 
 Reports on newly rendered chapters, newest at the top. Format: CLAUDE.md, section 5.
 
+## Qalementos 36–37 — rendered 2026-12-03, 1:17 AM CST
+
+**Landed:** Qalementos 36 (Mercy for the Penitent) and 37 (The Priests). Progress 1,977 of 1,989.
+
+**Source:** Grébaut's French (*ROC* 18). These were removed:
+- At 37:3, six of Grébaut's footnotes run into the list of defects: Ethiopic words and Dillmann's lexicon.
+- The running head at the end.
+
+**Form kept:** Christ is speaking to Peter. The book's quotations are in italics: John 3:8 (36:4), and "Because of you the nations blaspheme My holy name" (37:1; Isaiah 52:5, as Romans 2:24 quotes it).
+
+**Echoes in the notes, checked against this project's English:** John 3:8, "The wind blows where it wishes, and you hear its sound".
+
+**The checker:** 0 errors. One flag, for a note that said "this project's John"; it was reworded.
+
+**What this chapter is:**
+- **36:** God pardons whoever repents with tears. "I build with what is thin; I tear down with what is soft". The Spirit lives in those who love His words, and the devil's spirit in those who hate them.
+- **37:** Priests must be an example to the people. A man is not to be ordained in haste, and his mother's name must be clean. The bars of Leviticus 21 apply: no blemish, no broken limb, no stammer.
+
+### Qalementos 36
+
+| Verse | Word-for-word (Grébaut) | In the text now |
+|---|---|---|
+| 1 | le façonneur, l'intendant, le nourricier et le gardien | the maker, the steward, the feeder and the keeper |
+| 2 | je construis avec du mince; je bâtis avec du menu | I build with what is thin; I raise up with what is small ***KEPT AS IS***: the riddle is the text's |
+| 2 | J'attache l'orgueilleux avec les cordes de ses verrous | I tie up the proud with the cords of his own bolts |
+| 5 | dans le tremblement de la géhenne | in the trembling of Gehenna |
+
+### Qalementos 37
+
+| Verse | Word-for-word (Grébaut) | In the text now |
+|---|---|---|
+| 1 | le saint des saints | the Holy of Holies |
+| 2 | pour un acte léger | a hasty act |
+| 2 | le fils d'un homme chaste, dans le sein duquel il ait grandi | the son of a chaste man, raised in his bosom |
+| 3 | ni rigidité | no stiffness |
+| 3 | crapuleux | dissolute |
+
+**Choices for you:** none new.
+
 ## Qalementos 34–35 — rendered 2026-12-03, 1:16 AM CST
 
 **Landed:** Qalementos 34 (The Third Book Begins) and 35 (Those Who Must Not Hear). Progress 1,975 of 1,989.
