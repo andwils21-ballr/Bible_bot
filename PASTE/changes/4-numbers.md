@@ -5,6 +5,17 @@ Changes to chapters already rendered, newest at the top. Format: CLAUDE.md, sect
 
 
 
+## Review, Numbers 23–26 (Bible 2, 6:46 AM CST, 2026-12-03)
+
+**Request:** the review runs, readability item 5 (who is who). In 23:6 and 23:17 three *he*s stand for two men; Balaam comes back, and Balak is the one standing by his offering (*ve-hinneh nitsav*). In 25:6 *el echav*, **to his brothers**, are his own people, not his brothers (Judges 9:3, *one of us*).
+
+| Where | Before | After |
+|---|---|---|
+| Numbers 23:6 | So he went back to him, and he was standing | So Balaam went back to Balak, and Balak was standing |
+| Numbers 23:14 | So he took him to the field of Zophim | So Balak took him to the field of Zophim |
+| Numbers 23:17 | He came to him, and he was standing | Balaam came to Balak, and Balak was standing |
+| Numbers 25:6 | brought a Midianite woman to his brothers | brought a Midianite woman to his own people |
+
 ## Review, Numbers 15–22 (Bible 2, 6:45 AM CST, 2026-12-03)
 
 **Request:** the review runs (`REVIEW_LOOP.md`). 20:10: *Moses and Aaron gathered the assembly… and he said*, with two men in the scene; the speaker is Moses (Psalm 106:32–33), readability item 5. 22:38: Balaam's promise takes *will* (readability item 10).
