@@ -5,6 +5,14 @@ Changes to chapters already rendered, newest at the top. Format: CLAUDE.md, sect
 
 
 
+## Review, Numbers 11–14 (Bible 2, 6:45 AM CST, 2026-12-03)
+
+**Request:** Andrew, 2026-12-03: continuous review runs (`REVIEW_LOOP.md`), with who is who (readability item 5) first. In 13:27 *va-yesapperu lo*, **they told him**, follows *Moses and Aaron and the whole congregation* (v26); *him* is Moses. 13:22 *he came to Hebron* is a choice of meaning, filed in `PASTE/renders/4-numbers.md`.
+
+| Where | Before | After |
+|---|---|---|
+| Numbers 13:27 | They told him | They told Moses |
+
 ## Council item 108 applied (Bible 2, 3:27 PM CST, 2026-11-22)
 
 **Request:** council item 108 (Bible 3's sort of the open choices, 2026-11-17): Gad's chief is *Deuel* everywhere, the Hebrew of four places in five, with the note giving *Reuel*; the shekel is *of the holy place* (logged in `PASTE/changes/3-leviticus.md`). The water for impurity, the basin of 4:14, the age of service and *elef* stand as the text has them. The five choices are moved to `PASTE/decided/4-numbers.md`.

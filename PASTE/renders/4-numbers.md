@@ -547,7 +547,12 @@ Reports on newly rendered chapters, newest at the top. Format: CLAUDE.md, sectio
 - **13:33** "the sons of Anak are from the Nephilim": kept as an aside. The Greek doesn't have it.
 - **14:9** "they are bread for us": the picture answers the scouts' "a land that devours."
 
-**Choices for you:** none new.
+**Choices for you:**
+
+- **13:22, *va-yavo ad Chevron*** (found by the review of 2026-12-03)
+  - (a) **"and he came to Hebron"** (now): the Hebrew's singular verb, with no one named; Caleb, who later claims Hebron (Joshua 14:9–14), may be meant.
+  - (b) **"and they came to Hebron"**: the Greek, *ēlthon*, and the scouts of v21, who are the subject of *went up* in the same verse.
+  - Recommend (b), with the Greek named in a note: the reader is never told who *he* is, and the Greek reads the verse as the whole party.
 
 **Logged in NOTES_FOR_ANDREW.md:** Swete's Greek of Numbers 13 is one verse ahead of the Hebrew.
 
