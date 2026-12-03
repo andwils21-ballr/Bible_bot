@@ -2,6 +2,41 @@
 
 Reports on newly rendered chapters, newest at the top. Format: CLAUDE.md, section 5.
 
+## Te'ezaz 63–68 — rendered 2026-12-02, 10:23 PM CST
+
+**Landed:** chapters 63, 64, 65, 66, 67 and 68. Progress 1,749 → **1,755 of 1,989 (88.2%)**. Esther 11–16 is still held on the October choice.
+
+**Source:** Horner's English of the **Ethiopic** (1904), as for 1–62.
+
+**Form kept:** a harder readability pass, at Andrew's word (2026-12-02): Horner's long chains of *If there is one who…* broken into plain sentences, his bracketed glosses and *(lit. …)* dropped, the lists of trades and fortune-tellers in 63 given in words a reader knows. *Shall* in the rules. No sentence starts with *And*. *The first day of the week* for Horner's *First day*; *both sabbaths* kept (66), since the chapter's argument is that both days are sabbaths.
+
+**Echoes in the notes, checked against this project's English:** Luke 3:14; the 1st Book of the Covenant 48:4; John 6:45; Isaiah 54:13; Isaiah 56:6–7; Exodus 31:13; Genesis 2:3.
+
+**The checker** found 0 errors and nothing to look at.
+
+**What these chapters are:** who may be received, and what they must give up (games, the circus, sorcery, fortune-telling, a soldier's violence); concubines, the three-year proving of those who seek a life of virtue, and lay teachers; washing the hands before prayer; rest on both sabbaths, the Sabbath and the first day of the week, argued from Genesis, Exodus and Isaiah; the feasts on which no work is done; and the hours of prayer, each tied to the Passion.
+
+### Te'ezaz 63–68
+
+| Verse | Word-for-word (Horner) | In the text now |
+|---|---|---|
+| 63:1 | *that he may make himself worthy of testimony being borne to him by his master* | until he earns his master's good word |
+| 63:9 | *diviner with earth and ashes, and fruit of trees* | those who tell fortunes with earth and ashes or with the fruit of trees |
+| 63:13 | *a fascinator* | the one who casts the evil eye |
+| 63:13 | *who seals his hands and feet with a needle, who makes little marks with black and red* | the one who pricks marks on his hands and feet with a needle, in black and red |
+| 63:13 | *in suspicion he will not do what is known to be good* | out of superstition, will not do what is plainly good |
+| 64:2 | *a writing of manumission* | papers of freedom |
+| 64:4 | *this thing shall not be quickly (or slowly) in its time* | in this the time does not count |
+| 66:1 | *the resting on both the sabbaths* | rest on both sabbaths (note) |
+| 66:3 | *the times and the quantities* | the seasons and the measures |
+| 67:1 | *the week (sabu'a) of the Pascha (Fasika)… the week (samun)* | the weeks of the Pascha |
+| 67:1 | *the feast of the fortieth… of the fiftieth* | the feast of the fortieth day, the Ascension… of the fiftieth day |
+| 67:1 | *the day of Estifanos* | the day of Stephen |
+| 68:2 | *Pilatos delivered up our Lord* | Pilate handed our Lord over |
+| 68:2 | *the impious Jews* | ***KEPT AS IS*** the ungodly Jews: the statute's own words |
+
+**Choices for you:** none new.
+
 ## Te'ezaz 57–62 — rendered 2026-12-02, 7:07 PM CST
 
 **Landed:** chapters 57, 58, 59, 60, 61 and 62. Progress 1,743 → **1,749 of 1,989 (87.9%)**. Esther 11–16 is still held on the October choice.
