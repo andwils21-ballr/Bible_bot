@@ -2,6 +2,25 @@
 
 Changes to chapters already rendered, newest at the top. Format: CLAUDE.md, section 5.
 
+## Review, 1 Kings 14–22 (Bible 2, 6:56 AM CST, 2026-12-03)
+
+**Request:** the review runs, readability item 5. Where two men trade lines (Elijah and Obadiah, Elijah and his servant, Elijah and Elisha, Ahab and the prophet, the spirit and the LORD) each speaker is named at the change.
+
+| Where | Before | After |
+|---|---|---|
+| 1 Kings 18:8 | He said to him, "It is I. | Elijah said to him, "It is I. |
+| 1 Kings 18:9 | He said, "How have I sinned | Obadiah said, "How have I sinned |
+| 1 Kings 18:18 | He said, "I have not brought trouble on Israel | Elijah said, "I have not brought trouble on Israel |
+| 1 Kings 18:43 | He went up and looked… Seven times he said, "Go again." | The servant went up and looked… Seven times Elijah said, "Go again." |
+| 1 Kings 18:44 | The seventh time, he said… He said, "Go up | The seventh time, the servant said… Elijah said, "Go up |
+| 1 Kings 19:11 | He said, "Go out and stand | The LORD said, "Go out and stand |
+| 1 Kings 19:20 | He left the oxen… He said to him, "Go back | Elisha left the oxen… Elijah said to him, "Go back |
+| 1 Kings 19:21 | He turned back from following him | Elisha turned back from following him |
+| 1 Kings 20:14 | He said, "This is what… Then he said… He answered, "You." | The prophet said, "This is what… Then Ahab said… The prophet answered, "You." |
+| 1 Kings 20:15 | Then he mustered | Then Ahab mustered |
+| 1 Kings 22:17 | So he said, "I saw all Israel | So Micaiah said, "I saw all Israel |
+| 1 Kings 22:22 | He said, 'I will go out… He said, 'You shall | The spirit said, 'I will go out… The LORD said, 'You shall |
+
 ## Review, 1 Kings 12–13 (Bible 2, 6:55 AM CST, 2026-12-03)
 
 **Request:** the review runs, readability item 5. In 13:14–24 two prophets, the man of God from Judah and the old prophet of Bethel, share every *he*; at each change of speaker or actor the one meant is named.
