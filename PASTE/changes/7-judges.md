@@ -2,6 +2,18 @@
 
 Changes to chapters already rendered, filed under the book the request started in (a word decision can reach into other books; its table lists every verse). Newest at the top. Each entry: the request, the options, and a `Where | Before | After` table.
 
+## Review, Judges 1–4 (Bible 2, 6:49 AM CST, 2026-12-03)
+
+**Request:** the review runs, readability item 5 (who is who). 1:13 and 3:22 name the man who acts where two are in the scene (Caleb; Ehud). 1:19: Judah the tribe, not a man, takes the hill country. 1:24: *ha-shomrim*, **the watchers**, are the spies of v23; *the watchmen* read as the city's guards. 4:3: the king who owns the chariots and oppresses Israel is Jabin (vv2, 23–24), not Sisera, the last man named.
+
+| Where | Before | After |
+|---|---|---|
+| Judges 1:13 | and he gave him Achsah his daughter | and Caleb gave him Achsah his daughter |
+| Judges 1:19 | and he took possession of the hill country, but he could not drive out | and Judah took possession of the hill country, but could not drive out |
+| Judges 1:24 | The watchmen saw a man | The spies saw a man |
+| Judges 3:22 | for he did not draw the sword out of his belly | for Ehud did not draw the sword out of his belly |
+| Judges 4:3 | for he had nine hundred chariots of iron | for Jabin had nine hundred chariots of iron |
+
 ## Judges 9:2, *your bone and your flesh* (Andrew, 2026-12-01, 10:23 AM CST)
 
 **Request:** Andrew, 2026-12-01: Abimelech is not flesh and blood with all of Shechem, so the phrase reads wrong. *Atsmekhem u-vesarkhem*, **your bone and your flesh**, says one of the same people, not only close family: all the tribes say it to David (2 Samuel 5:1). The city answers in the same terms (v3, *He is one of us*).
