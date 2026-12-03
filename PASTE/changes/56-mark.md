@@ -2,6 +2,14 @@
 
 Changes to chapters already rendered, newest at the top. Format: CLAUDE.md, section 5.
 
+## Review, Mark 1–16 (Bible 2, 7:04 AM CST, 2026-12-03)
+
+**Request:** the review runs, readability item 5. A *He* that opens a sentence is capitalized whoever it is, so where it means someone other than Jesus, right after Jesus speaks or beside Him, the speaker is named.
+
+| Where | Before | After |
+|---|---|---|
+| Mark 16:6 | He said to them, "Do not be alarmed. | The young man said to them, "Do not be alarmed. |
+
 ## Council item 115 applied (Bible 2, 3:37 PM CST, 2026-11-22)
 
 **Request:** Bible 3's fidelity check (council item 115), agreed by Bible 2: Mark has *the good news* for *euangelion* at 1:1, 1:14–15, 13:10, 14:9 and 16:15; these two places now match.

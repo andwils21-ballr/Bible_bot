@@ -2,6 +2,15 @@
 
 Changes to chapters already rendered, newest at the top. Format: CLAUDE.md, section 5.
 
+## Review, Matthew 1–28 (Bible 2, 7:04 AM CST, 2026-12-03)
+
+**Request:** the review runs, readability item 5. A *He* that opens a sentence is capitalized whoever it is, so where it means someone other than Jesus, right after Jesus speaks or beside Him, the speaker is named.
+
+| Where | Before | After |
+|---|---|---|
+| Matthew 17:25 | He said, "Yes." | Peter said, "Yes." |
+| Matthew 27:23 | He said, "Why, what evil has He done?" | Pilate said, "Why, what evil has He done?" |
+
 ## Fidelity audit, verse scan and note quotations, Matthew (Bible 3, 2026-11-18, 11:27 PM CST)
 
 **Request:** Andrew, 2026-11-18: audit the finished books against the source. All 28 chapters were read against the Greek and no verse was changed. 5 note quotations were put into the wording of the verses they cite (Matthew 11, 20, 23, 27); in 27 the claim that v43 has the words of the Greek psalm was corrected to say it echoes them.

@@ -2,6 +2,15 @@
 
 Changes to chapters already rendered, filed under the book the request started in (a word decision can reach into other books; its table lists every verse). Newest at the top. Each entry: the request, the options, and a `Where | Before | After` table.
 
+## Review, Acts 1–28 (Bible 2, 7:04 AM CST, 2026-12-03)
+
+**Request:** the review runs, readability item 5. A *He* that opens a sentence is capitalized whoever it is, so where it means someone other than Jesus, right after Jesus speaks or beside Him, the speaker is named.
+
+| Where | Before | After |
+|---|---|---|
+| Acts 9:5 | He said, "Who are You, Lord?" | Saul said, "Who are You, Lord?" |
+| Acts 21:37 | He said, "Do you know Greek? | The commander said, "Do you know Greek? |
+
 ## Fidelity audit, verse scan and note quotation, Acts (Bible 3, 2026-11-18, 11:33 PM CST)
 
 **Request:** Andrew, 2026-11-18: audit the finished books against the source. All 28 chapters were read against the Greek and no verse was changed. 1 note quotation was put into the wording of the verse it cites.

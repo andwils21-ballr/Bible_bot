@@ -2,6 +2,16 @@
 
 Changes to chapters already rendered, newest at the top. Format: CLAUDE.md, section 5.
 
+## Review, Luke 1–24 (Bible 2, 7:04 AM CST, 2026-12-03)
+
+**Request:** the review runs, readability item 5. A *He* that opens a sentence is capitalized whoever it is, so where it means someone other than Jesus, right after Jesus speaks or beside Him, the speaker is named.
+
+| Where | Before | After |
+|---|---|---|
+| Luke 7:40 | He said, "Say it, Teacher." | Simon said, "Say it, Teacher." |
+| Luke 10:27 | He answered, "'You shall love the Lord | The lawyer answered, "'You shall love the Lord |
+| Luke 18:21 | He said, "All these I have kept | The ruler said, "All these I have kept |
+
 ## Council item 115 applied (Bible 2, 3:37 PM CST, 2026-11-22)
 
 **Request:** Bible 3's fidelity check (council item 115), agreed by Bible 2: the edition prints *ἰατροῖς*, **on doctors** (marked as a place where manuscripts differ, but printed), and the English left it out; Mark 5:26 has *under many doctors*.
