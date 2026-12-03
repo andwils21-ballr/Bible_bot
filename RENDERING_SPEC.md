@@ -509,6 +509,15 @@ canon"). Chapter and verse follow that edition, as `source_text.py` prints them.
   (25:34); *vessels* for the temple's treasures (27:16–21; 28:3, 6), as in
   Kings, Chronicles, Ezra and Daniel; *weapons* (21:4; 22:7).
 
+### Song of Songs (Andrew, 2026-12-03)
+
+- **Speaker headings**, H2 lines *She*, *He* and *The daughters of Jerusalem*,
+  wherever the Hebrew's forms show the speaker (*dodekha* to a man, *ra'yati*
+  to a woman; *you charged us*, 5:9). Where they do not, the heading is
+  *Speaker not marked*. A change inside a verse breaks the verse at the change
+  (7:9; 8:5). The note on 1:2 tells the reader the headings are not in the
+  Hebrew.
+
 ### Tier `witnesses`: 1 Enoch, Jubilees, Ezra Sutuel, 4 Baruch
 
 **Ezra Sutuel is on hold** (Andrew, 2026-10-07): skip it until a better source
