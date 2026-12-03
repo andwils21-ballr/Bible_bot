@@ -3,6 +3,14 @@
 Changes to chapters already rendered, filed under the book the request started in (a word decision can reach into other books; its table lists every verse). Newest at the top. Each entry: the request, the options, and a `Where | Before | After` table.
 
 
+## Review, Joshua 19–24 (Bible 2, 6:49 AM CST, 2026-12-03)
+
+**Request:** the review runs, readability item 5 (who is speaking). 24:23 began a quotation with no speaker, straight after the people's *We are witnesses* (v22); the speaker is Joshua, as the Hebrew's *ve-attah*, **and now**, picks up his v14. The choice at 24:14 is filed in `PASTE/renders/6-joshua.md`.
+
+| Where | Before | After |
+|---|---|---|
+| Joshua 24:23 | "And now put away the foreign gods | Joshua said, "And now put away the foreign gods |
+
 ## Review, Joshua 11–18 (Bible 2, 6:48 AM CST, 2026-12-03)
 
 **Request:** the review runs, readability item 5. A *he* with two men in the scene is named (13:14 Moses; 15:13 Joshua, as 14:13; 15:17 Caleb). *Ach* used loosely says what it means: Caleb's *achai* (14:8) are the other scouts, and the daughters of Zelophehad, who had no brothers, ask for land *among our relatives* (17:4); *their father's brothers* in the same verse stays.
