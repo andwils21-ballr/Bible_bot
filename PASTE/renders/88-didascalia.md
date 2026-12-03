@@ -2,6 +2,34 @@
 
 Reports on newly rendered chapters, newest at the top. Format: CLAUDE.md, section 5.
 
+## Didascalia 36–37 — rendered 2026-12-02, 11:03 PM CST
+
+**Landed:** chapters 36 and 37 (about 2,100 words together). Progress 1,933 → **1,935 of 1,989 (97.3%)**.
+
+**Source:** Harden's English of the **Ethiopic** (1920). References and footnote marks dropped. At 36:5 Harden marks a gap (*the commandments of Christ... as father and lord*); kept with a dash. In 36:8 *food things* is an OCR slip for *good things*. In 37:1 Harden's bracketed *[is perfect and]* is left out.
+
+**Form kept:** subheads at 36:5 and 36:8. The prayers in quotation marks, addressed to God with capital *You*; the prayer begun in 36:8 runs on through chapter 37. Scripture in italics. No sentence starts with *And*.
+
+**The checker** found 0 errors and nothing to look at.
+
+**What these chapters are:** 36, the thanksgiving over the chrism; test visiting teachers; firstfruits to the priests and tithes to the poor; gather on the day of the resurrection; appoint humble clergy; be ready for the Lord's coming; and the start of a long prayer to God the Creator, the God of Abraham, Isaac and Jacob; 37, the prayer continues with the praise of the angels and all creation.
+
+### Didascalia 36
+
+| Verse | Word-for-word (Harden) | In the text now |
+|---|---|---|
+| 5 | *the commandments of Christ... as father and lord* | ***KEPT AS IS*** with a dash: Harden marks words lost |
+| 9 | *that he might be a rational (creature)* | to be a creature with reason |
+
+### Didascalia 37
+
+| Verse | Word-for-word (Harden) | In the text now |
+|---|---|---|
+| 1 | *The Chariot of God is ten thousand times ten thousand* | *The chariots of God are ten thousand times ten thousand* |
+| 1 | *every rational soul* | every reasoning soul |
+
+**Choices for you:** none new.
+
 ## Didascalia 34–35 — rendered 2026-12-02, 11:02 PM CST
 
 **Landed:** chapters 34 and 35 (about 2,000 words together). Progress 1,931 → **1,933 of 1,989 (97.2%)**.
