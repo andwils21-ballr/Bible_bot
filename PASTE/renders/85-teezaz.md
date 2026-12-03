@@ -2,6 +2,36 @@
 
 Reports on newly rendered chapters, newest at the top. Format: CLAUDE.md, section 5.
 
+## Te'ezaz 69–71 — rendered 2026-12-02, 10:24 PM CST
+
+**Landed:** chapters 69, 70 and 71. Progress 1,755 → **1,758 of 1,989 (88.4%)**. Statute 72, the last, is a long litany of prayers and has its own report.
+
+**Source:** Horner's English of the **Ethiopic** (1904).
+
+**Form kept:** plain sentences in place of Horner's chains; *Korah*, *Uzziah*, *Saul*, *Samuel* for his *Korē*, *'Ozyan*, *Saol*, *Samuēl*. *Leprosy* in the text (71:4), the statute's own word; the note quotes this project's 2 Chronicles, *blight*. No sentence starts with *And*.
+
+**Echoes in the notes, checked against this project's English:** Matthew 18:20; 2 Corinthians 6:14; Deuteronomy 34:8; Proverbs 23:29–30; Matthew 26:41; Job 38:10–11; Numbers 16:35; 2 Chronicles 26:19; 1 Samuel 13:9–14.
+
+**The checker** found 0 errors and nothing to look at.
+
+**What these chapters are:** prayer at home when the church cannot gather, *it is not the place that makes a person holy*; the memorials for the dead on the third, seventh, thirtieth and fortieth days, half a year and a year, and drinking with restraint; help for those who flee persecution, and each one keeping to his own order, as the sun and the sea keep theirs, with Korah, Uzziah and Saul as warnings.
+
+### Te'ezaz 69–71
+
+| Verse | Word-for-word (Horner) | In the text now |
+|---|---|---|
+| 69:5 | *if they live with slaves, shall be excommunicated* | ***KEPT AS IS*** who live with slaves shall be put out of the church: Horner does not say more |
+| 70:1 | *they shall observe half a year* | half a year |
+| 70:2 | *as propitiation for their soul* | as an atonement for his soul |
+| 70:2 | *lo! the man (is judged) from his work* | A man is judged by his works |
+| 70:4 | *as administrators under God* | stewards under God |
+| 70:5 | *Drunkenness causeth thorns to spring up in the hand of a man* | *Drunkenness makes thorns spring up in a man's hand* |
+| 71:1 | *being spoiled of their goods* | the plundering of their goods |
+| 71:4 | *the children of Korē and king 'Ozyan* | the sons of Korah and King Uzziah (note) |
+| 71:4 | *(not) with signs and miracles and visions* | not by signs and wonders and visions |
+
+**Choices for you:** none new.
+
 ## Te'ezaz 63–68 — rendered 2026-12-02, 10:23 PM CST
 
 **Landed:** chapters 63, 64, 65, 66, 67 and 68. Progress 1,749 → **1,755 of 1,989 (88.2%)**. Esther 11–16 is still held on the October choice.
