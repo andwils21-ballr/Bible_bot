@@ -2,6 +2,35 @@
 
 Reports on newly rendered chapters, newest at the top. Format: CLAUDE.md, section 5.
 
+## Didascalia 2–3 — rendered 2026-12-02, 10:35 PM CST
+
+**Landed:** chapters 2 and 3. Progress 1,899 → **1,901 of 1,989 (95.6%)**. Esther 11–16 is still held on the October choice. Two chapters here; chapter 4, next, runs to about 3,900 words and has its own report.
+
+**Source:** Harden's English of the **Ethiopic** (1920), as for chapter 1. His references to the *Apostolic Constitutions* (*[i., 5.]*) and his footnote marks are left out; the chapter titles stand as headings.
+
+**Form kept:** a readability pass at Andrew's word (2026-12-02): Harden's *thou* and his bracketed fillers gone, long sentences divided, the Proverbs passages given as a reader would say them. Scripture quoted in italics. No sentence starts with *And*.
+
+**Echoes in the notes, checked against this project's English:** Matthew 5:17; 11:28; Proverbs 7:4–5; 1 Corinthians 11:3; Reproof 7:10.
+
+**The checker** found one *And* at the start of 3:2 and one *come into her house* (3:1), both fixed, and two note lines worded about *this project*, reworded; then 0 errors and nothing to look at.
+
+**What these chapters are:** the rich should not sit idle but read the Scriptures, which have all that the learning of the nations offers, and keep away from the strange woman of Proverbs; wives should obey their husbands and be like the capable wife, and Christian women should not dress to draw men's eyes.
+
+### Didascalia 2–3
+
+| Verse | Word-for-word (Harden) | In the text now |
+|---|---|---|
+| 2:1 | *hast no need of the art and labour of thy hand* | do not need a trade or the work of your hands |
+| 2:2 | *if thou desirest to know the power of the interpretation of the Scriptures* | If you want to know the power of the Scriptures' meaning |
+| 2:2 | *to loose the bonds which are in Deuteronomy* | ***KEPT AS IS*** to loosen the bonds that are in Deuteronomy: the book's own teaching, not explained here |
+| 2:4 | *having the adornments of adultery, which excite the hearts of the youths* | dressed for adultery, the dress that stirs the hearts of young men |
+| 2:4 | *let us revel in love* | delight in love |
+| 3:1 | *If any man have found a brave woman* | If a man has found a strong woman (note) |
+| 3:1 | *girdles for the Canaanites* | sashes for the Canaanites |
+| 3:1 | *put sandals on thy feet for show* | wear sandals for show |
+
+**Choices for you:** none new.
+
 ## Didascalia 1 (canon and Matthew loop, run 2, 2026-09-27)
 
 **Landed:**
