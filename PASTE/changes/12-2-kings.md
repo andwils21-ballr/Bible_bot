@@ -2,6 +2,43 @@
 
 Changes to chapters already rendered, newest at the top. Format: CLAUDE.md, section 5.
 
+## Review, 2 Kings 1–25 (Bible 2, 6:59 AM CST, 2026-12-03)
+
+**Request:** the review runs, readability item 5. Where two people trade lines or actions under one *he* (Elijah and the captains, Elisha and Gehazi, Elisha and Naaman, Elisha and King Joash), the one meant is named at the change. 18:18, 26 spelled *Shebnah*; the received name, used in 18:37 and everywhere else, is *Shebna*.
+
+| Where | Before | After |
+|---|---|---|
+| 2 Kings 1:9 | He went up to him, and there he was, sitting on the top of the hill. He said to him | The captain went up to Elijah, who was sitting on the top of the hill, and said to him |
+| 2 Kings 1:11 | He answered and said to him | The captain said to him |
+| 2 Kings 2:10 | He said, "You have asked a hard thing. | Elijah said, "You have asked a hard thing. |
+| 2 Kings 3:7 | He said, "I will go up. | Jehoshaphat said, "I will go up. |
+| 2 Kings 3:8 | He said, "Which way shall we go up?" He answered | Jehoshaphat asked, "Which way shall we go up?" Jehoram answered |
+| 2 Kings 4:16 | He said, "At this appointed time | Elisha said, "At this appointed time |
+| 2 Kings 4:20 | When he had lifted him up | When the servant had lifted him up |
+| 2 Kings 4:30 | So he got up and followed her. | So Elisha got up and followed her. |
+| 2 Kings 4:31 | So he went back to meet him | So he went back to meet Elisha |
+| 2 Kings 4:36 | So he called her, and when she came to him | So Gehazi called her, and when she came to Elisha |
+| 2 Kings 4:42 | He said, "Give to the people | The man of God said, "Give to the people |
+| 2 Kings 4:44 | So he set it before them | So the servant set it before them |
+| 2 Kings 5:16 | But he said… He urged him to accept it, but he refused. | But Elisha said… Naaman urged him to accept it, but Elisha refused. |
+| 2 Kings 5:19 | He said to him, "Go in peace." So he went from him | Elisha said to him, "Go in peace." So Naaman went from him |
+| 2 Kings 5:22 | He said, "All is well. | Gehazi said, "All is well. |
+| 2 Kings 5:24 | When he came to the hill | When Gehazi came to the hill |
+| 2 Kings 6:6 | When he showed him the place, he cut off a stick | When the man showed him the place, Elisha cut off a stick |
+| 2 Kings 6:7 | So he reached out his hand | So the man reached out his hand |
+| 2 Kings 6:10 | He warned him about it, and he was on his guard there | The man of God warned him about it, and the king was on his guard there |
+| 2 Kings 6:23 | So he prepared a great feast | So the king prepared a great feast |
+| 2 Kings 8:5 | As he was telling the king how he had restored… whose son he had restored | As Gehazi was telling the king how Elisha had restored… whose son Elisha had restored |
+| 2 Kings 9:5 | He said, "I have a word for you, commander." | The young man said, "I have a word for you, commander." |
+| 2 Kings 9:6 | So he got up and went into the house | So Jehu got up and went into the house |
+| 2 Kings 10:15 | He greeted him… So he gave him his hand | Jehu greeted him… So Jehonadab gave him his hand |
+| 2 Kings 11:12 | Then he brought out the king's son | Then Jehoiada brought out the king's son |
+| 2 Kings 11:19 | He sat on the throne of the kings. | The king sat on the throne of the kings. |
+| 2 Kings 13:17 | and he opened it… He said, "The LORD's arrow | and the king opened it… Elisha said, "The LORD's arrow |
+| 2 Kings 18:18, 26 | Shebnah | Shebna |
+| 2 Kings 20:2 | Then he turned his face to the wall | Then Hezekiah turned his face to the wall |
+| 2 Kings 23:9 | among their brothers | among their fellow priests |
+
 ## Fidelity audit of the notes, second pass, 2 Kings (Bible 3, 2026-11-18, 8:42 PM CST)
 
 **Request:** Andrew, 2026-11-18: a second pass over the notes of this book, checking every quotation of another book against this repo's own wording of that verse (quotations marked as the Greek or another reading of the verse were left as they are). No verse was changed; 1 note quotations were put into the wording of the verses they cite.
