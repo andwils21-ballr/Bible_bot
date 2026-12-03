@@ -2,6 +2,36 @@
 
 Reports on newly rendered chapters, newest at the top. Format: CLAUDE.md, section 5.
 
+## Didascalia 34–35 — rendered 2026-12-02, 11:02 PM CST
+
+**Landed:** chapters 34 and 35 (about 2,000 words together). Progress 1,931 → **1,933 of 1,989 (97.2%)**.
+
+**Source:** Harden's English of the **Ethiopic** (1920). References and footnote marks dropped. Harden's broken bracket in 34:1 (*[and not all are living nor....]*) is left out.
+
+**Form kept:** Scripture in italics. Lowercase *body* and *blood* in the eucharistic words. No sentence starts with *And*.
+
+**Echoes in the notes, checked against this project's English:** Deuteronomy 30:15; Jeremiah 21:8.
+
+**The checker** found 1 error, fixed: *image and spirit of God* (35:3), which the checker reads as the Holy Spirit, now *the image of God and His breath of life*, the sense of the clause.
+
+**What these chapters are:** 34, gather to read Scripture, celebrate the Eucharist and sing psalms over the faithful dead, and do not count touching the dead as defiling, for Joseph touched Jacob and Moses carried Joseph's bones; 35, the two ways of life and death, laid out as short commands: love God and neighbor, do not murder, steal, practice magic, abort a child, swear falsely, envy or grumble.
+
+### Didascalia 34
+
+| Verse | Word-for-word (Harden) | In the text now |
+|---|---|---|
+| 1 | *The remembrance of the righteous man is with praise* | *The memory of the righteous is praised* |
+
+### Didascalia 35
+
+| Verse | Word-for-word (Harden) | In the text now |
+|---|---|---|
+| 2 | *in form (only) are they separate* | separate only in outward form |
+| 3 | *for it is the image and spirit of God* | for it bears the image of God and His breath of life |
+| 6 | *Thou shalt not be an augur* | Do not read omens |
+
+**Choices for you:** none new.
+
 ## Didascalia 33 — rendered 2026-12-02, 11:01 PM CST
 
 **Landed:** chapter 33 (about 8,000 words, the longest in the book). Progress 1,930 → **1,931 of 1,989 (97.1%)**.
