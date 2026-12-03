@@ -2,6 +2,29 @@
 
 Reports on newly rendered chapters, newest at the top. Format: CLAUDE.md, section 5.
 
+## Didascalia 31 — rendered 2026-12-02, 10:58 PM CST
+
+**Landed:** chapter 31 (about 1,800 words). Progress 1,928 → **1,929 of 1,989 (97.0%)**.
+
+**Source:** Harden's English of the **Ethiopic** (1920). References and footnote marks dropped. In v2 Harden's *And again, it is said, Absalom...* breaks off; the sentence is read as the list it begins (*Absalom, the sons of Korah, Dathan…*).
+
+**Form kept:** Scripture in italics. *Joshua son of Jehozadak* for Harden's *son of Josedech*, the received English name (Haggai 1:1). No sentence starts with *And*.
+
+**The checker** found 0 errors and nothing to look at.
+
+**What this chapter is:** warning against factions and grabbing for power, from Dathan, Abiram, Korah, Miriam and Uzziah; the priesthood above the kingship; Moses' greatness and the rebels' end; God has left the temple and given the Spirit to the Church, which is why Satan attacks it; and the old Jewish sects (Sadducees, Pharisees, the daily washers, the Ebionites).
+
+### Didascalia 31
+
+| Verse | Word-for-word (Harden) | In the text now |
+|---|---|---|
+| 1 | *the five thousand sons of Korah* | ***KEPT AS IS***: so Harden; Numbers 16:35 has two hundred and fifty |
+| 1 | *Eleazar the priest, and eighty priests* | ***KEPT AS IS***: so Harden; 2 Chronicles 26:17 names Azariah |
+| 3 | *they stoned him with stones as he prayed* | ***KEPT AS IS***: the book's own detail |
+| 5 | *as the tabernacle of a tent in the midst of a vineyard, and as the guardian of a hut* | *like a shelter in a vineyard, like a watchman's hut* |
+
+**Choices for you:** none new.
+
 ## Didascalia 30 — rendered 2026-12-02, 10:57 PM CST
 
 **Landed:** chapter 30 (about 2,800 words). Progress 1,927 → **1,928 of 1,989 (96.9%)**.
