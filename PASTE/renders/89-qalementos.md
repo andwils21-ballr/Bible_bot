@@ -2,6 +2,56 @@
 
 Reports on newly rendered chapters, newest at the top. Format: CLAUDE.md, section 5.
 
+## Qalementos 24–25 — rendered 2026-12-03, 1:10 AM CST
+
+**Landed:** Qalementos 24 (From Judah to the Kings of Judah) and 25 (Peter Reveals the Mysteries to Clement). Progress 1,965 of 1,989. This ends Book I of the Qalementos and begins Book II.
+
+**Source:** Grébaut's French (*ROC* 17).
+- **A page is missing from the scan** (p. 244). It held the end of 24, after Joram, and the opening of 25. The source file runs the two together under 24, so the surviving text of 25 is placed in 25 here: Christ's last words to the apostles (v1, opening with a dash), then Grébaut's sections 2 and 3. Both chapters carry a note on the gap. The finding is logged in `NOTES_FOR_ANDREW.md`.
+- In 24, Grébaut's section 3 ("The Judges") is run into line 2 of the source file and is given its own verse.
+- The manuscript leaves several numbers blank, and each is marked with a dash. A footnote run-in at 24:8 was removed.
+
+**Form kept:**
+- Biblical names are in this project's spelling, from Ruth, Judges and Kings.
+- The others keep Grébaut's letters: Te'mrân, Sâfir, Nâsom, Kuesâ, 'Iyâmin.
+- From 25 on, Clement tells the story in his own voice: his narration has no quotation marks, Peter's words are in double quotes, and Christ's words inside them in single quotes.
+
+**Echoes in the notes, checked against this project's English:** Exodus 6:23, 25.
+
+**The checker:** 0 errors, 0 flags.
+
+**What this chapter is:**
+- **Chapter 24:** Judah's line through Boaz. The book says the priesthood came from Amminadab and the kingship from Nahshon, and that Lot was not held unclean. Then Moses, the judges with their years, and the kings down to Joram.
+- **Chapter 25:** On the Mount of Olives, Peter, shining and breathing fire, opens to Clement what Christ told him of the Trinity before the ascension: "My Father is the fire; I am its light; the Spirit is its heat."
+
+### Qalementos 24
+
+| Verse | Word-for-word (Grébaut) | In the text now |
+|---|---|---|
+| 1 | Salmon engendra Booz de Rahab, qui était de la famille des rois et aussi des enfants de Loth | Boaz by Rahab, who belonged to the family of kings and also to the children of Lot ***KEPT AS IS***: the text says so |
+| 1 | 700 femmes et 80 concubines | seven hundred wives and eighty concubines ***KEPT AS IS***: 1 Kings 11:3 has 300 secondary wives; 24:6 says a thousand wives |
+| 2 | Te'mrân… de la postérité de Lévi | Te'mrân… of the line of Levi ***KEPT AS IS***: the text puts Joshua and Caleb in Levi's line |
+| 2 | il épousa la sœur de Râ'ouêl | he married Reuel's sister ***KEPT AS IS***: Exodus 2:21 has his daughter |
+| 3 | la Q?ᵉ année [scan] | the —th year ***KEPT AS IS***: the number is garbled in the scan |
+| 3 | 'hjàinin… pendant T.y ans [scan] | 'Iyâmin… for — years ***KEPT AS IS***: name and number unclear in the scan |
+| 6 | pendant 37 mois | for thirty-seven months |
+| 6 | Héliopolis | Heliopolis ***KEPT AS IS***: the text's name for the desert city |
+| 7 | je demeure dans le cœur des mers | I dwell in the heart of the seas |
+| 9 | Joram… âgé de 32 ans [page lost] | Joram… thirty-two years old. — (the rest is lost) |
+
+### Qalementos 25
+
+| Verse | Word-for-word (Grébaut) | In the text now |
+|---|---|---|
+| 1 | [page lost] pouvoir d'imposer vos mains | — power to lay your hands |
+| 2 | Apporte un volume | Bring a scroll |
+| 2 | il se prosterna à terre quarante fois | he bowed down to the ground forty times |
+| 3 | Je suis le lieu qui contient tout | I am the place that holds everything |
+| 3 | nous sommes au-dessus des types | We are above every likeness |
+| 3 | l'Esprit est le bruit du Verbe | the Spirit is the sound of the Word |
+
+**Choices for you:** none new.
+
 ## Qalementos 22–23 — rendered 2026-12-03, 1:07 AM CST
 
 **Landed:** Qalementos 22 (Abraham and Melchizedek) and 23 (Jacob). Progress 1,963 of 1,989.
