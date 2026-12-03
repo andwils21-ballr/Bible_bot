@@ -2,6 +2,14 @@
 
 Changes to chapters already rendered, filed under the book the request started in (a word decision can reach into other books; its table lists every verse). Newest at the top. Each entry: the request, the options, and a `Where | Before | After` table.
 
+## Review, Judges 5–10 (Bible 2, 6:49 AM CST, 2026-12-03)
+
+**Request:** the review runs, readability item 5. In 8:24 *they had gold earrings, because they were Ishmaelites* followed Gideon's words to the men of Israel; the *they* are the defeated Midianites.
+
+| Where | Before | After |
+|---|---|---|
+| Judges 8:24 | For they had gold earrings, because they were Ishmaelites. | For the Midianites had gold earrings, because they were Ishmaelites. |
+
 ## Review, Judges 1–4 (Bible 2, 6:49 AM CST, 2026-12-03)
 
 **Request:** the review runs, readability item 5 (who is who). 1:13 and 3:22 name the man who acts where two are in the scene (Caleb; Ehud). 1:19: Judah the tribe, not a man, takes the hill country. 1:24: *ha-shomrim*, **the watchers**, are the spies of v23; *the watchmen* read as the city's guards. 4:3: the king who owns the chariots and oppresses Israel is Jabin (vv2, 23–24), not Sisera, the last man named.
