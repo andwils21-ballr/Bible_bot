@@ -2,6 +2,56 @@
 
 Reports on newly rendered chapters, newest at the top. Format: CLAUDE.md, section 5.
 
+## Qalementos 27–29 — rendered 2026-12-03, 1:12 AM CST
+
+**Landed:** Qalementos 27 (The Creation of Adam and of Paradise), 28 (The Fall of Satan) and 29 (The Archangels' Offices). Progress 1,969 of 1,989.
+
+**Source:** Grébaut's French (*ROC* 17–18).
+- **27:2:** a running head breaks the sentence. The words around it are read as "the measure of Eden, the paradise of happiness. I made it the dwelling of the spiritual beings and of the children of Adam."
+- **28:** line 1 of the source file is Grébaut's list of contents, and line 3 holds all three of his sections. They are set out as verses 1–3.
+
+**Form kept:**
+- Christ goes on speaking to Peter, inside Peter's account to Clement.
+- In 28:3 Satan's imagined complaint goes one quotation level deeper.
+- Grébaut spells the fourth archangel "Souryâl" here and "'Ouryâl" in 26:5. Each is kept as printed.
+
+**Echoes in the notes, checked against this project's English:** no notes beyond the source line.
+
+**The checker:** 0 errors, 0 flags.
+
+**What this chapter is:**
+- **27:** Adam is made with "the spirit of victory" to fight the devil. The cubit of the Holy Spirit is the span of Christ's arms on the cross, which explains 16:6.
+- **28:** Peter's questions about angels. Satan was created on a Sunday at the first hour and fell on a Friday at the first hour. He was raised highest so he would have no excuse.
+- **29:** Humble Gabriel takes Satan's throne, Michael leads the armies of wrath, and Raphael and Souryâl intercede for sinners.
+
+### Qalementos 27
+
+| Verse | Word-for-word (Grébaut) | In the text now |
+|---|---|---|
+| 1 | l'esprit de victoire | the spirit of victory |
+| 1 | je suis l'Unique, son fils | I am the Only One, His Son |
+| 2 | un arbre spirituel | a spiritual tree |
+| 2 | c'est la grandeur de mes bras et de mes mains | the span of My arms and hands |
+| 2 | ce sont les dimensions de la grandeur de [running head] Éden, le paradis du bonheur | the measure of Eden, the paradise of happiness ***KEPT AS IS***: read across the running head |
+
+### Qalementos 28
+
+| Verse | Word-for-word (Grébaut) | In the text now |
+|---|---|---|
+| 2 | le mois de Nisan, c'est-à-dire de Miyâzyâ | the month of Nisan, that is, Miyazya |
+| 2 | tu mettrais Satan dans sa rébellion | You would leave Satan to his rebellion |
+| 3 | sans petitesse | with no meanness of heart |
+| 3 | il prenait mon voile pour mon propre service | he took up My veil for My own service |
+
+### Qalementos 29
+
+| Verse | Word-for-word (Grébaut) | In the text now |
+|---|---|---|
+| 1 | le plus humble de tous les anges | the humblest of all the angels |
+| 3 | ils font monter la glorification | they bring up the praise |
+
+**Choices for you:** none new.
+
 ## Qalementos 26 — rendered 2026-12-03, 1:12 AM CST
 
 **Landed:** Qalementos 26 (Christ Tells Peter of the Creation). Progress 1,966 of 1,989.
