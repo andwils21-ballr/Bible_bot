@@ -2,6 +2,35 @@
 
 Reports on newly rendered chapters, newest at the top. Format: CLAUDE.md, section 5.
 
+## Gitzew 14–27 — rendered 2026-12-02, 10:27 PM CST
+
+**Landed:** chapters 14 to 27, fourteen short canons. Progress 1,771 → **1,785 of 1,989 (89.7%)**.
+
+**Source:** Schodde's English of the **Ethiopic** (1885). Titles as headings where Schodde gives them.
+
+**Form kept:** as in 2–13: *elder*, *the clergy*, *put out*, *deposed*. *Teqemt* for Schodde's *Tekemt* (27:1), with a note. No sentence starts with *And*.
+
+**Echoes in the notes, checked against this project's English:** 1 Peter 2:23; Acts 8:20.
+
+**The checker** found 0 errors and nothing to look at.
+
+**What these canons are:** a priest who stands surety; eunuchs; fornication, false oaths and theft, punished once and not twice; readers who marry; priests who strike, for the Lord did not strike back; the deposed who will not step down; ordination bought with money, like Simon the Magician's; bishops who rule through princes; an elder who sets up his own altar; clergy put out by one bishop and taken in by another; the metropolitan and his bishops; a bishop who does not teach; and the bishops' two meetings a year.
+
+### Gitzew 14–27
+
+| Verse | Word-for-word (Schodde) | In the text now |
+|---|---|---|
+| 14:1 | *A priest who becomes security for a man* | A priest who stands surety for anyone |
+| 15:1 | *a slayer of himself and an enemy of the creature of God* | his own killer and an enemy of what God created |
+| 17:1 | *if they enter into the priesthood* | who have entered the ranks of the clergy |
+| 19:1 | *let this one also entirely depart from the Christian church* | let him be cut off from the church altogether |
+| 21:1 | *him who calls in aid that he may hold the Christian church* | One Who Holds the Church by Outside Help |
+| 22:1 | *for he is ambitious for office* | for he is hungry for office |
+| 24:1 | *let them give them what they desire* | let them be given what they need |
+| 27:1 | *in the middle of Pentecost* | in the middle of the days of Pentecost |
+
+**Choices for you:** none new.
+
 ## Gitzew 2–13 — rendered 2026-12-02, 10:27 PM CST
 
 **Landed:** chapters 2 to 13, twelve short canons, most one or two sentences, rendered together in one sitting at Andrew's word (2026-12-02: render continuously). Progress 1,759 → **1,771 of 1,989 (89.0%)**. Esther 11–16 is still held on the October choice.
