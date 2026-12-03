@@ -2,6 +2,48 @@
 
 Reports on newly rendered chapters, newest at the top. Format: CLAUDE.md, section 5.
 
+## Qalementos 16–17 — rendered 2026-12-02, 11:16 PM CST
+
+**Landed:** Qalementos 16 (The Flood) and 17 (Noah's Drunkenness). Progress 1,957 of 1,989.
+
+**Source:** Grébaut's French (*ROC* 17). In the source file, Grébaut's section "Noah sends out the raven and the dove" is run into line 7 and has no number of its own. It is given verse 8 here, so 16 runs 1–11 without a gap. A running head in 16:11 was removed.
+
+**Form kept:**
+- Months: Nahase, Yakatit, Magabit, Miyazya.
+- Grébaut's spelling for the non-biblical names: Ferdâ, Nemâqou, Kuerbâwians, Mosirâwians.
+- In 16:5 David's line is in italics. The words after it are the book's own expansion, so they are in plain type.
+
+**Echoes in the notes, checked against this project's English:** Genesis 9:13, "My bow I have set in the cloud"; Genesis 9:25, "Cursed be Canaan. A servant of servants shall he be to his brothers"; Psalm 78:65, "like a warrior shouting because of wine".
+
+**The checker:** 0 errors, 0 flags.
+
+**What this chapter is:**
+- **Chapter 16:** Adam's body rides in the middle of the ark. The ark is a figure of the Church. The waves carry it to the foot of paradise and bow before it, and it sails in the shape of a cross. The two doves stand for the old commandment and the new.
+- **Chapter 17:** Ham mocks drunken Noah, and Canaan is cursed. Noah's sleep and waking are a figure of Christ's death and resurrection. The book's list of the "cursed" peoples is faithfully translated and noted against Genesis 9:25.
+
+### Qalementos 16
+
+| Verse | Word-for-word (Grébaut) | In the text now |
+|---|---|---|
+| 3 | la grande mer, appelée liahày nos [scan] | the great sea called Ocean ***KEPT AS IS***: the name is garbled in the scan; read as Ocean, the sea "which surrounds the whole world" |
+| 5 | suppliciés avec le premier ange, qui est tombé du ciel | punished with the first angel, who fell from heaven |
+| 6 | selon la coudée de l'Esprit-Saint | by the cubit of the Holy Spirit ***KEPT AS IS***: the text says so |
+| 6 | sous le paradis | to the foot of paradise |
+| 10 | A la fin de la 700ᵉ année de ses jours | At the end of the seven hundredth year of his life ***KEPT AS IS***: Genesis 8:13 has the 601st year |
+| 11 | l'arc de colère | the bow of wrath |
+
+### Qalementos 17
+
+| Verse | Word-for-word (Grébaut) | In the text now |
+|---|---|---|
+| 1 | ses pudenda se découvrirent | his private parts were uncovered |
+| 1 | la boisson du vin doux | sweet wine |
+| 2 | tous ceux dont la couleur de la peau est noire | all whose skin is black ***KEPT AS IS***: the text says so; noted against Genesis 9:25 |
+| 3 | le fort, enivré par le vin | a strong man drunk with wine |
+| 3 | esclaves des esclaves | the slaves of slaves |
+
+**Choices for you:** none new.
+
 ## Qalementos 14–15 — rendered 2026-12-02, 11:15 PM CST
 
 **Landed:** Qalementos 14 (Methuselah's Charge to Noah) and 15 (Farewell to the Cave of Treasures). Progress 1,955 of 1,989.
