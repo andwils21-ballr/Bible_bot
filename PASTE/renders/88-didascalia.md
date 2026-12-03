@@ -2,6 +2,35 @@
 
 Reports on newly rendered chapters, newest at the top. Format: CLAUDE.md, section 5.
 
+## Didascalia 7 — rendered 2026-12-02, 10:42 PM CST
+
+**Landed:** chapter 7 (about 3,600 words). Progress 1,904 → **1,905 of 1,989 (95.8%)**.
+
+**Source:** Harden's English of the **Ethiopic** (1920). References like *[ii., 24.]* and footnote marks dropped.
+
+**Form kept:** the Scripture the chapter quotes at length (2 Kings 21, 2 Chronicles 33, the Prayer of Manasseh, Ezekiel 34, Isaiah 53, Numbers 18) in plain English and italics, as the Ethiopic gives it. Two subheads added for the reader: *Manasseh's Repentance* (v2) and *The Bishop's Living* (v7). No sentence starts with *And*.
+
+**Echoes in the notes, checked against this project's English:** 2 Chronicles 33:13; Isaiah 9:6.
+
+**The checker** found 0 errors and nothing to look at.
+
+**What this chapter is:** a bishop who drives out the innocent fights God; God receives the penitent, as with David, Jonah, Hezekiah and above all Manasseh, whose whole prayer is given; but Amon, who sinned on purpose meaning to repent later, was destroyed. Then Matthew, Peter, Paul and the two women as proofs of mercy; and how a bishop should live from the tithes and firstfruits, sharing them with the poor, as the priests and Levites lived from the offerings.
+
+### Didascalia 7
+
+| Verse | Word-for-word (Harden) | In the text now |
+|---|---|---|
+| 2 | *Be of good courage and doubt not* | *Take heart and do not doubt* |
+| 2 | *I bow the knees of my heart* | ***KEPT AS IS*** *I bow the knees of my heart*: the Prayer's own famous image |
+| 3 | *a flame of fire surrounded him* | ***KEPT AS IS***: the book's own detail, noted |
+| 5 | *the Angel of His great and terrible counsel* | *the Angel of His great and fearful counsel*: noted |
+| 6 | *nor singers, nor dancers* | ***KEPT AS IS*** *singers or dancers*: so Harden |
+| 7 | *reasonable and bloodless sacrifice* | *pure, spiritual and bloodless sacrifice* (*reasonable* in the old sense, Romans 12:1) |
+| 7 | *fifty shekels… twenty obols* | ***KEPT AS IS***: so Harden; the Hebrew's *five* is in the note |
+| 7 | *for a sweet savour* | *a soothing aroma* (fixed term) |
+
+**Choices for you:** none new.
+
 ## Didascalia 6 — rendered 2026-12-02, 10:39 PM CST
 
 **Landed:** chapter 6 (about 3,200 words). Progress 1,903 → **1,904 of 1,989 (95.7%)**.
