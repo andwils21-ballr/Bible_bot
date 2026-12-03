@@ -2,6 +2,17 @@
 
 Changes to chapters already rendered, newest at the top. Format: CLAUDE.md, section 5.
 
+## Review, 2 Chronicles 1–36 (Bible 2, 7:00 AM CST, 2026-12-03)
+
+**Request:** the review runs, readability item 5. 18:3, 16, 21 are the Micaiah story told in 1 Kings 22, where the same speakers are now named; 29:15 *their brothers* were the Levites' fellow Levites, called up to cleanse the temple.
+
+| Where | Before | After |
+|---|---|---|
+| 2 Chronicles 18:3 | He said to him, "I am as you are | Jehoshaphat said to him, "I am as you are |
+| 2 Chronicles 18:16 | So he said, "I saw all Israel | So Micaiah said, "I saw all Israel |
+| 2 Chronicles 18:21 | He said, 'I will go out… He said, 'You shall | The spirit said, 'I will go out… The LORD said, 'You shall |
+| 2 Chronicles 29:15 | They gathered their brothers | They gathered their fellow Levites |
+
 ## Fidelity audit, note quotation check (cross-book, second sweep), 2 Chronicles (Bible 3, 2026-11-18, 11:42 PM CST)
 
 **Request:** Andrew, 2026-11-18: audit the finished books against the source. A wider automated pass checked note quotations that stand beside a cited verse (also where the cite comes first, or is only a chapter and verse). No verse was changed; 1 note quotation was put into the wording of the verse cited.
