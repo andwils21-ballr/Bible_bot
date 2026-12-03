@@ -2,6 +2,43 @@
 
 Reports on newly rendered chapters, newest at the top. Format: CLAUDE.md, section 5.
 
+## Qalementos 38 — rendered 2026-12-03, 1:18 AM CST
+
+**Landed:** Qalementos 38 (Peter the Rock, and the Rules of the Church). Progress 1,978 of 1,989. Chapter 39 is next. Chapter 40 has no source text (the 1918–19 scan is too poor to read) and will get the stub.
+
+**Source:** Grébaut's French (*ROC* 18–19). These were removed:
+- At 38:3, Grébaut's notes on four Ethiopic words for church furnishings and on Greek loanwords for subdeacon and reader.
+- At 38:6, a gloss.
+- At 38:9, a note on a corrupt reading.
+- Running heads.
+
+**Form kept:**
+- Christ speaks in vv1–2. From v3 Peter speaks to Clement, so Christ's words to Moses (v6) go in single quotes.
+- The book's own wording of the Ten Commandments (v7) and of Genesis 1:28 (v9) is in italics.
+
+**Echoes in the notes, checked against this project's English:** Acts 5:1–2, 5:9, 8:20.
+
+**The checker:** 0 errors, 0 flags.
+
+**What this chapter is:**
+- Christ names Peter the rock and sets out what a bishop must be.
+- Peter lays down the church's rules.
+- "Simon" sells his vineyard, holds back half the price and is struck dead with his wife. This joins Ananias and Sapphira to Simon the sorcerer.
+- Then the Levites' sin, the book's Ten Commandments, rules of penance, and one wife only, as Adam had.
+
+| Verse | Word-for-word (Grébaut) | In the text now |
+|---|---|---|
+| 1 | Je suis le roc; toi (aussi) tu es le roc de la foi | I am the rock; you too are the rock of the faith |
+| 2 | chef des prêtres | chief of the priests |
+| 3 | ses chandeliers, ses huiles, ses linges | its lampstands, its holy oils, its linens |
+| 4 | Simon qui trafiqua avec les fruits de sa vigne | Simon, who sold the fruit of his vineyard ***KEPT AS IS***: the text names Simon; noted |
+| 5 | le Père du sang lui-même, l'Ange du Seigneur, (Jésus-Christ) | the Father of the blood Himself, the Angel of the Lord, Jesus Christ ***KEPT AS IS***: the text says so; "Jesus Christ" is Grébaut's addition in brackets |
+| 7 | Ne viole pas | Do not rape |
+| 8 | (celle qui) aura rendu odieux ses père et mère | one who has made her father and mother hateful |
+| 9 | Qu'ils ne plaisantent pas devant eux | Let them not joke in front of them |
+
+**Choices for you:** none new.
+
 ## Qalementos 36–37 — rendered 2026-12-03, 1:17 AM CST
 
 **Landed:** Qalementos 36 (Mercy for the Penitent) and 37 (The Priests). Progress 1,977 of 1,989.
