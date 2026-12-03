@@ -2,6 +2,34 @@
 
 Reports on newly rendered chapters, newest at the top. Format: CLAUDE.md, section 5.
 
+## Abtilis 39–62 — rendered 2026-12-02, 10:32 PM CST
+
+**Landed:** chapters 39 to 62, with 47–50 stubs: those canons are not in the Coptic, as Tattam notes. Progress 1,852 → **1,876 of 1,989 (94.3%)**.
+
+**Source:** Tattam's English of the **Coptic** (1848).
+
+**Form kept:** the penalties as before; *cast out* for Tattam's *cast out*, kept apart from *put out* (his *suspended*). Scripture quoted in italics. No sentence starts with *And*.
+
+**Echoes in the notes, checked against this project's English:** 1 Corinthians 9:7, 13; 2 Corinthians 6:15; Genesis 1:27, 31; 1 Timothy 4:2–3; Luke 15:7; Exodus 22:28.
+
+**The checker** found 0 errors and nothing to look at.
+
+**What these canons are:** nothing done without the bishop; the bishop's own goods kept apart from the church's; the bishop's charge over the church's goods; dice and drinking; usury; praying with heretics and joining their rites; those who call marriage, meat or wine unclean; refusing the penitent; the tavern; insulting the bishop or a presbyter; mocking the disabled; neglect of the people and of poor clergy; false books; a believer convicted; and clergy who deny Christ out of fear.
+
+### Abtilis 39–62
+
+| Verse | Word-for-word (Tattam) | In the text now |
+|---|---|---|
+| 40:1 | *nor again that the Bishop or his relations shall be proscribed* | nor that the bishop or his relatives should be stripped of their goods |
+| 41:1 | *much more therefore with the emoluments* | how much more with the income |
+| 42:1 | *who indulges in dice, and luxury, and drinking* | who gives himself to dice, luxury and drinking |
+| 51:1 | *not for exercise, but as if they are unclean* | not as a discipline but as if they were unclean |
+| 53:1 | *as having a seared conscience* | as one whose conscience is seared (note) |
+| 59:1 | *as a committer of fratricide* | as one who has killed his brother |
+| 62:1 | *if he has denied the name of a Clergyman* | if he has denied the name of clergyman |
+
+**Choices for you:** none new.
+
 ## Abtilis 19–38 — rendered 2026-12-02, 10:31 PM CST
 
 **Landed:** chapters 19 to 38, with 19 and 22 stubs (Tattam prints 18–19 and 21–22 as one canon each). Progress 1,832 → **1,852 of 1,989 (93.1%)**.
