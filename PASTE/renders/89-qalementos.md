@@ -2,6 +2,46 @@
 
 Reports on newly rendered chapters, newest at the top. Format: CLAUDE.md, section 5.
 
+## Qalementos 26 — rendered 2026-12-03, 1:12 AM CST
+
+**Landed:** Qalementos 26 (Christ Tells Peter of the Creation). Progress 1,966 of 1,989.
+
+**Source:** Grébaut's French (*ROC* 17). These were removed:
+- At 26:8, an editor's footnote run into the middle of "the first and the last". It is an Ethiopic word, with Dillmann's lexicon on the name of a heaven.
+- Grébaut's signature and date ("Bézancourt… 20 Juillet 1912. Sylvain Grébaut").
+- A running head.
+
+**Form kept:**
+- Clement narrates without quotation marks; Peter speaks in double quotes; Christ inside them in single quotes. The Father's one line (v1) and the trisagion (v4) go one level deeper.
+- Christ's echoes of Scripture are left in plain type, because they are His own words here, not quotations: Deuteronomy 32:39, Isaiah 66:1, Matthew 16:19, 1 Corinthians 2:9.
+- The angels' names keep Grébaut's spelling for the two not in the Bible: 'Ouryâl, Roufâêl.
+
+**Echoes in the notes, checked against this project's English:** Colossians 1:16, "all things were created through Him and for Him".
+
+**The checker:** fixed one ERROR: "And We created them" became "So We created them". Now 0 errors, 0 flags.
+
+**What this chapter is:** Christ tells Peter:
+- how the heavens were drawn out of the waters;
+- the nine families of angels;
+- the heavenly Jerusalem;
+- the throne with its four living creatures;
+- the four archangels.
+
+Then: "Peter, if I had not become man, the world would not have been created." He rolls up heaven and earth like a scroll and holds them in His hand for Peter to see.
+
+| Verse | Word-for-word (Grébaut) | In the text now |
+|---|---|---|
+| 1 | trois cieux… sous l'eau | three… heavens, beneath the water |
+| 1 | le ciel, appelé Fâlêk | the heaven called Fâlêk (as in 2:2) |
+| 2 | dans trois églises de lumière et de feu | in three churches of light and fire |
+| 5 | le ministre de la colère et du meurtre | the minister of wrath and slaughter |
+| 6 | Nous ne jugeons pas comme il faudrait | We do not judge as strict justice would require |
+| 7 | nous sommes les parents de toutes les créatures corporelles | We are the parents of all the bodily creatures |
+| 8 | un voile de lumière de diverses couleurs | a veil of light of many colors |
+| 8 | les portes du Schéol | the gates of Sheol |
+
+**Choices for you:** none new.
+
 ## Qalementos 24–25 — rendered 2026-12-03, 1:10 AM CST
 
 **Landed:** Qalementos 24 (From Judah to the Kings of Judah) and 25 (Peter Reveals the Mysteries to Clement). Progress 1,965 of 1,989. This ends Book I of the Qalementos and begins Book II.
