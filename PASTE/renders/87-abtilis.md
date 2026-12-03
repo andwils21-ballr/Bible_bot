@@ -2,6 +2,35 @@
 
 Reports on newly rendered chapters, newest at the top. Format: CLAUDE.md, section 5.
 
+## Abtilis 19–38 — rendered 2026-12-02, 10:31 PM CST
+
+**Landed:** chapters 19 to 38, with 19 and 22 stubs (Tattam prints 18–19 and 21–22 as one canon each). Progress 1,832 → **1,852 of 1,989 (93.1%)**.
+
+**Source:** Tattam's English of the **Coptic** (1848).
+
+**Form kept:** the penalties as in 2–18: *deposed*, *put out*, *cut off*, *removed*, and *kept apart* for his *separated* (24:1). *Paopi* kept (37:1), with a note. No sentence starts with *And*.
+
+**Echoes in the notes, checked against this project's English:** 1 Peter 2:23; Acts 8:20; Gitzew 27:1.
+
+**The checker** found one *came into the clergy* (26:1), now *joined*; then 0 errors and nothing to look at.
+
+**What these canons are:** the Coptic form of Gitzew 14–28: surety; eunuchs; fornication, false oaths and theft, punished once; readers and singers who marry; clergy who strike; the deposed who take up office again; office bought with money; bishops who rule through rulers; a presbyter's rival altar; clergy from elsewhere; the first bishop of each nation; ordaining outside one's province; a bishop not received by his people; the bishops' two meetings; and the church's property.
+
+### Abtilis 19–38
+
+| Verse | Word-for-word (Tattam) | In the text now |
+|---|---|---|
+| 21:1 | *he who was made such in the persecution* | or in persecution |
+| 24:1 | *let him be separated three years* | shall be kept apart for three years |
+| 26:1 | *we permit them alone in this, being Readers and Singers* | we allow them alone, as readers and singers, to marry |
+| 27:1 | *or he who is unjust among the unbelievers* | or unbelievers who do wrong |
+| 30:1 | *If a Bishop shall have the advantage of the rulers of this world* | If a bishop makes use of the rulers of this world |
+| 31:1 | *who has not deposed any thing against the honour of his Bishop* | when he has found nothing against his bishop's honor |
+| 33:1 | *many things of this kind are done by surprise* | many such things are done by deceit |
+| 37:1 | *the twelfth of Paopi (October.)* | the twelfth of Paopi (note) |
+
+**Choices for you:** none new.
+
 ## Abtilis 2–18 — rendered 2026-12-02, 10:31 PM CST
 
 **Landed:** chapters 2 to 18, with 13 a stub (Tattam prints canons 12 and 13 as one). Progress 1,815 → **1,832 of 1,989 (92.1%)**. Esther 11–16 is still held on the October choice.
