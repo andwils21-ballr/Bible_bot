@@ -2,6 +2,51 @@
 
 Reports on newly rendered chapters, newest at the top. Format: CLAUDE.md, section 5.
 
+## Qalementos 33 — rendered 2026-12-03, 1:16 AM CST
+
+**Landed:** Qalementos 33 (What Will Come in the Last Days). Progress 1,973 of 1,989. This ends Book II.
+
+**Source:** Grébaut's French (*ROC* 18).
+- In the source file, Grébaut's section 11 ("The peace brought by the king of Teman") is run into line 10. It is given its own verse, so 33 runs 1–28.
+- Two places are left blank in the manuscript, and each is marked with a dash: 18, "Then he will send —"; 28, a king's name.
+- The running head at the end, which also carries the next installment's title, was removed.
+
+**Form kept:**
+- Christ is speaking to Peter throughout.
+- The lists of heresies (vv5, 19) and of kings by initial (vv20–22) are kept whole.
+- The sect names follow Grébaut's letters with English endings. Three are clear and get their usual names: Macedonians, Nestorians, Arians. The others are as printed, and several are garbled in the scan.
+- The list skips from the 33rd sect to the 35th, as the text does.
+
+**Echoes in the notes, checked against this project's English:** Daniel 7:3–7, the four beasts.
+
+**The checker:** 0 errors. One flag: "before My coming into the world" (v27). Kept: an idiom.
+
+**What this chapter is:** Christ's prophecy to Peter:
+- persecutions, and the martyrdoms of Peter, James and John;
+- seventy-one heresies;
+- the kings of Teman and of the East;
+- a line of kings named by initials, down to Constantine and then Heraclius, "the last before My wrath";
+- a conquering people who shave their heads and force others into their law;
+- a king who rebuilds Jerusalem;
+- Daniel's four kingdoms recast as eagle, serpent, tiger and lion's cub.
+
+| Verse | Word-for-word (Grébaut) | In the text now |
+|---|---|---|
+| 1 | Un (seul) d'entre eux chassera dix mille | One of them will put ten thousand to flight |
+| 3 | Jean sera mort par la gueule des lions | John has died in the jaws of lions ***KEPT AS IS***: the text says so |
+| 5 | Ydsdwèn [scan] … les Meselmâniens | Yâsdâwên… the Meselmânians ***KEPT AS IS***: names as printed |
+| 6 | lorsque le petit du lion reviendra | when the lion's cub comes back |
+| 13 | Baalbâko | Baalbâko ***KEPT AS IS***: name as printed |
+| 15 | une semaine et une demi-semaine | a week and half a week |
+| 18 | Alors, il enverra… | Then he will send — (blank in the manuscript) |
+| 20 | le roi-chef appelé 'E | the ruling king called 'E |
+| 23 | lia [scan], c'est-à-dire Héraclius | Ha, that is, Heraclius ***KEPT AS IS***: the initial is garbled; read as Ha |
+| 23 | une autre règle (de foi) | another rule of faith |
+| 28 | les enfants de 'Eldiyon | the children of 'Eldiyon ***KEPT AS IS***: name as printed |
+| 28 | entre les deux fleuves | the land between the two rivers |
+
+**Choices for you:** none new.
+
 ## Qalementos 32 — rendered 2026-12-03, 1:13 AM CST
 
 **Landed:** Qalementos 32 (Paradise and the Dwellings of the Righteous). Progress 1,972 of 1,989.
