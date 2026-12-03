@@ -5,6 +5,15 @@ Changes to chapters already rendered, newest at the top. Format: CLAUDE.md, sect
 
 
 
+## Review, Numbers 15–22 (Bible 2, 6:45 AM CST, 2026-12-03)
+
+**Request:** the review runs (`REVIEW_LOOP.md`). 20:10: *Moses and Aaron gathered the assembly… and he said*, with two men in the scene; the speaker is Moses (Psalm 106:32–33), readability item 5. 22:38: Balaam's promise takes *will* (readability item 10).
+
+| Where | Before | After |
+|---|---|---|
+| Numbers 20:10 | and he said to them, "Listen now | and Moses said to them, "Listen now |
+| Numbers 22:38 | I shall speak the word that God puts in my mouth. | I will speak the word that God puts in my mouth. |
+
 ## Review, Numbers 11–14 (Bible 2, 6:45 AM CST, 2026-12-03)
 
 **Request:** Andrew, 2026-12-03: continuous review runs (`REVIEW_LOOP.md`), with who is who (readability item 5) first. In 13:27 *va-yesapperu lo*, **they told him**, follows *Moses and Aaron and the whole congregation* (v26); *him* is Moses. 13:22 *he came to Hebron* is a choice of meaning, filed in `PASTE/renders/4-numbers.md`.

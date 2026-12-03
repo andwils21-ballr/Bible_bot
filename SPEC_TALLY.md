@@ -12,7 +12,7 @@ Which parts of `RENDERING_SPEC.md` Part 1 catch real errors (Andrew, 2026-12-01)
 | Pronouns for God and for Jesus (Andrew, 2026-09-28) | 126 | 1 (2 Covenant 30:24) |
 | No "And" at the start of a sentence (Andrew, 2026-09-25) | 354 | 0 |
 | Already ruled | 345 | 0 |
-| The readability pass (Andrew, 2026-09-25) | 819 | 6 (item 5: Judges 9:2, 3, 18; Numbers 13:27; item 7: Judges 9:15–19, 15:7) |
+| The readability pass (Andrew, 2026-09-25) | 819 | 8 (item 5: Judges 9:2, 3, 18; Numbers 13:27, 20:10; item 7: Judges 9:15–19, 15:7; item 10: Numbers 22:38) |
 | Fixed terms | 401 | 0 |
 | Names | 92 | 0 |
 | Versification | 56 | 0 |
