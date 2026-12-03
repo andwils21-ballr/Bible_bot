@@ -2,6 +2,31 @@
 
 Reports on newly rendered chapters, newest at the top. Format: CLAUDE.md, section 5.
 
+## Didascalia 13 — rendered 2026-12-02, 10:48 PM CST
+
+**Landed:** chapter 13 (about 700 words). Progress 1,910 → **1,911 of 1,989 (96.0%)**.
+
+**Source:** Harden's English of the **Ethiopic** (1920). References and footnote marks dropped. At the head of v3 the OCR has run in a footnote (*In this clause the reading… Eccl…*); it is dropped, and the end of the proverb it interrupted (*for the doings of a sluggard are without remedy*) is kept at the close of v2, where the sentence belongs.
+
+**Form kept:** a subhead added at v2. Scripture in italics. No sentence starts with *And*.
+
+**Echoes in the notes, checked against this project's English:** Proverbs 6:6–11.
+
+**The checker** found 0 errors and nothing to look at.
+
+**What this chapter is:** stay away from pagan feasts, the theater, songs and fortune-tellers; and work with your hands so as to be no burden on the Church, as the apostles did, with Solomon's ant and bee as teachers and the sluggard as warning.
+
+### Didascalia 13
+
+| Verse | Word-for-word (Harden) | In the text now |
+|---|---|---|
+| 1 | *he who hath fellowship with a singer* | ***KEPT AS IS***: so Harden |
+| 2 | *honouring wisdom she is advanced (?)* | she is raised up because she honors wisdom: Harden marks it uncertain |
+| 2 | *as an evil messenger… as a swift courier* | like an evil messenger… like a swift runner |
+| 2 | *hideth his hand in his bosom* | hides his hand in the fold of his robe |
+
+**Choices for you:** none new.
+
 ## Didascalia 12 — rendered 2026-12-02, 10:47 PM CST
 
 **Landed:** chapter 12 (about 4,300 words). Progress 1,909 → **1,910 of 1,989 (96.0%)**.
