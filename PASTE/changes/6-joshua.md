@@ -3,6 +3,18 @@
 Changes to chapters already rendered, filed under the book the request started in (a word decision can reach into other books; its table lists every verse). Newest at the top. Each entry: the request, the options, and a `Where | Before | After` table.
 
 
+## Review, Joshua 11–18 (Bible 2, 6:48 AM CST, 2026-12-03)
+
+**Request:** the review runs, readability item 5. A *he* with two men in the scene is named (13:14 Moses; 15:13 Joshua, as 14:13; 15:17 Caleb). *Ach* used loosely says what it means: Caleb's *achai* (14:8) are the other scouts, and the daughters of Zelophehad, who had no brothers, ask for land *among our relatives* (17:4); *their father's brothers* in the same verse stays.
+
+| Where | Before | After |
+|---|---|---|
+| Joshua 13:14 | Only to the tribe of Levi he gave no inheritance | Only to the tribe of Levi Moses gave no inheritance |
+| Joshua 14:8 | My brothers who went up with me | The men who went up with me |
+| Joshua 15:13 | To Caleb son of Jephunneh he gave a portion | To Caleb son of Jephunneh Joshua gave a portion |
+| Joshua 15:17 | and he gave him Achsah his daughter | and Caleb gave him Achsah his daughter |
+| Joshua 17:4 | an inheritance among our brothers | an inheritance among our relatives |
+
 ## Review, Joshua 7–10 (Bible 2, 6:48 AM CST, 2026-12-03)
 
 **Request:** the review runs, readability item 5 (who is who). 7:17–18: the lot falls on the clan, and the household brought forward is Zabdi's, not Achan's or Zerah's. 8:22: *ve-elleh*, **and these**, are the men of the ambush, who come out of the burning city behind the men of Ai. 9:14: *ha-anashim*, **the men**, are the men of Israel (v7), not the Gibeonites. 9:16: three *they*s for two peoples.
