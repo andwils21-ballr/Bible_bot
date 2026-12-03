@@ -2,6 +2,29 @@
 
 Reports on newly rendered chapters, newest at the top. Format: CLAUDE.md, section 5.
 
+## Didascalia 17 — rendered 2026-12-02, 10:50 PM CST
+
+**Landed:** chapter 17 (about 1,900 words). Progress 1,914 → **1,915 of 1,989 (96.2%)**.
+
+**Source:** Harden's English of the **Ethiopic** (1920). References and footnote marks dropped.
+
+**Form kept:** subheads added at vv4, 5 and 8. Scripture and the Lord's Prayer in italics; the widows' prayer for their giver in quotation marks. No sentence starts with *And*.
+
+**The checker** found 0 errors and nothing to look at.
+
+**What this chapter is:** widows who envy a sister's gift and pester the giver; the prayer the widows say for those who give; a curse returns on the one who speaks it; deaconesses to anoint and clothe women at baptism; the order of baptism and the Lord's Prayer said by the newly baptized; deacons to serve the poor as Christ washed feet; a bishop ordained by three bishops, or two.
+
+### Didascalia 17
+
+| Verse | Word-for-word (Harden) | In the text now |
+|---|---|---|
+| 1 | *belieth the name (?)* | makes a lie of that name: Harden marks it uncertain |
+| 3 | *for she is as the sanctuary* | ***KEPT AS IS*** *for she is like the sanctuary*: so Harden |
+| 4 | *his wickedness shall descend upon his own pate* | his violence will come down on the top of his skull |
+| 5 | *the oil of balsam* | ***KEPT AS IS***: the chrism, as Harden names it |
+
+**Choices for you:** none new.
+
 ## Didascalia 16 — rendered 2026-12-02, 10:50 PM CST
 
 **Landed:** chapter 16 (about 250 words). Progress 1,913 → **1,914 of 1,989 (96.2%)**.
