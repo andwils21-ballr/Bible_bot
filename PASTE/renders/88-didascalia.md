@@ -2,6 +2,31 @@
 
 Reports on newly rendered chapters, newest at the top. Format: CLAUDE.md, section 5.
 
+## Didascalia 14 — rendered 2026-12-02, 10:49 PM CST
+
+**Landed:** chapter 14 (about 2,600 words). Progress 1,911 → **1,912 of 1,989 (96.1%)**.
+
+**Source:** Harden's English of the **Ethiopic** (1920). References and footnote marks dropped. The OCR has run columns together in three places, and each is read in its order: v3 (*who bring up their children without blame, let such be reckoned with the faithful widows*); the end of Isaiah 58:7 (*the seed of thy house*), which had slipped into v7, is restored to v6; and *Isaiah the prophet*, split between vv5 and 6, is joined.
+
+**Form kept:** subheads added at vv5 and 8. Scripture in italics. *Honor him as God* (v11) kept, the book's own claim, as in chapters 8 and 9. No sentence starts with *And*.
+
+**The checker** found 0 errors; one *come into* changed to *go to church*.
+
+**What this chapter is:** the order of widows: appointed at sixty, once-married, chaste; younger widows better remarried than fallen; second and later marriages frowned on; the bishop gives alms to all without distinction (Isaiah 58, Daniel, Proverbs, Psalms); widows to be quiet, prayerful and at home, not teachers; no gifts to be taken from robbers and adulterers.
+
+### Didascalia 14
+
+| Verse | Word-for-word (Harden) | In the text now |
+|---|---|---|
+| 1 | *as she is not able to have continency* | she cannot keep herself chaste |
+| 1 | *remained fifty-seven years as a virgin* | ***KEPT AS IS*** *fifty-seven years in chastity*: the book's own figure for Anna (Luke 2:36–37 has eighty-four) |
+| 3 | [columns run together] | who have raised their children without blame: let such women be counted among the faithful widows |
+| 6 | *shut not thine eyes (to him that is) of the seed of thy house* | do not shut your eyes to your own flesh and blood |
+| 8 | *when a man tastes it, it burneth him* | ***KEPT AS IS***: the book's own image |
+| 10 | *the two mites* | the two small coins |
+
+**Choices for you:** none new.
+
 ## Didascalia 13 — rendered 2026-12-02, 10:48 PM CST
 
 **Landed:** chapter 13 (about 700 words). Progress 1,910 → **1,911 of 1,989 (96.0%)**.
