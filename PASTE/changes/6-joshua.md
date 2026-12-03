@@ -3,6 +3,18 @@
 Changes to chapters already rendered, filed under the book the request started in (a word decision can reach into other books; its table lists every verse). Newest at the top. Each entry: the request, the options, and a `Where | Before | After` table.
 
 
+## Review, Joshua 7–10 (Bible 2, 6:48 AM CST, 2026-12-03)
+
+**Request:** the review runs, readability item 5 (who is who). 7:17–18: the lot falls on the clan, and the household brought forward is Zabdi's, not Achan's or Zerah's. 8:22: *ve-elleh*, **and these**, are the men of the ambush, who come out of the burning city behind the men of Ai. 9:14: *ha-anashim*, **the men**, are the men of Israel (v7), not the Gibeonites. 9:16: three *they*s for two peoples.
+
+| Where | Before | After |
+|---|---|---|
+| Joshua 7:17 | and he identified the clan of the Zerahites | and the clan of the Zerahites was identified |
+| Joshua 7:18 | He brought his household forward | He brought Zabdi's household forward |
+| Joshua 8:22 | The others came out of the city against them | The men of the ambush came out of the city against them |
+| Joshua 9:14 | The men took some of their provisions | The men of Israel took some of their provisions |
+| Joshua 9:16 | that they heard that they were their neighbors | that they heard that the Gibeonites were their neighbors |
+
 ## Review, Joshua 1–6 (Bible 2, 6:47 AM CST, 2026-12-03)
 
 **Request:** the review runs, readability item 5. In 2:7 *the men* had meant the two spies in every verse before it (vv1, 4, 5); here they are the king's men chasing them (v3).
