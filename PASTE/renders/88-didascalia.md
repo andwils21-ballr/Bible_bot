@@ -2,6 +2,27 @@
 
 Reports on newly rendered chapters, newest at the top. Format: CLAUDE.md, section 5.
 
+## Didascalia 15 — rendered 2026-12-02, 10:49 PM CST
+
+**Landed:** chapter 15 (about 300 words). Progress 1,912 → **1,913 of 1,989 (96.1%)**.
+
+**Source:** Harden's English of the **Ethiopic** (1920). References and footnote marks dropped.
+
+**Form kept:** Genesis 3:16 in the book's own form, *He is your lord*, lowercase as for a man of rank. No sentence starts with *And*.
+
+**The checker** found 0 errors and nothing to look at.
+
+**What this chapter is:** women are not to baptize, teach or serve as priests; Christ was baptized by John, not by His mother, and sent only the apostles to baptize.
+
+### Didascalia 15
+
+| Verse | Word-for-word (Harden) | In the text now |
+|---|---|---|
+| 1 | *priestesses to graven images of women* | priestesses to carved images of goddesses |
+| 1 | *keep far away from the institution of Christ* | are far from the order Christ established |
+
+**Choices for you:** none new.
+
 ## Didascalia 14 — rendered 2026-12-02, 10:49 PM CST
 
 **Landed:** chapter 14 (about 2,600 words). Progress 1,911 → **1,912 of 1,989 (96.1%)**.
