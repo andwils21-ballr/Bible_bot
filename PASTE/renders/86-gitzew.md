@@ -2,6 +2,35 @@
 
 Reports on newly rendered chapters, newest at the top. Format: CLAUDE.md, section 5.
 
+## Gitzew 28–42 — rendered 2026-12-02, 10:28 PM CST
+
+**Landed:** chapters 28 to 42, fifteen short canons. Progress 1,785 → **1,800 of 1,989 (90.5%)**.
+
+**Source:** Schodde's English of the **Ethiopic** (1885).
+
+**Form kept:** as before: *elder*, *the clergy*, *put out*, *deposed*, *removed* (a lesser penalty than *deposed* in these canons, kept apart). No sentence starts with *And*.
+
+**Echoes in the notes, checked against this project's English:** 1 Corinthians 9:7, 13; 2 Corinthians 6:15; 1 Timothy 4:3–4; Luke 15:7; Exodus 22:28.
+
+**The checker** found 0 errors and nothing to look at.
+
+**What these canons are:** the bishop and the church's property, and his own kept apart from it; nothing done without the bishop; the theater and drunkenness; the rites of heretics; those who call marriage, meat or wine unclean; refusing the penitent; public houses, cursing a bishop, mocking the disabled; bishops who neglect the people or the poor among the clergy; heretics' books passed off as Scripture; a priest convicted by the people; and clergy who deny Christ, or their priesthood, out of fear.
+
+### Gitzew 28–42
+
+| Verse | Word-for-word (Schodde) | In the text now |
+|---|---|---|
+| 28:1 | *the children of his relationship* | his relatives |
+| 30:1 | *that these fall into famine and curse over his death* | so that they fall into hunger and curse his death |
+| 31:1 | *what, therefore, is all the property that is given to him* | what, then, is any property given him, compared with that? |
+| 31:1 | *the soldiers of a king will not fight against his enemies while supporting themselves* | the king's soldiers do not fight his enemies at their own expense (note) |
+| 37:1 | *in a place of public resort* | in a public house |
+| 37:1 | *deformed at his feet* | crippled |
+| 39:1 | *he does not make him his equal by giving to him according to his desire* | does not make him his equal by giving him what he needs |
+| 42:1 | *if it is the name of the priesthood* | if it is his priesthood |
+
+**Choices for you:** none new.
+
 ## Gitzew 14–27 — rendered 2026-12-02, 10:27 PM CST
 
 **Landed:** chapters 14 to 27, fourteen short canons. Progress 1,771 → **1,785 of 1,989 (89.7%)**.
