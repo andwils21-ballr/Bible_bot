@@ -2,6 +2,42 @@
 
 Reports on newly rendered chapters, newest at the top. Format: CLAUDE.md, section 5.
 
+## Qalementos 42 — rendered 2026-12-03, 1:22 AM CST
+
+**Landed:** Qalementos 42 (The Life of the Lord and the Rules of the Church). Progress 1,982 of 1,989.
+
+**Source:** Grébaut's French (*ROC*).
+- Grébaut's section 6 ("The chosen and the lost") is run into line 5 in the source file. It is given its own verse, so 42 runs 1–10.
+- Footnotes run into the text, folio marks and the running head at the end were removed.
+
+**Form kept:**
+- Peter speaks to Clement in double quotation marks. Christ's teaching in vv5–7 is in single quotation marks inside Peter's speech.
+- The book's quotations of Scripture are in italics, in its own wording: John 11:50; Genesis 2:2; John 5:8; John 5:17.
+
+**Echoes in the notes, checked against this project's English:** John 5:17; Genesis 2:2; Daniel 4:13.
+
+**The checker:** 0 errors, 0 flags.
+
+**What this chapter is:**
+- A short life of Christ: birth, baptism, healings, walking on the sea.
+- The Jews' complaints: Caiaphas's saying, "Is He not the son of Joseph?", and the Sabbath quarrels.
+- The book's reason for the Sabbath healings, then the passion and resurrection in two sentences.
+- Christ's charge to the apostles, what the Church is, and Peter handing the rules on to Clement.
+
+| Verse | Word-for-word (Grébaut) | In the text now |
+|---|---|---|
+| 1 | (la mer) ayant baissé sa tête (et) ayant donné son dos | the sea bowed its head and gave Him its back |
+| 2 | alors qu'il lui semblait qu'il les sondait | though he thought he was only testing them |
+| 2 | de la tribu de David | of the tribe of David ***KEPT AS IS***: David's tribe is Judah; the text sets "tribe of David" against "tribe of Levi" |
+| 3 | le Payeur de (notre) dette | the One who pays our debt |
+| 3 | le premier des jours | at the first of days ***KEPT AS IS***: the sense seems to be the days of creation; the wording is the text's |
+| 5 | qui se forme… et développe (là) en (elle son) âme | takes shape… and grows its soul there within her |
+| 7 | elle est hospitalière (literally "the friend of the stranger") | She welcomes the stranger |
+| 8 | les vigilants | the watchers |
+| 8 | l'endroit libre | the free place |
+
+**Choices for you:** none new.
+
 ## Qalementos 41 — rendered 2026-12-03, 1:21 AM CST
 
 **Landed:** Qalementos 41 (The Ascension Through the Nine Choirs). Progress 1,981 of 1,989.
