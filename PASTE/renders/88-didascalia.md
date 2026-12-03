@@ -23,7 +23,7 @@ Reports on newly rendered chapters, newest at the top. Format: CLAUDE.md, sectio
 | 1 | *if thou makest his way of life pleasant unto him* | ***KEPT AS IS*** if you make his way of life pleasant to him: so Harden |
 | 2 | *Thou hast sinned: be silent then* | *You have sinned; be still* |
 | 2 | [columns run together] | let us set them a fixed time… as fathers show mercy to their children |
-| 4 | *Behold, I judge between rams and sheep* | *I judge between ram and ram* |
+| 4 | *Behold, I judge between rams and sheep* | *I judge between rams and sheep* |
 | 5 | *I will judge between bishop and bishop* | ***KEPT AS IS*** *between bishop and bishop*: the book's own form of Ezekiel's word |
 | 6 | *mild severity without anger* | gentle firmness, without anger |
 | 7 | *there is no fear of God before their eyes* | *there is no fear of God before their eyes* |
