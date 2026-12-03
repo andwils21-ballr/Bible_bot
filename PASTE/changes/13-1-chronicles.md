@@ -2,6 +2,16 @@
 
 Changes to chapters already rendered, newest at the top. Format: CLAUDE.md, section 5.
 
+## Review, 1 Chronicles 1–29 (Bible 2, 7:00 AM CST, 2026-12-03)
+
+**Request:** the review runs, readability item 5. In 19:12 Joab's words to Abishai began with a bare *He*, and in 13:2 *our kinsmen* named the Israelites of other lands, who are not David's kin. 13:6 ended *which is called by the name*, which does not say whose name, and its *which* was left hanging after *the cherubim*; it now says the ark and His name, as the parallel 2 Samuel 6:2 names *the name of the LORD of hosts*.
+
+| Where | Before | After |
+|---|---|---|
+| 1 Chronicles 13:2 | to our kinsmen who remain | to our people who remain |
+| 1 Chronicles 13:6 | the ark of God, the LORD, who is enthroned on the cherubim, which is called by the name. | the ark of God, the LORD who is enthroned on the cherubim, the ark that is called by His name. |
+| 1 Chronicles 19:12 | He said, "If the Arameans are too strong for me | Joab said, "If the Arameans are too strong for me |
+
 ## Fidelity audit of the notes, second pass, 1 Chronicles (Bible 3, 2026-11-18, 8:42 PM CST)
 
 **Request:** Andrew, 2026-11-18: a second pass over the notes of this book, checking every quotation of another book against this repo's own wording of that verse (quotations marked as the Greek or another reading of the verse were left as they are). No verse was changed; 1 note quotations were put into the wording of the verses they cite.
