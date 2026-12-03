@@ -2,6 +2,18 @@
 
 Changes to chapters already rendered, newest at the top. Format: CLAUDE.md, section 5.
 
+## Review, Ruth 1–4 (Bible 2, 6:51 AM CST, 2026-12-03)
+
+**Request:** the review runs, readability item 5. Where two women or two men share one *she* or *he*, the one who acts is named: 1:15 and 1:18 (Naomi gives up urging Ruth), 2:18 (Ruth gives Naomi the leftover grain), 4:1 (Boaz calls, the other redeemer sits). 4:3: *achinu*, **our brother**, Elimelech, is Boaz's relative (2:1, 20), not his brother.
+
+| Where | Before | After |
+|---|---|---|
+| Ruth 1:15 | She said, "See, your sister-in-law | Naomi said, "See, your sister-in-law |
+| Ruth 1:18 | When she saw that she was determined to go with her, she stopped speaking to her. | When Naomi saw that Ruth was determined to go with her, she said no more to her. |
+| Ruth 2:18 | She also brought out and gave her | Ruth also brought out and gave her |
+| Ruth 4:1 | He said, "Turn aside, friend, sit down here." He turned aside and sat down. | Boaz said, "Turn aside, friend, sit down here." The man turned aside and sat down. |
+| Ruth 4:3 | our brother Elimelech | our relative Elimelech |
+
 ## Double meanings: notes added and put back (Andrew, 10:50 AM CST, 2026-11-14)
 
 **Request:** Andrew: go through the finished chapters for places where the Hebrew or Greek honestly allows two meanings and the difference is an interesting one; each gets a note at the least. No verse was changed.
