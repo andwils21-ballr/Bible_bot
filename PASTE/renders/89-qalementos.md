@@ -2,6 +2,43 @@
 
 Reports on newly rendered chapters, newest at the top. Format: CLAUDE.md, section 5.
 
+## Qalementos 41 — rendered 2026-12-03, 1:21 AM CST
+
+**Landed:** Qalementos 41 (The Ascension Through the Nine Choirs). Progress 1,981 of 1,989.
+
+**Source:** Grébaut's French (*ROC*).
+- Grébaut's sections run together in the source file. The "I am" sayings (run into line 5) and the charge against sexual sin (run into line 7) are given their own verses, so 41 runs 1–11.
+- Footnote numbers, folio marks and running heads were removed.
+- At v6 several words are cut off in the scan: "after four [days]", "those who [were] at the [wedding]". The missing words are filled from the Gospel stories they point to (John 11:17; John 2:1–11).
+
+**Form kept:**
+- Peter speaks to Clement throughout, in double quotation marks.
+- The ascension runs day by day, but the list jumps from the sixth day to the eighth: the seventh day and its choir are missing in the text. It is kept as it stands.
+- Christ's "I am" sayings and the book's other quotations are in italics, in its own wording.
+
+**Echoes in the notes, checked against this project's English:** Acts 1:3 and 2:1; 1 Samuel 1:13; Luke 2:37.
+
+**The checker:** 0 errors, 0 flags.
+
+**What this chapter is:**
+- Christ rises through the choirs of angels one day at a time, teaching each, and on the tenth day sits at the Father's right hand and sends the Spirit.
+- The apostles divide the world and set the Church in order, modeled on the Church in heaven.
+- Christ is the door, the light, the vine, the bread, the spring, the sun that does not set.
+- A charge against sexual sin, the law of one wife, and why Adam fell and the Word took flesh.
+
+| Verse | Word-for-word (Grébaut) | In the text now |
+|---|---|---|
+| 1 | Le sixième jour… Le huitième jour | On the sixth day… On the eighth day ***KEPT AS IS***: the seventh day is missing in the text |
+| 6 | Je suis la verge | I am the rod |
+| 6 | après quatre — | after four days (missing word filled from John 11:17) |
+| 6 | ceux qui [étaient] aux — | those who were at the wedding (missing word filled from John 2:1–11) |
+| 6 | la source jaillissante | the flowing spring |
+| 7 | gardez mes commandements, ô princes de l'Église | keep my commandments yourselves, princes of the Church ***KEPT AS IS***: "my disciples… my commandments" sounds like Christ, though Peter is speaking |
+| 8 | pèche hors de son corps… pèche dans son corps et son cœur | sins outside his body… sins inside his body and his heart ***KEPT AS IS***: the book's form of 1 Corinthians 6:18 |
+| 9 | nous avons interdit la loi de la sœur | We have also forbidden the law of the sister ***KEPT AS IS***: unclear; it may forbid marrying a sister, or taking a second wife |
+
+**Choices for you:** none new.
+
 ## Qalementos 39–40 — rendered 2026-12-03, 1:19 AM CST
 
 **Landed:** Qalementos 39 (The Shepherds of the Church) and the stub for 40. Progress 1,980 of 1,989.
