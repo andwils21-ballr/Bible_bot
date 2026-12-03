@@ -2,6 +2,45 @@
 
 Reports on newly rendered chapters, newest at the top. Format: CLAUDE.md, section 5.
 
+## Qalementos 34–35 — rendered 2026-12-03, 1:16 AM CST
+
+**Landed:** Qalementos 34 (The Third Book Begins) and 35 (Those Who Must Not Hear). Progress 1,975 of 1,989.
+
+**Source:** Grébaut's French (*ROC* 18). A running head in 34:5 was removed.
+
+**Form kept:**
+- 34:1 is the book's own title for Book III, in the scribe's voice, so it has no quotation marks.
+- From 34:2 Peter speaks to Clement again (double quotes), and Christ's words are in single quotes.
+- In 35, each of Grébaut's "(Soit)…" items is rendered "Nor to…". The chapter goes on with the list begun in 34:5 of those the teaching must not be revealed to.
+- "Him" for the Holy Spirit in 34:2.
+
+**Echoes in the notes, checked against this project's English:** no notes beyond the source line.
+
+**The checker:** 0 errors, 0 flags.
+
+**What this chapter is:**
+- **34:** Book III opens. Christ breathes the Spirit on the apostles to pass down through patriarchs, bishops, priests and deacons. On the Mount of Olives He shows them all things, from creation to judgment. Peter is told to keep it from the unlearned and give it only to bishops.
+- **35:** Who may not hear it: the lustful, diviners, those who defile themselves against nature, thieves and lenders at interest.
+
+### Qalementos 34
+
+| Verse | Word-for-word (Grébaut) | In the text now |
+|---|---|---|
+| 1 | les vertus et les miracles | the mighty works and miracles |
+| 1 | l'intendant du royaume des cieux | the steward of the kingdom of heaven |
+| 5 | ils rassembleront mes paroles derrière vous | they would pass My words around behind your back |
+| 5 | assaisonnée par le sel de la divinité | seasoned with the salt of the Godhead |
+
+### Qalementos 35
+
+| Verse | Word-for-word (Grébaut) | In the text now |
+|---|---|---|
+| 1 | (Soit) le débauché | Not to the man given to lust |
+| 2 | par le faux pas | by a stumble |
+| 4 | celui qui échange le vêtement qui ne lui a pas été donné | the one who trades a garment that was not given to him |
+
+**Choices for you:** none new.
+
 ## Qalementos 33 — rendered 2026-12-03, 1:16 AM CST
 
 **Landed:** Qalementos 33 (What Will Come in the Last Days). Progress 1,973 of 1,989. This ends Book II.
