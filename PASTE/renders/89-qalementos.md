@@ -2,6 +2,42 @@
 
 Reports on newly rendered chapters, newest at the top. Format: CLAUDE.md, section 5.
 
+## Qalementos 30–31 — rendered 2026-12-03, 1:12 AM CST
+
+**Landed:** Qalementos 30 (Why Adam Was Made) and 31 (The Angels). Progress 1,971 of 1,989.
+
+**Source:** Grébaut's French (*ROC* 18). A running head in 31:2 was removed.
+
+**Form kept:** Christ's dialogue with Peter goes on. In 30:2–3 God's words to Adam go one quotation level deeper. The names of the nine choirs are given in their usual English forms.
+
+**Echoes in the notes, checked against this project's English:** no notes beyond the source line.
+
+**The checker:** 0 errors, 0 flags.
+
+**What this chapter is:**
+- **30:** Why God made Adam knowing he would fall. A farmer forgets his worry at harvest. Adam was made "living and mortal", from dust mixed with fire, wind and water. He was made for the sake of the Incarnation and will be brought back into paradise.
+- **31:** The shapes and the nine choirs of angels. They have no bodies and leave no footprints. Two guardian angels are sent to each believer, one on the right and one on the left.
+
+### Qalementos 30
+
+| Verse | Word-for-word (Grébaut) | In the text now |
+|---|---|---|
+| 1 | j'ai voulu créer Adam une lumière spirituelle | I willed to create Adam a spiritual light |
+| 1 | il devient triste | he is anxious |
+| 1 | soixante, cent et trente pour un | sixty, a hundred and thirty to one |
+| 3 | j'ai fait venir la mort contre la nature spirituelle | I brought death on the spiritual nature ***KEPT AS IS***: the text says so |
+
+### Qalementos 31
+
+| Verse | Word-for-word (Grébaut) | In the text now |
+|---|---|---|
+| 1 | qui ont deux ailes… une aile… deux ailes | some have two wings; some have one wing; some have two wings ***KEPT AS IS***: the repeat is in the text |
+| 2 | Séraphins, qui ont sept ailes | the Seraphim, who have seven wings ***KEPT AS IS***: Isaiah 6:2 has six |
+| 3 | avec le (même) soin (que j'ai) d'eux sans (cesse) | with the same constant care I still have for them |
+| 5 | envoyés (au sujet de) mes mystères | sent on the business of My mysteries |
+
+**Choices for you:** none new.
+
 ## Qalementos 27–29 — rendered 2026-12-03, 1:12 AM CST
 
 **Landed:** Qalementos 27 (The Creation of Adam and of Paradise), 28 (The Fall of Satan) and 29 (The Archangels' Offices). Progress 1,969 of 1,989.
