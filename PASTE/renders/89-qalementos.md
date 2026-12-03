@@ -2,6 +2,46 @@
 
 Reports on newly rendered chapters, newest at the top. Format: CLAUDE.md, section 5.
 
+## Qalementos 8–9 — rendered 2026-12-02, 11:12 PM CST
+
+**Landed:** Qalementos 8 (The Death of Adam) and 9 (Seth and His People). Progress 1,949 of 1,989.
+
+**Source:** Grébaut's French (*ROC* 17). In 9:3 a footnote to 9:2 runs into the text. It is an Ethiopic word, glossed "what I will reveal to you, but not now", and it has been removed.
+
+**Form kept:** Month names are spelled as in the Didascalia: Miyazya, Tahsas (Grébaut has Miyâzyâ, Tâhchâch). Biblical names are in their usual English form: Jared, Enoch.
+
+**Echoes in the notes, checked against this project's English:**
+- Genesis 1:31, "sixth day".
+- Romans 5:14, "a pattern of the one who was to come".
+- Genesis 4:1, "I have gotten a man with the LORD".
+- Genesis 4:25, "God has set for me another seed in place of Abel".
+
+**The checker:** 0 errors, 0 flags.
+
+**What this chapter is:**
+- **Chapter 8:** Adam dies on a Friday at nightfall, the day of the Passion. The angels bury him, and the sun and moon go dark for seven days. The gold, myrrh and frankincense are kept for the Magi.
+- **Chapter 9:** Peter says he got the Book of the Commandment from the Magi. Seth's people live on the holy mountain like angels, swearing only by Abel's blood. Seth dies and is laid beside Adam.
+
+### Qalementos 8
+
+| Verse | Word-for-word (Grébaut) | In the text now |
+|---|---|---|
+| 1 | Adam mourut à 950 ans | Adam died at nine hundred and fifty years ***KEPT AS IS***: as in 6:6; Genesis 5:5 has 930 |
+| 2 | aux trois Rois-Mages | the three Magi kings |
+| 2 | au commencement de la nuit | at nightfall |
+| 2 | remit son âme dans la main de son Père | gave up His soul into His Father's hands |
+
+### Qalementos 9
+
+| Verse | Word-for-word (Grébaut) | In the text now |
+|---|---|---|
+| 3 | Nous l'avons acquis par le Seigneur | "We have gained him from the Lord" ***KEPT AS IS***: Genesis gives this meaning to Cain; noted |
+| 3 | dans le paradis | in paradise ***KEPT AS IS***: the people live "below paradise", but their singing is placed "in paradise" |
+| 4 | vécut 911 ans | lived nine hundred and eleven years ***KEPT AS IS***: Genesis 5:8 has 912 |
+| 4 | rends un culte devant le corps de notre père Adam | keep that worship before the body of our father Adam |
+
+**Choices for you:** none new.
+
 ## Qalementos 6–7 — rendered 2026-12-02, 11:10 PM CST
 
 **Landed:** Qalementos 6 (Cain and Abel, and the Birth of Seth) and 7 (Adam's Last Charge to Seth). Progress 1,947 of 1,989.
