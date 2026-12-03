@@ -2,6 +2,45 @@
 
 Reports on newly rendered chapters, newest at the top. Format: CLAUDE.md, section 5.
 
+## Qalementos 39–40 — rendered 2026-12-03, 1:19 AM CST
+
+**Landed:** Qalementos 39 (The Shepherds of the Church) and the stub for 40. Progress 1,980 of 1,989.
+
+**Source:** Grébaut's French (*ROC* 19).
+- In the source file, Grébaut's section 9 of chapter 39 ("Against quarrels and rebellion") is run into line 8. It is given its own verse, so 39 runs 1–12.
+- At 39:8, five of Grébaut's notes are run into the text and were removed. One of them explains his correction of "straw" to "disgrace", which the text keeps.
+- A running head was removed.
+- **Chapter 40** has no text: SOURCES.md says the scan of *ROC* 21 is too poor to read. It gets the stub (`status: need_source`) with a note saying why.
+
+**Form kept:**
+- The speaker in 39 changes. Verses 1–4 are the apostles' "we", v5 is "I, Clement", and from v10 Peter speaks to "my son Clement".
+- So vv1–9 are set as plain teaching without outer quotation marks, and vv10–12 return to Peter's quoted speech.
+- The book's quotations of Scripture are in italics, in its own wording: Psalm 76:1–3; Matthew 23:4; Deuteronomy 32:1, 6, 15; Luke 14:11 and 18:13; Matthew 7:3–5, 7:12; Leviticus 10:1; Leviticus 11:44.
+
+**Echoes in the notes, checked against this project's English:** no notes beyond the source line.
+
+**The checker:** 0 errors, 0 flags.
+
+**What this chapter is:** A charge to the church's shepherds:
+- The Church is a well-ordered house with seven pillars.
+- Shepherds will answer for their flocks.
+- They must practice what they preach, take no bribes, and eat with the hungry and the naked.
+- They must not despise their neighbor. The Pharisee and the tax collector, and the speck and the beam, are the examples.
+- Michael was raised by humility, as Satan fell by pride.
+
+| Verse | Word-for-word (Grébaut) | In the text now |
+|---|---|---|
+| 1 | six conseillers… deux inspecteurs… deux porteurs | six counselors… two overseers… two bearers |
+| 3 | que les savants et les intelligents soient à l'intérieur du voile | let the learned and the wise be within the veil |
+| 7 | le Seigneur dira de leur arracher la peau de leur visage | the Lord will order the skin of their faces to be torn off ***KEPT AS IS***: the text says so |
+| 8 | ô lâche | coward |
+| 8 | Le publicain n'est pas entré dans le temple | The tax collector did not go into the temple ***KEPT AS IS***: Luke 18:10 has both going up to the temple |
+| 9 | Dathan et Abiron, fils de Coré | Dathan and Abiram, sons of Korah ***KEPT AS IS***: Numbers 16:1 has sons of Eliab |
+| 11 | alors qu'il était sonneur de trompette | when he was a trumpeter |
+| 11 | qui coupe droitement les paroles du Seigneur | who cuts the Lord's words straight |
+
+**Choices for you:** none new.
+
 ## Qalementos 38 — rendered 2026-12-03, 1:18 AM CST
 
 **Landed:** Qalementos 38 (Peter the Rock, and the Rules of the Church). Progress 1,978 of 1,989. Chapter 39 is next. Chapter 40 has no source text (the 1918–19 scan is too poor to read) and will get the stub.
