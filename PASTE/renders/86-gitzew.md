@@ -24,7 +24,7 @@ Reports on newly rendered chapters, newest at the top. Format: CLAUDE.md, sectio
 | 44:1 | *the great Sabbath day alone which is the Passah* | the one great Sabbath of the Pascha |
 | 46:1 | *even if she is poor and deformed* | even if she is poor and plain |
 | 47:1 | *will become believers [i.e., church members] or clergy* | can be counted as believers or as clergy |
-| 49:1 | *leaven or whatever is like it* | ***KEPT AS IS*** unleavened bread or anything like it: Schodde's *leaven* is the Passover gift; *unleavened bread* is the Passover's own |
+| 49:1 | *leaven or whatever is like it* | ***KEPT AS IS*** leaven or anything like it: so Schodde |
 | 50:1 | *Silver vessels and clothes, if they have been seen a few days* | ***KEPT AS IS*** once they have been set apart: Schodde's phrase is unclear |
 | 52:1 | *less the property of the church be scattered* | so that the church's property is not scattered |
 | 53:1 | *for in this way the families are diminished* | for so households are made smaller |
