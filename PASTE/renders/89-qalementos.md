@@ -2,6 +2,49 @@
 
 Reports on newly rendered chapters, newest at the top. Format: CLAUDE.md, section 5.
 
+## Qalementos 6–7 — rendered 2026-12-02, 11:10 PM CST
+
+**Landed:** Qalementos 6 (Cain and Abel, and the Birth of Seth) and 7 (Adam's Last Charge to Seth). Progress 1,947 of 1,989.
+
+**Source:** Grébaut's French (*ROC* 17). Two editor's footnotes that the scan runs into the text were removed: 7:2, Bezold's editions of the hours, and 7:3, an Ethiopic word glossed "sing the trisagion". A running head at the end of 7 was also removed.
+
+**Form kept:**
+- Grébaut's subtitles are the subheads.
+- Inside 7, Adam's speech to Seth is in single quotes, and God's words to Adam are in double quotes within it.
+- Biblical names are in their usual English form: Enosh, Kenan, Mahalalel (Grébaut has Hênos, Qâynân, Malâl'êl). The non-biblical names keep his spelling: Loud, 'Aqlâmyâ, 'Aksâryâ.
+
+**Echoes in the notes, checked against this project's English:** Genesis 5:5 "nine hundred and thirty years"; 2 Peter 3:8 "with the Lord one day is like a thousand years".
+
+**The checker:** 0 errors, 0 flags.
+
+**What this chapter is:**
+- **Chapter 6:** Cain wants his own twin, Loud, as his wife, against Adam's ruling. Satan enters him on the way up the mountain, and he kills Abel with a stone. Seth is born and marries Loud.
+- **Chapter 7:** Adam's dying charge is to carry his body to the center of the earth, where salvation will come. Then come the hours of the day and night, each with the creatures that worship in it. Last, God's promise: "For your sake, Adam, I will be born… baptized… crucified."
+
+### Qalementos 6
+
+| Verse | Word-for-word (Grébaut) | In the text now |
+|---|---|---|
+| 1 | Loud | Loud (Cain's twin) |
+| 5 | la terre maudite de 'Aksâryâ | the cursed land of 'Aksâryâ |
+| 6 | Il épousa Loud | He married Loud ***KEPT AS IS***: the text gives Seth Cain's twin; 6:5 does not say which wife Cain took into exile |
+| 6 | (Adam) vécut 950 ans | Adam lived nine hundred and fifty years ***KEPT AS IS***: Genesis 5:5 has 930; noted |
+
+### Qalementos 7
+
+| Verse | Word-for-word (Grébaut) | In the text now |
+|---|---|---|
+| 1 | dans le centre de la terre | in the center of the earth |
+| 2 | les spirituels | the spiritual beings |
+| 2 | l'Esprit-Saint fait de l'ombre sur les eaux | the Holy Spirit overshadows the waters |
+| 3 | les démons rendent grâces | the demons give thanks ***KEPT AS IS***: the text says so |
+| 3 | le soleil entre dans le paradis | the sun enters paradise ***KEPT AS IS***: the book's picture of the sunrise |
+| 4 | je te ferai sortir (de ta déchéance) | I will bring you back up from your fall |
+| 4 | je descendrai sur la place publique | I will go down into the public square |
+| 4 | dans de nombreuses semaines | many weeks after the Flood |
+
+**Choices for you:** none new.
+
 ## Qalementos 4–5 — rendered 2026-12-02, 11:08 PM CST
 
 **Landed:** Qalementos 4 (The Fall and the Promise) and 5 (The Cave of Treasures). Progress 1,945 of 1,989.
