@@ -2,6 +2,48 @@
 
 Reports on newly rendered chapters, newest at the top. Format: CLAUDE.md, section 5.
 
+## Qalementos 10–11 — rendered 2026-12-02, 11:12 PM CST
+
+**Landed:** Qalementos 10 (The Death of Cain, and the Fathers After Seth) and 11 (The Children of Seth Go Down to the Children of Cain). Progress 1,951 of 1,989.
+
+**Source:** Grébaut's French (*ROC* 17). The manuscript leaves two dates blank (10:3, 10:4; Grébaut's note says the space is left empty), so each is marked with a dash. A footnote and running head that the scan runs into 10:4 were removed.
+
+**Form kept:** Methuselah is in his usual English form (Grébaut has Mâtousâlâ). The month names Teqemt and Sene are lightly respelled.
+
+**Echoes in the notes, checked against this project's English:**
+- Genesis 4:23–24, Lamech's song.
+- Genesis 6:2, "the sons of God saw the daughters of humankind".
+- Psalm 82:6–7, quoted in 11:2 in the project's wording, with "children" for "sons" to match the book's "His children".
+- 1 Enoch 6:2, "The angels, the sons of heaven, saw them and desired them".
+
+**The checker:** 0 errors, 0 flags.
+
+**What this chapter is:**
+- **Chapter 10:** Blind Lamech throws a stone at a noise in the trees and kills Cain. Then, clapping his hands in grief, he kills the son who was leading him. The fathers die one after another and are laid in the Cave of Treasures.
+- **Chapter 11:** Lamech's sons invent music. Its sound draws Seth's people down the mountain into the debauchery of Cain's line. This is the book's reading of the "sons of God" in Genesis 6.
+
+### Qalementos 10
+
+| Verse | Word-for-word (Grébaut) | In the text now |
+|---|---|---|
+| 1 | à l'endroit que l'on appelle Nor-Erqnr | at the place called Nor-Erqnr ***KEPT AS IS***: the name is unclear in the scan; letters as printed |
+| 1 | Lamech battit des mains | Lamech clapped his hands together |
+| 2 | Qâynân, fils de Hênos | Kenan the son of Enosh |
+| 3 | Il vécut 920 ans | He lived nine hundred and twenty years ***KEPT AS IS***: Genesis 5:14 has 910 |
+| 3 | le … du mois de Sanê | the — of the month Sene (left blank in the manuscript) |
+| 4 | pendant 895 ans | for eight hundred and ninety-five years |
+
+### Qalementos 11
+
+| Verse | Word-for-word (Grébaut) | In the text now |
+|---|---|---|
+| 1 | Tiyowofil… Bâliqen | Tiyowofil… Bâliqen (Grébaut's spelling) |
+| 1 | abandonnèrent derrière eux le serment | turned their backs on the oath |
+| 1 | afin (d'éviter aux jeunes gens) de parcourir les campagnes | so the young men would not have to roam the countryside to find them |
+| 2 | Ils s'unirent à toutes les créatures | They mated with every creature |
+
+**Choices for you:** none new.
+
 ## Qalementos 8–9 — rendered 2026-12-02, 11:12 PM CST
 
 **Landed:** Qalementos 8 (The Death of Adam) and 9 (Seth and His People). Progress 1,949 of 1,989.
