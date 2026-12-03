@@ -2,6 +2,39 @@
 
 Reports on newly rendered chapters, newest at the top. Format: CLAUDE.md, section 5.
 
+## Didascalia 26–28 — rendered 2026-12-02, 10:54 PM CST
+
+**Landed:** chapters 26, 27 and 28 (about 1,100 words together). Progress 1,923 → **1,926 of 1,989 (96.8%)**.
+
+**Source:** Harden's English of the **Ethiopic** (1920). References and footnote marks dropped. In 28 the end of the chapter title had slipped into v1 (*Mention of them according to his former wont*) and is restored to the title; Harden's bracketed *[Serve them not nor worship them]* in 28:2 is left out as his own insertion.
+
+**Form kept:** Scripture in italics. No sentence starts with *And*.
+
+**The checker** found 0 errors and nothing to look at.
+
+**What these chapters are:** 26, honor the true martyrs; 27, keep away from revelry, songs and instruments, and never name Satan or the false gods; 28, do not swear by false gods, the sun or the stars, for idols are dead things (Psalm 115), and do not swear at all, but let yes be yes.
+
+### Didascalia 26
+
+| Verse | Word-for-word (Harden) | In the text now |
+|---|---|---|
+| 1 | *The remembrance of the righteous is perfect with praise* | *The memory of the righteous is crowned with praise* |
+
+### Didascalia 27
+
+| Verse | Word-for-word (Harden) | In the text now |
+|---|---|---|
+| 1 | *Work not the pleasure of the desire of your flesh on the Sabbath day* | Do not indulge the desires of your flesh on the Sabbath day |
+
+### Didascalia 28
+
+| Verse | Word-for-word (Harden) | In the text now |
+|---|---|---|
+| 2 | *Beasts that speak not they made for themselves as gods* | ***KEPT AS IS*** *They made themselves gods of dumb beasts*: so Harden, under Ezekiel's name |
+| 3 | *since God hath made them to err* | since God has let them go astray |
+
+**Choices for you:** none new.
+
 ## Didascalia 24–25 — rendered 2026-12-02, 10:54 PM CST
 
 **Landed:** chapters 24 and 25 (about 5,500 words together). Progress 1,921 → **1,923 of 1,989 (96.7%)**.
