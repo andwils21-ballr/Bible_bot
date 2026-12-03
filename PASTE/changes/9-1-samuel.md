@@ -2,6 +2,14 @@
 
 Changes to chapters already rendered, newest at the top. Format: CLAUDE.md, section 5.
 
+## Review, 1 Samuel 27–31 (Bible 2, 6:52 AM CST, 2026-12-03)
+
+**Request:** the review runs, readability item 5. Samuel's *Amalek* in 28:18 is the people, as in 15:7, 20.
+
+| Where | Before | After |
+|---|---|---|
+| 1 Samuel 28:18 | His fierce anger against Amalek | His fierce anger against the Amalekites |
+
 ## Review, 1 Samuel 18–26 (Bible 2, 6:52 AM CST, 2026-12-03)
 
 **Request:** the review runs, readability item 5. Where Saul and David, or Jonathan and David, share one *he*, the one meant is named.
