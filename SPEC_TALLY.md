@@ -5,14 +5,14 @@ Which parts of `RENDERING_SPEC.md` Part 1 catch real errors (Andrew, 2026-12-01)
 | Part | Words | Catches |
 |---|---|---|
 | Style | 229 | 0 |
-| File format | 43 | 0 |
+| File format | 43 | 1 (a stray quotation mark: Numbers 35:16) |
 | Banned in the rendered text | 69 | 0 |
 | *And it came to pass* (*va-yehi*) (Andrew, 2026-10-07) | 504 | 0 |
 | No *here —* or *look —* for *hinneh* / *idou* (Andrew, 2026-09-28) | 164 | 0 |
 | Pronouns for God and for Jesus (Andrew, 2026-09-28) | 126 | 1 (2 Covenant 30:24) |
 | No "And" at the start of a sentence (Andrew, 2026-09-25) | 354 | 0 |
 | Already ruled | 345 | 0 |
-| The readability pass (Andrew, 2026-09-25) | 819 | 12 (item 5: Judges 9:2, 3, 18; Numbers 13:27, 20:10, 23:6, 14, 17, 25:6; item 7: Judges 9:15–19, 15:7; item 10: Numbers 22:38) |
+| The readability pass (Andrew, 2026-09-25) | 819 | 14 (item 5: Judges 9:2, 3, 18; Numbers 13:27, 20:10, 23:6, 14, 17, 25:6; item 7: Judges 9:15–19, 15:7; item 10: Numbers 22:38, 32:16, 32) |
 | Fixed terms | 401 | 0 |
 | Names | 92 | 0 |
 | Versification | 56 | 0 |

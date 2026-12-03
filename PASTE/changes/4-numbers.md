@@ -5,6 +5,16 @@ Changes to chapters already rendered, newest at the top. Format: CLAUDE.md, sect
 
 
 
+## Review, Numbers 31–36 (Bible 2, 6:47 AM CST, 2026-12-03)
+
+**Request:** the review runs. 32:16 *come near* to a person is *came up to* (readability item 10); 32:32 the Gadites' and Reubenites' own promise takes *will* (item 10); 35:16 opened a second quotation inside the LORD's speech that begins at v10.
+
+| Where | Before | After |
+|---|---|---|
+| Numbers 32:16 | They came near to him and said | They came up to him and said |
+| Numbers 32:32 | the holding of our inheritance shall remain with us | the holding of our inheritance will remain with us |
+| Numbers 35:16 | "But if he struck him | But if he struck him |
+
 ## Review, Numbers 23–26 (Bible 2, 6:46 AM CST, 2026-12-03)
 
 **Request:** the review runs, readability item 5 (who is who). In 23:6 and 23:17 three *he*s stand for two men; Balaam comes back, and Balak is the one standing by his offering (*ve-hinneh nitsav*). In 25:6 *el echav*, **to his brothers**, are his own people, not his brothers (Judges 9:3, *one of us*).
