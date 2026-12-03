@@ -2,6 +2,27 @@
 
 Reports on newly rendered chapters, newest at the top. Format: CLAUDE.md, section 5.
 
+## Didascalia 5 — rendered 2026-12-02, 10:37 PM CST
+
+**Landed:** chapter 5. Progress 1,902 → **1,903 of 1,989 (95.7%)**.
+
+**Source:** Harden's English of the **Ethiopic** (1920).
+
+**Form kept:** Ezekiel 18, which fills most of the chapter, in plain English and italics, as the Ethiopic gives it; *idols* for Harden's *the thoughts of the house of Israel*, the sense of the Hebrew there (*gillulei*), since *thoughts* reads as nonsense to an English reader. No sentence starts with *And*.
+
+**The checker** found 0 errors and nothing to look at.
+
+**What this chapter is:** no one is to rise against the one over him; then the prophet's word that each soul answers for itself: the righteous father, the wicked son, the righteous grandson, and God who takes no pleasure in the sinner's death.
+
+### Didascalia 5
+
+| Verse | Word-for-word (Harden) | In the text now |
+|---|---|---|
+| 1 | *nor lifted up his eyes to the thoughts of the house of Israel* | or lifted up his eyes to the idols of the house of Israel |
+| 1 | *Why is the son requited for his father's sin?* | Why is the son not punished for his father's sin? (as the answer that follows requires) |
+
+**Choices for you:** none new.
+
 ## Didascalia 4 — rendered 2026-12-02, 10:36 PM CST
 
 **Landed:** chapter 4 alone (about 3,900 words). Progress 1,901 → **1,902 of 1,989 (95.6%)**.
