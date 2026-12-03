@@ -2,6 +2,31 @@
 
 Reports on newly rendered chapters, newest at the top. Format: CLAUDE.md, section 5.
 
+## Didascalia 29 — rendered 2026-12-02, 10:56 PM CST
+
+**Landed:** chapter 29 (about 3,500 words). Progress 1,926 → **1,927 of 1,989 (96.9%)**.
+
+**Source:** Harden's English of the **Ethiopic** (1920). References and footnote marks dropped. In v1 the OCR has lost *I?* after *Lord, is it*; restored.
+
+**Form kept:** a subhead at v2. Words spoken in the story in quotation marks; Scripture in italics. Lowercase *body* and *blood* in the eucharistic words. No sentence starts with *And*.
+
+**Echoes in the notes, checked against this project's English:** John 13:23–25.
+
+**The checker** found 0 errors and nothing to look at.
+
+**What this chapter is:** the feasts: Christmas, Epiphany, the forty-day fast and the Passover fast; then the Passion told day by day in the apostles' own voice, from the plot on Monday through the Last Supper, Gethsemane, the trials, the cross and the resurrection, with the reason for the Wednesday and Friday fasts; and the Gentiles as the holy people who believed when Israel did not.
+
+### Didascalia 29
+
+| Verse | Word-for-word (Harden) | In the text now |
+|---|---|---|
+| 1 | *on the day after the (feast of) Hosanna* | on the day after Hosanna |
+| 1 | *And I arose (being) one of the Twelve, for He loved me more* | I, John, one of the Twelve, whom He loved more…: noted |
+| 3 | *for you He sent of old to His vineyard. And they hearkened not unto you* | For He sent His servants to His vineyard long ago, and they did not listen to them: the parable's own sense; Harden's *you* breaks the story |
+| 3 | *[with the stone which the builders rejected]* | dropped: Harden's own bracket |
+
+**Choices for you:** none new.
+
 ## Didascalia 26–28 — rendered 2026-12-02, 10:54 PM CST
 
 **Landed:** chapters 26, 27 and 28 (about 1,100 words together). Progress 1,923 → **1,926 of 1,989 (96.8%)**.
