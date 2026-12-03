@@ -2,6 +2,38 @@
 
 Reports on newly rendered chapters, newest at the top. Format: CLAUDE.md, section 5.
 
+## Te'ezaz 72 — rendered 2026-12-02, 10:26 PM CST
+
+**Landed:** chapter 72. **Te'ezaz is finished**: all 72 statutes. Progress 1,758 → **1,759 of 1,989 (88.4%)**.
+
+**Source:** Horner's English of the **Ethiopic** (1904). The litany's headings fall across two of his paragraphs in places (vv15–16, 36–37, 44–45, 55–56); the verses keep his division, and the headings stand in italics.
+
+**Form kept:** each petition keeps one form, *Again we beg God Almighty, the Father…*, the deacon's *Pray*, the people's *O Lord, have mercy on us*, and *Let Your mercy find us quickly, O Lord*, as Horner repeats them. His *the Father, etc.* and *through, etc.* are *the Father…* and *through…*. *Clement and James*, *Jeroboam's calves*, *Melchizedek*, *the Patriarch* for *Papas*, *Abba N.* for *Aba N(egalē)*. *King Iyasu* kept as the manuscript names him. No sentence starts with *And*.
+
+**Echoes in the notes, checked against this project's English:** Hebrews 5:4–5; 1 Corinthians 14:33; Acts 7:56; Luke 21:2.
+
+**The checker** found 0 errors and nothing to look at.
+
+**What this chapter is:** the apostles' last word on the orders: bishop, presbyter, deacon, each to its own work, with Christ the first Presbyter and Stephen the deacon who kept his order to the end; then the prayers of the Church: morning, the sick, travelers, rain, the fruit of the earth, the rivers, the king, those who bring offerings, the catechumens, the dead, peace, the congregation and the Patriarch.
+
+### Te'ezaz 72
+
+| Verse | Word-for-word (Horner) | In the text now |
+|---|---|---|
+| 1 | *no one who desires a filling of our hand* | no one who seeks ordination for himself |
+| 1 | *the priests of the oxen of Iyurebe'am* | the priests of Jeroboam's calves |
+| 2 | *they kick with their feet in the net* | they kick against the net |
+| 2 | *we ordained for us Klēmentos and Ya'ekob* | we ordained Clement and James |
+| 3 | *Hananya… even me, Pawlos* | Ananias… me, Paul |
+| 3 | *as Malkasēdek and Ya'ekob* | as by Melchizedek and Jacob |
+| 19 | *direct (them) as fellow (traveller) though we are many* | guide them as their companion on the way |
+| 26 | *the circle of the year* | the round of the year |
+| 57 | *the place of pasturage by the water of rest* | the place of pasture by the waters of rest |
+| 57 | *there is no death to thy servants, but rather a passing* | to Your servants there is no death, but a passing over |
+| 66 | *Papas, Aba N(egalē)* | the Patriarch, Abba N. |
+
+**Choices for you:** none new.
+
 ## Te'ezaz 69–71 — rendered 2026-12-02, 10:24 PM CST
 
 **Landed:** chapters 69, 70 and 71. Progress 1,755 → **1,758 of 1,989 (88.4%)**. Statute 72, the last, is a long litany of prayers and has its own report.
