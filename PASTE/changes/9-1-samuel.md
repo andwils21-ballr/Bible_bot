@@ -2,6 +2,18 @@
 
 Changes to chapters already rendered, newest at the top. Format: CLAUDE.md, section 5.
 
+## Review, 1 Samuel 1–10 (Bible 2, 6:51 AM CST, 2026-12-03)
+
+**Request:** the review runs, readability item 5 (who is speaking). Where the boy and the old priest, or Saul and his servant, share one *he*, the speaker is named. In 6:4 the Philistines ask and their priests answer; both were *They said*.
+
+| Where | Before | After |
+|---|---|---|
+| 1 Samuel 3:5 | But he said, "I did not call; lie down again." | But Eli said, "I did not call; lie down again." |
+| 1 Samuel 3:6 | But he said, "I did not call, my son | But Eli said, "I did not call, my son |
+| 1 Samuel 4:16 | He said, "How did it go, my son?" | Eli said, "How did it go, my son?" |
+| 1 Samuel 6:4 | They said, "What is the guilt offering… ?" They said, "Five golden | The Philistines said, "What is the guilt offering… ?" The priests said, "Five golden |
+| 1 Samuel 9:6 | But he said to him, "There is a man of God | But the young man said to him, "There is a man of God |
+
 ## Council item 108 applied: four places where the Greek is followed (Bible 2, 3:27 PM CST, 2026-11-22)
 
 **Request:** council item 108 (Bible 3's sort of the open choices, 2026-11-17): under Andrew's witnesses rule, the Greek is followed where the book's own context bears it out, with the Hebrew in the note. *The LORD of hosts* stands. The five choices are moved to `PASTE/decided/9-1-samuel.md`.
