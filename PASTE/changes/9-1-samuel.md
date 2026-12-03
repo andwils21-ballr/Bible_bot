@@ -2,6 +2,16 @@
 
 Changes to chapters already rendered, newest at the top. Format: CLAUDE.md, section 5.
 
+## Review, 1 Samuel 18–26 (Bible 2, 6:52 AM CST, 2026-12-03)
+
+**Request:** the review runs, readability item 5. Where Saul and David, or Jonathan and David, share one *he*, the one meant is named.
+
+| Where | Before | After |
+|---|---|---|
+| 1 Samuel 18:1 | when he had finished speaking to Saul | when David had finished speaking to Saul |
+| 1 Samuel 19:7 | and he was in his presence as before | and David was in his presence as before |
+| 1 Samuel 20:2 | He said to him, "Far from it! | Jonathan said to him, "Far from it! |
+
 ## Review, 1 Samuel 11–17 (Bible 2, 6:52 AM CST, 2026-12-03)
 
 **Request:** the review runs, readability item 5. *Amalek* the people, in narrative and in Saul's report, is *the Amalekites* (14:48; 15:7, 20); the LORD's words in 15:2–3, which speak of Amalek and Israel as two men, stay. Where two men share one *he*, the speaker is named: Saul in 15:16; Samuel and Jesse in 16:8, 9, 11. In 17:54 the weapons are Goliath's and the tent is David's.
