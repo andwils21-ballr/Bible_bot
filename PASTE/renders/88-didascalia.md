@@ -2,6 +2,30 @@
 
 Reports on newly rendered chapters, newest at the top. Format: CLAUDE.md, section 5.
 
+## Didascalia 38 — rendered 2026-12-02, 11:04 PM CST
+
+**Landed:** chapter 38 (about 1,700 words). Progress 1,935 → **1,936 of 1,989 (97.3%)**.
+
+**Source:** Harden's English of the **Ethiopic** (1920). References and footnote marks dropped.
+
+**Form kept:** the prayer in quotation marks, addressed to God with capital *You*; the short teaching between its parts (v1, *So He has commanded us to rest…*; the close of v3) stands outside them. No sentence starts with *And*.
+
+**The checker** found 0 errors and nothing to look at.
+
+**What this chapter is:** a prayer of thanks for the Sabbath, for the exodus, and above all for the day of the resurrection; God is asked to accept the Church's offering as He accepted the sacrifices of the righteous from Abel to Mattathias, and is thanked for every gift of body and soul.
+
+### Didascalia 38
+
+| Verse | Word-for-word (Harden) | In the text now |
+|---|---|---|
+| 1 | *appeared manifestly in this world (?)* | appeared openly in this world: Harden marks it uncertain |
+| 2 | *of Jacob in Bethlehem* | ***KEPT AS IS***: so Harden, though Jacob's altar was at Bethel |
+| 2 | *of Josiah in Pasa* | of Josiah at the Passover (2 Kings 23:21–23) |
+| 2 | *on the hilltop (?)* | on the hilltop |
+| 3 | *after a while Thou didst make him mortal* | ***KEPT AS IS***: so Harden |
+
+**Choices for you:** none new.
+
 ## Didascalia 36–37 — rendered 2026-12-02, 11:03 PM CST
 
 **Landed:** chapters 36 and 37 (about 2,100 words together). Progress 1,933 → **1,935 of 1,989 (97.3%)**.
