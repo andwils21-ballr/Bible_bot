@@ -2,6 +2,34 @@
 
 Reports on newly rendered chapters, newest at the top. Format: CLAUDE.md, section 5.
 
+## Didascalia 6 — rendered 2026-12-02, 10:39 PM CST
+
+**Landed:** chapter 6 (about 3,200 words). Progress 1,903 → **1,904 of 1,989 (95.7%)**.
+
+**Source:** Harden's English of the **Ethiopic** (1920). At the end of v2 the OCR has run two columns together (*Let us appoint for them a fixed time of years, their sin, wherein they sl according to the greatness of repent…*); the sentence is read in its order: a set time by the greatness of the sin, and the penitent received *as fathers show mercy to their children*.
+
+**Form kept:** *His* for the Good Shepherd in the Lord's own words (v6), as John 10:11 reads here. Scripture in italics. No sentence starts with *And*.
+
+**Echoes in the notes, checked against this project's English:** Numbers 12:14–15; John 10:11–13; Luke 15:4–5; Deuteronomy 19:15.
+
+**The checker** found 0 errors and nothing to look at.
+
+**What this chapter is:** the bishop must receive the penitent: put the sinner out, then take him back after a set fast, as Miriam was shut out seven days; a bishop with a stain on him spreads it like yeast or scab; the sheep are not without reason, and must follow the good shepherd, not the wolf's; the bishop as father, nurse and physician, seeking the lost sheep; three witnesses, not one; and the bishop who drives out the innocent is a murderer like Cain.
+
+### Didascalia 6
+
+| Verse | Word-for-word (Harden) | In the text now |
+|---|---|---|
+| 1 | *if thou makest his way of life pleasant unto him* | ***KEPT AS IS*** if you make his way of life pleasant to him: so Harden |
+| 2 | *Thou hast sinned: be silent then* | *You have sinned; be still* |
+| 2 | [columns run together] | let us set them a fixed time… as fathers show mercy to their children |
+| 4 | *Behold, I judge between rams and sheep* | *I judge between ram and ram* |
+| 5 | *I will judge between bishop and bishop* | ***KEPT AS IS*** *between bishop and bishop*: the book's own form of Ezekiel's word |
+| 6 | *mild severity without anger* | gentle firmness, without anger |
+| 7 | *there is no fear of God before their eyes* | *there is no fear of God before their eyes* |
+
+**Choices for you:** none new.
+
 ## Didascalia 5 — rendered 2026-12-02, 10:37 PM CST
 
 **Landed:** chapter 5. Progress 1,902 → **1,903 of 1,989 (95.7%)**.
