@@ -7,19 +7,18 @@ Reports on newly rendered chapters, newest at the top. Format: CLAUDE.md, sectio
 **Landed:** Qalementos 43 (Canons for the Church), the last chapter of the book. Progress 1,983 of 1,989. The Qalementos is finished apart from the stub for chapter 40.
 
 **Source:** Grébaut's French (*ROC*).
-- Grébaut numbers sections 1–16, and the source file runs most of them into its line 4. Each is given its own verse (vv1–16).
-- After section 16 Grébaut's paragraphs have no numbers. They are counted on in order as vv17–71.
-- Where a page break split a sentence across two lines of the source file, the halves are joined into one verse (file lines 6–7, 12–13, 18–19, 29–30, 42–43, 49–50, 58–60, 61–62, 63–64).
+- Grébaut numbers sections 1–16, and the source file runs 4–16 into its line 4. Verses follow the file (spec, Part 2): sections 2 and 3 are vv2–3, and sections 4–16 stand as paragraphs inside v4, each under its title. *(Renumbered by Bible 2 after the spot check of 2026-12-06; first committed as vv1–71, `PASTE/changes/89-qalementos.md`.)*
+- After section 16 Grébaut's paragraphs have no numbers; they are the file's vv5–69. Where a page break split a sentence, the halves stay in the file's two verses (6–7, 12–13, 18–19, 29–30, 42–43, 49–50, 58–60, 61–62, 63–64).
 - Footnotes run into the text, folio marks and running heads were removed.
-- Grébaut gives titles only for sections 1–16. The few headings over vv17–71 are added in plain words to break up the list of canons.
+- Grébaut gives titles only for sections 1–16. The few headings over vv5–69 are added in plain words to break up the list of canons.
 
 **Form kept:**
-- Peter speaks to Clement throughout, in double quotation marks, closed at the end of the book (v71).
+- Peter speaks to Clement throughout, in double quotation marks, closed at the end of the book (v69).
 - The book's quotations of Scripture are in italics, in its own wording: Matthew 7:6; Psalm 1:5; James 1:20; Matthew 19:6; Isaiah 6:1; Isaiah 1:11; Psalm 50:12–13.
 
 **Echoes in the notes, checked against this project's English:** Psalm 1:5; 2 Chronicles 26:16–22; Isaiah 6:1; Matthew 16:18.
 
-**The checker:** 0 errors, 0 flags (one *come into* at v37 changed to *enter*).
+**The checker:** 0 errors, 0 flags (one *come into* at v28 changed to *enter*).
 
 **What this chapter is:**
 - Where each rank sits in church, and the duties of deaconesses and deacons.
@@ -31,24 +30,24 @@ Reports on newly rendered chapters, newest at the top. Format: CLAUDE.md, sectio
 | Verse | Word-for-word (Grébaut) | In the text now |
 |---|---|---|
 | 3 | (Au repos succède) le labeur du jour | After the rest comes the day's labor ***KEPT AS IS***: Grébaut notes the text is damaged here |
-| 9 | Ligature les mains et les pieds de celle qui a été brisée | Bind up the legs of the one that is broken |
-| 9 | scarifie-la | lance its sores |
-| 9 | tout est salé par le sel | everything is salted with salt |
-| 11 | expose selon la grandeur de ta puissance | explain the law as far as your power reaches ***KEPT AS IS***: the sense is unclear |
-| 14 | ô roi des deux | O king of both ***KEPT AS IS***: unclear; the scan elsewhere misreads *cieux* (heaven) as *deux* (v49, "royaume des deux"), so it may be "king of heaven" |
-| 26 | La crainte vaut un châtiment de la part du Seigneur | Fear does the work of the Lord's chastening |
-| 27 | Que les difficultés ne te rendent pas fou | Do not let hardships drive you out of your mind |
-| 29 | boire du sang humain avec une coupe et manger la chair du prochain | drinking human blood from a cup and eating the flesh of one's neighbor ***KEPT AS IS***: the text's list |
-| 34 | commet un adultère avec la femme d'autrui | commits adultery with another man's wife ***KEPT AS IS***: the text says so |
-| 35 | pendant douze ans | for twelve years ***KEPT AS IS***: the text's number |
-| 37, 39 | épouvantail | to intimidate; threats |
-| 38 | pour l'audition de leurs glorifications | sounding their praises |
-| 41 | moi qui vois le cœur et les reins | I who see the heart and the mind ***KEPT AS IS***: God's words (Jeremiah 17:10) in Peter's speech |
-| 45 | il sera impur auprès de moi | it will be unclean before Me ***KEPT AS IS***: the speaker shifts to the Lord |
-| 52 | la moitié du prix de sa vigne | half the price of his vineyard ***KEPT AS IS***: Acts 5:1 has "a piece of property" |
-| 52 | L'ange… le jeta à terre | The angel… threw him down ***KEPT AS IS***: "him" may be Simon or Ananias |
-| 53 | Il se réfugie vers le Seigneur, parce que… | He takes refuge in the Lord, because… ***KEPT AS IS***: the reason is unclear |
-| 56 | David a dit : Je ne mangerai pas la chair du bœuf | David said, I will not eat the flesh of bulls |
+| 4 | Ligature les mains et les pieds de celle qui a été brisée | Bind up the legs of the one that is broken |
+| 4 | scarifie-la | lance its sores |
+| 4 | tout est salé par le sel | everything is salted with salt |
+| 4 | expose selon la grandeur de ta puissance | explain the law as far as your power reaches ***KEPT AS IS***: the sense is unclear |
+| 4 | ô roi des deux | O king of both ***KEPT AS IS***: unclear; the scan elsewhere misreads *cieux* (heaven) as *deux* (v41, "royaume des deux"), so it may be "king of heaven" |
+| 16 | La crainte vaut un châtiment de la part du Seigneur | Fear does the work of the Lord's chastening |
+| 17 | Que les difficultés ne te rendent pas fou | Do not let hardships drive you out of your mind |
+| 20 | boire du sang humain avec une coupe et manger la chair du prochain | drinking human blood from a cup and eating the flesh of one's neighbor ***KEPT AS IS***: the text's list |
+| 25 | commet un adultère avec la femme d'autrui | commits adultery with another man's wife ***KEPT AS IS***: the text says so |
+| 26 | pendant douze ans | for twelve years ***KEPT AS IS***: the text's number |
+| 28, 31 | épouvantail | to intimidate; threats |
+| 30 | pour l'audition de leurs glorifications | sounding their praises |
+| 33 | moi qui vois le cœur et les reins | I who see the heart and the mind ***KEPT AS IS***: God's words (Jeremiah 17:10) in Peter's speech |
+| 37 | il sera impur auprès de moi | it will be unclean before Me ***KEPT AS IS***: the speaker shifts to the Lord |
+| 45 | la moitié du prix de sa vigne | half the price of his vineyard ***KEPT AS IS***: Acts 5:1 has "a piece of property" |
+| 45 | L'ange… le jeta à terre | The angel… threw Simon down (Bible 2, 2026-12-06: Ananias is struck, not thrown down) |
+| 46 | Il se réfugie vers le Seigneur, parce que… | He takes refuge in the Lord, because… ***KEPT AS IS***: the reason is unclear |
+| 49 | David a dit : Je ne mangerai pas la chair du bœuf | David said, I will not eat the flesh of bulls |
 
 **Choices for you:** none new.
 
