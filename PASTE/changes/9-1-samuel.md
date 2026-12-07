@@ -2,6 +2,21 @@
 
 Changes to chapters already rendered, newest at the top. Format: CLAUDE.md, section 5.
 
+## 1 Samuel 13:1, the lost age (Bible 3, 7:22 AM CST, 2026-12-07)
+
+**Request:** Andrew, 2026-12-07: the verse says the number of the age is lost; say something like *Saul had aged some years*, which is better than a blank, and make a short note.
+
+**Looked for the number first.** None of the witnesses has it. The Hebrew has *a son of a year*; the oldest Greek lacks the verse; later Greek copies either copy the Hebrew (Aquila, Symmachus, and a copy that marks the words as added from the Hebrew) or guess *thirty* or *thirty-one*; the Vulgate follows the Hebrew; the Targum reads it as *a year-old child with no sin*. Paul's *forty years* (Acts 13:21) and Jonathan already leading a thousand men in this chapter make *thirty* doubtful, so nothing is supplied.
+
+**Choices for you:** none new.
+
+| Where | Before | After |
+|---|---|---|
+| 1 Samuel 13:1 | Saul was *[number lost]* years old when he began to reign | Saul was some years old when he began to reign |
+| 1 Samuel 13, note on v1 | the number that belongs before *year* is missing from the text | the number that belongs before *year* is missing from the text, and *some* stands where it was; *Two years* … Paul gives Saul *forty years* (Acts 13:21), so a number may be lost there too |
+
+Kept the age frame (*Saul was … years old when he began to reign*) instead of *had aged some years*, so the verse still echoes 2 Samuel 5:4 (*David was thirty years old when he began to reign*).
+
 ## Review, 1 Samuel 27–31 (Bible 2, 6:52 AM CST, 2026-12-03)
 
 **Request:** the review runs, readability item 5. Samuel's *Amalek* in 28:18 is the people, as in 15:7, 20.
