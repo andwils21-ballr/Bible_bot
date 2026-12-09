@@ -2,6 +2,22 @@
 
 Changes to chapters already rendered, newest at the top. Format: CLAUDE.md, section 5.
 
+## Reading pass: common words in old senses, Luke 1–24 (Bible Main, 8:06 AM CST, 2026-12-09)
+
+**Request:** Andrew, 2026-12-09, readability item 8 (`COUNCIL.md`, Review cursors): read each sentence as someone hearing it today; where they would pause on a common word used in an old sense, say it as they would. Never trade for a less common word.
+
+| Where | Before | After |
+|---|---|---|
+| 8:32 | He gave them leave. | He gave them permission. |
+| 10:30 | he fell among robbers, | he fell into the hands of robbers, |
+| 10:36 | the man who fell among the robbers? | the man who fell into the hands of the robbers? |
+| 14:2 | a man who had dropsy. | a man whose body was swollen with fluid. |
+| 15:12 | he divided his living between them | he divided his wealth between them |
+| 15:30 | who has eaten up your living with | who has eaten up your wealth with |
+| 20:22 | to pay tribute to Caesar | to pay taxes to Caesar |
+| 23:2 | to pay tribute to Caesar | to pay taxes to Caesar |
+| 24:29 | the day is now far spent. | the day is almost over. |
+
 ## Review, Luke 1–24 (Bible 2, 7:04 AM CST, 2026-12-03)
 
 **Request:** the review runs, readability item 5. A *He* that opens a sentence is capitalized whoever it is, so where it means someone other than Jesus, right after Jesus speaks or beside Him, the speaker is named.
