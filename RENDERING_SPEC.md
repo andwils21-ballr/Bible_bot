@@ -224,8 +224,7 @@ had to flag by hand; the reader should never meet one.
 
 1. **Doubled words.** A verb with its own noun becomes the plain verb: *the sin
    he sinned* → *the sin he has committed*; *grumblings you grumble* → *your
-   grumblings*; *stone him with stones* → *stone him*; *swarming things that
-   swarm* → *things that swarm*. The same noun twice in one clause becomes a
+   grumblings*; *stone him with stones* → *stone him*. The same noun twice in one clause becomes a
    pronoun when the pronoun is clear: *bring the blood and dash the blood* →
    *dash it*.
 2. **Word order.** The object goes after the verb: *And all its fat he shall
@@ -236,8 +235,7 @@ had to flag by hand; the reader should never meet one.
    Israel* → *after the sons of Israel went out*.
 4. **Strings of small words.** *on the wood that is on the fire that is on the
    altar* → *on the wood burning on the altar*; *for he had said* → *because he
-   said*; *this thing* → *this*; *This and this is what I did* → *This is what I
-   did*; *the name of that place is called* → *that place is called*.
+   said*; *this thing* → *this*; *the name of that place is called* → *that place is called*.
 5. **Who is who, who speaks, who acts** (Andrew, 2026-12-01). The reader must
    always know who is speaking, to whom, and who is doing what; a story that
    leaves this unclear has failed. When *he* could be two people, name the one
@@ -256,8 +254,12 @@ had to flag by hand; the reader should never meet one.
 7. **Read the English for what it says.** *The land will not vomit you out when
    you make it unclean* said the opposite of the Hebrew; it is now *Otherwise,
    when you make the land unclean, it will vomit you out* (Leviticus 18:28).
-8. **Old words with a plain equal.** *talebearer* → *slanderer*; *earthen
-   vessel* → *clay pot*; *go in to a dead body* → *go near*.
+8. **Old words, and common words in old senses** (Andrew, 2026-12-09). *talebearer*
+   → *slanderer*; *earthen vessel* → *clay pot*; *go in to a dead body* → *go near*. Worse is an uncommon word used
+   in an even more uncommon way: *if he is well disposed toward David* → *if
+   things look good for David*; *sounded out my father* → *found out what my
+   father thinks* (1 Samuel 20:12). No search finds these. Read each sentence
+   as someone hearing it today; where they would pause, say it as they would.
 9. **Lists with *by*.** *come near by tribes… by clans* → *come forward tribe
    by tribe… clan by clan*.
 10. ***Shall* and *come near*** (Andrew, 2026-11-06).
@@ -268,15 +270,12 @@ had to flag by hand; the reader should never meet one.
      its *shall* (*the glory of the LORD shall be revealed*); *will* in
      prophecy also stands.
    - An order for a task in the scene is a plain command: *you shall say to
-     them* → *tell them*; *In the morning you shall come forward* → *In the
-     morning, come forward*; *The tribe that the LORD takes shall come forward*
+     them* → *tell them*; *The tribe that the LORD takes shall come forward*
      → *will come forward*.
    - A person's prediction, promise, threat or oath takes *will*: *not one hair
-     of his head shall fall* → *will fall*; *no punishment shall come upon you*
-     → *will come upon you*; *that I shall go up* → *that I will go up*.
+     of his head shall fall* → *will fall*; *that I shall go up* → *that I will go up*.
    - *Come near* to a person is what English says: *came near to Elisha* →
-     *came up to Elisha*; *Zedekiah came near and struck Micaiah* → *went up to
-     Micaiah and struck him*. Before the LORD for a lot or a judgment it is
+     *came up to Elisha*. Before the LORD for a lot or a judgment it is
      *come forward* (item 9). For sex it is *approach* (*approach a woman in
      her impurity*).
    - *Come near* stays for a place said the English way (*As He came near the
