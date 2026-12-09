@@ -2,7 +2,7 @@
 
 Changes to chapters already rendered, newest at the top. Format: CLAUDE.md, section 5.
 
-## Reading pass: common words in old senses, Ruth 1–4 (Bible Main, 8:37 AM CST, 2026-12-09)
+## Reading pass: common words in old senses, Ruth 1–4 (Bible Main, 8:02 AM CST, 2026-12-09)
 
 **Request:** Andrew, 2026-12-09, readability item 8 (`COUNCIL.md`, Review cursors). Every verse read as someone hearing it today. *Begettings* as every *toledot* in Genesis and Numbers 3:1. Jubilees 39:2 still has *generations* (Bible 2's share).
 

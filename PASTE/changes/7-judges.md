@@ -2,7 +2,7 @@
 
 Changes to chapters already rendered, filed under the book the request started in (a word decision can reach into other books; its table lists every verse). Newest at the top. Each entry: the request, the options, and a `Where | Before | After` table.
 
-## Reading pass: common words in old senses, Judges 1–21 (Bible Main, 8:37 AM CST, 2026-12-09)
+## Reading pass: common words in old senses, Judges 1–21 (Bible Main, 8:02 AM CST, 2026-12-09)
 
 **Request:** Andrew, 2026-12-09, readability item 8 (`COUNCIL.md`, Review cursors). Every verse read as someone hearing it today. *Pleaded with the LORD* as Exodus 8:30, the same *'atar*; *at daybreak* as Exodus 14:27, the same *lifnot boqer*. Joshua 1–24 read with no change.
 

@@ -2,6 +2,19 @@
 
 Changes to chapters already rendered, newest at the top. Format: CLAUDE.md, section 5.
 
+## Reading pass: common words in old senses, Matthew 1–28 (Bible Main, 8:04 AM CST, 2026-12-09)
+
+**Request:** Andrew, 2026-12-09, readability item 8 (`COUNCIL.md`, Review cursors). Every verse read as someone hearing it today; no word in an old sense found. Six pronouns put to the capital rule (CLAUDE.md §6): *He* for Jesus, *him* for Judas (26:15) and for Pilate (27:14).
+
+| Where | Before | After |
+|---|---|---|
+| 12:25 | Knowing their thoughts, he said | Knowing their thoughts, He said |
+| 21:41 | They said to him, "He will bring | They said to Him, "He will bring |
+| 26:15 | They weighed out for Him thirty | They weighed out for him thirty |
+| 26:26 | after saying the blessing he broke it | after saying the blessing He broke it |
+| 26:27 | after giving thanks he gave it | after giving thanks He gave it |
+| 27:14 | He did not answer Him even one word | He did not answer him even one word |
+
 ## Review, Matthew 1–28 (Bible 2, 7:04 AM CST, 2026-12-03)
 
 **Request:** the review runs, readability item 5. A *He* that opens a sentence is capitalized whoever it is, so where it means someone other than Jesus, right after Jesus speaks or beside Him, the speaker is named.
