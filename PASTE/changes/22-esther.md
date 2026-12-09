@@ -2,6 +2,14 @@
 
 Changes to chapters already rendered, newest at the top. Format: CLAUDE.md, section 5.
 
+## Andrew's request on 13:5, *ill-disposed* (Bible 2, 7:39 AM CST, 2026-12-09)
+
+**Request:** Andrew, 2026-12-09: "Change that one." The Greek *dysnoun*, **ill-minded, hostile**.
+
+| Where | Before | After |
+|---|---|---|
+| Esther 13:5 | is ill-disposed to our government | is hostile to our government |
+
 ## The Greek additions, Esther 10 (Bible Main, 2026-12-09)
 
 **Request:** Andrew's ruling of 2026-12-09 on Esther 11–16: render the Greek additions from Swete's Greek (`PASTE/decided/22-esther.md`). The English numbering puts the first of them, Mordecai's explanation of his dream (Swete 10:3, parts 1–10), at the end of chapter 10, which was already rendered from the Hebrew. Chapters 11–16 are new (`PASTE/renders/22-esther.md`).
