@@ -2,6 +2,21 @@
 
 Changes to chapters already rendered, newest at the top. Format: CLAUDE.md, section 5.
 
+## Reading pass, 1 Samuel 21–24: seven changes put back (Bible 2, 7:57 AM CST, 2026-12-09)
+
+**Request:** Andrew, 2026-12-09: "Bitter of soul is fine. Put it back. That's not common, but it's used in a way that is easy to understand. *Discontented* is a less common word. Don't replace something with something else even less common. Same with *None of you is sorry for me*." The test is whether a reader would stumble, not whether the phrase is old. Every change of the run before was read again by that test, and those whose old wording was already easy are put back. Readability item 8 now says so.
+
+| Where | Before | After |
+|---|---|---|
+| 21:13 | let saliva run down his beard | let his spittle run down his beard |
+| 22:2 | everyone who was discontented | everyone who was bitter of soul |
+| 22:8 | None of you cares about me | None of you is sorry for me |
+| 22:15 | Certainly not! Let the king not accuse his servant or anyone in my father's house, for your servant knew nothing at all about this. | Far be it from me! Let the king not charge his servant or all my father's house with anything, for your servant knew nothing of all this, little or great. |
+| 22:22 | everyone in your father's house | every soul of your father's house |
+| 24:4 | whatever you think best | as seems good in your eyes |
+| 24:16 | Saul wept aloud. | Saul lifted up his voice and wept. |
+| 24:18 | Today you have shown how good you have been to me | You have shown today how you have dealt well with me |
+
 ## Reading pass, 1 Samuel 21–24 (Bible 2, 7:50 AM CST, 2026-12-09)
 
 **Request:** Andrew, 2026-12-09, the reading pass for common words in old senses (readability item 8; `COUNCIL.md`, Review cursors). Each verse was read as someone hearing it today, and each phrase that would stop them was rewritten with the Hebrew meaning kept. *Put out my hand against the LORD's anointed*, *shalach yad*, is David's repeated phrase in 24:6, 10 and 26:9, 11, 23, echoed in 2 Samuel 1:14 and 18:12; it reads *lift my hand against* in all seven, with the same wording as before 22:17. 21:5 *vessels* stays: its note is built on the two senses, gear or bodies.

@@ -254,12 +254,13 @@ had to flag by hand; the reader should never meet one.
 7. **Read the English for what it says.** *The land will not vomit you out when
    you make it unclean* said the opposite of the Hebrew; it is now *Otherwise,
    when you make the land unclean, it will vomit you out* (Leviticus 18:28).
-8. **Old words, and common words in old senses** (Andrew, 2026-12-09). *talebearer*
-   → *slanderer*; *earthen vessel* → *clay pot*; *go in to a dead body* → *go near*. Worse is an uncommon word used
-   in an even more uncommon way: *if he is well disposed toward David* → *if
-   things look good for David*; *sounded out my father* → *found out what my
-   father thinks* (1 Samuel 20:12). No search finds these. Read each sentence
-   as someone hearing it today; where they would pause, say it as they would.
+8. **Old words, and common words in old senses** (Andrew, 2026-12-09).
+   *talebearer* → *slanderer*; *earthen vessel* → *clay pot*; *go in to a dead
+   body* → *go near*. Worst is an uncommon word used in an even more uncommon
+   way: *well disposed toward David* → *things look good for David*.
+   No search finds these: read each sentence as someone hearing it
+   today; where they would pause, say it as they would. What is easy
+   stays (*bitter of soul*); never trade for a less common word.
 9. **Lists with *by*.** *come near by tribes… by clans* → *come forward tribe
    by tribe… clan by clan*.
 10. ***Shall* and *come near*** (Andrew, 2026-11-06).
