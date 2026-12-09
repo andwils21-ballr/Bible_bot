@@ -2,6 +2,23 @@
 
 Changes to chapters already rendered, newest at the top. Format: CLAUDE.md, section 5.
 
+## Andrew's request on 20:12, *well disposed*, and the rest of the chapter (Bible 2, 7:21 AM CST, 2026-12-09)
+
+**Request:** Andrew, 2026-12-09: "What about 'well disposed'?… THE WHOLE goal of this project is to make the Bible easy and enjoyable to read." 20:12 *ve-hinneh tov el David*, **and look, good toward David**: if things look good for David. The chapter was then read through for every phrase that stops a reader, and each was put in plain English with its Hebrew meaning kept. Oath formulas that recur across books (*as your soul lives*, v3; *may the LORD do so… and more also*, v13) are left for a canon-wide pass, so they stay the same everywhere. *Loved him as his own soul* (v17) stays, the echo of 18:1, 3.
+
+| Where | Before | After |
+|---|---|---|
+| 1 Samuel 20:4 | Whatever your soul says, I will do for you. | Whatever you want, I will do for you. |
+| 1 Samuel 20:6 | David earnestly asked leave of me to run to Bethlehem | David begged me to let him hurry to Bethlehem |
+| 1 Samuel 20:7 | know that he has resolved on evil. | you will know he has made up his mind to harm me. |
+| 1 Samuel 20:9 | Far be it from you! If I knew for certain that my father had resolved that evil should come on you | Never! If I knew for certain that my father had made up his mind to harm you |
+| 1 Samuel 20:12 | when I have found out what my father thinks, about this time tomorrow or the third day, if he is well disposed toward David, will I not then send to you and tell you? | by this time tomorrow, or the day after, I will find out what my father thinks. If things look good for David, I will send word and let you know. |
+| 1 Samuel 20:13 | if my father means to do you evil and I do not tell you and send you away, so that you may go in peace. | if my father means to harm you and I do not let you know and send you away safely. |
+| 1 Samuel 20:16 | May the LORD require it at the hand of David's enemies. | May the LORD call David's enemies to account. |
+| 1 Samuel 20:21 | for it is peace for you and nothing is wrong | for you are safe and there is no danger |
+| 1 Samuel 20:28 | David earnestly asked leave of me to go to Bethlehem. | David begged me to let him go to Bethlehem. |
+| 1 Samuel 20:41 | David rose from beside the south side… They kissed one another and wept with one another, until David wept the more. | David got up from his place on the south side… They kissed each other and wept together, David most of all. |
+
 ## Andrew's request on 20:12, *sounded out* (Bible 2, 7:15 AM CST, 2026-12-09)
 
 **Request:** Andrew, 2026-12-09: "'sounded out' seems unnecessarily abnormal. It needs to read more natural." The Hebrew is *echqor et avi*, **I search out my father**: *chaqar* is to examine, to find out. Jonathan means he will learn what his father intends toward David.
