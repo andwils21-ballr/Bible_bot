@@ -2,6 +2,17 @@
 
 Changes to chapters already rendered, filed under the book the request started in (a word decision can reach into other books; its table lists every verse). Newest at the top. Each entry: the request, the options, and a `Where | Before | After` table.
 
+## Reading pass: common words in old senses, Judges 1–21 (Bible Main, 8:37 AM CST, 2026-12-09)
+
+**Request:** Andrew, 2026-12-09, readability item 8 (`COUNCIL.md`, Review cursors). Every verse read as someone hearing it today. *Pleaded with the LORD* as Exodus 8:30, the same *'atar*; *at daybreak* as Exodus 14:27, the same *lifnot boqer*. Joshua 1–24 read with no change.
+
+| Where | Before | After |
+|---|---|---|
+| 13:8 | Manoah entreated the LORD | Manoah pleaded with the LORD |
+| 16:9 | as a thread of tow snaps when it touches fire | as a strand of flax snaps when it touches fire |
+| 19:11 | the day was far spent | the day was almost gone |
+| 19:26 | The woman came at the turning of the morning | The woman came at daybreak |
+
 ## Review, Judges 17–21 (Bible 2, 6:50 AM CST, 2026-12-03)
 
 **Request:** the review runs, readability item 5, with Andrew's questions on chapters 18–20 (2026-12-03) in mind. 18:8, 14: the Danite scouts' *brothers* are the rest of their tribe. 20:42: those who come out of the cities are the men of Israel, closing the trap on Benjamin. 21:22: *give them to them* had two *them*s for two peoples; the elders mean the men of Shiloh did not give their daughters to the Benjaminites.

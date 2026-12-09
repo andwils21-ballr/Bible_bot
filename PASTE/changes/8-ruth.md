@@ -2,6 +2,14 @@
 
 Changes to chapters already rendered, newest at the top. Format: CLAUDE.md, section 5.
 
+## Reading pass: common words in old senses, Ruth 1–4 (Bible Main, 8:37 AM CST, 2026-12-09)
+
+**Request:** Andrew, 2026-12-09, readability item 8 (`COUNCIL.md`, Review cursors). Every verse read as someone hearing it today. *Begettings* as every *toledot* in Genesis and Numbers 3:1. Jubilees 39:2 still has *generations* (Bible 2's share).
+
+| Where | Before | After |
+|---|---|---|
+| 4:18 | These are the generations of Perez | These are the begettings of Perez |
+
 ## Review, Ruth 1–4 (Bible 2, 6:51 AM CST, 2026-12-03)
 
 **Request:** the review runs, readability item 5. Where two women or two men share one *she* or *he*, the one who acts is named: 1:15 and 1:18 (Naomi gives up urging Ruth), 2:18 (Ruth gives Naomi the leftover grain), 4:1 (Boaz calls, the other redeemer sits). 4:3: *achinu*, **our brother**, Elimelech, is Boaz's relative (2:1, 20), not his brother.
