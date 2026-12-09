@@ -2,6 +2,15 @@
 
 Changes to chapters already rendered, newest at the top. Format: CLAUDE.md, section 5.
 
+## Reading pass: common words in old senses, Romans 1–16 (Bible Main, 8:08 AM CST, 2026-12-09)
+
+**Request:** Andrew, 2026-12-09, readability item 8 (`COUNCIL.md`, Review cursors): read each sentence as someone hearing it today; where they would pause on a common word used in an old sense, say it as they would. Never trade for a less common word.
+
+| Where | Before | After |
+|---|---|---|
+| 3:19 | so that every mouth may be stopped | so that every mouth may be silenced |
+| 11:32 | God has shut up all in disobedience | God has locked up all in disobedience |
+
 ## Council item 102 applied (Bible 2, 3:23 PM CST, 2026-11-22)
 
 **Request:** council item 102, settled 2026-11-17 (Bible 2, Bible Main): words kept the same where Paul repeats them.
