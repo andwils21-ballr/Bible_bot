@@ -2,6 +2,41 @@
 
 Reports on newly rendered chapters, newest at the top. Format: CLAUDE.md, section 5.
 
+## Daniel 3:24–90, the Greek prayer and song — rendered 2026-12-09, 7:52 AM CST
+
+Andrew chose (b), 2026-12-09: the passage goes inside chapter 3, numbered as the Greek has it. The Aramaic's 3:24–30 are now 3:91–97, word for word as before.
+
+**Source:** Theodotion's Greek (Swete, `Dat` 3:24–90). Swete's Theodotion has no text at 3:67–68; those two verses are from the Old Greek (`Dan` 3:67–68), with a note.
+
+**Form kept:**
+- The refrain is the same every time: *sing to Him and highly exalt Him forever* (vv57–88); *let it sing* where the Greek has the third person (v74).
+- The blessings that open the song keep one form: *Blessed are You…*, *worthy of praise* or *highly praised in song*, *forever*.
+- *The messenger of the Lord* (v49), as *His messenger* in v95 and Daniel 6:22.
+- *And now* kept once, at the turn from confession to the plea (v41); *Now* at v33.
+
+### Daniel 3:24–90
+
+| Verse | Word-for-word | In the text now |
+|---|---|---|
+| 28 | *krimata alētheias epoiēsas* "judgments of truth you made" | You have given true judgments |
+| 33 | *kai nyn ouk estin hēmin anoixai to stoma* "and now it is not for us to open the mouth" | Now we cannot open our mouths |
+| 38 | *ou topos tou karpōsai enantion sou* "no place to offer before you" | no place to make an offering before You |
+| 39 | *pneumati tapeinōseōs* "a spirit of humbling" | a humble spirit |
+| 40 | *ektelesai opisthen sou* "to complete behind you" | may we follow You wholly |
+| 41 | *exakolouthoumen* "we follow out" | we follow You |
+| 46 | *ou dieleipon… kaiontes* "did not leave off burning" | did not stop feeding the furnace |
+| 50 | *hōs pneuma drosou diasyrizon* "as a wind of dew whistling through" | like a whistling breeze of dew |
+| 50 | *ouk elypēsen oude parēnōchlēsen* "did not grieve nor trouble" | caused them no pain or distress |
+| 51 | *hōs ex henos stomatos* "as out of one mouth" | as with one mouth |
+| 53, 55 | *hyperymnētos* "hymned above" | highly praised in song |
+| 57–88 | *hymneite kai hyperypsoute auton eis tous aiōnas* "hymn and super-exalt him into the ages" | sing to Him and highly exalt Him forever |
+| 61 | *pasa hē dynamis* "all the power" | every power |
+| 67–68 | Swete's Theodotion has nothing | from the Old Greek (note) |
+| 88 | *ex hadou* "out of Hades" | from Hades |
+| 90 | *eulogeite, pantes hoi sebomenoi ton kyrion, ton theon tōn theōn* "bless, all who worship the Lord, the God of gods" | All you who worship the Lord, bless the God of gods |
+
+**Choices for you:** none new.
+
 ## Daniel 13–14 — rendered 2026-10-25, 5:54 PM CDT
 
 Daniel is now complete, all 14 chapters.

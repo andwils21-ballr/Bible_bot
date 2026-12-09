@@ -2,6 +2,21 @@
 
 Changes to chapters already rendered, newest at the top. Format: CLAUDE.md, section 5.
 
+## The Greek prayer and song inside chapter 3 (Bible Main, 7:52 AM CST, 2026-12-09)
+
+**Request:** `NOTES_FOR_ANDREW.md`, 2026-10-24, the sixty-seven Greek verses after Daniel 3:23.
+- (a) leave them out for now, with the v23 note saying where they stand.
+- (b) **render them inside chapter 3 after v23, numbered as the Greek has them (3:24–90), so the English 3:24–30 become 3:91–97** (Andrew's choice, 2026-12-09).
+- (c) a separate page after chapter 3, keeping the English numbering.
+
+| Where | Before | After |
+|---|---|---|
+| 3:24–90 | (not rendered) | the prayer of Azariah (vv24–45), the messenger in the furnace (vv46–50), the song of the three (vv51–90), from Theodotion's Greek; vv67–68 from the Old Greek |
+| 3:24–30 | numbered 24–30 | the same words, numbered 91–97, under a new heading *The Fourth Man in the Fire* |
+| 3, note on v23 | where the Greek adds sixty-seven verses | note on vv24–90: the source, the numbering, Azariah is Abednego (1:7) |
+| 3, new notes | — | v49, the messenger told first; vv67–68, from the Old Greek |
+| 3, note on v25 | v25, *in v28 the king himself names the fourth* | v92, *in v95 the king himself names the fourth* |
+
 ## Council item 111 applied (Bible 2, 3:33 PM CST, 2026-11-22)
 
 **Request:** council item 111 (Bible 3's sort of the open choices, 2026-11-17): the first two verbs of 12:10 are reflexive in form (*hitpael*) and the third passive, so the English keeps the change. The other seven choices stand as the text has them. All eight are moved to `PASTE/decided/41-daniel.md`.

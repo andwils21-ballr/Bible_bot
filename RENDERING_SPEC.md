@@ -499,6 +499,11 @@ canon"). Chapter and verse follow that edition, as `source_text.py` prints them.
 - Every chapter ends with the **Source text** note naming the edition and
   translator (all public domain), and *English translation by this project*.
 
+### Daniel (Andrew, 2026-12-09)
+
+- **Chapter 3 follows the Greek numbering**: 3:24–90 are the Greek prayer and
+  song, and the English 3:24–30 are 3:91–97.
+
 ### Jeremiah (Andrew, 2026-10-18)
 
 - ***keli*** takes the English that fits each verse: *jars* carried for water

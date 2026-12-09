@@ -2,6 +2,13 @@
 
 Choices Andrew has ruled on, moved here from `PASTE/renders/41-daniel.md` once marked ✅, under the heading of the run that raised them. Newest at the top. Format: CLAUDE.md, section 5.
 
+## Daniel 1–4 — the Greek addition in chapter 3 (raised in `NOTES_FOR_ANDREW.md`, 2026-10-24)
+
+- ✅ Decided 2026-12-09: (b). **Daniel 3, the sixty-seven Greek verses after v23**
+  - (a) **leave them out for now** (then): the v23 note says where they stand.
+  - (b) **inside chapter 3, numbered as the Greek (3:24–90)**: the English 3:24–30 become 3:91–97.
+  - (c) **a separate page after chapter 3**: chapter 3 keeps the English numbering; needs a change to `build_site.py`.
+
 ## Daniel 13–14 — rendered 2026-10-25, 5:54 PM CDT
 
 - ✅ Decided 2026-11-22 (settled by the council, item 111): (a), as the text has it. **13:45, *to pneuma to hagion paidariou neōterou***
