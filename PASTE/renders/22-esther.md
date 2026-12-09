@@ -87,7 +87,7 @@ Reports on newly rendered chapters, newest at the top. Format: CLAUDE.md, sectio
 | 1 | *ta himatia tēs therapeias* | the garments she had prayed in |
 | 5 | *hilaron hōs prosphiles* | glad, as if she were loved |
 | 7 | *katepekypsen epi tēn kephalēn tēs habras* | she sank against the head of the maid |
-| 10 | *koinon to prostagma hēmōn estin* | our decree is for the common people (choice below) |
+| 10 | *koinon to prostagma hēmōn estin* | our decree is for the common people (decided; `PASTE/decided/22-esther.md`) |
 | 13 | *hōs angelon theou* | like a messenger of God, the courtly praise the project gives as *messenger* at 1 Samuel 29:9 and 2 Samuel 14:17 |
 
 ### Esther 16: The King's Second Letter
@@ -103,10 +103,7 @@ Reports on newly rendered chapters, newest at the top. Format: CLAUDE.md, sectio
 | 22 | *en tais epōnymois hymōn heortais* | among your named feasts |
 
 **Choices for you:**
-- **15:10, *koinon to prostagma hēmōn estin***
-  - (a) **our decree is for the common people** (now): the death law for going in unsummoned (4:11) is for others, not for the queen.
-  - (b) **our rule is one we share**: she reigns with him, as the second letter calls her *the blameless partner of our kingdom* (16:13).
-  - Recommend (a): *prostagma* is a decree, the word for the king's orders in these chapters, and the king is answering her fear of that law.
+- *All decided; moved to `PASTE/decided/22-esther.md`.*
 
 ## Esther 6–10 (loop, 11:40 AM Central, 2026-10-07)
 
