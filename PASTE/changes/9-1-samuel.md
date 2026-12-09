@@ -2,6 +2,17 @@
 
 Changes to chapters already rendered, newest at the top. Format: CLAUDE.md, section 5.
 
+## Andrew's request on 20:12, *sounded out* (Bible 2, 7:15 AM CST, 2026-12-09)
+
+**Request:** Andrew, 2026-12-09: "'sounded out' seems unnecessarily abnormal. It needs to read more natural." The Hebrew is *echqor et avi*, **I search out my father**: *chaqar* is to examine, to find out. Jonathan means he will learn what his father intends toward David.
+
+- (a) **sounded out my father**: an old idiom.
+- (b) **found out what my father thinks**: the same meaning in plain English.
+
+| Where | Before | After |
+|---|---|---|
+| 1 Samuel 20:12 | when I have sounded out my father about this time tomorrow, or the third day, | when I have found out what my father thinks, about this time tomorrow or the third day, |
+
 ## 1 Samuel 13:1, the lost age (Bible 3, 7:22 AM CST, 2026-12-07)
 
 **Request:** Andrew, 2026-12-07: the verse says the number of the age is lost; say something like *Saul had aged some years*, which is better than a blank, and make a short note.
