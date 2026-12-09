@@ -1,8 +1,8 @@
 # Progress
 
-**1983 of 1989 chapters rendered (99.7%).**
+**1989 of 1989 chapters rendered (100.0%).**
 
-Next up: **Esther 11**
+Next up: **complete**
 
 | # | Book | Tier | Status |
 |---|---|---|---|
@@ -27,7 +27,7 @@ Next up: **Esther 11**
 | 19 | Ezra Sutuel | witnesses | done |
 | 20 | Tobit | source | done |
 | 21 | Judith | source | done |
-| 22 | Esther | source | 10/16 |
+| 22 | Esther | source | done |
 | 23 | 1 Meqabyan | source | done |
 | 24 | 2 Meqabyan | source | done |
 | 25 | 3 Meqabyan | source | done |

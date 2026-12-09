@@ -2,6 +2,15 @@
 
 Changes to chapters already rendered, newest at the top. Format: CLAUDE.md, section 5.
 
+## The Greek additions, Esther 10 (Bible Main, 2026-12-09)
+
+**Request:** Andrew's ruling of 2026-12-09 on Esther 11–16: render the Greek additions from Swete's Greek (`PASTE/decided/22-esther.md`). The English numbering puts the first of them, Mordecai's explanation of his dream (Swete 10:3, parts 1–10), at the end of chapter 10, which was already rendered from the Hebrew. Chapters 11–16 are new (`PASTE/renders/22-esther.md`).
+
+| Where | Before | After |
+|---|---|---|
+| Esther 10:4–13 | (not rendered) | *Then Mordecai said, "These things have come from God…* through *…among His people Israel."*, under the heading *Mordecai's Dream Explained* |
+| Esther 10, notes | one note on v3 saying the Greek goes on and the English numbering places it at 10:4–11:1 | a note on vv4–13 (the Hebrew ends at v3; these verses are from Swete's Greek), and a note on vv10–11, the two lots (*klēroi*, Purim) |
+
 ## Review, Esther 1–10 (Bible 2, 7:03 AM CST, 2026-12-03)
 
 **Request:** the review runs, readability item 5. In 8:10 a bare *He wrote* could be the king or Mordecai; it is Mordecai, writing in the king's name. In 9:29–30 Esther and Mordecai both write, and the Hebrew's *he sent* names neither; it is said without a subject, as *letters were sent*. In 10:3 *his brothers* are his fellow Jews.

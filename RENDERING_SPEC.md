@@ -345,8 +345,7 @@ Septuagint.
 If the helper reports no source, obey what it says for the book's tier:
 
 - **`english-only`** is worked from established translations (Honesty rule
-  2). Currently: Esther 11–16 and books 82–89 except
-  Sirate Tsion (Part 2).
+  2). Currently: books 82–89 except Sirate Tsion (Part 2).
 - **`none`** gets the stub only (see Honesty rules). Currently: Josippon and
   Sirate Tsion.
 
