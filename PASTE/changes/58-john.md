@@ -2,6 +2,15 @@
 
 Changes to chapters already rendered, newest at the top. Format: CLAUDE.md, section 5.
 
+## Reading pass: common words in old senses, John 1–21 (Bible Main, 8:06 AM CST, 2026-12-09)
+
+**Request:** Andrew, 2026-12-09, readability item 8 (`COUNCIL.md`, Review cursors): read each sentence as someone hearing it today; where they would pause on a common word used in an old sense, say it as they would. Never trade for a less common word. Capital-pronoun slips found on the way are fixed too (spec, "Pronouns for God and for Jesus").
+
+| Where | Before | After |
+|---|---|---|
+| 7:15 | How does this man know letters, | How does this man have such learning, |
+| 20:15 | "Sir, if you have carried Him away, tell me where you have laid Him, | "Sir, if You have carried Him away, tell me where You have laid Him, |
+
 ## Fidelity audit, verse scan and note, John (Bible 3, 2026-11-18, 11:31 PM CST)
 
 **Request:** Andrew, 2026-11-18: audit the finished books against the source. All 21 chapters were read against the Greek and no verse was changed. 1 note had a missing full stop between two phrases.
