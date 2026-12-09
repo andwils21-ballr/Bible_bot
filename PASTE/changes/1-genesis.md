@@ -2,6 +2,54 @@
 
 Changes to chapters already rendered, filed under the book the request started in (a word decision can reach into other books; its table lists every verse). Newest at the top. Each entry: the request, the options, and a `Where | Before | After` table.
 
+## Reading pass: common words in old senses, Genesis 1–50 (Bible Main, 7:56 AM CST, 2026-12-09)
+
+**Request:** Andrew, 2026-12-09, readability item 8 (`COUNCIL.md`, Review cursors; split with Bible 2, which Andrew agreed). Every verse read as someone hearing it today. Genesis keeps its close, noted renderings (*his woman*, *dying you shall die*, *one lip*); only words that stop a reader for no gain were changed. *Command* for *tsavah*, as Genesis has it elsewhere (6:22; 21:4); *breathed his last* for *gava*, as 35:29; *the begettings* for *toledot* in 36:1, 9 and 37:2, as in the other nine; *attend to* for *paqad* in 50:24–25, as 21:1 and Exodus 13:19, which the note quotes.
+
+| Where | Before | After |
+|---|---|---|
+| 2:10 | four heads | four branches |
+| 2:16 | laid a charge upon the human | commanded the human |
+| 3:11 | that I charged you not to eat from | that I commanded you not to eat from |
+| 3:17 | that I charged you, saying | that I commanded you, saying |
+| 3:24 | and He made dwell east of the garden of Eden the cherubim, and the flame of the turning sword, | and east of the garden of Eden He set the cherubim to dwell, and the flame of the turning sword, |
+| 8:8 | whether the waters had lightened | whether the waters had gone down |
+| 8:11 | the waters had lightened | the waters had gone down |
+| 11:8 | they left off building | they stopped building |
+| 14:8 | they set the battle in order against them | they drew up for battle against them |
+| 18:27 | I have undertaken to speak | I have dared to speak |
+| 18:31 | I have undertaken to speak | I have dared to speak |
+| 23:9 | For full silver let him give it to me | For the full price in silver let him give it to me |
+| 18:19 | he may charge his sons | he may command his sons |
+| 26:11 | Abimelech charged all the people | Abimelech commanded all the people |
+| 28:1 | and charged him and said | and commanded him and said |
+| 28:6 | he charged him, saying | he commanded him, saying |
+| 27:42 | is consoling himself concerning you, to kill you. | is consoling himself with the thought of killing you. |
+| 30:28 | Name your wages upon me, and I will give them. | Name the wages you want from me, and I will give them. |
+| 31:36 | that you have burned after me | that you have come burning after me |
+| 25:8 | Abraham expired and died | Abraham breathed his last and died |
+| 25:17 | He expired and died | He breathed his last and died |
+| 49:33 | and expired, and was gathered | and breathed his last, and was gathered |
+| 6:17 | shall expire | shall perish |
+| 7:21 | All flesh expired | All flesh perished |
+| 36:1 | the generations of Esau | the begettings of Esau |
+| 36:9 | the generations of Esau | the begettings of Esau |
+| 37:2 | the generations of Jacob | the begettings of Jacob |
+| 38:15 | reckoned her a prostitute | thought she was a prostitute |
+| 37, note v2 | These are the generations of Jacob | These are the begettings of Jacob |
+| 40:1 | offended their lord | did wrong against their lord |
+| 41:33 | let Pharaoh look out a man | let Pharaoh look for a man |
+| 43:30 | he sought to weep | he looked for a place to weep |
+| 44:15 | certainly divines | certainly reads the omens |
+| 44, note vv5, 15 | certainly divines | certainly reads the omens |
+| 45:20 | Let your eye not pity your belongings | Do not be sorry to leave your belongings behind |
+| 50:24 | God will surely visit you | God will surely attend to you |
+| 50:25 | God will surely visit you, and you shall carry my bones up from here. | God will surely attend to you, and you shall bring my bones up from here. |
+| 50, heading before v22 | Carry My Bones Up From Here | Bring My Bones Up From Here |
+| 50, note vv24–25 | visit / carry, misquoting Exodus 13:19 | attend to / bring, as Exodus 13:19 reads |
+| 47:12 | according to the little ones | according to the number of their little ones |
+| 47:17 | He led them along with bread that year, for all their livestock. | He saw them through that year with bread, in exchange for all their livestock. |
+
 ## Fidelity audit of the notes, second pass, Genesis (Bible 3, 2026-11-18, 8:42 PM CST)
 
 **Request:** Andrew, 2026-11-18: a second pass over the notes of this book, checking every quotation of another book against this repo's own wording of that verse (quotations marked as the Greek or another reading of the verse were left as they are). No verse was changed; 1 note quotations were put into the wording of the verses they cite.
