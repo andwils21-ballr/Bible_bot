@@ -2,6 +2,30 @@
 
 Changes to chapters already rendered, filed under the book the request started in (a word decision can reach into other books; its table lists every verse). Newest at the top. Each entry: the request, the options, and a `Where | Before | After` table.
 
+## Reading pass: common words in old senses, Acts 1–28 (Bible Main, 8:08 AM CST, 2026-12-09)
+
+**Request:** Andrew, 2026-12-09, readability item 8 (`COUNCIL.md`, Review cursors): read each sentence as someone hearing it today; where they would pause on a common word used in an old sense, say it as they would. Never trade for a less common word.
+
+| Where | Before | After |
+|---|---|---|
+| 1:23 | who was surnamed Justus | who was also called Justus |
+| 4:13 | they were unlettered and ordinary men | they were uneducated and ordinary men |
+| 4:20 | for we cannot but speak of what | for we cannot help speaking about what |
+| 6:3 | seven men of good repute, | seven men of good reputation, |
+| 9:21 | "Is not this the man who made havoc in Jerusalem of those who call on this name? | "Is not this the man who ravaged those in Jerusalem who call on this name? |
+| 10:14 | anything common or unclean | anything defiled or unclean |
+| 10:15 | do not call common. | do not call defiled. |
+| 10:28 | any man common or unclean | any man defiled or unclean |
+| 11:8 | nothing common or unclean | nothing defiled or unclean |
+| 11:9 | do not call common. | do not call defiled. |
+| 15:20 | to keep away from the pollutions of idols, | to keep away from what is polluted by idols, |
+| 15:20 note | "the pollutions of idols, … | "what is polluted by idols, … |
+| 16:15 | She prevailed on us. | She persuaded us. |
+| 17:9 | When they had taken security from Jason and the rest, | When they had made Jason and the rest post bond, |
+| 18:18 | Paul took leave of the brothers | Paul said goodbye to the brothers |
+| 18:21 | But on taking leave of them he said, | But as he left them he said, |
+| 19:13 | tried to name the name of the Lord Jesus over | tried to use the name of the Lord Jesus over |
+
 ## Review, Acts 1–28 (Bible 2, 7:04 AM CST, 2026-12-03)
 
 **Request:** the review runs, readability item 5. A *He* that opens a sentence is capitalized whoever it is, so where it means someone other than Jesus, right after Jesus speaks or beside Him, the speaker is named.
