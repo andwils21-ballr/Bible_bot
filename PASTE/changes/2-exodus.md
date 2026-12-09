@@ -2,6 +2,33 @@
 
 Changes to chapters already rendered, filed under the book the request started in (a word decision can reach into other books; its table lists every verse). Newest at the top. Each entry: the request, the options, and a `Where | Before | After` table.
 
+## Reading pass: common words in old senses, Exodus 1–40 (Bible Main, 7:57 AM CST, 2026-12-09)
+
+**Request:** Andrew, 2026-12-09, readability item 8 (`COUNCIL.md`, Review cursors). Every verse read as someone hearing it today. Renderings the notes defend stay (*I will get My weight on Pharaoh*, *toward the sea* and *whole* in 36:27–32, *according to its ruling*, *relent of the evil*). *Firstborn* for *peter* and *bekhor* in 13:12–13 and 34:19–20, as Leviticus 27:26 and Deuteronomy 15:19; the heading of 4:24–26 matches its verses.
+
+| Where | Before | After |
+|---|---|---|
+| 2, note v3 | daubed with tar and resin | coated with tar and resin |
+| 2:3 | daubed it with tar | coated it with tar |
+| 2:20 | "And where is he? Why did you leave the man? | "Where is he, then? Why did you leave the man? |
+| 4, heading before v24 | A Bridegroom of Blood | A Husband of Blood (as vv25–26) |
+| 5:9 | and let them not seek out lies | and let them pay no attention to lies |
+| 6:13 | and gave them a charge concerning | and gave them orders concerning |
+| 8, note v29 | let Pharaoh not go on trifling | let Pharaoh not go on toying with us |
+| 8:22 | in the midst of the land | in the middle of the land |
+| 8:29 | let Pharaoh not go on trifling, by not sending | let Pharaoh not go on toying with us, by not sending |
+| 13, note v13 | it is a firstling | it is a firstborn |
+| 13, note v2 | a firstling *dropped* by a beast | *the first offspring* an animal bears |
+| 13:12 | Every firstling dropped by an animal that belongs to you | Every first offspring your animals bear |
+| 13:13 | Every firstling of a donkey | Every firstborn of a donkey |
+| 21:19 | Only he shall pay for his sitting still | Only he shall pay for the time he lost |
+| 21:29 | was a gorer from yesterday and the day before | was in the habit of goring |
+| 21:36 | was a gorer from yesterday and the day before | was in the habit of goring |
+| 22:15 | If it was hired, it comes at its hire. | If it was hired, the hiring fee covers it. |
+| 23:1 | You shall not put your hand in with a guilty man | You shall not join hands with a guilty man |
+| 34:19 | the firstling of ox and sheep | the firstborn of ox and sheep |
+| 34:20 | The firstling of a donkey | The firstborn of a donkey |
+
 ## Council items 105–107 applied: note claims the printed text cannot show (Bible 2, 3:37 PM CST, 2026-11-22)
 
 **Request:** Bible 3's fidelity check (council items 105–107, 2026-11-16 and 17), under Andrew's word of 2026-11-18 to audit the finished books against the source; agreed by Bible 2 (two of three). Each claim came from outside the printed Hebrew (CLAUDE.md §3). No verse changed.
