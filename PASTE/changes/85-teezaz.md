@@ -2,6 +2,15 @@
 
 Changes to chapters already rendered, newest at the top. Format: CLAUDE.md, section 5.
 
+## Reading pass: common words in old senses, Teezaz (Bible Main, 8:14 AM CST, 2026-12-09)
+
+**Request:** Andrew, 2026-12-09, readability item 8 (`COUNCIL.md`, Review cursors): read each sentence as someone hearing it today; where they would pause on a common word used in an old sense, say it as they would. Never trade for a less common word.
+
+| Where | Before | After |
+|---|---|---|
+| 20:1 | be treated as common things. | be treated as ordinary things. |
+| 52:17 | learn a lesson and give place to their elders. | learn a lesson and make room for their elders. |
+
 ## Daily source check, chapters 40–51 (Bible 2, 8:57 AM CST, 2026-12-02)
 
 **Request:** the daily check of the previous day's renders against Horner. The note on 48:1 put the chapter's own words in John's mouth; this project's John 19:34 reads *at once blood and water came out*.
