@@ -2,6 +2,53 @@
 
 Changes to chapters already rendered, newest at the top. Format: CLAUDE.md, section 5.
 
+## Andrew's ruling on 24:6, *this thing*, carried through 1 Samuel 21 to Malachi (Bible 2, 8:11 AM CST, 2026-12-09)
+
+**Request:** Andrew, 2026-12-09: "'I should do this thing' is one of those phrases I want to change. I just don't like it." He chose (a) and agreed that the other *this thing* (*ha-davar ha-zeh*) be read one by one in the reading pass; readability item 4 already says *this thing* → *this*.
+
+- (a) **The LORD forbid that I should do such a thing to my lord… and lift my hand against him**.
+- (b) **…do this to my lord…**.
+- (c) **The LORD keep me from doing such a thing…**.
+- (d) **I would never do such a thing… The LORD forbid that I lift my hand…**.
+
+Each was read in its own sentence: *this* where the thing is plain, *such a thing* in a refusal, *what* where a clause follows. Parallels are kept alike (1 Kings 12:24 and 2 Chronicles 11:4; 2 Kings 7:2 and 7:19; Isaiah 38:7 and 2 Kings 20:9). 2 Samuel 11:25 keeps *be evil in your eyes*, the echo of v27 its note is built on. *David's heart struck him* (2 Samuel 24:10) is the Hebrew of 1 Samuel 24:5 and takes the same English. Jubilees 18:15 quotes Genesis 22:16, which is in Bible Main's half of the pass; the two stay alike until Genesis is read.
+
+| Where | Before | After |
+|---|---|---|
+| 1 Samuel 24:6 (and the note on vv6, 10) | The LORD forbid that I should do this thing to my lord, the LORD's anointed, to lift my hand against him | The LORD forbid that I should do such a thing to my lord, the LORD's anointed, and lift my hand against him |
+| 1 Samuel 24, note on vv4–5 | David's heart struck him | David's conscience troubled him |
+| 1 Samuel 26:16 | This thing that you have done is not good | What you have done is not good |
+| 1 Samuel 28:18 | the LORD has done this thing to you today | the LORD has done this to you today |
+| 2 Samuel 11:11 | I will not do this thing | I will not do such a thing |
+| 2 Samuel 11:25 (and its note) | Do not let this thing be evil in your eyes | Do not let this be evil in your eyes |
+| 2 Samuel 12:6 | because he did this thing | because he did this |
+| 2 Samuel 12:12 (and the note at 16:22) | I will do this thing before all Israel | I will do this before all Israel |
+| 2 Samuel 12:21 | What is this thing you have done? | What is this you have done? |
+| 2 Samuel 14:21 | I have done this thing. Go, bring back | Very well, I will do it. Go, bring back |
+| 2 Samuel 24:3 | why does my lord the king delight in this thing? | why does my lord the king want to do this? |
+| 2 Samuel 24:10 | David's heart struck him | David's conscience troubled him |
+| 1 Kings 1:27 | Has this thing been done by my lord the king, and you have not told | Has my lord the king done this and not told |
+| 1 Kings 12:24; 2 Chronicles 11:4 | for this thing is from Me | for this is from Me |
+| 1 Kings 12:30 | This thing became a sin | This became a sin |
+| 1 Kings 13:34 | This thing became the sin | This became the sin |
+| 1 Kings 20:9 | but this thing I cannot do | but this I cannot do |
+| 2 Kings 7:2; 7:19 | could this thing be? / could such a thing be? | could this happen? (both) |
+| 1 Chronicles 21:7 | God was displeased with this thing | God was displeased with this |
+| 1 Chronicles 21:8 | I have sinned greatly in that I have done this thing | I have sinned greatly in what I have done (as 2 Samuel 24:10) |
+| Jubilees 24:25 (and its note) | this thing has happened to us | this has happened to us |
+| Jubilees 28:6 | no one who does this thing is righteous | no one who does this is righteous |
+| Jubilees 28:7 | not to do this thing | not to do this |
+| Jubilees 33:6 | She grieved over this thing very much | She grieved over this very much |
+| Jubilees 33:18 | not do anything like this thing | not do anything like this |
+| Jubilees 35:2 | for this thing will be honor | for this will be honor |
+| Jubilees 35:4 | How should I not do this thing that you have commanded me | How could I not do what you have commanded me |
+| Jubilees 43:4 | Far be it from your servants to do this thing | Far be it from your servants to do such a thing (as Genesis 44:7) |
+| Nehemiah 2:19 | What is this thing you are doing? | What is this you are doing? |
+| 2 Meqabyan 2:6 | when I do this thing quickly | when I do this quickly |
+| Isaiah 38:7 | that the LORD will do this thing that He has spoken | that the LORD will do what He has spoken (as 2 Kings 20:9) |
+| Jeremiah 40:3 | so this thing has come upon you | so this has happened to you |
+| Jeremiah 40:16 | Do not do this thing | Do not do such a thing |
+
 ## Reading pass: common words in old senses, 1 Samuel 1–20 (Bible Main, 8:03 AM CST, 2026-12-09)
 
 **Request:** Andrew, 2026-12-09, readability item 8 (`COUNCIL.md`, Review cursors). Every verse read as someone hearing it today. *Lightly esteemed* stays (2:30, 18:23), the note on 2:29–30 builds on it. Bible 2 has 1 Samuel 21 on.
