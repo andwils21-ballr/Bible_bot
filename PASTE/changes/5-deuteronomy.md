@@ -3,6 +3,20 @@
 Changes to chapters already rendered, filed under the book the request started in (a word decision can reach into other books; its table lists every verse). Newest at the top. Each entry: the request, the options, and a `Where | Before | After` table.
 
 
+## Reading pass: common words in old senses, Deuteronomy 1–34 (Bible Main, 8:01 AM CST, 2026-12-09)
+
+**Request:** Andrew, 2026-12-09, readability item 8 (`COUNCIL.md`, Review cursors). Every verse read as someone hearing it today. Fixed terms stay (*mark of blight*, *a violent witness*, *keep His charge*, *brings up the cud*); *a band between your eyes* as Exodus 13:16, the same *totafot*; *take it to heart* as 1 Kings 8:47, the same Hebrew. Numbers 13–36 and Leviticus 1–27 read with no change.
+
+| Where | Before | After |
+|---|---|---|
+| 2:7 | He has known your going through this great wilderness | He has watched over your journey through this great wilderness |
+| 4:39 | and lay it to your heart, | and take it to heart, |
+| 6:8 | they shall be as frontlets between your eyes | they shall be a band between your eyes |
+| 11:18 | they shall be as frontlets between your eyes | they shall be a band between your eyes |
+| 24:8 | Take care in a mark of blight to be very careful to do according to all that the Levitical priests teach you. | When there is a mark of blight, take care to do exactly as the Levitical priests teach you. |
+| 28:50 | who will not lift the face of the old or show favor to the young | who will show the old no respect and the young no favor |
+| 32:2 | my speech distill like the dew | my speech fall like the dew |
+
 ## Council item 95 applied (Bible 2, 3:23 PM CST, 2026-11-22)
 
 **Request:** council item 95, settled 2026-11-17 (two of three agree): four notes put to what the Hebrew shows. Item 100's two notes (7:10, 8:15) are no longer in the chapters; nothing to apply there.
