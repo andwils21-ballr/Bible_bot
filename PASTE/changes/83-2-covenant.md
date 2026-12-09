@@ -2,6 +2,16 @@
 
 Changes to chapters already rendered, newest at the top. Format: CLAUDE.md, section 5.
 
+## Reading pass: common words in old senses, 2nd Book of the Covenant (Bible Main, 8:13 AM CST, 2026-12-09)
+
+**Request:** Andrew, 2026-12-09, readability item 8 (`COUNCIL.md`, Review cursors): read each sentence as someone hearing it today; where they would pause on a common word used in an old sense, say it as they would. Never trade for a less common word.
+
+| Where | Before | After |
+|---|---|---|
+| 9:2 | they have grown fat and gross; | they have grown fat and thick; |
+| 16:1 | where they were choked. | where they were drowned. |
+| 61:1 | there will be a league against those who love Me. | there will be a plot against those who love Me. |
+
 ## Daily source check, chapters 14–30 (Bible 2, 8:57 AM CST, 2026-11-27)
 
 **Request:** the daily check of the previous day's renders against Guerrier's French and James's English. In the psalm at 30:12–28 the Son speaks, so His *my* takes a capital, as *Me* and *My* do in the lines around it (CLAUDE.md, capital pronouns).

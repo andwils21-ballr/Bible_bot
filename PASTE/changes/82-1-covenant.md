@@ -2,6 +2,18 @@
 
 Changes to chapters already rendered, newest at the top. Format: CLAUDE.md, section 5.
 
+## Reading pass: common words in old senses, 1st Book of the Covenant (Bible Main, 8:13 AM CST, 2026-12-09)
+
+**Request:** Andrew, 2026-12-09, readability item 8 (`COUNCIL.md`, Review cursors): read each sentence as someone hearing it today; where they would pause on a common word used in an old sense, say it as they would. Never trade for a less common word.
+
+| Where | Before | After |
+|---|---|---|
+| 6:2 | and speak with familiar spirits; | and speak with ghosts; |
+| 23:13 | let him give place. | let him step aside. |
+| 26:8 | and heal without price; | and heal without cost; |
+| 46:4 | with all meekness and seemliness of thought, | with all meekness and decency of thought, |
+| 50:5 | show their modesty becomingly and seemly in their adornment, | show their modesty fittingly in their adornment, |
+
 ## Daily source check, chapters 23–34 (Bible 2, 8:57 AM CST, 2026-11-24)
 
 **Request:** the daily check of the previous day's renders against Cooper and Maclean. At 23:46 they have *After that let him pray thus; after that he receiveth the Eucharist let him say*; the text had turned this into an order to receive, which the edition does not give, and dropped *thus*.
