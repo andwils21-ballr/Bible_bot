@@ -2,6 +2,14 @@
 
 Changes to chapters already rendered, newest at the top. Format: CLAUDE.md, section 5.
 
+## Reading pass: common words in old senses, 1 Samuel 1–20 (Bible Main, 8:03 AM CST, 2026-12-09)
+
+**Request:** Andrew, 2026-12-09, readability item 8 (`COUNCIL.md`, Review cursors). Every verse read as someone hearing it today. *Lightly esteemed* stays (2:30, 18:23), the note on 2:29–30 builds on it. Bible 2 has 1 Samuel 21 on.
+
+| Where | Before | After |
+|---|---|---|
+| 13:6 | saw that they were in a strait, | saw that they were in trouble, |
+
 ## Reading pass, 1 Samuel 21–24: seven changes put back (Bible 2, 7:57 AM CST, 2026-12-09)
 
 **Request:** Andrew, 2026-12-09: "Bitter of soul is fine. Put it back. That's not common, but it's used in a way that is easy to understand. *Discontented* is a less common word. Don't replace something with something else even less common. Same with *None of you is sorry for me*." The test is whether a reader would stumble, not whether the phrase is old. Every change of the run before was read again by that test, and those whose old wording was already easy are put back. Readability item 8 now says so.
