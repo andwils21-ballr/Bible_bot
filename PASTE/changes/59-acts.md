@@ -2,6 +2,15 @@
 
 Changes to chapters already rendered, filed under the book the request started in (a word decision can reach into other books; its table lists every verse). Newest at the top. Each entry: the request, the options, and a `Where | Before | After` table.
 
+## Reading pass: common words in old senses, Acts, second look (Bible Main, 8:12 AM CST, 2026-12-09)
+
+**Request:** Andrew, 2026-12-09, readability item 8 (`COUNCIL.md`, Review cursors): read each sentence as someone hearing it today; where they would pause on a common word used in an old sense, say it as they would. Never trade for a less common word. (Found while reading Revelation 17:6–7: *wonder at* in its old sense, *be amazed at*.)
+
+| Where | Before | After |
+|---|---|---|
+| 3:12 | why do you wonder at this, | why are you amazed at this, |
+| 7:31 | he wondered at the sight; | he was amazed at the sight; |
+
 ## Reading pass: common words in old senses, Acts 1–28 (Bible Main, 8:08 AM CST, 2026-12-09)
 
 **Request:** Andrew, 2026-12-09, readability item 8 (`COUNCIL.md`, Review cursors): read each sentence as someone hearing it today; where they would pause on a common word used in an old sense, say it as they would. Never trade for a less common word.
