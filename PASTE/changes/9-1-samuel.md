@@ -2,6 +2,36 @@
 
 Changes to chapters already rendered, newest at the top. Format: CLAUDE.md, section 5.
 
+## Reading pass, 1 Samuel 21–24 (Bible 2, 7:50 AM CST, 2026-12-09)
+
+**Request:** Andrew, 2026-12-09, the reading pass for common words in old senses (readability item 8; `COUNCIL.md`, Review cursors). Each verse was read as someone hearing it today, and each phrase that would stop them was rewritten with the Hebrew meaning kept. *Put out my hand against the LORD's anointed*, *shalach yad*, is David's repeated phrase in 24:6, 10 and 26:9, 11, 23, echoed in 2 Samuel 1:14 and 18:12; it reads *lift my hand against* in all seven, with the same wording as before 22:17. 21:5 *vessels* stays: its note is built on the two senses, gear or bodies.
+
+| Where | Before | After |
+|---|---|---|
+| 21:2 | The king has charged me with a matter… anything of the matter on which I am sending you and what I have commanded you | The king has given me a task… anything about the task I am sending you on or what I have told you to do |
+| 21:9 | If you will take it, take it, for there is no other here but that one. | If you want it, take it; there is no other here. |
+| 21:13 | acted like a madman in their hands… let his spittle run down his beard | acted like a madman while they held him… let saliva run down his beard |
+| 22:2 | everyone who was bitter of soul | everyone who was discontented |
+| 22:5 | Go, get into the land of Judah. | Go into the land of Judah. |
+| 22:8 | None of you is sorry for me | None of you cares about me |
+| 22:15 | Far be it from me! Let the king not charge his servant or all my father's house with anything, for your servant knew nothing of all this, little or great. | Certainly not! Let the king not accuse his servant or anyone in my father's house, for your servant knew nothing at all about this. |
+| 22:17 | because their hand also is with David… would not put out their hands to strike the priests | because they too are on David's side… would not lift a hand against the priests |
+| 22:22 | every soul of your father's house | everyone in your father's house |
+| 23:16 (and its note) | strengthened his hand in God | helped him find strength in God |
+| 23:17 | the hand of Saul my father will not find you | Saul my father will not get his hands on you |
+| 23:20 | whenever your soul desires to come down, and it will be our part to surrender him into the king's hand | whenever you wish, and we will see that he is handed over to the king |
+| 23:22 | make sure once more. Find out and see the place where his foot rests | make more certain. Find out where he stays |
+| 23:23 | come back to me with sure word… I will search him out | come back to me when you are sure… I will hunt him down |
+| 24:4 | as seems good in your eyes | whatever you think best |
+| 24:5 | David's heart struck him | David's conscience troubled him |
+| 24:6, 10 (and the note) | put out my hand against | lift my hand against |
+| 24:11 | know and see that there is no evil or rebellion in my hand… you are hunting my life to take it | understand that I mean you no harm and have not rebelled… you are hunting me down to kill me |
+| 24:15 | be judge and judge between me and you, and may He see and plead my cause | be judge and decide between me and you; may He see it and take up my cause |
+| 24:16 | Saul lifted up his voice and wept. | Saul wept aloud. |
+| 24:18 | You have shown today how you have dealt well with me | Today you have shown how good you have been to me |
+| 24:21 | that you will not cut off my seed after me, and that you will not destroy my name from my father's house | that you will not wipe out my descendants after me or blot out my name from my father's family |
+| 26:9, 11, 23 | put out his/my hand against the LORD's anointed | lift a/my hand against the LORD's anointed |
+
 ## Andrew's request on 20:12, *well disposed*, and the rest of the chapter (Bible 2, 7:21 AM CST, 2026-12-09)
 
 **Request:** Andrew, 2026-12-09: "What about 'well disposed'?… THE WHOLE goal of this project is to make the Bible easy and enjoyable to read." 20:12 *ve-hinneh tov el David*, **and look, good toward David**: if things look good for David. The chapter was then read through for every phrase that stops a reader, and each was put in plain English with its Hebrew meaning kept. Oath formulas that recur across books (*as your soul lives*, v3; *may the LORD do so… and more also*, v13) are left for a canon-wide pass, so they stay the same everywhere. *Loved him as his own soul* (v17) stays, the echo of 18:1, 3.

@@ -2,6 +2,15 @@
 
 Changes to chapters already rendered, newest at the top. Format: CLAUDE.md, section 5.
 
+## Reading pass: *put out your hand* in 1:14 and 18:12 (Bible 2, 7:50 AM CST, 2026-12-09)
+
+**Request:** Andrew, 2026-12-09, the reading pass (readability item 8). *Shalach yad*, **to put out the hand** against the LORD's anointed or the king's son, now reads *lift my hand against* in 1 Samuel 22:17, 24:6, 10 and 26:9, 11, 23 (`PASTE/changes/9-1-samuel.md`); these two verses echo David's words there.
+
+| Where | Before | After |
+|---|---|---|
+| 2 Samuel 1:14 | to put out your hand to destroy the LORD's anointed | to lift your hand to destroy the LORD's anointed |
+| 2 Samuel 18:12 | I would not put out my hand against the king's son | I would not lift my hand against the king's son |
+
 ## Andrew's ruling on 5:1, carried to 19:12–13 and 1 Chronicles 11:1 (Bible 2, 7:35 AM CST, 2026-12-03)
 
 **Request:** Andrew, 2026-12-03: 5:1 (b), and this "was supposed to have been done already": his ruling on the same words at Judges 9:2 (*one of your own*) should have been carried here. The choice is in `PASTE/decided/10-2-samuel.md`. The same words, *your bone and your flesh*, stand at 19:12–13 and 1 Chronicles 11:1. Where the speakers are not family (5:1; 1 Chronicles 11:1) they read *your own people*; where they are (19:12, the elders of David's own tribe; 19:13, Amasa, son of David's sister Abigail, 1 Chronicles 2:16–17) they read *my own flesh and blood*, which says the same thing in English. Job 2:5, *his bone and his flesh*, is his body and stays.
