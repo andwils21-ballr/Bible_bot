@@ -2,6 +2,14 @@
 
 Changes to chapters already rendered, newest at the top. Format: CLAUDE.md, section 5.
 
+## Reading pass: common words in old senses, Luke 1–24 (Bible Main, 12:53 AM CST, 2026-12-10)
+
+**Request:** Second reading at reading pace (readability item 8): change only what stops a modern reader.
+
+| Where | Before | After |
+|---|---|---|
+| 4:18 | to send away the oppressed in release, | to give the oppressed their release, |
+
 ## Reading pass: common words in old senses, Luke, second look (Bible Main, 8:12 AM CST, 2026-12-09)
 
 **Request:** Andrew, 2026-12-09, readability item 8 (`COUNCIL.md`, Review cursors): read each sentence as someone hearing it today; where they would pause on a common word used in an old sense, say it as they would. Never trade for a less common word. (Found while reading Revelation 17:6–7: *wonder at* in its old sense, *be amazed at*; the same verb is *were amazed* elsewhere in Luke.)
