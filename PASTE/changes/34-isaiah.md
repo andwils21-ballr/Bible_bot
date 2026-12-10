@@ -2,6 +2,15 @@
 
 Changes to chapters already rendered, newest at the top. Format: CLAUDE.md, section 5.
 
+## Reading pass, Isaiah 53–66 (Bible 2, 12:45 PM CST, 2026-12-10)
+
+**Request:** Andrew's reading pass for common words in old senses (2026-12-09), read sentence by sentence; this finishes Isaiah. *Lay to heart* follows Ecclesiastes 7:2; *moan and moan* is a doubled verb (*hagoh nehgeh*). Left standing on purpose: 53:3 *acquainted with sickness* and 53:10 *He made him sick* (their notes); 57:8 *you gazed on a hand* (the Hebrew's euphemism); 59:16 and 63:5 *appalled*; 62:10 *Go through, go through* and *build up, build up*, and 65:1 *Here I am, here I am* (the Hebrew doubles them for weight); 63:9 *envoy or messenger*.
+
+| Where | Before | After |
+|---|---|---|
+| Isaiah 57:1 | and no one lays it to heart | and no one takes it to heart |
+| Isaiah 57:11 | did not lay it to heart? | did not take it to heart? |
+| Isaiah 59:11 | we moan and moan like doves | we moan like doves |
 ## Reading pass, Isaiah 43–52 (Bible 2, 12:38 PM CST, 2026-12-10)
 
 **Request:** Andrew's reading pass for common words in old senses (2026-12-09), read sentence by sentence. Two doubled words (*roasts a roast*, *named my name*) take the plain verb; *begetting* is the old word for *fathering*; *lay to heart* follows Ecclesiastes 7:2. Left standing on purpose: 45:5 *I gird you* (answers v1's *loosen the belts of kings*); 52:14 *appalled* (the Hebrew is horror, which the English still means); 48:11 *For My own sake, for My own sake* and 51:9, 52:1 *Awake, awake* (the Hebrew doubles them for weight); 52:4 *live there as guests* (fixed term).
