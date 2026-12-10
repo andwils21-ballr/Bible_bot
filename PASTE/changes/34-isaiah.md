@@ -2,6 +2,13 @@
 
 Changes to chapters already rendered, newest at the top. Format: CLAUDE.md, section 5.
 
+## Reading pass, Isaiah 31–42 (Bible 2, 12:31 PM CST, 2026-12-10)
+
+**Request:** Andrew's reading pass for common words in old senses (2026-12-09), read sentence by sentence. Chapters 36–39 were brought in step with 2 Kings 18–20 earlier and read there. 33:5 ended with a semicolon before a new sentence (*There will be stability…*). Left standing on purpose: 33:14 *live as a guest* (fixed term); 34:14 *Lilith* (its note); 40:6 *all its loyalty* (*chesed*, its note); 42:14 *I have held My peace*; 42:19 *My messenger* (fixed term).
+
+| Where | Before | After |
+|---|---|---|
+| Isaiah 33:5 | He has filled Zion with justice and righteousness; | He has filled Zion with justice and righteousness. |
 ## Reading pass, Isaiah 15–30 (Bible 2, 12:24 PM CST, 2026-12-10)
 
 **Request:** Andrew's reading pass for common words in old senses (2026-12-09), read sentence by sentence. *Slips* in the old sense of plant cuttings was changed in Wisdom 4:3 for the same reason. Left standing on purpose: 23:17 and 29:6 *visit* (God's coming to act, the book's verb); 26:3 *peace, peace* (the Hebrew doubles it for weight); 16:4 and 23:7 *live as a guest* (fixed term); 17:11 and 27:8 (the Hebrew is obscure); 28:10, 13 *rule upon rule, line upon line* (the sound of the Hebrew).
