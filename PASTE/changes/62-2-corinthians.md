@@ -2,6 +2,15 @@
 
 Changes to chapters already rendered, newest at the top. Format: CLAUDE.md, section 5.
 
+## Reading pass: common words in old senses, 2 Corinthians 1–13 (Bible Main, 12:57 AM CST, 2026-12-10)
+
+**Request:** Second reading at reading pace (readability item 8): change only what stops a modern reader.
+
+| Where | Before | After |
+|---|---|---|
+| 7:8 | Though I did regret it, | Even if I did regret it, |
+| 10:2 | the confidence I reckon I will dare to show | the confidence I reckon on daring to show |
+
 ## Reading pass: common words in old senses, 2 Corinthians 1–13 (Bible Main, 8:09 AM CST, 2026-12-09)
 
 **Request:** Andrew, 2026-12-09, readability item 8 (`COUNCIL.md`, Review cursors): read each sentence as someone hearing it today; where they would pause on a common word used in an old sense, say it as they would. Never trade for a less common word.
