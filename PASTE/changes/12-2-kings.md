@@ -2,6 +2,23 @@
 
 Changes to chapters already rendered, newest at the top. Format: CLAUDE.md, section 5.
 
+## Reading pass, 2 Kings 1–7 (Bible 2, 9:33 AM CST, 2026-12-10)
+
+**Request:** the reading pass (readability item 8, with Andrew's corrections). Left standing on purpose: *lattices in the heavens* (7:2, 19), the word of Genesis 7:11; *at the time of life* (4:16–17), the words of Genesis 18:10, 14; *As the LORD lives, and as your soul lives* (2:2, 4, 6; 4:30), the oath that recurs across books.
+
+| Where | Before | After |
+|---|---|---|
+| 2:3, 5 | the LORD will take your master from over your head | the LORD will take your master away from you |
+| 3:13 | What have I to do with you? | I want nothing to do with you. |
+| 3:14 | I would neither look at you nor see you | I would not even look at you |
+| 3:18 | This is a light thing in the eyes of the LORD | This is an easy thing for the LORD |
+| 4:38 | Set on the large pot | Put the large pot on the fire |
+| 5:7 | Only consider, and see how he is seeking a quarrel with me. | See how he is trying to pick a quarrel with me! |
+| 5:20 | My master has spared this Naaman the Aramean, in not accepting from his hand what he brought | My master has let this Naaman the Aramean off without accepting what he brought |
+| 5:23 | Be pleased to accept two talents | Please, take two talents |
+| 5:27 | to you and to your seed forever | to you and to your descendants forever |
+| 6:11 | which of us is for the king of Israel | which of us is on the side of the king of Israel |
+
 ## Review, 2 Kings 1–25 (Bible 2, 6:59 AM CST, 2026-12-03)
 
 **Request:** the review runs, readability item 5. Where two people trade lines or actions under one *he* (Elijah and the captains, Elisha and Gehazi, Elisha and Naaman, Elisha and King Joash), the one meant is named at the change. 18:18, 26 spelled *Shebnah*; the received name, used in 18:37 and everywhere else, is *Shebna*.
