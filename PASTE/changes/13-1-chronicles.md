@@ -2,6 +2,25 @@
 
 Changes to chapters already rendered, newest at the top. Format: CLAUDE.md, section 5.
 
+## Reading pass, 1 Chronicles 1–29 (Bible 2, 9:38 AM CST, 2026-12-10)
+
+**Request:** the reading pass (readability item 8, with Andrew's corrections). Parallels in Samuel and Kings were matched in earlier runs; the 2 Chronicles verses below share the same words. Left standing on purpose: *men of worth* (*gibborei chayil*, throughout the lists), which holds both *warrior* and *man of standing*; *guests* (22:2; 29:15), the fixed term for *ger*; *to lift up his horn* (25:5), whose meaning is uncertain (exalting Heman, or the horn he played); *to fill his hand* (29:5), the ordination words the note follows; *every shaping of the thoughts* (28:9; 29:18), the word of Genesis 6:5.
+
+| Where | Before | After |
+|---|---|---|
+| 2:21 | Hezron went in to the daughter of Machir… whom he married when he was sixty | Hezron slept with the daughter of Machir… whom he had married when he was sixty |
+| 2:24 and note | Caleb went in to Ephrathah | Caleb slept with Ephrathah |
+| 5:20 | He let Himself be pleaded with by them | He was moved by their prayer |
+| 2 Chronicles 33:13 | God let Himself be pleaded with by him | God was moved by his prayer |
+| 2 Chronicles 33:19 | how God let Himself be pleaded with by him | how God was moved by it |
+| 7:23 | he went in to his wife… because it was in evil that it happened to his house | he slept with his wife… because disaster had come on his house |
+| 9:22 | appointed them in their trust | had appointed them to their posts of trust |
+| 10:13 | his unfaithfulness with which he broke faith with the LORD… he asked a ghost, to inquire of it | his unfaithfulness to the LORD… he consulted a ghost and inquired of it |
+| 11:10 | who held strongly with him in his kingdom | who gave him strong support in his kingdom |
+| 13:4 | for the thing was right in the eyes of all the people | for it seemed right to all the people |
+| 22:5; 29:1 | young and tender | young and inexperienced |
+| 2 Chronicles 13:7 | young and tender of heart | young and inexperienced |
+
 ## Review, 1 Chronicles 1–29 (Bible 2, 7:00 AM CST, 2026-12-03)
 
 **Request:** the review runs, readability item 5. In 19:12 Joab's words to Abishai began with a bare *He*, and in 13:2 *our kinsmen* named the Israelites of other lands, who are not David's kin. 13:6 ended *which is called by the name*, which does not say whose name, and its *which* was left hanging after *the cherubim*; it now says the ark and His name, as the parallel 2 Samuel 6:2 names *the name of the LORD of hosts*.
