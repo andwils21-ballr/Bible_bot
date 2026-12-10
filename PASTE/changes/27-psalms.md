@@ -2,6 +2,13 @@
 
 Changes to chapters already rendered, newest at the top. Format: CLAUDE.md, section 5.
 
+## Reading pass, Psalms 126–140 (Bible 2, 11:05 AM CST, 2026-12-10)
+
+**Request:** Andrew's reading pass for common words in old senses (2026-12-09), read sentence by sentence. Psalm 136's refrain closed with a full stop before each verse that continues the sentence in lowercase (*to Him who…*, *the sun to rule by day*), which reads as a typo; the refrain now ends with a semicolon from v3 through v24, as the litany runs on. Left standing on purpose: 127:2 *He gives to His beloved sleep* (word order keeps the two readings its note gives); 138:2 *exalted Your promise above all Your name* (the Hebrew is that strange); 135:17 *have ears but do not give ear* (the Hebrew wordplay); 139:16 (its note).
+
+| Where | Before | After |
+|---|---|---|
+| Psalm 136:3–24 | for His loyal love endures forever. | for His loyal love endures forever; |
 ## Reading pass, Psalms 111–125 (Bible 2, 10:57 AM CST, 2026-12-10)
 
 **Request:** the reading pass (readability item 8, with Andrew's corrections). These psalms already read plainly; Psalm 119 keeps its fixed words for the law (*statutes*, *precepts*, *testimonies*, *judgments*). Left standing on purpose: *What ails you, sea* (114:5); *He has scattered abroad* (112:9), the words Paul quotes in 2 Corinthians 9:9.
