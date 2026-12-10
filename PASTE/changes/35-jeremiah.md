@@ -2,6 +2,22 @@
 
 Changes to chapters already rendered, newest at the top. Format: CLAUDE.md, section 5.
 
+## Reading pass, Jeremiah 1–24 (Bible 2, 12:58 PM CST, 2026-12-10)
+
+**Request:** Andrew's reading pass for common words in old senses (2026-12-09), read sentence by sentence. *Gird up your loins* follows 2 Kings 4:29 and 9:1 (*Get ready*). *Set in array* (*'arak*) is the verb 1 Samuel renders *drew up*; it changes in all four places in the book (6:23, 50:9, 14, 42; 50:42 repeats 6:23). *Lay to heart* follows Ecclesiastes 7:2; *visit me* in 15:15 is *care for*, as in Psalm 65:9. *Fair with goodly fruit*, *in full cry* (a hunting call) and *unseemly* are old English. Left standing on purpose: 9:4 *supplanter* (the play on Jacob's name); 14:8 *a guest in the land* (fixed term); 20:7 *You enticed me* (its note); 46:3 *buckler and shield* (the pair of the large and small shield, as in Psalm 35:2 and Ezekiel 23:24); 10:18, 11:15 and 17:3 (the Hebrew is obscure).
+
+| Where | Before | After |
+|---|---|---|
+| Jeremiah 1:17 | But you, gird up your loins; arise | But you, get ready; arise |
+| Jeremiah 6:23 | set in array as a man for battle | drawn up like a man for battle |
+| Jeremiah 11:16 | A green olive tree, fair with goodly fruit | A green olive tree, lovely with fine fruit |
+| Jeremiah 12:6 | even they are in full cry after you | even they are shouting after you |
+| Jeremiah 12:11 | because no man lays it to heart | because no man takes it to heart |
+| Jeremiah 15:15 | remember me and visit me | remember me and care for me |
+| Jeremiah 23:13 | I saw an unseemly thing | I saw a shameful thing |
+| Jeremiah 50:9 | they will set themselves in array against her | they will draw up against her |
+| Jeremiah 50:14 | Set yourselves in array against Babylon all around | Draw up against Babylon all around |
+| Jeremiah 50:42 | set in array as a man for battle | drawn up like a man for battle |
 ## Reading pass: echoes of Bible Main's Leviticus and Deuteronomy changes (Bible 2, 9:11 AM CST, 2026-12-10)
 
 **Request:** the reading pass (readability item 8; `COUNCIL.md`). Bible Main changed Leviticus 18:21 to *hand over any of your children to Molech* (*le-ha'avir*, **to cause to pass over**, with no *fire* in the Hebrew; the verb of handing over the firstborn in Exodus 13:12), and Deuteronomy 28:53, 55, 57 to *in the distress your enemy will bring on you*. These verses use the same Hebrew. 2 Kings 23:10, *pass through the fire to Molech*, names the fire and stays.
