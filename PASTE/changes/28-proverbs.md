@@ -2,6 +2,20 @@
 
 Changes to chapters already rendered, newest at the top. Format: CLAUDE.md, section 5.
 
+## Reading pass, Proverbs 9–15 (Bible 2, 11:16 AM CST, 2026-12-10)
+
+**Request:** Andrew's reading pass for common words in old senses (2026-12-09), read sentence by sentence. *Want* in the old sense of *need* goes wherever it stands alone; *machsor* becomes *poverty* in all four places it ends a line (11:24, 14:23, 21:5, 22:16), and 13:25's verb *goes empty*. In 12:10 *knows* is *cares for*; *sport* and the transitive *rejoices* are old senses. Left standing on purpose: 13:9 *The light of the righteous rejoices* (the image of a bright flame); 14:14 *the backslider in heart*; 15:23 *a word in season*; *the strange woman* and *the shades* (9:18), the book's own terms.
+
+| Where | Before | After |
+|---|---|---|
+| Proverbs 10:23 | Doing wickedness is like sport to a fool | Doing wickedness is like a game to a fool |
+| Proverbs 11:24 | and only suffers want | and only comes to poverty |
+| Proverbs 12:10 | The righteous knows the life of his animal | The righteous cares for the life of his animal |
+| Proverbs 13:25 | but the belly of the wicked suffers want | but the belly of the wicked goes empty |
+| Proverbs 14:23 | but mere talk leads only to want | but mere talk leads only to poverty |
+| Proverbs 15:30 | The light of the eyes rejoices the heart | The light of the eyes makes the heart glad |
+| Proverbs 21:5 | comes surely to want | comes surely to poverty |
+| Proverbs 22:16 | will only come to want | will only come to poverty |
 ## Reading pass, Proverbs 1–8 (Bible 2, 11:12 AM CST, 2026-12-10)
 
 **Request:** Andrew's reading pass for common words in old senses (2026-12-09), read sentence by sentence. 3:32's *sod* is close counsel: *His confidence is with the upright* read as trust, so the line now uses the plain idiom. 6:1 takes the wording the rest of the book uses for the same act (11:15, 17:18, 20:16, 22:26). *Want* for *need* is changed in 6:11 and in 24:34, which repeats the line. *Goes in to* follows the rule set in Genesis to Kings (*sleeps with*). Left standing on purpose: *the strange woman* (2:16, 5:3, 7:5), the book's own term; 3:8 *healing to your navel* (the body image); 7:22 *as a fool to the stocks* (the Hebrew is obscure); 8:22 *The LORD got me* (its note).
