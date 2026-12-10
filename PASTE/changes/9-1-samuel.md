@@ -2,6 +2,34 @@
 
 Changes to chapters already rendered, newest at the top. Format: CLAUDE.md, section 5.
 
+## Andrew's ruling on 24:6, *this thing*, carried through Bible Main's half (Bible Main, 12:25 AM CST, 2026-12-10)
+
+**Request:** Andrew, 2026-12-09, at 1 Samuel 24:6 (entry below): *this thing* (*ha-davar ha-zeh*) is read one by one in its own sentence: *this* where the thing is plain, *such a thing* in a refusal, *what* before a clause. Bible 2 did 1 Samuel 21 to Malachi; these are the rest. Genesis 22:16 and Jubilees 18:15, which quotes it, are changed together, as are Genesis 34:14 and the note on Jubilees 30 that quotes it.
+
+| Where | Before | After |
+|---|---|---|
+| Genesis 20:10 | that you did this thing?" | that you did this?" |
+| Genesis 21:26 | who did this thing. | who did this. |
+| Genesis 22:16 | because you have done this thing, | because you have done this, |
+| Jubilees 18:15 | because you have done this thing, | because you have done this, |
+| Genesis 30:31 | If you will do this thing for me, | If you will do this for me, |
+| Genesis 34:14 | We cannot do this thing, to give our sister | We cannot do such a thing as give our sister |
+| Exodus 1:18 | Why have you done this thing, | Why have you done this, |
+| Exodus 2:15 | Pharaoh heard this thing | Pharaoh heard of this |
+| Exodus 9:5 | will do this thing in the land. | will do this in the land. |
+| Exodus 9:6 | The LORD did this thing the next day, | The LORD did this the next day, |
+| Exodus 12:24 | You shall keep this thing as a decree | You shall keep this as a decree |
+| Exodus 18:14 | What is this thing you are doing for the people? | What is this you are doing for the people? |
+| Exodus 33:17 | "This thing you have spoken, I will also do, | "What you have spoken I will also do, |
+| Deuteronomy 15:10 | because for this thing the LORD | because for this the LORD |
+| Deuteronomy 15:15 | I command you this thing today. | I command you this today. |
+| Deuteronomy 24:18 | I command you to do this thing. | I command you to do this. |
+| Deuteronomy 24:22 | I command you to do this thing. | I command you to do this. |
+| Joshua 9:24 | and we did this thing. | and so we did this. |
+| Luke 2:15 | see this thing that has happened, | see what has happened, |
+| 2nd Book of the Covenant 15:1 | This thing that was done is true and real. | What was done is true and real. |
+| Jubilees 30, note on v12 | We cannot do this thing, to give our sister | We cannot do such a thing as give our sister |
+
 ## Andrew's ruling on 24:6, *this thing*, carried through 1 Samuel 21 to Malachi (Bible 2, 8:11 AM CST, 2026-12-09)
 
 **Request:** Andrew, 2026-12-09: "'I should do this thing' is one of those phrases I want to change. I just don't like it." He chose (a) and agreed that the other *this thing* (*ha-davar ha-zeh*) be read one by one in the reading pass; readability item 4 already says *this thing* → *this*.
