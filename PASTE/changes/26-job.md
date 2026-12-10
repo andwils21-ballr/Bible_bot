@@ -2,6 +2,14 @@
 
 Changes to chapters already rendered, newest at the top. Format: CLAUDE.md, section 5.
 
+## Reading pass, Job 11–42 (Bible 2, 10:42 AM CST, 2026-12-10)
+
+**Request:** the reading pass (readability item 8, with Andrew's corrections). The poetry already reads plainly; only the LORD's challenge needed new wording, matched in both places it is spoken. Left standing on purpose: *Why should I take my flesh in my teeth* (13:14), Job's own image; *if his loins have not blessed me* (31:20), the poor man's body warmed by the fleece.
+
+| Where | Before | After |
+|---|---|---|
+| 38:3; 40:7 | Gird up your loins like a man | Brace yourself like a man |
+
 ## Reading pass, Job 1–10 (Bible 2, 10:42 AM CST, 2026-12-10)
 
 **Request:** the reading pass (readability item 8, with Andrew's corrections). Left standing on purpose: *Have you set your heart on My servant Job?* (1:8; 2:3), the words Job turns back on God in 7:17, *that You set Your heart on him*; *for I am not so in myself* (9:35) and *Should it lift itself up* (10:16), where the Hebrew itself is obscure.
