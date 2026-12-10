@@ -2,6 +2,22 @@
 
 Changes to chapters already rendered, filed under the book the request started in (a word decision can reach into other books; its table lists every verse). Newest at the top. Each entry: the request, the options, and a `Where | Before | After` table.
 
+## Reading pass: common words in old senses, Genesis 1–50 (Bible Main, 9:13 AM CST, 2026-12-10)
+
+**Request:** Second reading at reading pace (readability item 8): change only what stops a modern reader. Genesis is closed, so only who-is-who, rule breaks and one provable error (32:26, speakers swapped against the Hebrew and the chapter's own note).
+
+| Where | Before | After |
+|---|---|---|
+| 32:25 | He saw that he could not prevail against him, and he touched | The man saw that he could not prevail against Jacob, and he touched |
+| 32:26 | Jacob said, "Send me away, for the dawn has come up." The man said, "I will not send you away unless you bless me." | The man said, "Send me away, for the dawn has come up." Jacob said, "I will not send you away unless you bless me." |
+| 33:5 | He said, "The children with whom | Jacob said, "The children with whom |
+| 33:12 | He said, "Let us pull up | Esau said, "Let us pull up |
+| 33:13 | He said to him, "My lord knows | Jacob said to him, "My lord knows |
+| 33:15 | He said, "Why this? | Jacob said, "Why this? |
+| 48:2 | It was told to Jacob, and he said, "Your son Joseph has come to you." | It was told to Jacob: "Your son Joseph has come to you." |
+| 48:9 | He said, "Take them, please, to me, and let me bless them." | He said, "Bring them to me, please, and let me bless them." |
+| 48:20 | And he set Ephraim before Manasseh. | So he set Ephraim before Manasseh. |
+
 ## Reading pass: common words in old senses, Genesis 1–50 (Bible Main, 7:56 AM CST, 2026-12-09)
 
 **Request:** Andrew, 2026-12-09, readability item 8 (`COUNCIL.md`, Review cursors; split with Bible 2, which Andrew agreed). Every verse read as someone hearing it today. Genesis keeps its close, noted renderings (*his woman*, *dying you shall die*, *one lip*); only words that stop a reader for no gain were changed. *Command* for *tsavah*, as Genesis has it elsewhere (6:22; 21:4); *breathed his last* for *gava*, as 35:29; *the begettings* for *toledot* in 36:1, 9 and 37:2, as in the other nine; *attend to* for *paqad* in 50:24–25, as 21:1 and Exodus 13:19, which the note quotes.
