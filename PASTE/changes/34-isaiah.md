@@ -2,6 +2,16 @@
 
 Changes to chapters already rendered, newest at the top. Format: CLAUDE.md, section 5.
 
+## Reading pass, Isaiah 43–52 (Bible 2, 12:38 PM CST, 2026-12-10)
+
+**Request:** Andrew's reading pass for common words in old senses (2026-12-09), read sentence by sentence. Two doubled words (*roasts a roast*, *named my name*) take the plain verb; *begetting* is the old word for *fathering*; *lay to heart* follows Ecclesiastes 7:2. Left standing on purpose: 45:5 *I gird you* (answers v1's *loosen the belts of kings*); 52:14 *appalled* (the Hebrew is horror, which the English still means); 48:11 *For My own sake, for My own sake* and 51:9, 52:1 *Awake, awake* (the Hebrew doubles them for weight); 52:4 *live there as guests* (fixed term).
+
+| Where | Before | After |
+|---|---|---|
+| Isaiah 44:16 | he roasts a roast and is satisfied | he roasts meat and is satisfied |
+| Isaiah 45:10 | 'What are you begetting?' | 'What are you fathering?' |
+| Isaiah 47:7 | so that you did not lay these things to heart | so that you did not take these things to heart |
+| Isaiah 49:1 | from my mother's body He named my name | from my mother's body He spoke my name |
 ## Reading pass, Isaiah 31–42 (Bible 2, 12:31 PM CST, 2026-12-10)
 
 **Request:** Andrew's reading pass for common words in old senses (2026-12-09), read sentence by sentence. Chapters 36–39 were brought in step with 2 Kings 18–20 earlier and read there. 33:5 ended with a semicolon before a new sentence (*There will be stability…*). Left standing on purpose: 33:14 *live as a guest* (fixed term); 34:14 *Lilith* (its note); 40:6 *all its loyalty* (*chesed*, its note); 42:14 *I have held My peace*; 42:19 *My messenger* (fixed term).
