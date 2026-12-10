@@ -2,6 +2,35 @@
 
 Changes to chapters already rendered, newest at the top. Format: CLAUDE.md, section 5.
 
+## Reading pass: common words in old senses, 1 Samuel 1–20 (Bible Main, 12:50 AM CST, 2026-12-10)
+
+**Request:** Second reading at reading pace (readability item 8): change only what stops a modern reader.
+
+| Where | Before | After |
+|---|---|---|
+| 1:4 | And it came to pass, on the day Elkanah sacrificed, that he would give | On the day Elkanah sacrificed, he would give |
+| 1:14 | Put away your wine from you. | Put your wine away. |
+| 2:33 | all the increase of your house shall die as men. | all the increase of your house shall die in the prime of life. |
+| 4:19 | she bowed down and gave birth | she crouched down and gave birth |
+| 5:9 | with a very great confusion. | with a very great panic. |
+| 5:11 | For there was a deadly confusion throughout | For there was a deadly panic throughout |
+| 7:2 | And it came to pass, from the day that the ark stayed at Kiriath-jearim, that a long time passed, | From the day the ark stayed at Kiriath-jearim, a long time passed, |
+| 8:6 | But the thing was evil in Samuel's eyes | But this was evil in Samuel's eyes |
+| 9:26 | They rose early. And it came to pass at the break of dawn that Samuel called to Saul | They rose early, and at the break of dawn Samuel called to Saul |
+| 9:27 | so that I may make you hear the word of God. | so that I may let you hear the word of God. |
+| 11:11 | And it came to pass the next day that Saul put | The next day Saul put |
+| 13:19 | "In case the Hebrews make a sword or a spear." | "Or else the Hebrews will make swords or spears." |
+| 14:7 | Go ahead; I am with you, as your heart is. | Go ahead; I am with you, heart and soul. |
+| 15:6 | in case I sweep you away with them. | or I will sweep you away with them. |
+| 16:23 | And it would come to pass, whenever the spirit from God was on Saul, that David would take | Whenever the spirit from God was on Saul, David would take |
+| 18:10 | And it came to pass the next day that a tormenting spirit | The next day a tormenting spirit |
+| 18:19 | And it came to pass, at the time when Merab, Saul's daughter, should have been given to David, that she was given | But at the time when Merab, Saul's daughter, should have been given to David, she was given |
+| 18:20 | and the thing was right in his eyes. | and this was right in his eyes. |
+| 18:21 | "Through the second you will become | "Through the second daughter you will become |
+| 18:26 | the thing was right in David's eyes, to become | it was right in David's eyes to become |
+| 20:27 | And it came to pass on the day after the new moon, the second day, that David's place was empty. | On the day after the new moon, the second day, David's place was empty. |
+| 20:35 | And it came to pass in the morning that Jonathan went out | In the morning Jonathan went out |
+
 ## Andrew's ruling on 24:6, *this thing*, carried through Bible Main's half (Bible Main, 12:25 AM CST, 2026-12-10)
 
 **Request:** Andrew, 2026-12-09, at 1 Samuel 24:6 (entry below): *this thing* (*ha-davar ha-zeh*) is read one by one in its own sentence: *this* where the thing is plain, *such a thing* in a refusal, *what* before a clause. Bible 2 did 1 Samuel 21 to Malachi; these are the rest. Genesis 22:16 and Jubilees 18:15, which quotes it, are changed together, as are Genesis 34:14 and the note on Jubilees 30 that quotes it.
