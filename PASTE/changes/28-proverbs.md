@@ -2,6 +2,17 @@
 
 Changes to chapters already rendered, newest at the top. Format: CLAUDE.md, section 5.
 
+## Reading pass, Proverbs 23–24 (Bible 2, 11:24 AM CST, 2026-12-10)
+
+**Request:** Andrew's reading pass for common words in old senses (2026-12-09), read sentence by sentence; this finishes Proverbs (chapters 25–31 are the book of Reproof). No change. Left standing on purpose: 23:7 *as he thinks within himself, so is he* (the Hebrew is obscure); 24:14 *wisdom is such to your soul* (points back to the honey of v13); 24:21 *those who are given to change*; 24:26 *kisses the lips* (the image).
+
+**Choices for you:**
+
+- **23:4, *mibbinatekha chadal*** (*Do not toil to acquire wealth; cease from your own understanding.*)
+  - (a) **cease from your own understanding** (now): keeps the Hebrew's two-way sense, but reads as *stop understanding*.
+  - (b) **have the sense to stop**: your understanding is what tells you to stop wearing yourself out for wealth, which flies off in v5.
+  - (c) **stop relying on your own cleverness**: your own cleverness is what you give up, as in 3:5, *do not lean on your own understanding*.
+  - Recommend (b): the line pairs with *do not toil*, so the understanding is the reason to stop the toil.
 ## Reading pass, Proverbs 16–22 (Bible 2, 11:20 AM CST, 2026-12-10)
 
 **Request:** Andrew's reading pass for common words in old senses (2026-12-09), read sentence by sentence. *Navon* read as a noun in 16:21 and 17:28 (*called understanding*); both now use the book's own phrase *a man of understanding*. 19:27 is the father's irony (*stop listening, and you will stray*), which the old order read as a command to stop. *Visited by harm* is the old sense of *visit*. Left standing on purpose: 16:16 and 22:1 *to be chosen rather than* (the pair echo); 17:8 *a bribe is a charm*; 20:27 *the breath of man is the lamp of the LORD*; 21:16 and 9:18 *the shades* (the book's term).
