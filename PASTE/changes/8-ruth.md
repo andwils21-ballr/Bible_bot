@@ -2,6 +2,15 @@
 
 Changes to chapters already rendered, newest at the top. Format: CLAUDE.md, section 5.
 
+## Reading pass: common words in old senses, Ruth 1–4 (Bible Main, 12:49 AM CST, 2026-12-10)
+
+**Request:** Second reading at reading pace (readability item 8): change only what stops a modern reader.
+
+| Where | Before | After |
+|---|---|---|
+| 1:13 | Would you hold yourselves back from having husbands for them? | Would you keep yourselves from marrying for their sake? |
+| 2:3 | So she went and came and gleaned in the field | So she went off and gleaned in the field |
+
 ## Reading pass: common words in old senses, Ruth 1–4 (Bible Main, 8:02 AM CST, 2026-12-09)
 
 **Request:** Andrew, 2026-12-09, readability item 8 (`COUNCIL.md`, Review cursors). Every verse read as someone hearing it today. *Begettings* as every *toledot* in Genesis and Numbers 3:1. Jubilees 39:2 still has *generations* (Bible 2's share).
