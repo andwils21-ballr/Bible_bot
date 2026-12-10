@@ -2,6 +2,13 @@
 
 Changes to chapters already rendered, newest at the top. Format: CLAUDE.md, section 5.
 
+## Reading pass, Jeremiah 25–52 (Bible 2, 1:08 PM CST, 2026-12-10)
+
+**Request:** Andrew's reading pass for common words in old senses (2026-12-09), read sentence by sentence; this finishes Jeremiah. *Given her hand* (*natenah yadah*) is the gesture of surrender, which the English reader does not know. Left standing on purpose: *chief of the slaughterers* (39–52, as in 2 Kings 25); *live as guests* (35:7, 42–44, 49:18, 33, 50:40; fixed term); 25:26 and 51:41 *Sheshach* and 31:22 *a woman encompasses a man* (their notes); 46:3 *buckler and shield*; 49:20 and 50:45 *the pasture will be horrified over them* (the Hebrew image).
+
+| Where | Before | After |
+|---|---|---|
+| Jeremiah 50:15 | She has given her hand | She has surrendered |
 ## Reading pass, Jeremiah 1–24 (Bible 2, 12:58 PM CST, 2026-12-10)
 
 **Request:** Andrew's reading pass for common words in old senses (2026-12-09), read sentence by sentence. *Gird up your loins* follows 2 Kings 4:29 and 9:1 (*Get ready*). *Set in array* (*'arak*) is the verb 1 Samuel renders *drew up*; it changes in all four places in the book (6:23, 50:9, 14, 42; 50:42 repeats 6:23). *Lay to heart* follows Ecclesiastes 7:2; *visit me* in 15:15 is *care for*, as in Psalm 65:9. *Fair with goodly fruit*, *in full cry* (a hunting call) and *unseemly* are old English. Left standing on purpose: 9:4 *supplanter* (the play on Jacob's name); 14:8 *a guest in the land* (fixed term); 20:7 *You enticed me* (its note); 46:3 *buckler and shield* (the pair of the large and small shield, as in Psalm 35:2 and Ezekiel 23:24); 10:18, 11:15 and 17:3 (the Hebrew is obscure).
