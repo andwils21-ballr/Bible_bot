@@ -2,6 +2,24 @@
 
 Changes to chapters already rendered, newest at the top. Format: CLAUDE.md, section 5.
 
+## Reading pass, Sirach 15–29 (Bible 2, 11:58 AM CST, 2026-12-10)
+
+**Request:** Andrew's reading pass for common words in old senses (2026-12-09), read sentence by sentence. *Want* and *surety* follow the rules set in Proverbs; 29:14–19 now reads one way throughout (*guarantor*, *putting up security*). *Light-headed* now means dizzy; the Greek is *light of heart*. *Offends* in 23:11 is the old sense, *does wrong*. *A third tongue* (28:14–15) is a Greek idiom for the tongue that comes between two people: slander. Left standing on purpose: *visits* and *visitation* (16:18, 18:20), the book's term; 21:9 *tow*; 19:5 and 18:31 (the Greek is obscure); 26:12 (the image).
+
+| Where | Before | After |
+|---|---|---|
+| Sirach 18:25 | think of poverty and want | think of poverty and need |
+| Sirach 19:4 | Whoever trusts too quickly is light-headed | Whoever trusts too quickly is shallow |
+| Sirach 20:21 | kept from sinning by his want | kept from sinning by his poverty |
+| Sirach 23:11 | if he offends, his sin remains on him | if he does wrong, his sin remains on him |
+| Sirach 26:28 | a warrior in want through poverty | a warrior reduced to poverty |
+| Sirach 28:14 | A third tongue has shaken many | A slanderer's tongue has shaken many |
+| Sirach 28:15 | A third tongue has driven out capable wives | A slanderer's tongue has driven out capable wives |
+| Sirach 29:14 | A good man will stand surety for his neighbor | A good man will stand as guarantor for his neighbor |
+| Sirach 29:15 | the kindness of your surety | the kindness of your guarantor |
+| Sirach 29:16 | the goods of his surety | the goods of his guarantor |
+| Sirach 29:18 | Surety has ruined many who were prospering | Putting up security has ruined many who were prospering |
+| Sirach 29:19 | A sinner who falls into surety | A sinner who plunges into putting up security |
 ## Reading pass, Sirach 1–14 (Bible 2, 11:52 AM CST, 2026-12-10)
 
 **Request:** Andrew's reading pass for common words in old senses (2026-12-09), read sentence by sentence. *Want* for *need* and *surety* follow the rules set in Proverbs (*put up security*). *Mean* in 14:5–6 is the old sense, *stingy*; in v6 the Greek is *more evil*, so *worse*. Left standing on purpose: 14:17 *Dying you shall die* (quotes Genesis 2:17, which keeps the doubled verb); 2:14 *when the Lord visits you* (the book's word for God's coming to judge); 10:9 *I have cast out his inner parts* (the Greek is obscure); the verses not in the Greek text (their notes).
