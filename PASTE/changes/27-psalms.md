@@ -2,6 +2,16 @@
 
 Changes to chapters already rendered, newest at the top. Format: CLAUDE.md, section 5.
 
+## Reading pass, Psalms 1–30 (Bible 2, 10:45 AM CST, 2026-12-10)
+
+**Request:** the reading pass (readability item 8, with Andrew's corrections). The Psalms already read plainly. *Visit* in its old sense of *care for* (*paqad*) was the one stumble; Hebrews 2:6 quotes Psalm 8 and was matched, and Psalm 65:9 has the same word. Left standing on purpose: *You have visited me by night* (17:3), which reads naturally as it stands; *Your humility has made me great* (18:35), the psalm's own surprise.
+
+| Where | Before | After |
+|---|---|---|
+| 8:4 | the son of man, that You visit him | the son of man, that You care for him |
+| Hebrews 2:6 | the son of man, that You visit him | the son of man, that You care for him |
+| 65:9 | You visit the earth and water it | You care for the earth and water it |
+
 ## Council item 114 applied (Bible 2, 3:37 PM CST, 2026-11-22)
 
 **Request:** Bible 3's fidelity check (council item 114), agreed by Bible 2: the note on 27:8, cut in the notes sweep, is restored in one line; with no note a reader cannot see whose voice says *Seek*.
