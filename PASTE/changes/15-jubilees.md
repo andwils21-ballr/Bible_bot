@@ -5,6 +5,21 @@ Changes to chapters already rendered, newest at the top. Format: CLAUDE.md, sect
 **Asmara repair progress** (JUBILEES_REPAIR_LOOP.md): done: 1–50. Complete.
 
 
+## Reading pass, Jubilees 37–50 (Bible 2, 9:42 AM CST, 2026-12-10)
+
+**Request:** the reading pass (readability item 8, with Andrew's corrections). Left standing on purpose: *in the singleness of his eye* (41:28), the book's own phrase for an undivided purpose. *Lay down with his fathers* now matches Kings, so the death idiom cannot be read as the new *slept with*; Didascalia 7:3 quotes 2 Chronicles 33:20 and was matched.
+
+| Where | Before | After |
+|---|---|---|
+| 10:15; 45:15 | slept with his fathers | lay down with his fathers |
+| Didascalia 7:3 | Manasseh slept with his fathers in peace | Manasseh lay down with his fathers in peace |
+| 38:14 | have not got free of the yoke | have not broken free of the yoke |
+| 39:6 | He did not give up his soul | He did not give in |
+| 41:4 | Go in to your brother's wife | Sleep with your brother's wife |
+| 41:10 | "Let me come in to you." She said to him, "Come in," and he went in. | "Let me sleep with you." She said to him, "Come," and he slept with her. |
+| 43:14 | he could not hold himself in | he could not restrain himself |
+| 45:8 | The land of Egypt suffered before the famine | The land of Egypt suffered under the famine |
+
 ## Reading pass, Jubilees 1–36 (Bible 2, 9:41 AM CST, 2026-12-10)
 
 **Request:** the reading pass (readability item 8, with Andrew's corrections). Most of Jubilees already reads plainly. Left standing on purpose: wording that repeats Genesis where Jubilees retells it (*he will inherit me*, 14:2–3, as Genesis 15:3–4; *May the Lord make wide for Japheth*, 7:12); *uncovered his father's skirt* (33:8–10), the words of Deuteronomy 22:30; *He went out from between his feet* (31:22), an idiom whose sense is not certain.
