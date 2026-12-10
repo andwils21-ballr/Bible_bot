@@ -2,6 +2,14 @@
 
 Changes to chapters already rendered, newest at the top. Format: CLAUDE.md, section 5.
 
+## Reading pass, Psalms 63–78 (Bible 2, 10:51 AM CST, 2026-12-10)
+
+**Request:** the reading pass (readability item 8, with Andrew's corrections). These psalms already read plainly. Left standing on purpose: *I seek You early* (63:1), which reads as it is meant; *comes lifting up* (75:6), the psalm's own wordplay on *lifting up* through vv4–7.
+
+| Where | Before | After |
+|---|---|---|
+| 66:18 | If I had regarded iniquity in my heart | If I had cherished iniquity in my heart |
+
 ## Reading pass, Psalms 31–62 (Bible 2, 10:48 AM CST, 2026-12-10)
 
 **Request:** the reading pass (readability item 8, with Andrew's corrections). These psalms already read plainly. Left standing on purpose: *those who have no changes* (55:19) and *A thing of worthlessness is poured into him* (41:8), where the Hebrew itself is obscure; *do not set your heart on it* (62:10), which reads rightly as *desire*.
