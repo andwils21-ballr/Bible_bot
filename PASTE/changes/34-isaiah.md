@@ -2,6 +2,14 @@
 
 Changes to chapters already rendered, newest at the top. Format: CLAUDE.md, section 5.
 
+## Reading pass, Isaiah 1–14 (Bible 2, 12:18 PM CST, 2026-12-10)
+
+**Request:** Andrew's reading pass for common words in old senses (2026-12-09), read sentence by sentence. *Payoffs* is slang the prophet would not use; *shalmonim* are gifts given to win favor, in parallel with *a bribe*. Isaiah 1:31 already renders *ne'oret* as *tinder*; Sirach 21:9 (*stuppeion*, the same thing) now matches it in place of the rarer *tow*. Left standing on purpose: 11:6 and 14:1 *guest* (fixed term); 13:21 *goat-spirits*; 10:27 *because of fatness* (the Hebrew is obscure); 14:12 *Day Star*.
+
+| Where | Before | After |
+|---|---|---|
+| Isaiah 1:23 | and runs after payoffs | and runs after gifts |
+| Sirach 21:9 | An assembly of the lawless is tow gathered together | An assembly of the lawless is tinder gathered together |
 ## Fidelity audit of the notes, Isaiah (Bible 3, 2026-11-18, 8:39 PM CST)
 
 **Request:** Andrew, 2026-11-18: audit the finished books against the source. Every quotation of another book in the notes was checked against this repo's own wording of that verse (quotations marked as the Greek or another reading of the verse were left as they are). No verse was changed; 26 note quotations were put into the wording of the verses they cite.
