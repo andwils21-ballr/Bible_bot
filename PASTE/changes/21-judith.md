@@ -2,6 +2,16 @@
 
 Changes to chapters already rendered, newest at the top. Format: CLAUDE.md, section 5.
 
+## Reading pass, Judith 1–16 (Bible 2, 10:26 AM CST, 2026-12-10)
+
+**Request:** the reading pass (readability item 8, with Andrew's corrections). Left standing on purpose: *Her sandal ravished his eyes* (16:9), the song's own strong word; *no man knew her* (16:22), the plain old idiom for marriage.
+
+| Where | Before | After |
+|---|---|---|
+| 8:21 | He will require of our blood its profaning | He will demand our blood for its desecration |
+| 12:13 | went in to her and said | went to her and said |
+| 13:20 | May God make this redound to your everlasting honor | May God make this an everlasting honor to you |
+
 ## Fidelity audit, Judith 1–16 (Bible 3, 2026-11-18, 8:35 PM CST)
 
 **Request:** Andrew, 2026-11-18: audit the finished books against the source. Every quotation of another book in the notes was checked against this repo's own wording of that verse (quotations marked as the Greek reading of the verse were left as they are). No verse was changed; 7 note quotations were put into the wording of the verses they cite.

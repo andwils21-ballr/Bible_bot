@@ -2,6 +2,15 @@
 
 Changes to chapters already rendered, newest at the top. Format: CLAUDE.md, section 5.
 
+## Reading pass, Tobit 1–14 (Bible 2, 10:26 AM CST, 2026-12-10)
+
+**Request:** the reading pass (readability item 8, with Andrew's corrections). Tobit already reads plainly.
+
+| Where | Before | After |
+|---|---|---|
+| 6:15 | if I go in to her I will die | if I sleep with her I will die |
+| 7:11 | whenever they went in to her, they died in the night | whenever one of them went to her, he died in the night |
+
 ## Review, Tobit 1–14 (Bible 2, 7:02 AM CST, 2026-12-03)
 
 **Request:** the review runs, readability item 5. In 5:3–17 Tobit, Tobias and the angel trade lines under *he*; each speaker is named at the change. Tobit's *brother* and *sister* for fellow Israelites and for a wife are the book's own way of speaking, which ties to its theme of marrying within the family, and stay.
