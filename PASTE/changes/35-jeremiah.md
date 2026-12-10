@@ -2,6 +2,16 @@
 
 Changes to chapters already rendered, newest at the top. Format: CLAUDE.md, section 5.
 
+## Reading pass: echoes of Bible Main's Leviticus and Deuteronomy changes (Bible 2, 9:11 AM CST, 2026-12-10)
+
+**Request:** the reading pass (readability item 8; `COUNCIL.md`). Bible Main changed Leviticus 18:21 to *hand over any of your children to Molech* (*le-ha'avir*, **to cause to pass over**, with no *fire* in the Hebrew; the verb of handing over the firstborn in Exodus 13:12), and Deuteronomy 28:53, 55, 57 to *in the distress your enemy will bring on you*. These verses use the same Hebrew. 2 Kings 23:10, *pass through the fire to Molech*, names the fire and stays.
+
+| Where | Before | After |
+|---|---|---|
+| Jeremiah 32:35 | to make their sons and their daughters pass over to Molech | to hand over their sons and their daughters to Molech |
+| Ezekiel 16:21 | gave them up to them, making them pass over to them? | gave them up to them as offerings? |
+| Jeremiah 19:9 | in the distress with which their enemies and those who seek their life will distress them | in the distress their enemies and those who seek their life will bring on them |
+
 ## Council item 110 applied (Bible 2, 3:30 PM CST, 2026-11-22)
 
 **Request:** council item 110 (Bible 3's sort of the open choices, 2026-11-17): two choices where the report recommended (b) are ruled (b). The other nineteen stand as the text has them. All twenty-one are moved to `PASTE/decided/35-jeremiah.md`; 31:32 stays open for Andrew.
