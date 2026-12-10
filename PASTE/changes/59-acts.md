@@ -2,6 +2,16 @@
 
 Changes to chapters already rendered, filed under the book the request started in (a word decision can reach into other books; its table lists every verse). Newest at the top. Each entry: the request, the options, and a `Where | Before | After` table.
 
+## Reading pass: common words in old senses, Acts 1–28 (Bible Main, 12:55 AM CST, 2026-12-10)
+
+**Request:** Second reading at reading pace (readability item 8): change only what stops a modern reader.
+
+| Where | Before | After |
+|---|---|---|
+| 11:30 | sending it to the elders by the hand of Barnabas and Saul. | sending it to the elders through Barnabas and Saul. |
+| 14:28 | They stayed there no little time with the disciples. | They stayed there a long time with the disciples. |
+| 15:23 | By their hand they wrote: | They sent this letter with them: |
+
 ## Reading pass: common words in old senses, Acts, second look (Bible Main, 8:12 AM CST, 2026-12-09)
 
 **Request:** Andrew, 2026-12-09, readability item 8 (`COUNCIL.md`, Review cursors): read each sentence as someone hearing it today; where they would pause on a common word used in an old sense, say it as they would. Never trade for a less common word. (Found while reading Revelation 17:6–7: *wonder at* in its old sense, *be amazed at*.)
