@@ -3,6 +3,18 @@
 Changes to chapters already rendered, filed under the book the request started in (a word decision can reach into other books; its table lists every verse). Newest at the top. Each entry: the request, the options, and a `Where | Before | After` table.
 
 
+## Reading pass: common words in old senses, Joshua 1–24 (Bible Main, 12:46 AM CST, 2026-12-10)
+
+**Request:** Reading pass, item 8, second reading at reading pace (Bible 2, 2026-12-10). Joshua 1–24 read sentence by sentence. Kept: *coming on in days* (13:1, 23:1–2), the Genesis formula (18:11, 24:1); *sharpened his tongue* (10:21), which matches Exodus 11:7; *the lip of the sea* (11:4), the promise image of Genesis 22:17.
+
+| Where | Before | After |
+|---|---|---|
+| 9:2 | that they gathered together with one mouth to fight | that they gathered together as one to fight |
+| 9:24 | "Because it was told, told to your servants | "Because your servants were clearly told |
+| 10:6 | "Do not let your hands drop from your servants. | "Do not abandon your servants. |
+| 11:4 | as many as the sand on the lip of the sea for multitude, | as many as the sand on the lip of the sea, |
+| 20:9 | and for the guest who lives as a guest among them, | and for the guest living among them, |
+
 ## Andrew's ruling on 24:14 (Bible 2, 7:35 AM CST, 2026-12-03)
 
 **Request:** Andrew, 2026-12-03: 24:14 (b), and this "was supposed to have been done already": his ruling on the same pair at Judges 9:16, 19 should have been carried here. The choice is in `PASTE/decided/6-joshua.md`.
