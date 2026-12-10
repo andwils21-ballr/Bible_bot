@@ -2,6 +2,28 @@
 
 Changes to chapters already rendered, filed under the book the request started in (a word decision can reach into other books; its table lists every verse). Newest at the top. Each entry: the request, the options, and a `Where | Before | After` table.
 
+## Reading pass: common words in old senses, Judges 1–21 (Bible Main, 12:49 AM CST, 2026-12-10)
+
+**Request:** Second reading at reading pace (readability item 8): change only what stops a modern reader.
+
+| Where | Before | After |
+|---|---|---|
+| 6:5 | and come like locusts for number; | and come as many as locusts; |
+| 6:13 | why has all this found us? | why has all this happened to us? |
+| 7:11 | Afterward your hands will be strengthened, and you will go down | Afterward you will take heart, and you will go down |
+| 7:12 | lay along the valley like locusts for number, | lay along the valley as many as locusts, |
+| 9:24 | who strengthened his hands to kill his brothers. | who helped him kill his brothers. |
+| 11:37 | so that I may go and go down on the mountains and weep | so that I may go away into the mountains and weep |
+| 11:39 | and he did to her his vow that he had vowed. | and he did to her as he had vowed. |
+| 11, 39 note | he did to her his vow… to tell of | he did to her as he had vowed… to tell of |
+| 14:15 | Did you invite us here to dispossess us? | Did you invite us here to rob us? |
+| 16:28 | that with one act of revenge I may take revenge on the Philistines for my two eyes. | that I may take revenge on the Philistines with one blow for my two eyes. |
+| 19:9 | When the man got up to go, he and his secondary wife and his servant, his father-in-law, the girl's father, said to him, | When the man got up to go with his secondary wife and his servant, his father-in-law, the girl's father, said to him, |
+| 19:30 | And it would come to pass that everyone who saw it would say, | Everyone who saw it would say, |
+| 20:10 | they may do to it for all the outrage | they may repay it for all the outrage |
+| 21:4 | And it came to pass the next day that the people rose early | The next day the people rose early |
+| 21:21 | come out to dance in the dances, | come out to dance, |
+
 ## Reading pass: common words in old senses, Judges 1–21 (Bible Main, 8:02 AM CST, 2026-12-09)
 
 **Request:** Andrew, 2026-12-09, readability item 8 (`COUNCIL.md`, Review cursors). Every verse read as someone hearing it today. *Pleaded with the LORD* as Exodus 8:30, the same *'atar*; *at daybreak* as Exodus 14:27, the same *lifnot boqer*. Joshua 1–24 read with no change.
