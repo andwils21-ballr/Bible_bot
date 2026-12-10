@@ -2,6 +2,16 @@
 
 Changes to chapters already rendered, newest at the top. Format: CLAUDE.md, section 5.
 
+## Reading pass, Psalms 111–125 (Bible 2, 10:57 AM CST, 2026-12-10)
+
+**Request:** the reading pass (readability item 8, with Andrew's corrections). These psalms already read plainly; Psalm 119 keeps its fixed words for the law (*statutes*, *precepts*, *testimonies*, *judgments*). Left standing on purpose: *What ails you, sea* (114:5); *He has scattered abroad* (112:9), the words Paul quotes in 2 Corinthians 9:9.
+
+| Where | Before | After |
+|---|---|---|
+| 119:121 | I have done justice and righteousness | I have done what is just and right |
+| 119:122 | Be surety for Your servant's good | Guarantee Your servant's good |
+| 119:128 | So I count all Your precepts in everything right | So I count all Your precepts right in everything |
+
 ## Reading pass, Psalms 96–110 (Bible 2, 10:55 AM CST, 2026-12-10)
 
 **Request:** the reading pass (readability item 8, with Andrew's corrections). *Justice and righteousness* as a deed follows the wording already used in Samuel and Kings (*did what was just and right*). Left standing on purpose: *He broke every staff of bread* (105:16), the words of Leviticus 26:26; *sent leanness into their souls* (106:15); *but I am prayer* (109:4), the psalm's own bare phrase.
