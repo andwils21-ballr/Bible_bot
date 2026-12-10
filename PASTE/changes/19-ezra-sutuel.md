@@ -2,6 +2,14 @@
 
 Changes to chapters already rendered, newest at the top. Format: CLAUDE.md, section 5.
 
+## Reading pass, Ezra Sutuel 3–14 (Bible 2, 10:25 AM CST, 2026-12-10)
+
+**Request:** the reading pass (readability item 8, with Andrew's corrections). The book already reads plainly; chapters 1–2 and 15–16 have no rendered text.
+
+| Where | Before | After |
+|---|---|---|
+| 8:2 | the clay from which earthen pots are made | the clay from which pots are made |
+
 ## The fuller words: no note each time (Andrew, 2026-11-19, 3:39 PM CST)
 
 **Request:** Andrew, 2026-11-19, after ruling (a), keep the fuller words: "No need for the notes each time when using the fuller word choices." The first note of chapter 3 says once, for the whole book, that they are kept; the notes that listed them verse by verse are cut. Notes on readings where the witnesses differ in meaning stay (4:37, 5:6–7).
