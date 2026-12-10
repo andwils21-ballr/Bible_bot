@@ -2,6 +2,18 @@
 
 Changes to chapters already rendered, newest at the top. Format: CLAUDE.md, section 5.
 
+## Reading pass, 2 Samuel 21–24 (Bible 2, 9:16 AM CST, 2026-12-10)
+
+**Request:** the reading pass (readability item 8, with Andrew's corrections). The song of chapter 22 and the last words of 23:1–7 are poetry that reads plainly and are unchanged. Parallels in 1 Chronicles 11 and 21 take the same English. Left standing on purpose: *quench the lamp of Israel* (21:17); *Far be it from me, O LORD* (23:17), which is easy.
+
+| Where | Before | After |
+|---|---|---|
+| 21:1 | David sought the face of the LORD… Saul and his house of bloodshed | David sought the LORD… Saul and his bloodstained house |
+| 21:14; 24:25 (and its note) | God heeded prayers for the land / the LORD heeded prayers for the land | God answered prayer for the land / the LORD answered prayer for the land |
+| 21:16 | who was girded with a new sword, thought to kill David | who was armed with a new sword, intended to kill David |
+| 23:19, 23; 1 Chronicles 11:21, 25 | but he did not attain to the Three | but he was not counted among the Three |
+| 24:16; 1 Chronicles 21:15 | the LORD relented from the evil | the LORD relented from the disaster |
+
 ## Reading pass, 2 Samuel 15–20 (Bible 2, 9:15 AM CST, 2026-12-10)
 
 **Request:** the reading pass (readability item 8, with Andrew's corrections). *Gone in to* a woman reads *slept with* here as in 3:7 (16:21, 22; 20:3); 17:25 *had married*. 19:22 takes the words of 16:10. Left standing on purpose: *Is it peace with the young man Absalom?* (18:29, 32), whose *shalom* the note ties to Absalom's name; *bitter of soul* (17:8), easy; *a stench to your father* (16:21); *the brook of water* (17:20), a word found only there.
