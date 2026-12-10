@@ -2,6 +2,15 @@
 
 Changes to chapters already rendered, newest at the top. Format: CLAUDE.md, section 5.
 
+## Reading pass, Song of Songs 1–8 (Bible 2, 11:38 AM CST, 2026-12-10)
+
+**Request:** Andrew's reading pass for common words in old senses (2026-12-09), read sentence by sentence. *Litter* now reads as rubbish; *mittah* is a bed or couch, and the procession in vv6–8 shows it is being carried; the v6 note follows. *Bucklers* is a word few readers know. Left standing on purpose: the refrains (*I charge you, daughters of Jerusalem*, *do not stir up or awaken love until it pleases*, *my beloved is mine*); 6:8 *secondary wives* (fixed term); 6:12 (the Hebrew is obscure); the v9 note's *litter*, which glosses the Greek word.
+
+| Where | Before | After |
+|---|---|---|
+| Song of Songs 3:7 | It is Solomon's own litter | It is Solomon's own couch |
+| Song of Songs 3, note on v6 | the litter (feminine *mittah*) of v7 | the couch (feminine *mittah*) of v7 |
+| Song of Songs 4:4 | a thousand bucklers hang on it, / all of them shields of mighty men | a thousand shields hang on it, / all of them the shields of mighty men |
 ## Speaker headings, Song of Songs 1–8 (Bible 2, 7:37 AM CST, 2026-12-03)
 
 **Request:** Andrew, 2026-12-03, Song of Songs (b): small speaker headings where the Hebrew's forms show who is speaking. The rule is in `RENDERING_SPEC.md`, Part 2, "Song of Songs".
