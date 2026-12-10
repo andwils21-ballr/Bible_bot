@@ -2,6 +2,16 @@
 
 Changes to chapters already rendered, newest at the top. Format: CLAUDE.md, section 5.
 
+## Reading pass: common words in old senses, Mark 1–16 (Bible Main, 12:52 AM CST, 2026-12-10)
+
+**Request:** Second reading at reading pace (readability item 8): change only what stops a modern reader. Mark 7:7 and 12:14 follow the Matthew 15:9 and 22:16 changes (same Greek); the Isaiah 29:13 note's quotation of Matthew 15:9 updated to match.
+
+| Where | Before | After |
+|---|---|---|
+| 7:7 | teaching as teachings the commandments of men. | teaching the commandments of men as doctrine. |
+| 12:14 | for You do not look at the face of men, but teach | for You are not swayed by appearances, but teach |
+| 13:21 | or 'There He is!' | or 'There he is!' |
+
 ## Reading pass: common words in old senses, Mark 1–16 (Bible Main, 8:06 AM CST, 2026-12-09)
 
 **Request:** Andrew, 2026-12-09, readability item 8 (`COUNCIL.md`, Review cursors): read each sentence as someone hearing it today; where they would pause on a common word used in an old sense, say it as they would. Never trade for a less common word.
