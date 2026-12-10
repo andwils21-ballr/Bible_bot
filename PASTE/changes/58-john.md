@@ -2,6 +2,15 @@
 
 Changes to chapters already rendered, newest at the top. Format: CLAUDE.md, section 5.
 
+## Reading pass: common words in old senses, John 1–21 (Bible Main, 12:54 AM CST, 2026-12-10)
+
+**Request:** Second reading at reading pace (readability item 8): change only what stops a modern reader.
+
+| Where | Before | After |
+|---|---|---|
+| 11:25 | Whoever believes in Me, though he die, yet shall he live, | Whoever believes in Me, even if he dies, will live, |
+| 14:12 | and greater works than these will he do, | and he will do greater works than these, |
+
 ## Reading pass: common words in old senses, John 1–21 (Bible Main, 8:06 AM CST, 2026-12-09)
 
 **Request:** Andrew, 2026-12-09, readability item 8 (`COUNCIL.md`, Review cursors): read each sentence as someone hearing it today; where they would pause on a common word used in an old sense, say it as they would. Never trade for a less common word. Capital-pronoun slips found on the way are fixed too (spec, "Pronouns for God and for Jesus").
