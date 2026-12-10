@@ -2,6 +2,15 @@
 
 Changes to chapters already rendered, newest at the top. Format: CLAUDE.md, section 5.
 
+## Reading pass, Sirach 30–44 (Bible 2, 12:05 PM CST, 2026-12-10)
+
+**Request:** Andrew's reading pass for common words in old senses (2026-12-09), read sentence by sentence. *Want* follows the rule set in Proverbs. 38:8's *myrepsos* is the word 49:1 renders *the perfumer's art* (and Exodus 30:25 *perfumer*); *apothecary* and *bullocks* are words few readers know. Left standing on purpose: 34:6 *visitation* (the book's term); 41:20 *a courtesan* (*hetaira*, not the common word for a prostitute); 30:7, 38:19, 43:23 and 44:17 (the Greek is obscure); 42:14 (the text says it).
+
+| Where | Before | After |
+|---|---|---|
+| Sirach 31:4 | and when he rests he is in want | and when he rests he is in need |
+| Sirach 38:8 | the apothecary makes a mixture from them | the perfumer makes a mixture from them |
+| Sirach 38:25 | and whose talk is about bullocks | and whose talk is about young bulls |
 ## Reading pass, Sirach 15–29 (Bible 2, 11:58 AM CST, 2026-12-10)
 
 **Request:** Andrew's reading pass for common words in old senses (2026-12-09), read sentence by sentence. *Want* and *surety* follow the rules set in Proverbs; 29:14–19 now reads one way throughout (*guarantor*, *putting up security*). *Light-headed* now means dizzy; the Greek is *light of heart*. *Offends* in 23:11 is the old sense, *does wrong*. *A third tongue* (28:14–15) is a Greek idiom for the tongue that comes between two people: slander. Left standing on purpose: *visits* and *visitation* (16:18, 18:20), the book's term; 21:9 *tow*; 19:5 and 18:31 (the Greek is obscure); 26:12 (the image).
