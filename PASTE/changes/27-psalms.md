@@ -2,6 +2,14 @@
 
 Changes to chapters already rendered, newest at the top. Format: CLAUDE.md, section 5.
 
+## Reading pass, Psalms 141–151 (Bible 2, 11:08 AM CST, 2026-12-10)
+
+**Request:** Andrew's reading pass for common words in old senses (2026-12-09), read sentence by sentence; this finishes the Psalms. Left standing on purpose: 146:2 *while I have being* (the same line as 104:33, kept in step); 146:9 *guests* and 148:2 *messengers* (fixed terms for *ger* and *mal'akh*); 141:6 and 151:3 (the Hebrew and Ge'ez are that obscure).
+
+| Where | Before | After |
+|---|---|---|
+| Psalm 141:9 | Keep me from the hands of the snare they have laid for me | Keep me from the grip of the snare they have laid for me |
+| Psalm 145:7 | They will pour out the memory of Your abundant goodness | They will pour out the fame of Your abundant goodness |
 ## Reading pass, Psalms 126–140 (Bible 2, 11:05 AM CST, 2026-12-10)
 
 **Request:** Andrew's reading pass for common words in old senses (2026-12-09), read sentence by sentence. Psalm 136's refrain closed with a full stop before each verse that continues the sentence in lowercase (*to Him who…*, *the sun to rule by day*), which reads as a typo; the refrain now ends with a semicolon from v3 through v24, as the litany runs on. Left standing on purpose: 127:2 *He gives to His beloved sleep* (word order keeps the two readings its note gives); 138:2 *exalted Your promise above all Your name* (the Hebrew is that strange); 135:17 *have ears but do not give ear* (the Hebrew wordplay); 139:16 (its note).
