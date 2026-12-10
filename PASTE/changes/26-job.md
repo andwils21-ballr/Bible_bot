@@ -2,6 +2,16 @@
 
 Changes to chapters already rendered, newest at the top. Format: CLAUDE.md, section 5.
 
+## Reading pass, Job 1–10 (Bible 2, 10:42 AM CST, 2026-12-10)
+
+**Request:** the reading pass (readability item 8, with Andrew's corrections). Left standing on purpose: *Have you set your heart on My servant Job?* (1:8; 2:3), the words Job turns back on God in 7:17, *that You set Your heart on him*; *for I am not so in myself* (9:35) and *Should it lift itself up* (10:16), where the Hebrew itself is obscure.
+
+| Where | Before | After |
+|---|---|---|
+| 3:16 | Or like a hidden stillborn child I would not be, like infants who never saw light. | Or why was I not like a hidden stillborn child, like infants who never saw light? |
+| 3:25 | For the thing I feared has come on me | For what I feared has come on me |
+| 4:2 | If one tries a word with you | If someone ventures a word with you |
+
 ## Review, Job 1–42 (Bible 2, 7:03 AM CST, 2026-12-03)
 
 **Request:** the review runs, readability item 5. In 1:15 the raiders are named by their land, *Sheba*; the people meant are the Sabeans, as the Chaldeans are named in v17.
