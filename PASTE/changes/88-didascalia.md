@@ -2,6 +2,15 @@
 
 Changes to chapters already rendered, newest at the top. Format: CLAUDE.md, section 5.
 
+## Reading pass: common words in old senses, Didascalia 29–43 (Bible Main, 12:58 AM CST, 2026-12-10)
+
+**Request:** Second reading at reading pace (readability item 8): change only what stops a modern reader.
+
+| Where | Before | After |
+|---|---|---|
+| 30:5 | As they read this they weep and mourn; and they do it making it seem a mourning for the ruin Nebuchadnezzar brought, pretending that this is the truth of it. | As they read this they weep and mourn, making it seem a mourning for the ruin Nebuchadnezzar brought, and pretending that this is the truth of it. |
+| 36:9 | Then You sent Your only Son, raised him from his fall and brought him back | Then You sent Your only Son, raised Adam from his fall and brought him back |
+
 ## Reading pass: common words in old senses, Didascalia 1–28 (Bible Main, 12:25 AM CST, 2026-12-10)
 
 **Request:** Andrew, 2026-12-09, readability item 8 (`COUNCIL.md`, Review cursors): read each sentence as someone hearing it today; where they would stumble on a common word used in an old sense, say it as they would. Never trade for a less common word.
