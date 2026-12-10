@@ -2,6 +2,45 @@
 
 Changes to chapters already rendered, newest at the top. Format: CLAUDE.md, section 5.
 
+## Reading pass, 2 Samuel 15–20 (Bible 2, 9:15 AM CST, 2026-12-10)
+
+**Request:** the reading pass (readability item 8, with Andrew's corrections). *Gone in to* a woman reads *slept with* here as in 3:7 (16:21, 22; 20:3); 17:25 *had married*. 19:22 takes the words of 16:10. Left standing on purpose: *Is it peace with the young man Absalom?* (18:29, 32), whose *shalom* the note ties to Absalom's name; *bitter of soul* (17:8), easy; *a stench to your father* (16:21); *the brook of water* (17:20), a word found only there.
+
+| Where | Before | After |
+|---|---|---|
+| 15:5 | And it would come to pass, when a man came up to pay homage to him, that he would put out his hand | Whenever a man came up to pay homage to him, he would reach out |
+| 15:18 | passed on beside him… passed on before the king | marched past him… marched on ahead of the king |
+| 15:22 | Go then, pass on." So Ittai the Gittite passed on | Go on, then." So Ittai the Gittite went on |
+| 15:33 | If you pass on with me | If you go on with me |
+| 15:36 | By them send me everything you hear | Send me word of everything you hear through them |
+| 16:10; 19:22 | What have I to do with you, you sons of Zeruiah? | What business is this of yours, you sons of Zeruiah? |
+| 16:14 | and he drew breath there | and there he rested |
+| 16:18 | his I will be | I will be his |
+| 16:21 | Go in to your father's secondary wives… the hands of all who are with you will be strengthened | Sleep with your father's secondary wives… all who are with you will take courage |
+| 16:22 | went in to his father's secondary wives | slept with his father's secondary wives |
+| 17:2 | while he is weary and his hands are weak | while he is weary and discouraged |
+| 17:10 | will utterly melt | will lose heart completely |
+| 17:12 | we will light on him as the dew falls | we will fall on him as the dew falls |
+| 17:19 | so that nothing was known | so that no one knew |
+| 17:25 | who had gone in to Abigal | who had married Abigal |
+| 18:4 | went out by hundreds and by thousands | went out in companies of hundreds and thousands |
+| 18:11 | I would have had to give you | I would have given you |
+| 18:12 (and its note) | Protect the young man Absalom, whoever you may be | Let no one harm the young man Absalom |
+| 18:13 | you yourself would have stood aloof | you yourself would have kept your distance |
+| 18:14 | I will not wait like this for you | I am not going to waste time with you |
+| 18:25 | there is news in his mouth | he is bringing news |
+| 18:32 | all who rise up against you for evil | all who rise up against you to harm you |
+| 18:33 (and its note) | Would that I had died instead of you | If only I had died instead of you |
+| 19:5 | you have shamed the faces of all your servants | you have shamed all your servants |
+| 19:7 | speak to the heart of your servants | encourage your servants |
+| 19:11 | when the word of all Israel has come to the king, to his house | when what all Israel is saying has reached the king |
+| 19:32 | for he was a very great man | for he was very wealthy |
+| 19:34 | How many are the days of the years of my life | How many more years do I have to live |
+| 19:42 | the king is near of kin to us | the king is our close relative |
+| 20:3 | did not go in to them | did not sleep with them |
+| 20:16 | Come near here | Come here |
+| 20:20 | Far be it, far be it from me that I should swallow up or destroy! | Far be it from me to swallow up or destroy! |
+
 ## Reading pass, 2 Samuel 8–14 (Bible 2, 9:14 AM CST, 2026-12-10)
 
 **Request:** the reading pass (readability item 8, with Andrew's corrections). Parallels in Chronicles take the same English. Left standing on purpose: *Do not let this be evil in your eyes* (11:25), the echo of 11:27 its note is built on; *As you live, and as your soul lives* (11:11; 14:19), the oath formula that recurs across books; *you have utterly scorned the enemies of the LORD* (12:14), the scribes' softening the note explains; Amnon's *hated her with a very great hatred* (13:15), whose repetition is the point; *quench my coal that is left* (14:7).
