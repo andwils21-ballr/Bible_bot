@@ -2,6 +2,17 @@
 
 Changes to chapters already rendered, newest at the top. Format: CLAUDE.md, section 5.
 
+## Reading pass, Sirach 45–51 (Bible 2, 12:12 PM CST, 2026-12-10)
+
+**Request:** Andrew's reading pass for common words in old senses (2026-12-09), read sentence by sentence; this finishes Sirach. 45:8's *periskelē* is the Greek of Exodus 28:42, which reads *linen undergarments*. *Committed offense* follows the *offend* rule; *lays to heart* follows Ecclesiastes 7:2. 51:6 had a capital *My* in mid-sentence for the speaker himself. Left standing on purpose: 51:6 *my soul gave praise even to death* (the Greek has *ēnesen*, *praised*); 47:19 *You laid your loins beside women* (the image); 48:17 and 50:3 (the Greek is obscure); 51:10 *the Father of my lord*.
+
+| Where | Before | After |
+|---|---|---|
+| Sirach 45:7 | He blessed him with splendid vesture | He blessed him with splendid clothing |
+| Sirach 45:8 | the linen breeches, the long robe and the ephod | the linen undergarments, the long robe and the ephod |
+| Sirach 49:4 | they all committed offense | they all did wrong |
+| Sirach 50:28 | whoever lays them to heart will become wise | whoever takes them to heart will become wise |
+| Sirach 51:6 | My soul gave praise even to death | my soul gave praise even to death |
 ## Reading pass, Sirach 30–44 (Bible 2, 12:05 PM CST, 2026-12-10)
 
 **Request:** Andrew's reading pass for common words in old senses (2026-12-09), read sentence by sentence. *Want* follows the rule set in Proverbs. 38:8's *myrepsos* is the word 49:1 renders *the perfumer's art* (and Exodus 30:25 *perfumer*); *apothecary* and *bullocks* are words few readers know. Left standing on purpose: 34:6 *visitation* (the book's term); 41:20 *a courtesan* (*hetaira*, not the common word for a prostitute); 30:7, 38:19, 43:23 and 44:17 (the Greek is obscure); 42:14 (the text says it).
