@@ -2,6 +2,31 @@
 
 Changes to chapters already rendered, newest at the top. Format: CLAUDE.md, section 5.
 
+## Reading pass, 1 Kings 1–5 (Bible 2, 9:17 AM CST, 2026-12-10)
+
+**Request:** the reading pass (readability item 8, with Andrew's corrections). *Fatlings* reads *fattened cattle* (1:9, 19, 25). 3:7 and its parallel 2 Chronicles 1:10 take the same English. Left standing on purpose: *a listening heart* (3:9), on which the note is built; *swift steeds* (4:28), easy.
+
+| Where | Before | After |
+|---|---|---|
+| 1:1 | King David was old, coming on in days | King David was old and advanced in years |
+| 1:2 | let her lie in your bosom | let her lie in your arms |
+| 1:4 | but the king did not know her | but the king had no relations with her |
+| 1:5 | Adonijah son of Haggith exalted himself | Adonijah son of Haggith put himself forward |
+| 1:9, 19, 25 | fatlings | fattened cattle |
+| 1:21 | will be counted offenders | will be treated as criminals |
+| 2:4 | If your sons take heed to their way, to walk before Me | If your sons are careful how they live, walking before Me |
+| 2:8 | who cursed me with a grievous curse | who cursed me bitterly |
+| 2:15 | all Israel set their faces toward me to be king | all Israel expected me to be king |
+| 2:28 | Joab had turned after Adonijah, though he had not turned after Absalom | Joab had sided with Adonijah, though he had not sided with Absalom |
+| 2:33 | on the head of his seed forever. But for David and his seed | on the head of his descendants forever. But for David and his descendants |
+| 3:7; 2 Chronicles 1:10 | I do not know how to go out or come in / so that I may go out and come in before this people | I do not know how to lead / so that I may lead this people |
+| 3:11 | asked for the life of your enemies | asked for the death of your enemies |
+| 3:12 | I now do according to your word | I now do what you have asked |
+| 3:18 | And it came to pass on the third day after I gave birth that this woman also gave birth | On the third day after I gave birth, this woman also gave birth |
+| 3:26 | because her compassion grew hot for her son | because she was deeply moved for her son |
+| 4:29 | breadth of heart | breadth of mind |
+| 5:9 | You in turn will meet my desire by giving food for my household | You in turn will do what I want: supply food for my household |
+
 ## Review, 1 Kings 14–22 (Bible 2, 6:56 AM CST, 2026-12-03)
 
 **Request:** the review runs, readability item 5. Where two men trade lines (Elijah and Obadiah, Elijah and his servant, Elijah and Elisha, Ahab and the prophet, the spirit and the LORD) each speaker is named at the change.
