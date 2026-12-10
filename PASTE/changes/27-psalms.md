@@ -2,6 +2,16 @@
 
 Changes to chapters already rendered, newest at the top. Format: CLAUDE.md, section 5.
 
+## Reading pass, Psalms 96–110 (Bible 2, 10:55 AM CST, 2026-12-10)
+
+**Request:** the reading pass (readability item 8, with Andrew's corrections). *Justice and righteousness* as a deed follows the wording already used in Samuel and Kings (*did what was just and right*). Left standing on purpose: *He broke every staff of bread* (105:16), the words of Leviticus 26:26; *sent leanness into their souls* (106:15); *but I am prayer* (109:4), the psalm's own bare phrase.
+
+| Where | Before | After |
+|---|---|---|
+| 99:4 | You have done justice and righteousness in Jacob | You have done what is just and right in Jacob |
+| 106:3 | who do righteousness at all times | who do what is right at all times |
+| 106:4 | visit me with Your salvation | come to me with Your salvation |
+
 ## Reading pass, Psalms 79–95 (Bible 2, 10:53 AM CST, 2026-12-10)
 
 **Request:** the reading pass (readability item 8, with Andrew's corrections). These psalms already read plainly.
