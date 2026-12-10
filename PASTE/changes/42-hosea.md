@@ -2,6 +2,14 @@
 
 Changes to chapters already rendered, newest at the top. Format: CLAUDE.md, section 5.
 
+## Reading pass, Hosea 1–14 (Bible 2, 1:48 PM CST, 2026-12-10)
+
+**Request:** Andrew's reading pass for common words in old senses (2026-12-09), read sentence by sentence. *Silly* in its old sense is *simple, easily led* (*pothah*); today it means ridiculous. *Fair* in its old sense is *beautiful*. Left standing on purpose: 12:4 *the messenger* (fixed term); 14:2 *the bulls of our lips* (its note); 4:12 *their piece of wood*; 5:11, 7:4–6 and 9:8 (the Hebrew is obscure).
+
+| Where | Before | After |
+|---|---|---|
+| Hosea 7:11 | silly and without sense | easily fooled and without sense |
+| Hosea 10:11 | and I spared her fair neck | and I spared her beautiful neck |
 ## Council item 111 applied (Bible 2, 3:33 PM CST, 2026-11-22)
 
 **Request:** council item 111 (Bible 3's sort of the open choices, 2026-11-17): *rad* is read as restless, the sense of Jeremiah 2:31, with the Greek, which puts Judah with Israel's deceit. The other twelve choices stand as the text has them; 13:15 *the wind of the LORD* stands, and Isaiah 40:7 and 59:19 stay *the Spirit of the LORD* on their own words. All thirteen are moved to `PASTE/decided/42-hosea.md`.

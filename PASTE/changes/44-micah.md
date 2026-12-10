@@ -2,6 +2,9 @@
 
 Changes to chapters already rendered, newest at the top. Format: CLAUDE.md, section 5.
 
+## Reading pass, Micah 1–7 (Bible 2, 1:48 PM CST, 2026-12-10)
+
+**Request:** Andrew's reading pass for common words in old senses (2026-12-09), read sentence by sentence. No change. Left standing on purpose: 1:10–15, the play on the town names; 6:8 *to love loyal love* (the Hebrew); 6:9 and 7:4 (the Hebrew is obscure).
 ## Fidelity audit of the notes, Micah (Bible 3, 2026-11-18, 8:39 PM CST)
 
 **Request:** Andrew, 2026-11-18: audit the finished books against the source. Every quotation of another book in the notes was checked against this repo's own wording of that verse (quotations marked as the Greek or another reading of the verse were left as they are). No verse was changed; 1 note quotations were put into the wording of the verses they cite.

@@ -2,6 +2,13 @@
 
 Changes to chapters already rendered, newest at the top. Format: CLAUDE.md, section 5.
 
+## Reading pass, Amos 1–9 (Bible 2, 1:48 PM CST, 2026-12-10)
+
+**Request:** Andrew's reading pass for common words in old senses (2026-12-09), read sentence by sentence. *Fair* follows Hosea 10:11. Left standing on purpose: *For three transgressions… and for four, I will not turn it back* (the refrain of 1–2); 4:6 *clean teeth* (the image of hunger); 4:6–11 *yet you did not return to Me* (the refrain); 6:10 (the Hebrew is obscure).
+
+| Where | Before | After |
+|---|---|---|
+| Amos 8:13 | On that day the fair young women | On that day the beautiful young women |
 ## Double meanings: notes added and put back (Andrew, 10:50 AM CST, 2026-11-14)
 
 **Request:** Andrew: go through the finished chapters for places where the Hebrew or Greek honestly allows two meanings and the difference is an interesting one; each gets a note at the least. No verse was changed.
