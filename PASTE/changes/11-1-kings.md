@@ -2,6 +2,28 @@
 
 Changes to chapters already rendered, newest at the top. Format: CLAUDE.md, section 5.
 
+## Reading pass, 1 Kings 17–22 (Bible 2, 9:25 AM CST, 2026-12-10)
+
+**Request:** the reading pass (readability item 8, with Andrew's corrections). *Gird up your loins* as an order (2 Kings 4:29; 9:1) is *Get ready*; Elijah's run in 18:46 is the act itself. 22:13 and 2 Chronicles 18:12 take the same words. Left standing on purpose: *How long will you go limping between two opinions?* (18:21) and *a sound of thin silence* (19:12), which their notes explain; *So may the gods do to me, and more also* (19:2; 20:10), the oath that recurs across books; *eat bread* (21:4–7), which is easy.
+
+| Where | Before | After |
+|---|---|---|
+| 17:14, 16 | shall not be spent / was not spent | shall not be used up / was not used up |
+| 17:18 | What have I to do with you, man of God? | What do you have against me, man of God? |
+| 18:12 | will carry you I know not where | will carry you off who knows where |
+| 18:24 | It is well spoken. | Well said. |
+| 18:46 | He girded up his loins and ran | He tucked his robe into his belt and ran |
+| 2 Kings 4:29; 9:1 | Gird up your loins, take | Get ready, take |
+| 19:7 | the journey is too great for you | the journey is too much for you |
+| 19:10, 14 | they seek my life, to take it away | they are trying to take my life |
+| 20:22 | Go, strengthen yourself | Go, build up your forces |
+| 20:29 | struck down of the Arameans a hundred thousand foot soldiers | struck down a hundred thousand Aramean foot soldiers |
+| 20:31, 32 | sackcloth on our loins / girded sackcloth on their loins | sackcloth around our waists / tied sackcloth around their waists |
+| 20:33 | quickly caught it up from him | quickly took him at his word |
+| 20:37 | The man struck him, striking and wounding him. | The man struck him and wounded him. |
+| 21:27 | went about softly | went about quietly |
+| 22:13; 2 Chronicles 18:12 | The words of the prophets with one mouth are good for the king. | The prophets are all speaking with one voice in the king's favor. |
+
 ## Reading pass, 1 Kings 12–16 (Bible 2, 9:25 AM CST, 2026-12-10)
 
 **Request:** the reading pass (readability item 8, with Andrew's corrections). The refrain of Kings, *with which he made Israel to sin*, reads *made Israel sin* in all its 22 places (1 Kings 14–16, 22; 2 Kings; *made Judah sin*, 2 Kings 21:11), so it stays one refrain. 2 Chronicles 10:6, 8 take the words of 12:6, 8. Left standing on purpose: *thicker than my father's loins* (12:10); *this day — and what? even now* (14:14), the broken phrase its note explains; *bond or free* (14:10), on which the note is built.
