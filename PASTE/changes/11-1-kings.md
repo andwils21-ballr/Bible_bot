@@ -2,6 +2,26 @@
 
 Changes to chapters already rendered, newest at the top. Format: CLAUDE.md, section 5.
 
+## Reading pass, 1 Kings 6–11 (Bible 2, 9:18 AM CST, 2026-12-10)
+
+**Request:** the reading pass (readability item 8, with Andrew's corrections). Chapters 6–7, the building of the house, read plainly and are unchanged. *Lev shalem*, a heart *whole with the LORD*, reads *fully devoted to the LORD* wherever it stands (8:61; 11:4; 15:3, 14; 2 Chronicles 15:17); *with a whole heart* (2 Kings 20:3; 2 Chronicles 19:9; 25:2) is easy and stays. Parallels in 2 Chronicles 6 and 9 take the same English. Left standing on purpose: *a sure house* (11:38), the echo of 2 Samuel 7:16; *all that your soul desires* (11:37), easy; *the blow of his own heart* (8:38).
+
+| Where | Before | After |
+|---|---|---|
+| 8:25; 2 Chronicles 6:16 (and the note on 2:4) | if only your sons take heed to their way, to walk before Me | if only your sons are careful how they live, walking before Me |
+| 8:37; 2 Chronicles 6:28 | besieges them in the land of their gates | besieges them in any of their cities |
+| 8:61 | Let your heart therefore be whole with the LORD our God | Let your hearts therefore be fully devoted to the LORD our God |
+| 9:8 | will be appalled and will hiss | will be appalled and will scoff |
+| 9:10–11 | And it came to pass at the end of twenty years… Hiram king of Tyre having supplied Solomon… that King Solomon gave Hiram | At the end of twenty years… since Hiram king of Tyre had supplied Solomon…, King Solomon gave Hiram |
+| 10:5; 2 Chronicles 9:4 | there was no longer any spirit in her | she was left breathless |
+| 10:9; 2 Chronicles 9:8 | to do justice and righteousness | to do what is just and right |
+| 11:4; 15:3, 14; 2 Chronicles 15:17 | his heart was (not) whole with the LORD | his heart was (not) fully devoted to the LORD |
+| 11:14 | of the royal seed in Edom | of the royal family of Edom |
+| 11:15 | For it came to pass, when David was in Edom | Earlier, when David was in Edom |
+| 11:26, 27 | lifted up his hand against the king | rebelled against the king |
+| 11:28 | a man of worth | an able man |
+| 11:39 | humble the seed of David | humble the descendants of David |
+
 ## Reading pass, 1 Kings 1–5 (Bible 2, 9:17 AM CST, 2026-12-10)
 
 **Request:** the reading pass (readability item 8, with Andrew's corrections). *Fatlings* reads *fattened cattle* (1:9, 19, 25). 3:7 and its parallel 2 Chronicles 1:10 take the same English. Left standing on purpose: *a listening heart* (3:9), on which the note is built; *swift steeds* (4:28), easy.
