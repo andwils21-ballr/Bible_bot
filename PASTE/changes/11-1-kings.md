@@ -2,6 +2,23 @@
 
 Changes to chapters already rendered, newest at the top. Format: CLAUDE.md, section 5.
 
+## Reading pass, 1 Kings 12–16 (Bible 2, 9:25 AM CST, 2026-12-10)
+
+**Request:** the reading pass (readability item 8, with Andrew's corrections). The refrain of Kings, *with which he made Israel to sin*, reads *made Israel sin* in all its 22 places (1 Kings 14–16, 22; 2 Kings; *made Judah sin*, 2 Kings 21:11), so it stays one refrain. 2 Chronicles 10:6, 8 take the words of 12:6, 8. Left standing on purpose: *thicker than my father's loins* (12:10); *this day — and what? even now* (14:14), the broken phrase its note explains; *bond or free* (14:10), on which the note is built.
+
+| Where | Before | After |
+|---|---|---|
+| 12:6, 8; 2 Chronicles 10:6, 8 | the elders who had stood before Solomon… the young men who had grown up with him and stood before him | the elders who had served Solomon… the young men who had grown up with him and served him |
+| 12:30 | the people went before the one as far as Dan | the people went as far as Dan to worship before the one there |
+| 13:6 | Entreat the favor of the LORD your God… the man of God entreated the favor of the LORD | Plead with the LORD your God… the man of God pleaded with the LORD |
+| 13:21, 26 | rebelled against the mouth of the LORD | defied the word of the LORD |
+| 14:4 | his eyes were fixed because of his age | he had gone blind with age |
+| 14:16 and 21 more in Kings | made Israel to sin / making Israel to sin / made Judah to sin | made Israel sin / making Israel sin / made Judah sin |
+| 16:7 | came by the hand of the prophet Jehu | came through the prophet Jehu |
+| 16:9; 20:16 | drinking himself drunk | getting drunk |
+| 16:11 | He did not leave him a single male, of his kinsmen or of his friends | He did not leave a single male, whether relative or friend |
+| 16:31 | As if it had been a light thing for him to walk | As if it were not enough for him to walk |
+
 ## Reading pass, 1 Kings 6–11 (Bible 2, 9:18 AM CST, 2026-12-10)
 
 **Request:** the reading pass (readability item 8, with Andrew's corrections). Chapters 6–7, the building of the house, read plainly and are unchanged. *Lev shalem*, a heart *whole with the LORD*, reads *fully devoted to the LORD* wherever it stands (8:61; 11:4; 15:3, 14; 2 Chronicles 15:17); *with a whole heart* (2 Kings 20:3; 2 Chronicles 19:9; 25:2) is easy and stays. Parallels in 2 Chronicles 6 and 9 take the same English. Left standing on purpose: *a sure house* (11:38), the echo of 2 Samuel 7:16; *all that your soul desires* (11:37), easy; *the blow of his own heart* (8:38).
