@@ -2,6 +2,14 @@
 
 Changes to chapters already rendered, newest at the top. Format: CLAUDE.md, section 5.
 
+## Reading pass, Daniel 1–14 (Bible 2, 1:40 PM CST, 2026-12-10)
+
+**Request:** Andrew's reading pass for common words in old senses (2026-12-09), read sentence by sentence. *Tow* follows Isaiah 1:31 and Sirach 21:9 (*tinder*); *exactor* (*noges*, the one who presses for tribute) is a word few readers know. Left standing on purpose: 2:1, 3 *his spirit was beaten* (the echo of Genesis 41:8, in its note); 5:27 *found wanting* (the phrase English still knows); 3:58 and the Song's *messengers* (fixed term); 3:57–90, the Song's refrain; 10:19 *be strong, be strong* (the Hebrew doubles it).
+
+| Where | Before | After |
+|---|---|---|
+| Daniel 3:46 | naphtha, pitch, tow and brushwood | naphtha, pitch, tinder and brushwood |
+| Daniel 11:20 | one will arise who sends an exactor through the glory of the kingdom | one will arise who sends a tax collector through the glory of the kingdom |
 ## The Greek prayer and song inside chapter 3 (Bible Main, 7:52 AM CST, 2026-12-09)
 
 **Request:** `NOTES_FOR_ANDREW.md`, 2026-10-24, the sixty-seven Greek verses after Daniel 3:23.
