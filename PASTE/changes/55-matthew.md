@@ -2,6 +2,17 @@
 
 Changes to chapters already rendered, newest at the top. Format: CLAUDE.md, section 5.
 
+## Reading pass: common words in old senses, Matthew 1–28 (Bible Main, 12:51 AM CST, 2026-12-10)
+
+**Request:** Second reading at reading pace (readability item 8): change only what stops a modern reader.
+
+| Where | Before | After |
+|---|---|---|
+| 2:10 | they rejoiced with exceedingly great joy. | they were utterly overjoyed. |
+| 15:9 | teaching as teachings the commandments of men. | teaching the commandments of men as doctrine. |
+| 22:16 | for You do not look at the face of men. | for You are not swayed by appearances. |
+| 26:17 | "Where do you want us to prepare | "Where do You want us to prepare |
+
 ## Reading pass: common words in old senses, Matthew 1–28 (Bible Main, 8:04 AM CST, 2026-12-09)
 
 **Request:** Andrew, 2026-12-09, readability item 8 (`COUNCIL.md`, Review cursors). Every verse read as someone hearing it today; no word in an old sense found. Six pronouns put to the capital rule (CLAUDE.md §6): *He* for Jesus, *him* for Judas (26:15) and for Pilate (27:14).
