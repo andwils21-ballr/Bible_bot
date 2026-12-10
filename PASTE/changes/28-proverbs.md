@@ -2,6 +2,17 @@
 
 Changes to chapters already rendered, newest at the top. Format: CLAUDE.md, section 5.
 
+## Reading pass, Proverbs 16–22 (Bible 2, 11:20 AM CST, 2026-12-10)
+
+**Request:** Andrew's reading pass for common words in old senses (2026-12-09), read sentence by sentence. *Navon* read as a noun in 16:21 and 17:28 (*called understanding*); both now use the book's own phrase *a man of understanding*. 19:27 is the father's irony (*stop listening, and you will stray*), which the old order read as a command to stop. *Visited by harm* is the old sense of *visit*. Left standing on purpose: 16:16 and 22:1 *to be chosen rather than* (the pair echo); 17:8 *a bribe is a charm*; 20:27 *the breath of man is the lamp of the LORD*; 21:16 and 9:18 *the shades* (the book's term).
+
+| Where | Before | After |
+|---|---|---|
+| Proverbs 16:7 | He makes even his enemies to be at peace with him | He makes even his enemies be at peace with him |
+| Proverbs 16:21 | The wise of heart is called understanding | The wise of heart is called a man of understanding |
+| Proverbs 17:28 | he is counted as understanding | he is counted a man of understanding |
+| Proverbs 19:23 | rests satisfied; he will not be visited by harm | rests satisfied; no harm will come to him |
+| Proverbs 19:27 | Cease, my son, to hear discipline, / only to stray from the words of knowledge | Stop listening to discipline, my son, / and you will stray from the words of knowledge |
 ## Reading pass, Proverbs 9–15 (Bible 2, 11:16 AM CST, 2026-12-10)
 
 **Request:** Andrew's reading pass for common words in old senses (2026-12-09), read sentence by sentence. *Want* in the old sense of *need* goes wherever it stands alone; *machsor* becomes *poverty* in all four places it ends a line (11:24, 14:23, 21:5, 22:16), and 13:25's verb *goes empty*. In 12:10 *knows* is *cares for*; *sport* and the transitive *rejoices* are old senses. Left standing on purpose: 13:9 *The light of the righteous rejoices* (the image of a bright flame); 14:14 *the backslider in heart*; 15:23 *a word in season*; *the strange woman* and *the shades* (9:18), the book's own terms.
