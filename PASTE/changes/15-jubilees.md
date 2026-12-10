@@ -5,6 +5,27 @@ Changes to chapters already rendered, newest at the top. Format: CLAUDE.md, sect
 **Asmara repair progress** (JUBILEES_REPAIR_LOOP.md): done: 1–50. Complete.
 
 
+## Reading pass, Jubilees 1–36 (Bible 2, 9:41 AM CST, 2026-12-10)
+
+**Request:** the reading pass (readability item 8, with Andrew's corrections). Most of Jubilees already reads plainly. Left standing on purpose: wording that repeats Genesis where Jubilees retells it (*he will inherit me*, 14:2–3, as Genesis 15:3–4; *May the Lord make wide for Japheth*, 7:12); *uncovered his father's skirt* (33:8–10), the words of Deuteronomy 22:30; *He went out from between his feet* (31:22), an idiom whose sense is not certain.
+
+| Where | Before | After |
+|---|---|---|
+| 14:22 | Go in to Hagar, my Egyptian maid | Sleep with Hagar, my Egyptian maid |
+| 14:24 | He went in to her | He slept with her |
+| 28:4, 13, 14, 15, 21, 22, 23 | (Jacob) went in to her / to Leah | (Jacob) slept with her / with Leah |
+| 28:17 | Go in to Bilhah my maid | Sleep with Bilhah my maid |
+| 28:18 | He went in | He slept with her |
+| 28:19 | Jacob went in again to Bilhah | Jacob slept with Bilhah again |
+| 19:5 | he entreated the sons of Heth in meekness | he pleaded with the sons of Heth humbly |
+| 21:4 | no respect of persons | no partiality |
+| 21:22 | do not sin a sin to death | do not commit a sin that leads to death |
+| 26:34 | you will sin a complete sin to death | you will commit a complete sin, one that leads to death |
+| 30:16 | no respect of persons and no partiality | no favoritism and no partiality |
+| 33:18 | a sin to death… who does not respect persons | a sin that leads to death… who shows no partiality |
+| 36:4 | Be, my sons, loving your brothers | My sons, love your brothers |
+| 40:8 and note | he had no respect of persons | he showed no favoritism |
+
 ## Review, Jubilees 1–50 (Bible 2, 7:01 AM CST, 2026-12-03)
 
 **Request:** the review runs, readability item 5. Where two people trade lines under *He said* (Abram and the Lord, Abraham and Isaac, Isaac and his sons, Judah and the Adullamite), the speaker is named at each change. A *He* that opens a sentence cannot show by its capital whether it is God, so in 14:2–8 Abram and the Lord are named.
