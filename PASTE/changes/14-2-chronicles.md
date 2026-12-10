@@ -2,6 +2,31 @@
 
 Changes to chapters already rendered, newest at the top. Format: CLAUDE.md, section 5.
 
+## Reading pass, 2 Chronicles 1–36 (Bible 2, 9:40 AM CST, 2026-12-10)
+
+**Request:** the reading pass (readability item 8, with Andrew's corrections). Kings parallels kept in step. Left standing on purpose: *His heart was lifted up in the ways of the LORD* (17:6), the phrase of Uzziah's and Hezekiah's pride (26:16; 32:25), here turned to good; *between blood and blood* (19:10), the words of Deuteronomy 17:8; *May the LORD see and require it* (24:22), the word of Luke 11:50–51; *God has counseled to destroy you* (25:16), the play on *counselor* in the same verse; *he had let Judah loose* (28:19), the words of Exodus 32:25; *until the land had been paid its sabbaths* (36:21), the words of Leviticus 26:34; *destroyed all the royal seed* (22:10), as at 2 Kings 11:1; *corpses and precious things* (20:25), a Hebrew reading that needs its own note, not a wording change.
+
+| Where | Before | After |
+|---|---|---|
+| 1:17 | and so they brought them out by their hand for all the kings of the Hittites | and so, through them, they were exported to all the kings of the Hittites |
+| 4:18 | the weight of the bronze could not be found out | the weight of the bronze could not be determined |
+| 1 Kings 7:47 | the weight of the bronze was not found out | the weight of the bronze was never determined |
+| 12:5 | so I have forsaken you into the hand of Shishak | so I have forsaken you and left you in the hand of Shishak |
+| 13:5 | Ought you not to know | Do you not know |
+| 16:9 | those whose heart is whole toward Him | those whose hearts are fully devoted to Him |
+| 18:33 | Turn your hand and carry me out of the battle | Turn around and carry me out of the battle |
+| 20:3 | he set his face to seek the LORD | he resolved to seek the LORD |
+| 26:15 | he made engines, devised by skillful men | he made devices, designed by skillful men |
+| 27:6 | because he ordered his ways before the LORD his God | because he walked steadily before the LORD his God |
+| 29:36 | for the thing had come about suddenly | for it had come about suddenly |
+| 30:8 | Give your hand to the LORD | Yield yourselves to the LORD |
+| 31:7 | they began to lay the foundation of the heaps | they began to pile up the heaps |
+| 32:1 | and thought to break into them for himself | and planned to break into them and take them |
+| 32:25 | did not repay according to the benefit done to him | did not respond to the kindness shown him |
+| 34:32 | take their stand in it | pledge themselves to it |
+| 2 Kings 23:3 | All the people took their stand in the covenant | All the people pledged themselves to the covenant |
+| 35:21 | What have I to do with you, king of Judah? | What quarrel do I have with you, king of Judah? |
+
 ## Review, 2 Chronicles 1–36 (Bible 2, 7:00 AM CST, 2026-12-03)
 
 **Request:** the review runs, readability item 5. 18:3, 16, 21 are the Micaiah story told in 1 Kings 22, where the same speakers are now named; 29:15 *their brothers* were the Levites' fellow Levites, called up to cleanse the temple.
