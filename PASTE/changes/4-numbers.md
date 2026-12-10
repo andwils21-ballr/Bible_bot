@@ -5,6 +5,22 @@ Changes to chapters already rendered, newest at the top. Format: CLAUDE.md, sect
 
 
 
+## Andrew's ruling on 22:5, 11, *covered the eye of the land*, with Exodus 10:5, 15 (Bible 2, 12:31 AM CST, 2026-12-10)
+
+**Request:** Andrew, 2026-12-10: "Yes, change all four to 'covered the face of the land.'" *Kissah et ein ha-arets*, **covered the eye of the land**: *ayin* is also the visible surface of a thing. Balak's words echo the locusts of Exodus 10:5, 15 (Exodus is closed; Andrew ruled), and all four keep the same English. Both notes now give the Hebrew word for word.
+
+- (a) **covered the eye of the land**: word for word.
+- (b) **covered the face of the land**: the plain English.
+
+| Where | Before | After |
+|---|---|---|
+| Numbers 22:5 | They have covered the eye of the land | They have covered the face of the land |
+| Numbers 22:11 | has covered the eye of the land | has covered the face of the land |
+| Numbers 22, note v5 | "they have covered the eye of the land" — *kissah et ein ha-arets*, the phrase | "they have covered the face of the land" — *kissah et ein ha-arets*, word for word **the eye of the land**, the phrase |
+| Exodus 10:5 | They will cover the eye of the land | They will cover the face of the land |
+| Exodus 10:15 | They covered the eye of the whole land | They covered the face of the whole land |
+| Exodus 10, note v5 | "they will cover the eye of the land" — *ein ha-arets*, the **eye** of the land | "they will cover the face of the land" — *ein ha-arets*, word for word the **eye** of the land |
+
 ## Reading pass: common words in old senses, Numbers 22, second reading (Bible Main, 12:27 AM CST, 2026-12-09)
 
 **Request:** Andrew, 2026-12-09, readability item 8: read each sentence as someone hearing it today; change only what would make a reader stumble, and never trade for a less common word. Second reading at reading pace, after Bible 2 found stumbles in a chapter first marked "no change". *Covered the eye of the land* (vv5, 11) stays: it is the locust phrase of Exodus 10:5, 15, kept alike on purpose (note on v5).
