@@ -5,6 +5,30 @@ Changes to chapters already rendered, newest at the top. Format: CLAUDE.md, sect
 
 
 
+## Reading pass: common words in old senses, Numbers 1–36 (Bible Main, 12:42 AM CST, 2026-12-10)
+
+**Request:** Reading pass, item 8, second reading at reading pace (Bible 2, 2026-12-10). Numbers 1–36 read sentence by sentence (chapter 22 was done earlier tonight). Idioms carried word for word and doubled words made plain; *be-yad Moshe* in chapter 4 brought into line with *through Moses* everywhere else in Leviticus and Numbers. Kept: *bdellium* (11:7), which matches Genesis 2:12, the only other place the word occurs.
+
+| Where | Before | After |
+|---|---|---|
+| 3:9 | Wholly given they are to him, from the sons of Israel. | They are wholly given to him, from the sons of Israel. |
+| 4:15 | These are the load of the sons of Kohath | This is the load of the sons of Kohath |
+| 4:37 | at the word of the LORD by the hand of Moses. | at the word of the LORD through Moses. |
+| 4:45 | at the word of the LORD by the hand of Moses. | at the word of the LORD through Moses. |
+| 4:49 | At the word of the LORD he counted them by the hand of Moses, | At the word of the LORD he counted them through Moses, |
+| 5:19 | while under your husband | while married to your husband |
+| 5:20 | while under your husband | while married to your husband |
+| 5:29 | while under her husband | while married to her husband |
+| 6:12 | The earlier days shall fall away, | The earlier days shall not count, |
+| 6:21 | As his vow is that he vows, so he shall do, | He shall do just as he has vowed, |
+| 16:2 | called to the assembly, men with a name. | called to the assembly, well-known men. |
+| 17:5 | the grumblings of the sons of Israel, which they grumble against you. | the grumbling of the sons of Israel against you. |
+| 24:1 | to look for divinings, | to look for omens, |
+| 26:9 | These are the Dathan and Abiram, | These are the same Dathan and Abiram, |
+| 32:7 | Why would you hold back the heart of the sons of Israel from crossing | Why would you discourage the sons of Israel from crossing |
+| 32:9 | and they held back the heart of the sons of Israel from going | and they discouraged the sons of Israel from going |
+| 36:8 | Every daughter who inherits an inheritance in any tribe | Every daughter who receives an inheritance in any tribe |
+
 ## Andrew's ruling on 22:5, 11, *covered the eye of the land*, with Exodus 10:5, 15 (Bible 2, 12:31 AM CST, 2026-12-10)
 
 **Request:** Andrew, 2026-12-10: "Yes, change all four to 'covered the face of the land.'" *Kissah et ein ha-arets*, **covered the eye of the land**: *ayin* is also the visible surface of a thing. Balak's words echo the locusts of Exodus 10:5, 15 (Exodus is closed; Andrew ruled), and all four keep the same English. Both notes now give the Hebrew word for word.
