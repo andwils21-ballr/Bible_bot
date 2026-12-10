@@ -2,6 +2,17 @@
 
 Changes to chapters already rendered, newest at the top. Format: CLAUDE.md, section 5.
 
+## Reading pass, 1 Meqabyan 1–36 (Bible 2, 10:32 AM CST, 2026-12-10)
+
+**Request:** the reading pass (readability item 8, with Andrew's corrections). The book already reads plainly in its own sermon style.
+
+| Where | Before | After |
+|---|---|---|
+| 3:18 | Have you chosen better while you sat these three days | Have you thought better of it in these three days |
+| 4:25 | so that we may gain for our souls | so that our souls may gain by it |
+| 5:30 | Regard those who do good with good | Treat those who do good with good |
+| 6:27 | and went in to him while he was at table | and came to him while he was at table |
+
 ## Fidelity audit, note quotation check (cross-book), 1 Meqabyan (Bible 3, 2026-11-18, 11:41 PM CST)
 
 **Request:** Andrew, 2026-11-18: audit the finished books against the source. A second automated pass checked every note quotation that stands next to a cited verse against this repo's own wording of that verse. No verse was changed; 2 note quotations were put into the wording of the verses cited.
