@@ -2,6 +2,24 @@
 
 Changes to chapters already rendered, newest at the top. Format: CLAUDE.md, section 5.
 
+## Reading pass, 2 Kings 8–13 (Bible 2, 9:34 AM CST, 2026-12-10)
+
+**Request:** the reading pass (readability item 8, with Andrew's corrections). Left standing on purpose: *Is it peace?* (9:17–31), the *shalom* thread the note follows; *destroyed all the royal seed* (11:1), the line of David that nearly ends here; *as the year came in* (13:20), since the note says the time of year is not stated.
+
+| Where | Before | After |
+|---|---|---|
+| 8:20, 22 | Edom revolted from under the hand of Judah | Edom rebelled against the rule of Judah |
+| 2 Chronicles 21:8, 10 | Edom revolted from under the hand of Judah | Edom rebelled against the rule of Judah |
+| 2 Chronicles 21:10 | Libnah revolted from under his hand | Libnah rebelled against his rule |
+| 9:15 | If this is your mind | If you agree |
+| 9:18, 19 and note | What have you to do with peace? | What does peace matter to you? |
+| 9:23 | Joram turned his hands and fled | Joram turned his chariot around and fled |
+| 9:25 | the LORD laid this burden on him | the LORD pronounced this oracle against him |
+| 9:34 | See now to this cursed woman | Take care of this cursed woman |
+| 10:24 | will give his life for his life | will pay with his life |
+| 12:17 | Hazael set his face to go up against Jerusalem | Hazael set out to go up against Jerusalem |
+| 13:4 | Jehoahaz entreated the LORD | Jehoahaz pleaded with the LORD |
+
 ## Reading pass, 2 Kings 1–7 (Bible 2, 9:33 AM CST, 2026-12-10)
 
 **Request:** the reading pass (readability item 8, with Andrew's corrections). Left standing on purpose: *lattices in the heavens* (7:2, 19), the word of Genesis 7:11; *at the time of life* (4:16–17), the words of Genesis 18:10, 14; *As the LORD lives, and as your soul lives* (2:2, 4, 6; 4:30), the oath that recurs across books.
