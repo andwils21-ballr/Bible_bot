@@ -3,6 +3,50 @@
 Changes to chapters already rendered, filed under the book the request started in (a word decision can reach into other books; its table lists every verse). Newest at the top. Each entry: the request, the options, and a `Where | Before | After` table.
 
 
+## Reading pass: common words in old senses, Deuteronomy 1–34 (Bible Main, 12:45 AM CST, 2026-12-10)
+
+**Request:** Reading pass, item 8, second reading at reading pace (Bible 2, 2026-12-10). Deuteronomy 1–34 read sentence by sentence. Most changes are the Hebrew doubled verb for emphasis (*shamor tishmerun*, *keep, keep*), which the readability pass turns into the plain verb with *surely*, *well*, *carefully*, *wide* or *freely*; the doubled verb-and-noun (*plaster them with plaster*); and idioms carried word for word (*your eye is evil toward*, *brings out a bad name on her*, *the kidneys of wheat*). Kept: *every standing thing* (11:6), which matches Genesis 7:4, 23; *a violent witness* (19:16), which matches Exodus 23:1. Jeremiah 19:9 echoes 28:53; Bible 2 has been told so it can match.
+
+| Where | Before | After |
+|---|---|---|
+| 1:23 | The thing seemed good to me, | This seemed good to me, |
+| 6:17 | Keep, keep the commandments | Be sure to keep the commandments |
+| 7:18 | Remember, remember what | Remember well what |
+| 8:19 | If you forget, forget the LORD your God | If you ever forget the LORD your God |
+| 8:19 | that you will perish, perish. | that you will surely perish. |
+| 10:22 | has made you like the stars of the heavens for multitude. | has made you as many as the stars of the heavens. |
+| 11:13 | If you listen, listen to My commandments | If you listen carefully to My commandments |
+| 12:11 | and all your choice vows that you vow to the LORD. | and the best of all the vows you make to the LORD. |
+| 12:17 | or any of your vows that you vow, | or any of the vows you make, |
+| 13:14 | If it is true and the thing is certain, that this detestable thing | If it is true and certain that this detestable thing |
+| 15:5 | if only you listen, listen to the voice | if only you listen carefully to the voice |
+| 15:8 | you shall open, open your hand to him, and lend, lend him enough | you shall open your hand wide to him, and freely lend him enough |
+| 15:9 | and your eye is evil toward your needy brother and you give him nothing. | and you look grudgingly on your needy brother and give him nothing. |
+| 15:10 | You shall give, give to him, and your heart shall not be evil when you give to him, | You shall give to him freely, and your heart shall not be grudging when you give to him, |
+| 15:11 | 'You shall open, open your hand to your brother, | 'You shall open your hand wide to your brother, |
+| 15:14 | You shall load, load him from your flock, | You shall load him generously from your flock, |
+| 17:4 | If it is true and the thing is certain, that this detestable thing | If it is true and certain that this detestable thing |
+| 19:15 | in any sin that he sins. | in any sin he has committed. |
+| 21:12 | and do her nails. | and trim her nails. |
+| 22:14 | and brings out a bad name on her, | and gives her a bad name, |
+| 22:19 | because he has brought out a bad name on a virgin of Israel. | because he has given a virgin of Israel a bad name. |
+| 22:20 | But if the thing is true, | But if the charge is true, |
+| 24:1 | and it comes to pass that she finds no favor in his eyes | and she finds no favor in his eyes |
+| 25:2 | and it comes to pass, if the wicked one deserves to be beaten, | and if the wicked one deserves to be beaten, |
+| 26:12 | When you have finished tithing all the tithe of your yield | When you have finished setting aside the full tithe of your yield |
+| 27:2 | and plaster them with plaster. | and coat them with plaster. |
+| 27:4 | and plaster them with plaster. | and coat them with plaster. |
+| 28:1 | If you listen, listen to the voice | If you listen carefully to the voice |
+| 28:53 | in the distress with which your enemy will distress you. | in the distress your enemy will bring on you. |
+| 28:54 | will look with an evil eye on his brother | will look grudgingly on his brother |
+| 28:55 | in the distress with which your enemy will distress you in all your towns. | in the distress your enemy will bring on you in all your towns. |
+| 28:56 | will look with an evil eye on the husband of her embrace | will look grudgingly on the husband of her embrace |
+| 28:57 | in the distress with which your enemy will distress you in your towns. | in the distress your enemy will bring on you in your towns. |
+| 28:62 | where you were like the stars of the heavens for multitude, | where you were as many as the stars of the heavens, |
+| 29:22 | and the sicknesses with which the LORD has made it sick | and the sicknesses the LORD has brought on it |
+| 30:18 | that you will perish, perish. | that you will surely perish. |
+| 32:14 | with the fat of the kidneys of wheat | with the finest of the wheat |
+
 ## Reading pass: common words in old senses, Deuteronomy 1–34 (Bible Main, 8:01 AM CST, 2026-12-09)
 
 **Request:** Andrew, 2026-12-09, readability item 8 (`COUNCIL.md`, Review cursors). Every verse read as someone hearing it today. Fixed terms stay (*mark of blight*, *a violent witness*, *keep His charge*, *brings up the cud*); *a band between your eyes* as Exodus 13:16, the same *totafot*; *take it to heart* as 1 Kings 8:47, the same Hebrew. Numbers 13–36 and Leviticus 1–27 read with no change.
