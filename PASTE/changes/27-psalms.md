@@ -2,6 +2,14 @@
 
 Changes to chapters already rendered, newest at the top. Format: CLAUDE.md, section 5.
 
+## Reading pass, Psalms 31–62 (Bible 2, 10:48 AM CST, 2026-12-10)
+
+**Request:** the reading pass (readability item 8, with Andrew's corrections). These psalms already read plainly. Left standing on purpose: *those who have no changes* (55:19) and *A thing of worthlessness is poured into him* (41:8), where the Hebrew itself is obscure; *do not set your heart on it* (62:10), which reads rightly as *desire*.
+
+| Where | Before | After |
+|---|---|---|
+| 48:13 | set your heart on her ramparts | take note of her ramparts |
+
 ## Reading pass, Psalms 1–30 (Bible 2, 10:45 AM CST, 2026-12-10)
 
 **Request:** the reading pass (readability item 8, with Andrew's corrections). The Psalms already read plainly. *Visit* in its old sense of *care for* (*paqad*) was the one stumble; Hebrews 2:6 quotes Psalm 8 and was matched, and Psalm 65:9 has the same word. Left standing on purpose: *You have visited me by night* (17:3), which reads naturally as it stands; *Your humility has made me great* (18:35), the psalm's own surprise.
