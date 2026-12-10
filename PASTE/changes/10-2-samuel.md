@@ -2,6 +2,27 @@
 
 Changes to chapters already rendered, newest at the top. Format: CLAUDE.md, section 5.
 
+## Reading pass, 2 Samuel 8–14 (Bible 2, 9:14 AM CST, 2026-12-10)
+
+**Request:** the reading pass (readability item 8, with Andrew's corrections). Parallels in Chronicles take the same English. Left standing on purpose: *Do not let this be evil in your eyes* (11:25), the echo of 11:27 its note is built on; *As you live, and as your soul lives* (11:11; 14:19), the oath formula that recurs across books; *you have utterly scorned the enemies of the LORD* (12:14), the scribes' softening the note explains; Amnon's *hated her with a very great hatred* (13:15), whose repetition is the point; *quench my coal that is left* (14:7).
+
+| Where | Before | After |
+|---|---|---|
+| 8:15; 1 Chronicles 18:14 | did justice and righteousness for all his people | did what was just and right for all his people |
+| 10:10; 1 Chronicles 19:11 | he put in the hand of Abishai his brother | he put under the command of Abishai his brother |
+| 10:18; 1 Chronicles 19:18 | David killed of the Arameans the men of seven hundred (Chronicles: seven thousand) chariots | David killed the crews of seven hundred (seven thousand) Aramean chariots |
+| 11:7 | asked about the welfare of Joab, the welfare of the people and the welfare of the war | asked how Joab was, how the people were and how the war was going |
+| 11:14 | sent it by the hand of Uriah | sent it with Uriah |
+| 11:17 | some of the people, of David's servants, fell | some of David's servants fell |
+| 11:27 | gathered her into his house | brought her into his house |
+| 12:13 | has put away your sin | has taken away your sin |
+| 12:16 | David sought God for the boy | David pleaded with God for the boy |
+| 12:25 | sent word by the hand of Nathan the prophet | sent word through Nathan the prophet |
+| 13:21 (and its note); 1 Kings 1:6 | he did not grieve the spirit of Amnon his son / had never once grieved him | he would not upset Amnon his son / had never once upset him |
+| 13:28 | Be strong and be men of valor | Be strong and brave (as 2:7) |
+| 14:19 | Is the hand of Joab with you in all this? | Is Joab behind all this? |
+| 14:20 | to change the face of the matter | to change how things stand |
+
 ## Reading pass, 2 Samuel 1–7 (Bible 2, 9:13 AM CST, 2026-12-10)
 
 **Request:** the reading pass (readability item 8, with Andrew's corrections). Left standing on purpose: *a dog's head of Judah* (3:8), *one who holds a spindle* (3:29), *your seed after you* (7:12), the promise the rest of the Bible reads, and *This is the instruction for mankind* (7:19), a real difficulty in the Hebrew. 2:7 *be strong and brave* stands for *let your hands be strong, and be men of valor*. 7:2 and its parallel 1 Chronicles 17:1 both read *in a tent*.
