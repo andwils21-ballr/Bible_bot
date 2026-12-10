@@ -2,6 +2,14 @@
 
 Changes to chapters already rendered, newest at the top. Format: CLAUDE.md, section 5.
 
+## Reading pass, 3 Meqabyan 1–10 (Bible 2, 10:41 AM CST, 2026-12-10)
+
+**Request:** the reading pass (readability item 8, with Andrew's corrections). Read in full; no wording read as stumbling, so nothing was changed. The repeated line in 2:5–6 is left as rendered.
+
+| Where | Before | After |
+|---|---|---|
+| — | no change | — |
+
 ## Fidelity audit, 3 Meqabyan 1–10 (Bible 3, 2026-11-18, 8:35 PM CST)
 
 **Request:** Andrew, 2026-11-18: audit the finished books against the source. This book's only source is the EOTC Ge'ez, and a Ge'ez word cannot be checked the way a Hebrew or Greek one can (RENDERING_SPEC.md, Meqabyan), so this pass checks what can be checked: every quotation of another book in the notes against this repo's own wording of that verse (quotations marked as the Greek reading of the verse were left as they are). No verse was changed; 4 note quotations were put into the wording of the verses they cite.
