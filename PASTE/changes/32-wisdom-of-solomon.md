@@ -2,6 +2,18 @@
 
 Changes to chapters already rendered, newest at the top. Format: CLAUDE.md, section 5.
 
+## Reading pass, Wisdom of Solomon 1–19 (Bible 2, 11:45 AM CST, 2026-12-10)
+
+**Request:** Andrew's reading pass for common words in old senses (2026-12-09), read sentence by sentence. *Slips* (cuttings) and *bastard* read today in other senses; *terribly* now means *badly*, so 6:5 keeps the word as an adjective in its old force; *want* in 16:3–4 is the hunger of the quail story; *the last of condemnation* is its end or full measure. Left standing on purpose: *visitation* (3:7, 3:13, 14:11, 19:15), the book's term for God's coming to judge or reward; 19:10 *their stay as guests* (fixed term); 2:7 *flower of the air*; 7:22–23, the list of wisdom's qualities.
+
+| Where | Before | After |
+|---|---|---|
+| Wisdom 4:3 | from bastard slips they will not strike deep roots | from illegitimate shoots they will not strike deep roots |
+| Wisdom 6:5 | He will come upon you terribly and swiftly | He will come upon you, terrible and swift |
+| Wisdom 12:27 | Therefore the last of condemnation came upon them | Therefore the final condemnation came upon them |
+| Wisdom 16:3 | after a short time of want | after a short time of hunger |
+| Wisdom 16:4 | inescapable want should come | inescapable hunger should come |
+| Wisdom 18:16 | the sharp sword of Your unfeigned command | the sharp sword of Your genuine command |
 ## Council item 110 applied (Bible 2, 3:30 PM CST, 2026-11-22)
 
 **Request:** council item 110 (Bible 3's sort of the open choices, 2026-11-17): *porneia* takes the New Testament's English. The other seven choices stand as the text has them. All eight are moved to `PASTE/decided/32-wisdom-of-solomon.md`; 18:15–16 stays open for Andrew.
