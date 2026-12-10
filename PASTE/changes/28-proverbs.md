@@ -2,6 +2,18 @@
 
 Changes to chapters already rendered, newest at the top. Format: CLAUDE.md, section 5.
 
+## Reading pass, Proverbs 1–8 (Bible 2, 11:12 AM CST, 2026-12-10)
+
+**Request:** Andrew's reading pass for common words in old senses (2026-12-09), read sentence by sentence. 3:32's *sod* is close counsel: *His confidence is with the upright* read as trust, so the line now uses the plain idiom. 6:1 takes the wording the rest of the book uses for the same act (11:15, 17:18, 20:16, 22:26). *Want* for *need* is changed in 6:11 and in 24:34, which repeats the line. *Goes in to* follows the rule set in Genesis to Kings (*sleeps with*). Left standing on purpose: *the strange woman* (2:16, 5:3, 7:5), the book's own term; 3:8 *healing to your navel* (the body image); 7:22 *as a fool to the stocks* (the Hebrew is obscure); 8:22 *The LORD got me* (its note).
+
+| Where | Before | After |
+|---|---|---|
+| Proverbs 1:19 | it takes away the life of its owners | it takes away the life of those who possess it |
+| Proverbs 3:32 | but His confidence is with the upright | but He takes the upright into His confidence |
+| Proverbs 6:1 | if you have become surety for your neighbor | if you have put up security for your neighbor |
+| Proverbs 6:11 | and your want like an armed man | and your need like an armed man |
+| Proverbs 6:29 | So is he who goes in to his neighbor's wife | So is he who sleeps with his neighbor's wife |
+| Proverbs 24:34 | and your want like an armed man | and your need like an armed man |
 ## Council item 96 applied (Bible 2, 3:23 PM CST, 2026-11-22)
 
 **Request:** council item 96, settled 2026-11-17: *ve-attah banim shim'u li*, which draws the consequence of what was just said each time, gets the spec's *So now*, the same words in all three.
