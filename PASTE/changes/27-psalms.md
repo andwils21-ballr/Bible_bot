@@ -2,6 +2,15 @@
 
 Changes to chapters already rendered, newest at the top. Format: CLAUDE.md, section 5.
 
+## Reading pass, Psalms 79–95 (Bible 2, 10:53 AM CST, 2026-12-10)
+
+**Request:** the reading pass (readability item 8, with Andrew's corrections). These psalms already read plainly.
+
+| Where | Before | After |
+|---|---|---|
+| 80:15 | the stock that Your right hand planted | the shoot that Your right hand planted |
+| 91:8 | and see the recompense of the wicked | and see the wicked repaid |
+
 ## Reading pass, Psalms 63–78 (Bible 2, 10:51 AM CST, 2026-12-10)
 
 **Request:** the reading pass (readability item 8, with Andrew's corrections). These psalms already read plainly. Left standing on purpose: *I seek You early* (63:1), which reads as it is meant; *comes lifting up* (75:6), the psalm's own wordplay on *lifting up* through vv4–7.
