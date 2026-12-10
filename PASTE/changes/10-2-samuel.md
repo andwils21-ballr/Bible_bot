@@ -2,6 +2,37 @@
 
 Changes to chapters already rendered, newest at the top. Format: CLAUDE.md, section 5.
 
+## Reading pass, 2 Samuel 1–7 (Bible 2, 9:13 AM CST, 2026-12-10)
+
+**Request:** the reading pass (readability item 8, with Andrew's corrections). Left standing on purpose: *a dog's head of Judah* (3:8), *one who holds a spindle* (3:29), *your seed after you* (7:12), the promise the rest of the Bible reads, and *This is the instruction for mankind* (7:19), a real difficulty in the Hebrew. 2:7 *be strong and brave* stands for *let your hands be strong, and be men of valor*. 7:2 and its parallel 1 Chronicles 17:1 both read *in a tent*.
+
+| Where | Before | After |
+|---|---|---|
+| 1:9 | and yet my life is still whole in me | and yet I am still alive |
+| 2:7 | So let your hands be strong, and be men of valor | So be strong and brave |
+| 2:13 | the one side on one side of the pool and the other on the other side of the pool | one group on one side of the pool and the other on the other side |
+| 2:14 | Let the young men arise and fight a contest before us | Let the young men get up and hold a contest in front of us |
+| 2:15 | So they arose and went over by number | So they got up and were counted off |
+| 2:22 | How then could I lift up my face to Joab your brother? | How then could I look your brother Joab in the face? |
+| 2:24 | which lies before Giah | which lies opposite Giah |
+| 2:31 | had struck down of Benjamin and of Abner's men three hundred and sixty men, who died | had killed three hundred and sixty men of Benjamin and of Abner's forces |
+| 3:6 | Abner was making himself strong in the house of Saul | Abner was strengthening his own position in the house of Saul |
+| 3:7 (and its note) | Why have you gone in to my father's secondary wife? | Why have you slept with my father's secondary wife? |
+| 3:8 | you charge me with a fault concerning a woman | you accuse me of wrongdoing over a woman |
+| 3:12 | and my hand will be with you to bring all Israel over to you | and I will help you bring all Israel over to you |
+| 3:13 | you will not see my face unless you first bring Michal… when you come to see my face | do not come to see me unless you bring Michal… when you come |
+| 3:19 | spoke in the hearing of Benjamin. Then Abner went to speak in the hearing of David at Hebron all that seemed good to Israel | spoke with the Benjaminites. Then he went to Hebron to tell David all that Israel… had agreed to |
+| 3:25 | to learn your going out and your coming in | to learn your movements |
+| 4:8 | on Saul and on his seed | on Saul and on his descendants |
+| 4:11 | shall I not require his blood from your hand | shall I not hold you responsible for his blood |
+| 5:2 | it was you who led Israel out and brought them in | it was you who led Israel on its campaigns |
+| 5:8 | who are hated by David's soul | whom David hates |
+| 6:2 (and its note) | which is called by the name, the name of the LORD of hosts | which is called by the name of the LORD of hosts (the note keeps *shem shem*) |
+| 6:20 | as one of the empty fellows shamelessly uncovers himself | as any worthless fellow shamelessly uncovers himself |
+| 6:22 | I will make myself even more lightly esteemed than this | I will make myself even more undignified than this |
+| 7:2 | the ark of God stays inside curtains | the ark of God stays in a tent |
+| 1 Chronicles 17:1 | stays under curtains | stays in a tent |
+
 ## Reading pass: *put out your hand* in 1:14 and 18:12 (Bible 2, 7:50 AM CST, 2026-12-09)
 
 **Request:** Andrew, 2026-12-09, the reading pass (readability item 8). *Shalach yad*, **to put out the hand** against the LORD's anointed or the king's son, now reads *lift my hand against* in 1 Samuel 22:17, 24:6, 10 and 26:9, 11, 23 (`PASTE/changes/9-1-samuel.md`); these two verses echo David's words there.
