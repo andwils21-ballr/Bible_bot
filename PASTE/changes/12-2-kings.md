@@ -2,6 +2,33 @@
 
 Changes to chapters already rendered, newest at the top. Format: CLAUDE.md, section 5.
 
+## Reading pass, 2 Kings 14–25 (Bible 2, 9:36 AM CST, 2026-12-10)
+
+**Request:** the reading pass (readability item 8, with Andrew's corrections). Parallels in Isaiah 36–39, Jeremiah 52, Esther 1 and 2 Chronicles 25 kept in step. Left standing on purpose: *bond or free* (14:26), the formula of 1 Kings 14:10 and 21:21 with its note; *What is this confidence in which you trust?* (18:19), the *trust* thread the note follows; *lifted the head of Jehoiachin… ate bread before the king* (25:27–29), Joseph's words, per the note; *the rule of the god of the land* (17:26–40), the chapter's repeated *mishpat*; *men of worth* (24:14), which holds both senses of *gibborei ha-chayil*.
+
+| Where | Before | After |
+|---|---|---|
+| 14:10 | your heart has lifted you up | your heart has made you proud |
+| 2 Chronicles 25:19 | your heart has lifted you up to boast | your heart has made you proud and boastful |
+| 15:16 | because they did not open to him | because they did not open their gates to him |
+| 15:19 | so that his hand might be with him to strengthen the kingdom in his hand | so that he would support him and strengthen his hold on the kingdom |
+| 15:20 | from all the men of worth | from all the wealthy men |
+| 17:4 | found conspiracy in Hoshea… shut him up and bound him in prison | found Hoshea plotting against him… arrested him and bound him in prison |
+| 17:21 | made them sin a great sin | made them commit a great sin |
+| 18:20 | it is only a word of the lips — that you have counsel and strength for war | it is only empty words — that you have a strategy and strength for war |
+| Isaiah 36:5 and note | counsel and strength for war are only a word of the lips | a strategy and strength for war are only empty words |
+| 18:21; Isaiah 36:6 | which will pierce the hand of any man who leans on it and go into it | which will go into the hand of any man who leans on it and pierce it |
+| 18:35; Isaiah 36:20 | Who among all the gods… have delivered | Who among all the gods… has delivered |
+| 19:3; Isaiah 37:3 | The children have come to the mouth of the womb | The children have come to the point of birth |
+| 20:13 and note; Isaiah 39:2 | Hezekiah was glad of them | Hezekiah was glad to see them |
+| 20:19 and note | Is it not so, if there will be peace and security in my days? | Why not, if there will be peace and security in my days? |
+| 21:11 | has made Judah also to sin with his idols | has made Judah sin as well with his idols |
+| 23:5 | He put down the idol priests | He removed the idol priests |
+| 23:33 | put him in bonds | put him in chains |
+| 25:19 and note | five men of those who saw the king's face | five men with access to the king |
+| Jeremiah 52:25 | seven men of those who saw the king's face | seven men with access to the king |
+| Esther 1:14 | who saw the king's face | who had access to the king |
+
 ## Reading pass, 2 Kings 8–13 (Bible 2, 9:34 AM CST, 2026-12-10)
 
 **Request:** the reading pass (readability item 8, with Andrew's corrections). Left standing on purpose: *Is it peace?* (9:17–31), the *shalom* thread the note follows; *destroyed all the royal seed* (11:1), the line of David that nearly ends here; *as the year came in* (13:20), since the note says the time of year is not stated.
