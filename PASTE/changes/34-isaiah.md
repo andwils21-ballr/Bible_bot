@@ -2,6 +2,13 @@
 
 Changes to chapters already rendered, newest at the top. Format: CLAUDE.md, section 5.
 
+## Reading pass, Isaiah 15–30 (Bible 2, 12:24 PM CST, 2026-12-10)
+
+**Request:** Andrew's reading pass for common words in old senses (2026-12-09), read sentence by sentence. *Slips* in the old sense of plant cuttings was changed in Wisdom 4:3 for the same reason. Left standing on purpose: 23:17 and 29:6 *visit* (God's coming to act, the book's verb); 26:3 *peace, peace* (the Hebrew doubles it for weight); 16:4 and 23:7 *live as a guest* (fixed term); 17:11 and 27:8 (the Hebrew is obscure); 28:10, 13 *rule upon rule, line upon line* (the sound of the Hebrew).
+
+| Where | Before | After |
+|---|---|---|
+| Isaiah 17:10 | and set them out with a stranger's vine-slips | and set them out with a stranger's vine cuttings |
 ## Reading pass, Isaiah 1–14 (Bible 2, 12:18 PM CST, 2026-12-10)
 
 **Request:** Andrew's reading pass for common words in old senses (2026-12-09), read sentence by sentence. *Payoffs* is slang the prophet would not use; *shalmonim* are gifts given to win favor, in parallel with *a bribe*. Isaiah 1:31 already renders *ne'oret* as *tinder*; Sirach 21:9 (*stuppeion*, the same thing) now matches it in place of the rarer *tow*. Left standing on purpose: 11:6 and 14:1 *guest* (fixed term); 13:21 *goat-spirits*; 10:27 *because of fatness* (the Hebrew is obscure); 14:12 *Day Star*.
