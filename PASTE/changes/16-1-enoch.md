@@ -2,6 +2,15 @@
 
 Changes to chapters already rendered, newest at the top. Format: CLAUDE.md, section 5. The entries below 2026-09-26 were added afterward, on Andrew's request, as a record of every change made to 1 Enoch 1–28 since each chapter was first rendered. They are built from the repository history, verse by verse.
 
+## Reading pass, 1 Enoch 1–108 (Bible 2, 10:24 AM CST, 2026-12-10)
+
+**Request:** the reading pass (readability item 8, with Andrew's corrections). 1 Enoch already reads plainly; only the old *go in to* was left. Left standing on purpose: *And here — He came with ten thousands of holy ones* (1:9), the verse Jude 14 quotes; *those who hang on the Lord of Spirits* (38:2; 40:5; 46:8), the book's own phrase for dependence.
+
+| Where | Before | After |
+|---|---|---|
+| 7:1 | they began to go in to them | they began to sleep with them |
+| 9:8 | They went in to the daughters of the men of the earth and slept with them | They went to the daughters of the men of the earth and slept with them |
+
 ## Fidelity audit, 1 Enoch 1–108 (Bible 3, 2026-11-18, 8:35 PM CST)
 
 **Request:** Andrew, 2026-11-18: audit the finished books against the source. 1 Enoch's base is the Ge'ez, and a Ge'ez word cannot be checked the way a Hebrew or Greek one can (RENDERING_SPEC.md, tier `witnesses`), so this pass checks what can be checked: every quotation of another book in the notes against this repo's own wording of that verse, cross-references to other verses, and counts. No verse was changed; 50 note quotations or counts were corrected. Quotations of Jude and Revelation are not checked, since those books are not yet rendered here.
