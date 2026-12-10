@@ -2,6 +2,14 @@
 
 Changes to chapters already rendered, filed under the book the request started in (a word decision can reach into other books; its table lists every verse). Newest at the top. Each entry: the request, the options, and a `Where | Before | After` table.
 
+## Reading pass, Nehemiah 1–13 (Bible 2, 10:25 AM CST, 2026-12-10)
+
+**Request:** the reading pass (readability item 8, with Andrew's corrections). Nehemiah already reads plainly. Left standing on purpose: *which a person shall do and live by them* (9:29), the words of Leviticus 18:5; *each kept his weapon at the water* (4:23), a Hebrew reading whose sense is uncertain.
+
+| Where | Before | After |
+|---|---|---|
+| 13:26 and note | the foreign women made to sin | the foreign women made sin |
+
 ## Review, Nehemiah 1–13 (Bible 2, 7:02 AM CST, 2026-12-03)
 
 **Request:** the review runs, readability item 5. In 4:2 Sanballat speaks before *his brothers*, his fellow officials of Samaria, not his brothers by birth.
