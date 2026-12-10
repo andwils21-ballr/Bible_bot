@@ -2,6 +2,31 @@
 
 Changes to chapters already rendered, newest at the top. Format: CLAUDE.md, section 5.
 
+## Reading pass, 1 Samuel 25–31 (Bible 2, 9:12 AM CST, 2026-12-10)
+
+**Request:** the reading pass (readability item 8, with Andrew's corrections: change only what stops a reader; easy old phrasing stays; never trade for a less common word). Left standing on purpose: *a sure house* (25:28), which its note ties to 2:35 and to Nathan's promise; the oath formulas *as your soul lives* (25:26) and *May God do so… and more also* (25:22), which recur across books; *a woman who has a ghost* (28:7), the words of the law its note cites; *the soul of all the people was bitter* and *strengthened himself in the LORD* (30:6), which are easy.
+
+| Where | Before | After |
+|---|---|---|
+| 25:7 | we did not humiliate them | we did not mistreat them |
+| 25:12 | turned on their way and went back | turned around and went back |
+| 25:14 | he flew at them | he lashed out at them |
+| 25:15 | We were not humiliated | They did not mistreat us |
+| 25:17 | So know and consider what you should do, for evil has been resolved against our master | So think it over and decide what you should do, for harm is planned against our master |
+| 25:18 | five sheep ready dressed | five sheep ready to cook |
+| 25:24 | let your servant speak in your ears | let your servant speak to you |
+| 25:25 | let my lord not set his heart on this worthless man | let my lord pay no attention to this worthless man |
+| 25:39 | who has pleaded the cause of my disgrace at the hand of Nabal | who has taken up my cause against Nabal for the insult he gave me |
+| 26:18 | What evil is in my hand? | What wrong have I committed? |
+| 26:21 | have erred very greatly | have been very wrong |
+| 27:8 | for these were the inhabitants of the land from of old, as you go to Shur | for these peoples had lived in the land since ancient times, on the way to Shur |
+| 28:8 | Practice soothsaying for me by the ghost | Consult a ghost for me |
+| 28:9 | laying a snare for my life, to bring about my death | setting a trap for me, to get me killed |
+| 29:2 | passing on by hundreds and by thousands… passing on in the rear | marching past in hundreds and thousands… marching in the rear |
+| 29:3 | What are these Hebrews? | What are these Hebrews doing here? |
+| 29:6 | your going out and coming in with me in the army is good in my eyes… But in the eyes of the lords you are not good. | I would be glad to have you serve with me in the army… But the lords do not approve of you. |
+| 29:7 | do nothing that is evil in the eyes of the lords | do nothing to displease the lords |
+
 ## Reading pass: common words in old senses, 1 Samuel 1–20 (Bible Main, 12:50 AM CST, 2026-12-10)
 
 **Request:** Second reading at reading pace (readability item 8): change only what stops a modern reader.
