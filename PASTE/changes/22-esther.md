@@ -2,6 +2,14 @@
 
 Changes to chapters already rendered, newest at the top. Format: CLAUDE.md, section 5.
 
+## Reading pass, Esther 1–16 (Bible 2, 10:26 AM CST, 2026-12-10)
+
+**Request:** the reading pass (readability item 8, with Andrew's corrections). Left standing on purpose: *go in to the king* (2:12–15; 4:11, 16; 7:1), the book's repeated phrase for entering the king's presence, which is the whole risk of the story.
+
+| Where | Before | After |
+|---|---|---|
+| 8:5 | and the thing seems right before the king | and it seems right to the king |
+
 ## Andrew's request on 13:5, *ill-disposed* (Bible 2, 7:39 AM CST, 2026-12-09)
 
 **Request:** Andrew, 2026-12-09: "Change that one." The Greek *dysnoun*, **ill-minded, hostile**.
