@@ -2,7 +2,7 @@
 
 Changes to chapters already rendered, newest at the top. Format: CLAUDE.md, section 5.
 
-## Reading pass: common words in old senses, Didascalia 1–28 (Bible Main, 12:25 AM CST, 2026-12-09)
+## Reading pass: common words in old senses, Didascalia 1–28 (Bible Main, 12:25 AM CST, 2026-12-10)
 
 **Request:** Andrew, 2026-12-09, readability item 8 (`COUNCIL.md`, Review cursors): read each sentence as someone hearing it today; where they would stumble on a common word used in an old sense, say it as they would. Never trade for a less common word.
 

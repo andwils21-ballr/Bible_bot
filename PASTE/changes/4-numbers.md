@@ -21,7 +21,7 @@ Changes to chapters already rendered, newest at the top. Format: CLAUDE.md, sect
 | Exodus 10:15 | They covered the eye of the whole land | They covered the face of the whole land |
 | Exodus 10, note v5 | "they will cover the eye of the land" — *ein ha-arets*, the **eye** of the land | "they will cover the face of the land" — *ein ha-arets*, word for word the **eye** of the land |
 
-## Reading pass: common words in old senses, Numbers 22, second reading (Bible Main, 12:27 AM CST, 2026-12-09)
+## Reading pass: common words in old senses, Numbers 22, second reading (Bible Main, 12:27 AM CST, 2026-12-10)
 
 **Request:** Andrew, 2026-12-09, readability item 8: read each sentence as someone hearing it today; change only what would make a reader stumble, and never trade for a less common word. Second reading at reading pace, after Bible 2 found stumbles in a chapter first marked "no change". *Covered the eye of the land* (vv5, 11) stays: it is the locust phrase of Exodus 10:5, 15, kept alike on purpose (note on v5).
 

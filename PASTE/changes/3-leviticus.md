@@ -2,6 +2,20 @@
 
 Changes to chapters already rendered, filed under the book the request started in (a word decision can reach into other books; its table lists every verse). Newest at the top. Each entry: the request, the options, and a `Where | Before | After` table.
 
+## Reading pass: common words in old senses, Leviticus 1–27 (Bible Main, 12:40 AM CST, 2026-12-10)
+
+**Request:** Reading pass, item 8 (common words in old senses), second reading at reading pace (Bible 2, 2026-12-10: the first pass went too fast). Leviticus 1–27 read sentence by sentence. Idioms carried word for word made plain; 18:21 and 20:12/18:23 keep the meaning of the Hebrew (*le-ha'avir*, hand over; *tevel*, perversion).
+
+| Where | Before | After |
+|---|---|---|
+| 12:2 | When a woman produces seed and bears a male | When a woman conceives and bears a male |
+| 18:21 | You shall not give any of your children to pass over to Molech | You shall not hand over any of your children to Molech |
+| 18:23 | It is a mixing. | It is a perversion. |
+| 20:12 | They have done a mixing; | They have committed a perversion; |
+| 22:10 | A priest's resident or a hired man shall not eat a holy thing. | A resident in a priest's house or a hired man shall not eat a holy thing. |
+| 22:25 | because their ruin is in them; | because they are damaged; |
+| 25:35 | If your brother becomes poor and his hand fails beside you, you shall hold him up. | If your brother becomes poor and cannot support himself beside you, you shall hold him up. |
+
 ## Council item 108 applied: the shekel of the holy place (Bible 2, 3:27 PM CST, 2026-11-22)
 
 **Request:** council item 108 (Bible 3's sort of the open choices, 2026-11-17, under Andrew's approval of 2026-11-16 to cut the waiting choice lines): *sheqel ha-qodesh* is **the shekel of the holy place** in Leviticus and Numbers; *qodesh* is *holy place*, and *sanctuary* stays for *miqdash*. Exodus is closed, so Exodus 30:13, 24 stay as they are. The choice is moved to `PASTE/decided/3-leviticus.md`.
