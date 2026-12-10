@@ -2,6 +2,16 @@
 
 Changes to chapters already rendered, newest at the top. Format: CLAUDE.md, section 5.
 
+## Reading pass, Sirach 1–14 (Bible 2, 11:52 AM CST, 2026-12-10)
+
+**Request:** Andrew's reading pass for common words in old senses (2026-12-09), read sentence by sentence. *Want* for *need* and *surety* follow the rules set in Proverbs (*put up security*). *Mean* in 14:5–6 is the old sense, *stingy*; in v6 the Greek is *more evil*, so *worse*. Left standing on purpose: 14:17 *Dying you shall die* (quotes Genesis 2:17, which keeps the doubled verb); 2:14 *when the Lord visits you* (the book's word for God's coming to judge); 10:9 *I have cast out his inner parts* (the Greek is obscure); the verses not in the Greek text (their notes).
+
+| Where | Before | After |
+|---|---|---|
+| Sirach 4:2 | nor anger a man in his want | nor anger a man in his need |
+| Sirach 8:13 | Do not give surety beyond your means; / and if you give surety, be ready to pay | Do not put up security beyond your means; / and if you put up security, be ready to pay |
+| Sirach 14:5 | If a man is mean to himself | If a man is stingy with himself |
+| Sirach 14:6 | No one is meaner than the man who is grudging to himself | No one is worse than the man who is grudging to himself |
 ## The translator's foreword rendered (Bible Main, 4:30 PM CST, 2026-11-22)
 
 **Request:** the choice on the translator's foreword, decided (a) by the council (item 110) and marked in `PASTE/decided/33-sirach.md`: render it above 1:1, unnumbered. Rendered from Swete's Greek (`sources/swete-src/`, book code `Sip`), which the source helper does not print.
