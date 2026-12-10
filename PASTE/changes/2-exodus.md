@@ -2,6 +2,20 @@
 
 Changes to chapters already rendered, filed under the book the request started in (a word decision can reach into other books; its table lists every verse). Newest at the top. Each entry: the request, the options, and a `Where | Before | After` table.
 
+## Reading pass: common words in old senses, Exodus 1–40 (Bible Main, 9:15 AM CST, 2026-12-10)
+
+**Request:** Second reading at reading pace (readability item 8): change only what stops a modern reader. Exodus is closed, so only who-is-who and broken grammar; noted renderings (*Who and who*, *grown horns*, *toward the sea*, the unfinished 18:11 and 19:25) stand.
+
+| Where | Before | After |
+|---|---|---|
+| 2:14 | He said, "Who made you a chief | The man said, "Who made you a chief |
+| 8:10 | He said, "Tomorrow." He said, "As you say | Pharaoh said, "Tomorrow." Moses said, "As you say |
+| 13:12 | that you shall set apart to the LORD | you shall set apart to the LORD |
+| 26:31 | The work of a designer shall make it, with cherubim. | It shall be made with cherubim, the work of a designer. |
+| 31:12 | The LORD said to Moses, saying, | The LORD said to Moses: |
+| 32:18 | He said, "It is not the sound | Moses said, "It is not the sound |
+| 36:14 | Eleven curtains he made them. | Eleven curtains he made of them. |
+
 ## Reading pass: common words in old senses, Exodus 1–40 (Bible Main, 7:57 AM CST, 2026-12-09)
 
 **Request:** Andrew, 2026-12-09, readability item 8 (`COUNCIL.md`, Review cursors). Every verse read as someone hearing it today. Renderings the notes defend stay (*I will get My weight on Pharaoh*, *toward the sea* and *whole* in 36:27–32, *according to its ruling*, *relent of the evil*). *Firstborn* for *peter* and *bekhor* in 13:12–13 and 34:19–20, as Leviticus 27:26 and Deuteronomy 15:19; the heading of 4:24–26 matches its verses.
