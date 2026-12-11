@@ -95,9 +95,8 @@ may keep a mark of its own" below). In every other book:
    came to pass, when Samuel was old, that he made his sons judges*, 1 Samuel
    8:1);
 3. **a new time**: a date, a count of days or years, or a move forward in time
-   (*in the fifth year*, *after this*, *at the end of twenty years*, *in those
-   days*, *one day*, *the next day*, *in the morning*, *that night*, *at the
-   turn of the year*);
+   (*in the fifth year*, *after this*, *at the end of twenty years*, *one day*,
+   *that night*);
 4. **a refrain the book repeats on purpose**: Matthew's *And it came to pass,
    when Jesus had finished these words* (7:28; 11:1; 13:53; 19:1; 26:1).
 
@@ -130,7 +129,7 @@ Elijah mocked them*, 1 Kings 18:27).
 promise is cut like the past formula, with its *that*: *When you enter the land,
 you shall…* (Deuteronomy 26:1), *If you listen, I will…*. Keep *And it shall come
 to pass* only where it carries a prophecy across a stretch of time of weight:
-*in that day*, *in the last days*, *at the end of seventy years*. Never *It will
+*in that day*, *in the last days*. Never *It will
 be, when*. *ve-hayah* of a past habit is *And it would
 come to pass* (Exodus 33:8); *ve-hayah* + a noun (*It shall be a sign*) stays plain.
 
@@ -138,8 +137,7 @@ come to pass* (Exodus 33:8); *ve-hayah* + a noun (*It shall be a sign*) stays pl
 
 In every book, in narrative and in speech: end the sentence before it and start
 the next with what is seen, or let the clause run on (*He looked: the bush was
-burning*; *A man with blight came and knelt before Him*; *I am old*, not *Look
-now — I am old*).
+burning*; *I am old*, not *Look now — I am old*).
 
 - God's *hinneh* + participle is *I am about to…* or *I will…* (*I am about to
   strike the water*, Exodus 7:17).
@@ -208,8 +206,9 @@ to the LORD*, *the land had rest*).
 | *bring* for motion away from the speaker | *take* (*take me out of this house*); the formula *the LORD who brought you out of Egypt* stays |
 | *the thing that* | *what* (*this is what the LORD has commanded*) |
 | *come into* a place | *enter*, *go into* or *arrive in*, whichever reads most naturally. *Come* stays where the speaker is at the place (*this man has come into my house*) and in idioms not about a place (*came into being*) (Andrew, 2026-10-17) |
-| *Thus says the LORD* (*koh amar*), and every *thus* of speech | *This is what the LORD says:*, wherever it stands (*Therefore this is what…*; *This is what the LORD says, / the One who created you*, Isaiah 43:1); *This is what the LORD said to me*. A person's message: *A message from…* (Numbers 20:14). A king who speaks as the LORD does takes the LORD's form (*This is what the great king… says*, 2 Kings 18:19; Judith 2:5) (Andrew, 2026-10-18) |
+| *Thus says the LORD* (*koh amar*), and every *thus* of speech | *This is what the LORD says:*, wherever it stands (Isaiah 43:1); *This is what the LORD said to me*. A person's message: *A message from…* (Numbers 20:14). A king who speaks as the LORD does takes the LORD's form (2 Kings 18:19; Judith 2:5) (Andrew, 2026-10-18) |
 | *devote to destruction* (*charam*, *cherem*) | what is given to the LORD: *devoted* (Joshua 7:1; Leviticus 27:28); people under it: *doomed* (Joshua 7:12; 1 Kings 20:42); the act in war: *destroy completely* (1 Samuel 15:9), or *destroy… and keep nothing for ourselves* (Numbers 21:2). Never *devote… to destruction* (Andrew, 2026-10-18) |
+| *lifted up his voice* (*nasa qol*) and kin | what the voice does: *wept aloud*; else *shouted*, *cried out*, *called out* or *screamed*, as the scene needs (Genesis 29:11; 39:15). A repeat on purpose stays (Psalm 93:3); *utters His voice*, of God, stays (Andrew, 2026-12-11) |
 | a doubled verb (*boiled a boiling*) | the plain verb; the doubling may go in a note |
 | an idiom a reader must decode (*with a high hand*) | say what it does (*in open defiance*); the literal form in the note |
 

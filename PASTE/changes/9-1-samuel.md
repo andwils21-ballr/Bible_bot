@@ -2,6 +2,89 @@
 
 Changes to chapters already rendered, newest at the top. Format: CLAUDE.md, section 5.
 
+## *Lifted up his voice* and its kin, every book (Bible 3, 7:53 AM CST, 2026-12-11)
+
+**Request:** Andrew, 2026-12-11: "All of the phrases that say 'lifted up his voice' or something closely similar, change to yelled or screamed or cried out, or whatever you think fits each unique scenario the best."
+
+**What the phrase is.** In Hebrew, Greek and Ge'ez it is an idiom for making a sound: *nasa qol* (Hebrew), *epairo ten phonen* (Greek), *anse'a qala* (Ge'ez). The English *lifted up his voice* carried the picture and left the reader to work out the sound. The one rule that covers every case: say what the voice does. With weeping it is *wept aloud*. Elsewhere the scene decides: *shouted* (Judges 9:7; Acts 22:22), *called out* (Luke 11:27; Isaiah 42:11), *cried out* (Luke 17:13; Acts 4:24), *screamed* (Genesis 39:15, 18, her cry for help in the story she tells), *roared* (Jeremiah 12:8, the lion), *wailed* (Jeremiah 9:18; Ezekiel 27:30). The rule is now in the spec's *Already ruled* table.
+
+**Also changed, same family:** *gave his voice in weeping* (Genesis 45:2) is *wept aloud*; *raise a shout / the shout / a wailing / a cry of ruin* (Lamentations 2:7; Judith 14:9; Jeremiah 9:18, 51:14; Isaiah 15:5) say the sound; Psalm 46:6 *He lifts His voice* is *He utters His voice*, the form the book already uses for God's voice (Amos 1:2; Joel 2:11; Jeremiah 10:13). Where the next line said *it* for the voice (Isaiah 42:2), the voice is named.
+
+**Left standing:** Psalm 93:3 (the Hebrew repeats *lift* three times, *the floods have lifted up… lifted up their voice… lift up their roaring*, and the repetition is the poem); Te'ezaz 21:1 (*raise their voices*, an English-only book with no source word to check); *raise a lament* (Jeremiah 7:29; Micah 2:4), which is not a voice phrase; *utters His voice* of God (Amos, Joel, Jeremiah, Psalm 18).
+
+**Choices for you:** none new.
+
+| Where | Before | After |
+|---|---|---|
+| Genesis 21:16 | and she lifted her voice and wept. | and she wept aloud. |
+| Genesis 21:16 (note) | **v16 "she lifted her voice and wept"** — and then in v17 | **v16 "she wept aloud"** — the Hebrew has *she lifted her voice and wept*, and then in v17 |
+| Genesis 27:38 | Esau lifted his voice and wept. | Esau wept aloud. |
+| Genesis 29:11 | **11** Jacob kissed Rachel, and he lifted his voice and wept. | **11** Jacob kissed Rachel, and he wept aloud. |
+| Genesis 29:11 (note) | **v11 "Jacob kissed Rachel, and he lifted his voice and wept"** | **v11 "Jacob kissed Rachel, and he wept aloud"** |
+| Genesis 39:15 | when he heard that I raised my voice and called, that | when he heard that I screamed and called out, that |
+| Genesis 39:18 | as I raised my voice and called, that | as I screamed and called out, that |
+| Genesis 45:2 | He gave his voice in weeping, and Egypt heard, and the house of Pharaoh heard. | He wept aloud, and Egypt heard, and the house of Pharaoh heard. |
+| Numbers 14:1 | The whole congregation raised their voices and cried out, and the people wept | The whole congregation cried aloud, and the people wept |
+| Judges 2:4 | the people lifted up their voices and wept. | the people wept aloud. |
+| Judges 9:7 | and lifted up his voice and called out. He said to them | and shouted. He said to them |
+| Judges 21:2 | they lifted up their voices and wept bitterly. | they wept aloud and bitterly. |
+| Ruth 1:9 | they lifted up their voices and wept. | they wept aloud. |
+| Ruth 1:14 | They lifted up their voices and wept again. | They wept aloud again. |
+| 1 Samuel 11:4 | all the people lifted up their voices and wept | all the people wept aloud |
+| 1 Samuel 24:16 | Saul lifted up his voice and wept. | Saul wept aloud. |
+| 1 Samuel 30:4 | lifted up their voices and wept until | wept aloud until |
+| 2 Samuel 3:32 | the king lifted up his voice and wept at Abner's grave | the king wept aloud at Abner's grave |
+| 2 Samuel 13:36 | they lifted up their voices and wept. The king too | they wept aloud. The king too |
+| 2 Kings 19:22 | Against whom have you raised your voice | Against whom have you shouted |
+| Jubilees 26:32 | Esau lifted up his voice and wept. | Esau wept aloud. |
+| Jubilees 39:10 | when I lifted up my voice, he fled | when I screamed, he fled |
+| 1 Enoch 61:11 | On that day they will raise one voice, and bless | On that day they will cry out with one voice, and bless |
+| 1 Enoch 85:2 | Enoch raised his voice and said to his son Methuselah | Enoch spoke up and said to his son Methuselah |
+| Judith 14:9 | the people raised a great shout and filled | the people shouted aloud and filled |
+| Judith 16:11 | they raised their voices, and the enemy was routed. | they cried aloud, and the enemy was routed. |
+| Job 2:12 | They lifted up their voices and wept; each tore | They wept aloud; each tore |
+| Job 38:34 | Can you lift up your voice to the clouds, | Can you shout to the clouds, |
+| Psalms 46:6 | He lifts His voice; the earth melts. | He utters His voice; the earth melts. |
+| Proverbs 1:20 | in the squares she raises her voice; | in the squares she shouts; |
+| Proverbs 2:3 | and raise your voice for understanding, | and cry out for understanding, |
+| Proverbs 8:1 | and understanding raise her voice? | and understanding cry out? |
+| Sirach 21:20 | A fool raises his voice when he laughs, | A fool laughs out loud, |
+| Sirach 46:20 | he lifted up his voice from the earth in prophecy | he called out from the earth in prophecy |
+| Isaiah 13:2 | lift up your voice to them; | shout to them; |
+| Isaiah 15:5 | they raise a cry of ruin. | they cry out over the ruin. |
+| Isaiah 24:14 | They lift up their voices; they sing for joy; | They call out; they sing for joy; |
+| Isaiah 37:23 | Against whom have you raised your voice | Against whom have you shouted |
+| Isaiah 40:9 | lift it up, do not fear; | shout, do not fear; |
+| Isaiah 40:9 | lift up your voice with strength, | shout with strength, |
+| Isaiah 42:2 | He will not cry out or lift up his voice, | He will not cry out or shout, |
+| Isaiah 42:2 | or make it heard in the street; | or make his voice heard in the street; |
+| Isaiah 42:11 | Let the wilderness and its cities lift up their voice, | Let the wilderness and its cities call out, |
+| Isaiah 52:8 | They lift up their voice; | They call out; |
+| Isaiah 58:1 | lift up your voice like a ram's horn; | make your voice ring out like a ram's horn; |
+| Jeremiah 2:15 | they have raised their voice; | they have growled; |
+| Jeremiah 4:16 | they raise their voice against the cities of Judah. | they shout against the cities of Judah. |
+| Jeremiah 7:16 | or lift up a cry or a prayer for them, or intercede | or cry out in prayer for them, or intercede |
+| Jeremiah 9:18 | let them hurry and raise a wailing over us, | let them hurry and wail over us, |
+| Jeremiah 11:14 | or lift up a cry or a prayer for them, for I will not listen | or cry out in prayer for them, for I will not listen |
+| Jeremiah 12:8 | she has raised her voice against Me; | she has roared against Me; |
+| Jeremiah 22:20 | and lift up your voice in Bashan; | and in Bashan shout; |
+| Jeremiah 25:30 | He will raise a shout like those who tread grapes | He will shout like those who tread grapes |
+| Jeremiah 48:34 | as far as Jahaz they raise their voice, | as far as Jahaz they cry aloud, |
+| Jeremiah 51:14 | and they will raise the shout over you. | and they will shout over you. |
+| Jeremiah 51:55 | the noise of their voice is raised. | the noise of their voice rings out. |
+| Lamentations 2:7 | they raised a shout in the house of the LORD | they shouted in the house of the LORD |
+| 4 Baruch 9:14 | he lifted up his voice among them all and said | he cried out among them all and said |
+| Ezekiel 21:22 | to raise the voice with a battle cry, | to shout the battle cry, |
+| Ezekiel 27:30 | They will raise their voices over you | They will wail over you |
+| Luke 11:27 | a woman in the crowd raised her voice and said to Him | a woman in the crowd called out and said to Him |
+| Luke 17:13 | and raised their voices, saying, "Jesus, Master | and cried out, "Jesus, Master |
+| Acts 2:14 | raised his voice and addressed them | called out and addressed them |
+| Acts 4:24 | they raised their voices to God with one mind and said | they cried out to God with one mind and said |
+| Acts 14:11 | they raised their voices, saying in Lycaonian, "The gods | they shouted in Lycaonian, "The gods |
+| Acts 22:22 | Then they raised their voices and said, "Away with | Then they shouted, "Away with |
+
+Genesis 21:16's note now keeps the Hebrew wording (*she lifted her voice and wept*) so the echo with v17, *the voice of the boy*, stays visible. Genesis 45's note quotes the Hebrew literally in italics and was left as it was.
+
 ## Reading pass, 1 Samuel 25–31 (Bible 2, 9:12 AM CST, 2026-12-10)
 
 **Request:** the reading pass (readability item 8, with Andrew's corrections: change only what stops a reader; easy old phrasing stays; never trade for a less common word). Left standing on purpose: *a sure house* (25:28), which its note ties to 2:35 and to Nathan's promise; the oath formulas *as your soul lives* (25:26) and *May God do so… and more also* (25:22), which recur across books; *a woman who has a ghost* (28:7), the words of the law its note cites; *the soul of all the people was bitter* and *strengthened himself in the LORD* (30:6), which are easy.
