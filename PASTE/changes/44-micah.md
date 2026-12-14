@@ -2,6 +2,14 @@
 
 Changes to chapters already rendered, newest at the top. Format: CLAUDE.md, section 5.
 
+## Reading pass, Micah 4:11 (Bible 2, 2026-12-14)
+
+**Request:** Andrew's reading pass for common words in old senses (2026-12-09). Micah was read on 2026-12-10 with no change; *gloat over* now follows Obadiah 12–13, the same idiom of looking on a fallen enemy.
+
+| Where | Before | After |
+|---|---|---|
+| Micah 4:11 | and let our eyes gaze on Zion | and let our eyes gloat over Zion |
+
 ## Reading pass, Micah 1–7 (Bible 2, 1:48 PM CST, 2026-12-10)
 
 **Request:** Andrew's reading pass for common words in old senses (2026-12-09), read sentence by sentence. No change. Left standing on purpose: 1:10–15, the play on the town names; 6:8 *to love loyal love* (the Hebrew); 6:9 and 7:4 (the Hebrew is obscure).

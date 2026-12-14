@@ -2,6 +2,19 @@
 
 Changes to chapters already rendered, newest at the top. Format: CLAUDE.md, section 5.
 
+## Reading pass, Joel 1–3 (Bible 2, 2026-12-14)
+
+**Request:** Andrew's reading pass for common words in old senses (2026-12-09), read sentence by sentence (1:8 and 1:13 were done 2026-12-10). Left standing on purpose: *Consecrate a fast… Consecrate war!* (1:14; 2:15; 3:9, the same verb turned on the nations); *He relents of the evil* (2:13, the formula of Exodus 32:12, 14 and Jonah 4:2); *Put in the sickle* (3:13, as Mark 4:29 has it).
+
+| Where | Before | After |
+|---|---|---|
+| Joel 2:2 | there has never been the like of it from of old | there has never been anything like it |
+| Joel 2:4 | and like horsemen, so they run | and they run like horsemen |
+| Joel 2:5 | they skip on the tops of the mountains | they leap on the tops of the mountains |
+| Joel 2:23 | the early rain and the late rain, at the first | the early rain and the late rain, as before |
+| Joel 2:30 | I will give wonders | I will show wonders |
+| Joel 2, note on vv4–9 | "like horsemen, so they run… | "they run like horsemen… |
+
 ## Reading pass, Joel: girding with sackcloth (Bible 2, 1:40 PM CST, 2026-12-10)
 
 **Request:** Andrew's reading pass for common words in old senses (2026-12-09); found by the search for settled patterns ahead of reading Joel. *Gird* is the old verb for putting on sackcloth; 1:13 goes on to *spend the night in sackcloth*, which shows what is put on.
