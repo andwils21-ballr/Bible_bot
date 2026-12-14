@@ -2,6 +2,18 @@
 
 Changes to chapters already rendered, newest at the top. Format: CLAUDE.md, section 5.
 
+## Spot-check follow-up, Esther 14–16 (Bible 2, 2026-12-14)
+
+**Request:** the fixes found in the spot check of 2026-12-13 (`PASTE/spot-checks/2026-12-13.md`). The Greek repeats *hyperēphania*, **pride** (13:12, 14; 14:16), *akmē*, **height** (15:5, 7), and *metebalen*, **changed** (15:7, 8); the text now keeps each. The 14:17 note said the Hebrew is silent on what Esther ate, but 2:9 gives her portions. Andrew decided 14:4 on 2026-12-14: (a), as the text has it, with no note (`PASTE/decided/22-esther.md`).
+
+| Where | Before | After |
+|---|---|---|
+| 14:16 | the sign of my high position | the sign of my pride |
+| 14:17 note | the Hebrew says nothing of what Esther ate; it says only that she did not tell anyone her people or her family (2:10, 20). | the Hebrew says only that Esther was given her portions (2:9) and that she did not tell anyone her people or her family (2:10, 20). |
+| 15:7 | looked at her in fierce anger | looked at her at the height of his anger |
+| 15:7 | her color drained as she fainted | her color changed as she fainted |
+| 16:22 | among your named feasts | among your commemorative festivals |
+
 ## Reading pass, Esther 1–16 (Bible 2, 10:26 AM CST, 2026-12-10)
 
 **Request:** the reading pass (readability item 8, with Andrew's corrections). Left standing on purpose: *go in to the king* (2:12–15; 4:11, 16; 7:1), the book's repeated phrase for entering the king's presence, which is the whole risk of the story.

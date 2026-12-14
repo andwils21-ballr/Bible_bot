@@ -2,6 +2,14 @@
 
 Choices Andrew has ruled on, moved here from `PASTE/renders/22-esther.md` once marked ✅, under the heading of the run that raised them. Newest at the top. Format: CLAUDE.md, section 5.
 
+## Spot check, Esther 10:4–13 and 11–16 (Bible 2, 2026-12-13)
+
+- ✅ Decided 2026-12-14: (a), as the text has it, with no note. **14:4, *kindynos mou en cheiri mou***
+  - (a) **I am about to take my life in my hands** (now): her own act puts her in danger, as Jephthah says *I took my life in my hands* (Judges 12:3), and as she said at 4:16, *if I perish, I perish*.
+  - (b) **my danger is close at hand**: the threat is near.
+  - (c) **my danger is in my hand**: the literal wording, which leaves both open.
+  - Recommended (a), with a short note naming (b).
+
 ## Esther 10:4–13 and 11–16, the Greek additions (rendered 2026-12-09)
 
 - ✅ Decided 2026-12-09: (a), as the text has it. **15:10, *koinon to prostagma hēmōn estin***
