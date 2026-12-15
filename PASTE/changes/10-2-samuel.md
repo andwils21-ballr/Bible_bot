@@ -6,13 +6,13 @@ Changes to chapters already rendered, newest at the top. Format: CLAUDE.md, sect
 
 **Request:** Andrew, 2026-12-15: "How can the ark of the LORD come to me?" sounds weird.
 
-*Eikh yavo elai aron YHWH*, **how will the ark of the LORD come to me**. David, frightened after Uzzah's death, is asking how he can have the ark in his keeping. *Come* with a thing as its subject reads as if the ark could walk. Chronicles has the same fear with David as the one who acts (*How can I bring the ark of God home to me?*, 1 Chronicles 13:12); Samuel leaves the bringer out, and *be brought* keeps that.
+*Eikh yavo elai aron YHWH*, **how will the ark of the LORD come to me**. David, frightened after Uzzah's death, is asking how he can have the ark in his keeping. *Come* with a thing as its subject reads as if the ark could walk. Chronicles has the same fear with David as the one who acts (*How can I bring the ark of God home to me?*, 1 Chronicles 13:12); Samuel leaves the bringer out, and *be brought* keeps that; *home*, as in Chronicles, makes it read naturally (Andrew chose it over *be with me*, which loses the motion).
 
 **Choices for you:** none new.
 
 | Where | Before | After |
 |---|---|---|
-| 2 Samuel 6:9 | How can the ark of the LORD come to me? | How can the ark of the LORD be brought to me? |
+| 2 Samuel 6:9 | How can the ark of the LORD come to me? | How can the ark of the LORD be brought home to me? |
 
 ## 2 Samuel 6:3, *driving* (Bible 3, 2026-12-15)
 
