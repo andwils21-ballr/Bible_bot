@@ -2,6 +2,19 @@
 
 Changes to chapters already rendered, newest at the top. Format: CLAUDE.md, section 5.
 
+## 2 Samuel 6:3, *driving* (Bible 3, 2026-12-15)
+
+**Request:** Andrew, 2026-12-15: *driving* seems out of place in 6:3.
+
+*Nohagim*, from *nahag*, **to lead, guide**: the word for leading a flock or herd. *Driving* is right for a team of oxen but now suggests a vehicle. *Guiding* says what the two brothers do beside the cart. *Leading* would repeat v4, where Ahio *was walking in front of the ark*. The same Hebrew stands in 1 Chronicles 13:7 and was changed with it.
+
+**Choices for you:** none new.
+
+| Where | Before | After |
+|---|---|---|
+| 2 Samuel 6:3 | were driving the new cart | were guiding the new cart |
+| 1 Chronicles 13:7 | Uzza and Ahio were driving the cart | Uzza and Ahio were guiding the cart |
+
 ## Reading pass, 2 Samuel 21–24 (Bible 2, 9:16 AM CST, 2026-12-10)
 
 **Request:** the reading pass (readability item 8, with Andrew's corrections). The song of chapter 22 and the last words of 23:1–7 are poetry that reads plainly and are unchanged. Parallels in 1 Chronicles 11 and 21 take the same English. Left standing on purpose: *quench the lamp of Israel* (21:17); *Far be it from me, O LORD* (23:17), which is easy.
