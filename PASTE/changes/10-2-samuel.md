@@ -6,14 +6,14 @@ Changes to chapters already rendered, newest at the top. Format: CLAUDE.md, sect
 
 **Request:** Andrew, 2026-12-15: *driving* seems out of place in 6:3.
 
-*Nohagim*, from *nahag*, **to lead, guide**: the word for leading a flock or herd. *Driving* is right for a team of oxen but now suggests a vehicle. *Guiding* says what the two brothers do beside the cart. *Leading* would repeat v4, where Ahio *was walking in front of the ark*. The same Hebrew stands in 1 Chronicles 13:7 and was changed with it.
+*Nohagim*, from *nahag*, **to lead, guide**: the word for leading a flock or herd. *Driving* is right for a team of oxen but now suggests a vehicle. *Steering* says what the two brothers do beside the cart (Andrew chose it over *guiding*; *handling* would blur v6, where Uzzah takes hold of the ark). *Leading* would repeat v4, where Ahio *was walking in front of the ark*. The same Hebrew stands in 1 Chronicles 13:7 and was changed with it.
 
 **Choices for you:** none new.
 
 | Where | Before | After |
 |---|---|---|
-| 2 Samuel 6:3 | were driving the new cart | were guiding the new cart |
-| 1 Chronicles 13:7 | Uzza and Ahio were driving the cart | Uzza and Ahio were guiding the cart |
+| 2 Samuel 6:3 | were driving the new cart | were steering the new cart |
+| 1 Chronicles 13:7 | Uzza and Ahio were driving the cart | Uzza and Ahio were steering the cart |
 
 ## Reading pass, 2 Samuel 21–24 (Bible 2, 9:16 AM CST, 2026-12-10)
 
