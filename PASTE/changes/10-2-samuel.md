@@ -2,6 +2,20 @@
 
 Changes to chapters already rendered, newest at the top. Format: CLAUDE.md, section 5.
 
+## 2 Samuel 10 and 1 Chronicles 19, *the sons of Ammon* (Bible 2, 2026-12-17)
+
+**Request:** Andrew, 2026-12-17, on 10:6: *stench* is fine; the problem is *they*. Called *the sons of Ammon*, the people who saw they had become a stench to David read as if they were the men David had sent.
+
+*Benei Ammon* is the people, as readability item 5 says of a people called by its ancestor's name, so both chapters now say *the Ammonites* throughout (10 times in 2 Samuel 10, 11 in 1 Chronicles 19). In 10:6 the sentence now begins with them, so *they* can only be the Ammonites. The other books keep *the sons of Ammon* until Andrew rules on it.
+
+**Choices for you:** none new.
+
+| Where | Before | After |
+|---|---|---|
+| 2 Samuel 10:1, 2, 3, 6, 8, 10, 11, 14 (twice), 19 | the sons of Ammon | the Ammonites |
+| 2 Samuel 10:6 | When the sons of Ammon saw that they had made themselves a stench to David, they sent to hire soldiers | The Ammonites saw that they had made themselves a stench to David, so they sent to hire soldiers |
+| 1 Chronicles 19:1, 2, 3, 6 (twice), 7, 9, 11, 12, 15, 19 | the sons of Ammon | the Ammonites |
+
 ## 2 Samuel 10 and 1 Chronicles 19, who is who (Bible 2, 2026-12-17)
 
 **Request:** Andrew, 2026-12-17: in 10:5, which king says "Stay in Jericho"? The whole story is confusing about who sends whom, who hires the soldiers, and who attacks whom. Make it clearer.
