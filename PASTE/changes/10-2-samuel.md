@@ -2,6 +2,17 @@
 
 Changes to chapters already rendered, newest at the top. Format: CLAUDE.md, section 5.
 
+## 2 Samuel 12:24–25, who named him Jedidiah (Bible 2, 2026-12-17)
+
+**Request:** Andrew, 2026-12-17, asked why the child is named Solomon and then Jedidiah. Solomon is the name his mother gave him; Jedidiah, **beloved of the LORD**, is the name the LORD sent through Nathan. In v25 *and he called his name* left unclear whether *he* was the LORD or Nathan (readability item 5); *to call his name* keeps the name the LORD's word, given through Nathan, as the Hebrew has it. In v24, *went in to her and lay with her* missed the earlier ruling (*slept with*).
+
+**Choices for you:** none new.
+
+| Where | Before | After |
+|---|---|---|
+| 2 Samuel 12:24 | and he went in to her and lay with her | and slept with her |
+| 2 Samuel 12:25 | and sent word through Nathan the prophet, and he called his name Jedidiah | and sent word through Nathan the prophet to call his name Jedidiah |
+
 ## *The sons of Ammon*, and 2 Samuel 10:6 *knew* (Bible 2, 2026-12-17)
 
 **Request:** Andrew, 2026-12-17: *Ammonites* works, but use *the sons of Ammon* the first time it comes up, then *the Ammonites*; what matters is the telling of the story. In 10:6, *saw* implies they found out something new: "can't we just change the translation to say what it means? *The sons of Ammon knew they had made themselves a stench to David, so they sent to hire*…"
