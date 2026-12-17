@@ -2,6 +2,36 @@
 
 Changes to chapters already rendered, newest at the top. Format: CLAUDE.md, section 5.
 
+## *The sons of Ammon*, and 2 Samuel 10:6 *knew* (Bible 2, 2026-12-17)
+
+**Request:** Andrew, 2026-12-17: *Ammonites* works, but use *the sons of Ammon* the first time it comes up, then *the Ammonites*; what matters is the telling of the story. In 10:6, *saw* implies they found out something new: "can't we just change the translation to say what it means? *The sons of Ammon knew they had made themselves a stench to David, so they sent to hire*…"
+
+*Va-yir'u ki*, **they saw that**, is the Hebrew for realizing as well as seeing. Here the Ammonites have just done the deed themselves, so *knew* says what the verse means and loses nothing; 1 Chronicles 19:6 has the same words and changes with it. *The gate* and *the city* are the Ammonites' own (v14: they fled into it), and saying *their* shows they are defending their city, not attacking. Every chapter that names *the sons of Ammon* more than once now keeps it the first time and says *the Ammonites* after (Genesis, closed, has one in each chapter). The ruling is added to readability item 5.
+
+**Choices for you:** none new.
+
+| Where | Before | After |
+|---|---|---|
+| 2 Samuel 10:1 | the king of the Ammonites died | the king of the sons of Ammon died |
+| 2 Samuel 10:6 | The Ammonites saw that they had made themselves a stench to David | The Ammonites knew they had made themselves a stench to David |
+| 2 Samuel 10:8 | at the entrance of the city gate | at the entrance of their city gate |
+| 2 Samuel 10:14 | and went into the city | and went into their city |
+| 1 Chronicles 19:1 | Nahash the king of the Ammonites died | Nahash the king of the sons of Ammon died |
+| 1 Chronicles 19:6 | When the Ammonites saw that they had become a stench to David, Hanun and the Ammonites sent | The Ammonites knew they had become a stench to David, so Hanun and the Ammonites sent |
+| 1 Chronicles 19:9 | at the entrance of the city | at the entrance of their city |
+| 1 Chronicles 19:15 | and went into the city | and went into their city |
+| Deuteronomy 2:19, 37 | the sons of Ammon | the Ammonites |
+| Joshua 13:25 | the sons of Ammon | the Ammonites |
+| Judges 10:7, 9, 11, 17, 18 | the sons of Ammon | the Ammonites |
+| Judges 11:5, 6, 8, 9, 12, 13, 14, 15, 27, 28, 29, 30, 31, 32, 33, 36 | the sons of Ammon | the Ammonites |
+| Judges 12:2, 3 | the sons of Ammon | the Ammonites |
+| 2 Samuel 12:26, 31 | the sons of Ammon | the Ammonites |
+| 1 Kings 11:33 | the sons of Ammon | the Ammonites |
+| 1 Chronicles 20:3 | the sons of Ammon | the Ammonites |
+| 2 Chronicles 20:10, 22, 23 | the sons of Ammon | the Ammonites |
+| Judith 7:18 | the sons of Ammon | the Ammonites |
+| Zephaniah 2:9 | the sons of Ammon | the Ammonites |
+
 ## 2 Samuel 10 and 1 Chronicles 19, *the sons of Ammon* (Bible 2, 2026-12-17)
 
 **Request:** Andrew, 2026-12-17, on 10:6: *stench* is fine; the problem is *they*. Called *the sons of Ammon*, the people who saw they had become a stench to David read as if they were the men David had sent.

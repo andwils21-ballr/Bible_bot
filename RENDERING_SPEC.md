@@ -239,11 +239,12 @@ had to flag by hand; the reader should never meet one.
    always know who is speaking, to whom, and who is doing what; a story that
    leaves this unclear has failed. When *he* could be two people, name the one
    who acts. A people called by its
-   ancestor's name is the people (*Amalek came* → *the Amalekites came*), and
+   ancestor's name is the people (*Amalek* → *the Amalekites*;
+   *the sons of Ammon* once per chapter, then *the Ammonites*, 2026-12-17), and
    a town that acts is its people (*the leading men of Shechem*). A kinship
    word used loosely says what it means: *achinu hu* of a townsman is *He is
    one of us* (Judges 9:3); *brother* stays for brothers. Read each story
-   chapter as a newcomer, checking every speech and every *he*.
+   as a newcomer, checking every speech and *he*.
 6. **Hand, face and back idioms.** *his hand cannot reach* → *he cannot afford*;
    *favor the face of the poor* → *show favor to the poor*; *by the mouth of the
    sword* → *with the sword*; *from before the gate* → *from the gate*;
