@@ -2,6 +2,43 @@
 
 Changes to chapters already rendered, newest at the top. Format: CLAUDE.md, section 5.
 
+## 2 Samuel 10 and 1 Chronicles 19, who is who (Bible 2, 2026-12-17)
+
+**Request:** Andrew, 2026-12-17: in 10:5, which king says "Stay in Jericho"? The whole story is confusing about who sends whom, who hires the soldiers, and who attacks whom. Make it clearer.
+
+The king in v5 is David: the shamed men are his servants, and he sends men to meet them. Each verse now names who acts and who speaks, as readability item 5 asks. *Struck down before Israel* (vv15, 19) becomes *Israel had defeated them*. The section headings now tell the story. 1 Chronicles 19 tells the same story in the same words, and the same changes are made there. In the v18 note, the quotation now matches the verse.
+
+**Choices for you:** none new.
+
+| Where | Before | After |
+|---|---|---|
+| 2 Samuel 10, headings | David's Envoys Shamed; Joab and Abishai; The Battle at Helam | Hanun Shames David's Envoys; The Ammonites Hire the Arameans; The Arameans Defeated at Helam |
+| 2 Samuel 10:1 | And it came to pass after this that the king of the sons of Ammon died, and Hanun his son reigned in his place. | And it came to pass after this that the king of the sons of Ammon died, and his son Hanun became king in his place. |
+| 2 Samuel 10:2 | David said, "I will show loyal love to Hanun son of Nahash, as his father showed loyal love to me." So David sent his servants to comfort him concerning his father, and David's servants came to the land of the sons of Ammon. | David said, "I will show loyal love to Hanun son of Nahash, as his father showed loyal love to me." So David sent some of his servants to comfort Hanun over his father, and they came to the land of the sons of Ammon. |
+| 2 Samuel 10:3 | But the princes of the sons of Ammon said to Hanun their lord, "Do you think David is honoring your father because he has sent comforters to you? Has David not sent his servants to you to search out the city, to spy it out and to overthrow it?" | But the princes of the sons of Ammon said to Hanun their lord, "Do you think David is honoring your father by sending you men to comfort you? Has David not sent his servants to you to explore the city, to spy it out and to overthrow it?" |
+| 2 Samuel 10:4 | So Hanun took David's servants, shaved off half of each one's beard, cut their garments in half as far as their buttocks, and sent them away. | So Hanun seized David's servants, shaved off half of each man's beard, cut their garments off at the middle, as far as their buttocks, and sent them away. |
+| 2 Samuel 10:5 | When David was told, he sent to meet them, for the men were deeply humiliated. The king said, "Stay in Jericho until your beards grow, and then come back." | When David was told, he sent men to meet his servants, for they were deeply humiliated. King David told them, "Stay in Jericho until your beards grow back, and then come home." |
+| 2 Samuel 10:6 | When the sons of Ammon saw that they had become a stench to David, the sons of Ammon sent and hired the Arameans of Beth-rehob and the Arameans of Zobah, twenty thousand foot soldiers, the king of Maacah with a thousand men, and the men of Tob, twelve thousand men. | When the sons of Ammon saw that they had made themselves a stench to David, they sent to hire soldiers: twenty thousand foot soldiers from the Arameans of Beth-rehob and the Arameans of Zobah, the king of Maacah with a thousand men, and twelve thousand men of Tob. |
+| 2 Samuel 10:7 | When David heard it, he sent Joab and all the army, the mighty men. | When David heard of it, he sent out Joab and the whole army, the mighty men. |
+| 2 Samuel 10:8 | The sons of Ammon came out and drew up for battle at the entrance of the gate, while the Arameans of Zobah and Rehob and the men of Tob and Maacah were by themselves in the open country. | The sons of Ammon came out and drew up for battle at the entrance of the city gate, while the Arameans of Zobah and Rehob and the men of Tob and Maacah stood by themselves in the open country. |
+| 2 Samuel 10:9 | When Joab saw that the battle was set against him in front and behind, he chose some of all the chosen men of Israel and drew them up against the Arameans. | Joab saw that the enemy's battle lines were in front of him and behind him, so he chose some of the best of Israel's chosen men and drew them up to face the Arameans. |
+| 2 Samuel 10:10 | The rest of the people he put under the command of Abishai his brother, and he drew them up against the sons of Ammon. | He put the rest of the army under the command of his brother Abishai and drew them up to face the sons of Ammon. |
+| 2 Samuel 10:11 | He said, "If the Arameans are too strong for me, then come and help me. But if the sons of Ammon are too strong for you, then I will come to help you. | Joab said to Abishai, "If the Arameans are too strong for me, come and help me. But if the sons of Ammon are too strong for you, I will come and help you. |
+| 2 Samuel 10:13 | So Joab and the people who were with him drew near to battle against the Arameans, and they fled before him. | So Joab and the troops with him advanced to fight the Arameans, and the Arameans fled before him. |
+| 2 Samuel 10:14 | When the sons of Ammon saw that the Arameans had fled, they fled before Abishai and went into the city. Then Joab turned back from the sons of Ammon and came to Jerusalem. | When the sons of Ammon saw that the Arameans had fled, they fled before Abishai and went into the city. Then Joab turned back from fighting the sons of Ammon and came to Jerusalem. |
+| 2 Samuel 10:15 | When the Arameans saw that they had been struck down before Israel, they gathered together. | When the Arameans saw that Israel had defeated them, they gathered their forces together. |
+| 2 Samuel 10:16 | Hadadezer sent and brought out the Arameans who were beyond the River, and they came to Helam, with Shobach the commander of Hadadezer's army at their head. | Hadadezer sent and brought out the Arameans from beyond the River, and they came to Helam, with Shobach, the commander of Hadadezer's army, leading them. |
+| 2 Samuel 10:17 | When David was told, he gathered all Israel, crossed the Jordan and came to Helam. The Arameans drew up against David and fought with him. | When David was told, he gathered all Israel, crossed the Jordan and came to Helam. The Arameans drew up their lines to face David and fought him. |
+| 2 Samuel 10:18 | The Arameans fled before Israel, and David killed the crews of seven hundred Aramean chariots and forty thousand horsemen. He struck Shobach the commander of their army, and he died there. | The Arameans fled before Israel, and David killed the crews of seven hundred Aramean chariots and forty thousand horsemen. He also struck down Shobach, the commander of their army, and he died there. |
+| 2 Samuel 10:19 | When all the kings who were servants of Hadadezer saw that they had been struck down before Israel, they made peace with Israel and served them. So the Arameans were afraid to help the sons of Ammon any more. | When all the kings who served Hadadezer saw that Israel had defeated them, they made peace with Israel and became subject to them. After that the Arameans were afraid to help the sons of Ammon anymore. |
+| 2 Samuel 10, note on v18 | "the men of seven hundred chariots and forty thousand horsemen" | "the crews of seven hundred Aramean chariots and forty thousand horsemen" |
+| 1 Chronicles 19:5 | and he sent to meet them, for the men were deeply humiliated. The king said, "Stay in Jericho until your beards grow, and then come back." | and he sent men to meet them, for they were deeply humiliated. King David told them, "Stay in Jericho until your beards grow back, and then come home." |
+| 1 Chronicles 19:12 | Joab said, "If the Arameans | Joab said to Abishai, "If the Arameans |
+| 1 Chronicles 19:14 | drew near before the Arameans for battle, and they fled before him | advanced to fight the Arameans, and the Arameans fled before him |
+| 1 Chronicles 19:16 | When the Arameans saw that they had been struck down before Israel | When the Arameans saw that Israel had defeated them |
+| 1 Chronicles 19:18 | He also put to death Shophach the commander of the army | He also put to death Shophach, the commander of the army |
+| 1 Chronicles 19:19 | When the servants of Hadadezer saw that they had been struck down before Israel | When the servants of Hadadezer saw that Israel had defeated them |
+
 ## 2 Samuel 6:9, *come to me* (Bible 3, 2026-12-15)
 
 **Request:** Andrew, 2026-12-15: "How can the ark of the LORD come to me?" sounds weird.
