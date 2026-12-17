@@ -2,6 +2,18 @@
 
 Changes to chapters already rendered, newest at the top. Format: CLAUDE.md, section 5.
 
+## 2 Samuel 7:14, *Father*, and the note on *son of David* (Bible 2, 2026-12-17)
+
+**Request:** Andrew, 2026-12-17: add the note joining this promise to the Messiah's titles *son of David* and *Son of God*; capitalize *Father* and *He* in v14. *Father* is God, so it takes the capital, here and in the same words at 1 Chronicles 17:13. *He* is held for Andrew: in Samuel the same *he* goes on, *when he does wrong, I will discipline him*.
+
+**Choices for you:** see the chat reply of 2026-12-17 on *He*.
+
+| Where | Before | After |
+|---|---|---|
+| 2 Samuel 7:14 | I will be his father | I will be his Father |
+| 2 Samuel 7, note on v14 | the letter to the Hebrews applies the words to Jesus… the son is first of all David's heir. | the promise behind both of the Messiah's titles… (Luke 1:32; Hebrews 1:5; Romans 1:3–4)… the son is first of all David's heir, Solomon. |
+| 1 Chronicles 17:13, and its note | I will be his father | I will be his Father |
+
 ## 2 Samuel 12:24–25, who named him Jedidiah (Bible 2, 2026-12-17)
 
 **Request:** Andrew, 2026-12-17, asked why the child is named Solomon and then Jedidiah. Solomon is the name his mother gave him; Jedidiah, **beloved of the LORD**, is the name the LORD sent through Nathan. In v25 *and he called his name* left unclear whether *he* was the LORD or Nathan (readability item 5); *to call his name* keeps the name the LORD's word, given through Nathan, as the Hebrew has it. In v24, *went in to her and lay with her* missed the earlier ruling (*slept with*).
