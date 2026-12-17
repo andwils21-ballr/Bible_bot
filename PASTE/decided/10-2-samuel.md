@@ -2,6 +2,14 @@
 
 Choices Andrew has ruled on, moved here from `PASTE/renders/10-2-samuel.md` once marked ✅, under the heading of the run that raised them. Newest at the top. Format: CLAUDE.md, section 5.
 
+## 2 Samuel 7:14, *Father* and *He* (Bible 2, 2026-12-17)
+
+- ✅ Decided 2026-12-17: (a), as the text has it. **7:14, *ve-hu yihyeh li le-ven***
+  - (a) **and he shall be My son** (now): Solomon first, as the next words say, *When he does wrong, I will discipline him*; the note gives Hebrews 1:5, where the words are capitalized for Jesus.
+  - (b) **and He shall be My Son**: read as Jesus; *When he does wrong* then reads as another person, or as Jesus doing wrong.
+  - (c) **the whole verse capitalized**: the same problem as (b), said outright.
+  - Recommended (a).
+
 ## 2 Samuel 5–8 (loop, cycle 12, 1:00 PM Central, 2026-09-30)
 
 - ✅ Decided 2026-12-03: (b) **We are your own people**; applied, with 19:12–13 and 1 Chronicles 11:1 (`PASTE/changes/10-2-samuel.md`). **5:1, *hinnenu atsmekha u-vesarkha*** (found by the review of 2026-12-03)

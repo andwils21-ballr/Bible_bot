@@ -6,7 +6,7 @@ Changes to chapters already rendered, newest at the top. Format: CLAUDE.md, sect
 
 **Request:** Andrew, 2026-12-17: add the note joining this promise to the Messiah's titles *son of David* and *Son of God*; capitalize *Father* and *He* in v14. *Father* is God, so it takes the capital, here and in the same words at 1 Chronicles 17:13. *He* is held for Andrew: in Samuel the same *he* goes on, *when he does wrong, I will discipline him*.
 
-**Choices for you:** see the chat reply of 2026-12-17 on *He*.
+**Choices for you:** all decided; moved to `PASTE/decided/10-2-samuel.md`.
 
 | Where | Before | After |
 |---|---|---|
