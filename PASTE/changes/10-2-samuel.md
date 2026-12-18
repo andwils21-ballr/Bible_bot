@@ -2,6 +2,19 @@
 
 Changes to chapters already rendered, newest at the top. Format: CLAUDE.md, section 5.
 
+## 2 Samuel 13:9, *send everyone out from me* (Bible Main, 7:28 AM CST, 2026-12-18)
+
+**Request:** Andrew, 2026-12-18: "let everyone go out from me. So they went out from him" is far from how people talk; change the phrase everywhere it appears. The Hebrew is *hotsi'u kol ish me'alai*, "bring every man out from upon me": clearing the room. The same words, letter for letter, are Joseph's in Genesis 45:1, and Judges 3:19 has the second half (*va-yetse'u me'alav*, "they went out from upon him"). The searches turned up no other place. Genesis 45:1 and 2 Samuel 13:9 keep the same English, so the echo between Joseph's room and Amnon's still shows. 2 Samuel 13:17 already read "out of my presence" and is unchanged.
+
+**Choices for you:** none.
+
+| Where | Before | After |
+|---|---|---|
+| 2 Samuel 13:9 | Amnon said, "Send everyone out from me." So everyone went out from him. | Amnon said, "Send everyone out." So everyone went out. |
+| Genesis 45:1 | he called out, "Take every man out from me!" No man stood with him when | he called out, "Send everyone out!" No one stayed with him when |
+| Genesis 45, note vv1–2 | *take every man out from me*, and *no man stood with him* | *Send everyone out!*, and *no one stayed with him* |
+| Judges 3:19 | All who stood by him went out from him. | Everyone standing by him went out. |
+
 ## 2 Samuel 7:14, *Father*, and the note on *son of David* (Bible 2, 2026-12-17)
 
 **Request:** Andrew, 2026-12-17: add the note joining this promise to the Messiah's titles *son of David* and *Son of God*; capitalize *Father* and *He* in v14. *Father* is God, so it takes the capital, here and in the same words at 1 Chronicles 17:13. *He* is held for Andrew: in Samuel the same *he* goes on, *when he does wrong, I will discipline him*.
