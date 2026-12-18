@@ -396,6 +396,8 @@ strange*) reads as contempt for the reading it presents. Rewording is not the
 fix: find where else the word appears and what follows, then state the
 conclusion, or state the uncertainty as a finding that names what was checked.
 
+**Book names in full** (Andrew, 2026-12-18): *Samuel*, never *Sam*.
+
 **No curtain:** no first person about the work, no process history. Explain a
 choice from the language: the options, what each means, which one the text
 uses (Genesis 25:22).
@@ -448,9 +450,9 @@ apart:
 ## The checker
 
 Before every commit run `python3 check_chapters.py`. It checks what a program
-can: banned words, *And*, *here —* and *look —*, *Now then*, *come into*, the
-fixed terms, verse numbers, notes that talk about the translating. Fix every
-ERROR; each CHECK is a lead, fixed or explained in the report.
+can: the word rules, the fixed terms, verse numbers, notes that talk about the
+translating. Fix every ERROR; each CHECK is a lead, fixed or explained in the
+report.
 
 ## Pace
 
