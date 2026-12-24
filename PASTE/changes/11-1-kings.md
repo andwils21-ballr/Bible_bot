@@ -2,6 +2,20 @@
 
 Changes to chapters already rendered, newest at the top. Format: CLAUDE.md, section 5.
 
+## Notes added: double meanings and lost connections, 1 Kings (Bible Main, 2026-12-24)
+
+**Request:** “provide INTERESTING notes about how the books translations may have alternate meanings … or connections that may be lost after translation (like Able and Vapor...)” (Andrew, 2026-12-24)
+
+Only notes were added; no verse was changed. Each was checked against the source text.
+
+| Where | Before | After |
+|---|---|---|
+| 6, v7 | no note | "No hammer or axe or any iron tool was heard" — the altar law of Sinai, *you have waved your sword over it and profaned it* (Exodus 20:25), and of Moses, *You shall not wield any iron tool on them* (Deuteronomy 27:5) |
+| 10, v14 | no note | "six hundred and sixty-six talents of gold" — the law of the king forbids three things, too many horses, too many wives, too much *silver and gold* (Deuteronomy 17:16–17), and the story now lists all three |
+| 19, vv9, 11 | no note | "the cave… The LORD was passing by" — *ha-me'arah*, **the** cave, as though the reader knows it; On this mountain God put Moses *in the cleft of the rock* and told him what would happen *When My glory passes by* (Exodus 33:22), with the same verb, *avar* |
+| 21, v2 | no note | "a vegetable garden" — *gan yaraq*, words found together in one other place, where Moses says that Canaan is not *like the land of Egypt*, watered by foot *like a vegetable garden* (Deuteronomy 11:10) |
+| 22, v28 | no note | "Hear, all you peoples!" — *shim'u ammim kullam*, word for word the opening of another prophet's book, *Hear, you peoples, all of you* (Micah 1:2) |
+
 ## Reading pass, 1 Kings 17–22 (Bible 2, 9:25 AM CST, 2026-12-10)
 
 **Request:** the reading pass (readability item 8, with Andrew's corrections). *Gird up your loins* as an order (2 Kings 4:29; 9:1) is *Get ready*; Elijah's run in 18:46 is the act itself. 22:13 and 2 Chronicles 18:12 take the same words. Left standing on purpose: *How long will you go limping between two opinions?* (18:21) and *a sound of thin silence* (19:12), which their notes explain; *So may the gods do to me, and more also* (19:2; 20:10), the oath that recurs across books; *eat bread* (21:4–7), which is easy.

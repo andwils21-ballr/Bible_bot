@@ -2,6 +2,17 @@
 
 Changes to chapters already rendered, newest at the top. Format: CLAUDE.md, section 5.
 
+## Notes added: double meanings and lost connections, 2 Kings (Bible Main, 2026-12-24)
+
+**Request:** “provide INTERESTING notes about how the books translations may have alternate meanings … or connections that may be lost after translation (like Able and Vapor...)” (Andrew, 2026-12-24)
+
+Only notes were added; no verse was changed. Each was checked against the source text.
+
+| Where | Before | After |
+|---|---|---|
+| 3, vv20–22 | no note | "from the direction of Edom… as red as blood" — *Edom… adummim ka-dam*; *Edom*, **red** (*adom*) and **blood** (*dam*) all sound alike; The water comes from Red, looks red, and is taken for blood, and Moab runs to its death on a play of words. |
+| 6, vv17–20 | no note | "open his eyes… Strike this people with blindness… open the eyes of these men" — three prayers, one theme; who can see; *Sanverim*, **blindness**, is a word found in only one other story, the men at Lot's door (Genesis 19:11) |
+
 ## Reading pass, 2 Kings 14–25 (Bible 2, 9:36 AM CST, 2026-12-10)
 
 **Request:** the reading pass (readability item 8, with Andrew's corrections). Parallels in Isaiah 36–39, Jeremiah 52, Esther 1 and 2 Chronicles 25 kept in step. Left standing on purpose: *bond or free* (14:26), the formula of 1 Kings 14:10 and 21:21 with its note; *What is this confidence in which you trust?* (18:19), the *trust* thread the note follows; *lifted the head of Jehoiachin… ate bread before the king* (25:27–29), Joseph's words, per the note; *the rule of the god of the land* (17:26–40), the chapter's repeated *mishpat*; *men of worth* (24:14), which holds both senses of *gibborei ha-chayil*.

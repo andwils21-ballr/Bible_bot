@@ -2,6 +2,24 @@
 
 Changes to chapters already rendered, newest at the top. Format: CLAUDE.md, section 5.
 
+## Notes added: double meanings and lost connections, Jeremiah (Bible Main, 2026-12-24)
+
+**Request:** “provide INTERESTING notes about how the books translations may have alternate meanings … or connections that may be lost after translation (like Able and Vapor...)” (Andrew, 2026-12-24)
+
+Only notes were added; no verse was changed. Each was checked against the source text.
+
+| Where | Before | After |
+|---|---|---|
+| 2, v13 | no note | "the fountain of living waters" — *mayim chayyim*, **living water**, is the ordinary Hebrew for water that runs, from a spring or a stream, as against water that stands |
+| 17, v13 | no note | "Hope of Israel" — *miqveh Yisra'el*; *Miqveh* is **hope**, and it is also a **gathering of water**, a pool; *the gathering of the waters He called seas* (Genesis 1:10) |
+| 18, v11 | no note | "I am about to shape disaster" — *yotser*, **shaping**, is the word for the **potter** in vv2–6. The LORD is still speaking as the potter, and tells the clay what is now on the wheel |
+| 23, v9 | no note | "all my bones shake" — *rachafu*, a verb found in only two other places; God's breath *hovering over the face of the waters* (Genesis 1:2), and the eagle *that hovers over its young* (Deuteronomy 32:11) |
+| 31, vv18–22 | no note | "Bring me back, that I may return… after I turned… Return, virgin Israel… faithless daughter" — one root, *shuv*, **turn**, six times; To repent, to come home from exile, and even *faithless* (*shovevah*, one who keeps turning) are all the same word |
+| 36, vv23–24 | no note | "the king would cut them off… nor did they tear their garments" — one verb, *qara*, for both; the king **tore** the scroll, and did not **tear** his clothes; His father Josiah, when a scroll was read to him, *tore his clothes* (2 Kings 22:11) |
+| 46, v15 | no note | "your mighty ones" — *abbirekha*; *Abbir* is a strong man and also a **bull**, and the Hebrew verbs that follow are singular |
+| 48, v2 | no note | "In Heshbon they have planned… You too, Madmen, will be silenced" — two towns condemned by their own names; In *Cheshbon* they *chashvu*, **planned**; and *Madmen* will *tiddommi*, **be silenced**. |
+| 50, vv35–38 | no note | "A sword… A sword… A drought" — *cherev*, **sword**, five times, and then *chorev*, **drought**; the same three letters with one vowel changed |
+
 ## Reading pass, Jeremiah 25–52 (Bible 2, 1:08 PM CST, 2026-12-10)
 
 **Request:** Andrew's reading pass for common words in old senses (2026-12-09), read sentence by sentence; this finishes Jeremiah. *Given her hand* (*natenah yadah*) is the gesture of surrender, which the English reader does not know. Left standing on purpose: *chief of the slaughterers* (39–52, as in 2 Kings 25); *live as guests* (35:7, 42–44, 49:18, 33, 50:40; fixed term); 25:26 and 51:41 *Sheshach* and 31:22 *a woman encompasses a man* (their notes); 46:3 *buckler and shield*; 49:20 and 50:45 *the pasture will be horrified over them* (the Hebrew image).

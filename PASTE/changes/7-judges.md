@@ -2,6 +2,18 @@
 
 Changes to chapters already rendered, filed under the book the request started in (a word decision can reach into other books; its table lists every verse). Newest at the top. Each entry: the request, the options, and a `Where | Before | After` table.
 
+## Notes added: double meanings and lost connections, Judges (Bible Main, 2026-12-24)
+
+**Request:** “provide INTERESTING notes about how the books translations may have alternate meanings … or connections that may be lost after translation (like Able and Vapor...)” (Andrew, 2026-12-24)
+
+Only notes were added; no verse was changed. Each was checked against the source text.
+
+| Where | Before | After |
+|---|---|---|
+| 3, vv17–22 | no note | "presented the tribute… Eglon was a very fat man" — *Eglon* is from *egel*, **calf**, and *bari*, **fat**, is the word for Pharaoh's *fat* cows (Genesis 41:2) |
+| 4, v6 | no note | "Barak" — *Baraq* is **lightning**; The woman of torches sends for Lightning, and he will not go without her. |
+| 15, v19 | no note | "En-hakkore" — *Ein ha-Qore*, **the Spring of the One Who Called**, for *he called on the LORD* in v18. It is the first prayer the story gives Samson |
+
 ## Reading pass: common words in old senses, Judges 1–21 (Bible Main, 12:49 AM CST, 2026-12-10)
 
 **Request:** Second reading at reading pace (readability item 8): change only what stops a modern reader.

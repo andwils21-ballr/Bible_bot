@@ -2,6 +2,16 @@
 
 Changes to chapters already rendered, newest at the top. Format: CLAUDE.md, section 5. The entries below 2026-09-26 were added afterward, on Andrew's request, as a record of every change made to 1 Enoch 1–28 since each chapter was first rendered. They are built from the repository history, verse by verse.
 
+## Notes added: double meanings and lost connections, 1 Enoch (Bible Main, 2026-12-24)
+
+**Request:** “provide INTERESTING notes about how the books translations may have alternate meanings … or connections that may be lost after translation (like Able and Vapor...)” (Andrew, 2026-12-24)
+
+Only notes were added; no verse was changed. Each was checked against the source text.
+
+| Where | Before | After |
+|---|---|---|
+| 20, v7 | no note | "over paradise and the serpents and the cherubim" — *paradeisos* is what the Greek Genesis calls the garden of Eden (Genesis 2:8); The garden, the serpent, and the cherubim set at its gate |
+
 ## Reading pass, 1 Enoch 1–108 (Bible 2, 10:24 AM CST, 2026-12-10)
 
 **Request:** the reading pass (readability item 8, with Andrew's corrections). 1 Enoch already reads plainly; only the old *go in to* was left. Left standing on purpose: *And here — He came with ten thousands of holy ones* (1:9), the verse Jude 14 quotes; *those who hang on the Lord of Spirits* (38:2; 40:5; 46:8), the book's own phrase for dependence.

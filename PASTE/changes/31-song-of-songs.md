@@ -2,6 +2,17 @@
 
 Changes to chapters already rendered, newest at the top. Format: CLAUDE.md, section 5.
 
+## Notes added: double meanings and lost connections, Song of Songs (Bible Main, 2026-12-24)
+
+**Request:** “provide INTERESTING notes about how the books translations may have alternate meanings … or connections that may be lost after translation (like Able and Vapor...)” (Andrew, 2026-12-24)
+
+Only notes were added; no verse was changed. Each was checked against the source text.
+
+| Where | Before | After |
+|---|---|---|
+| 1, v3 | no note | "your name is oil poured out" — *shemen turaq shemekha*; *Shemen* is **oil** and *shem* is **name**, one sound inside the other |
+| 4, vv12–13 | no note | "A garden locked… Your shoots are an orchard" — *pardes*, an **orchard**, a walled park; The word came into Hebrew from Persian and is found three times in the Hebrew Bible |
+
 ## Reading pass, Song of Songs 1–8 (Bible 2, 11:38 AM CST, 2026-12-10)
 
 **Request:** Andrew's reading pass for common words in old senses (2026-12-09), read sentence by sentence. *Litter* now reads as rubbish; *mittah* is a bed or couch, and the procession in vv6–8 shows it is being carried; the v6 note follows. *Bucklers* is a word few readers know. Left standing on purpose: the refrains (*I charge you, daughters of Jerusalem*, *do not stir up or awaken love until it pleases*, *my beloved is mine*); 6:8 *secondary wives* (fixed term); 6:12 (the Hebrew is obscure); the v9 note's *litter*, which glosses the Greek word.

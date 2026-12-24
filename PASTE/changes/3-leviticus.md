@@ -2,6 +2,19 @@
 
 Changes to chapters already rendered, filed under the book the request started in (a word decision can reach into other books; its table lists every verse). Newest at the top. Each entry: the request, the options, and a `Where | Before | After` table.
 
+## Notes added: double meanings and lost connections, Leviticus (Bible Main, 2026-12-24)
+
+**Request:** “provide INTERESTING notes about how the books translations may have alternate meanings … or connections that may be lost after translation (like Able and Vapor...)” (Andrew, 2026-12-24)
+
+Only notes were added; no verse was changed. Each was checked against the source text.
+
+| Where | Before | After |
+|---|---|---|
+| 1, v2 | no note | "any of you" — *adam ki yaqriv mikkem*, **a human being of you, when he brings near**; Hebrew has *ish* for a man |
+| 10, vv1–4 | no note | "offered… Through those near Me… Come near" — one root, *qarav*, **to be near**, three times; It is the root of *qorban*, the word for an offering in chapters 1–9. Nadab and Abihu *bring near* strange fire (*va-yaqrivu*, **offered**) |
+| 12, v2 | no note | "conceives" — *tazria*, **bears seed**, the verb of the plants on the third day, *seed-bearing plants* (Genesis 1:11) |
+| 19, v4 | no note | "worthless gods" — *elilim*, which sounds like *elohim*, God, and means things of nothing; Job calls his friends *worthless physicians* with the same word (Job 13:4) |
+
 ## Reading pass: common words in old senses, Leviticus 1–27 (Bible Main, 12:40 AM CST, 2026-12-10)
 
 **Request:** Reading pass, item 8 (common words in old senses), second reading at reading pace (Bible 2, 2026-12-10: the first pass went too fast). Leviticus 1–27 read sentence by sentence. Idioms carried word for word made plain; 18:21 and 20:12/18:23 keep the meaning of the Hebrew (*le-ha'avir*, hand over; *tevel*, perversion).

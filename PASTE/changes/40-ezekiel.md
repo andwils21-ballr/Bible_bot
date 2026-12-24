@@ -2,6 +2,20 @@
 
 Changes to chapters already rendered, newest at the top. Format: CLAUDE.md, section 5.
 
+## Notes added: double meanings and lost connections, Ezekiel (Bible Main, 2026-12-24)
+
+**Request:** “provide INTERESTING notes about how the books translations may have alternate meanings … or connections that may be lost after translation (like Able and Vapor...)” (Andrew, 2026-12-24)
+
+Only notes were added; no verse was changed. Each was checked against the source text.
+
+| Where | Before | After |
+|---|---|---|
+| 7, vv2–6 | no note | "The end has come… it has awakened against you" — *qets*, **end**, five times, and then *ha-qets heqits*, **the end has awakened**; The end is spoken of as something that had been asleep, and the two words are nearly the same. |
+| 13, v3 | no note | "the foolish prophets" — *ha-nevi'im ha-nevalim*; A **prophet** is *navi* and a **fool** is *naval*, and Ezekiel sets them side by side so that the one is heard in the other. |
+| 20, v29 | no note | "'What is this high place that you go to?'" — *mah ha-bamah asher attem ha-ba'im sham*; God breaks the word *bamah*, **high place**, into *ba*, **go**, and *mah*, **what?** |
+| 26, vv4, 14 | no note | "make her a bare rock" — *Tsor*, **Tyre**, sounds like *tsur*, **rock**; The island city was named for the rock it stood on, and it will be scraped back down to its name. |
+| 33, v32 | no note | "you are like a love song" — *ke-shir agavim*; This is not the Bible's word for faithful love but the word for lust (23:5) |
+
 ## Reading pass, Ezekiel 31–48, with the shield pair (Bible 2, 1:33 PM CST, 2026-12-10)
 
 **Request:** Andrew's reading pass for common words in old senses (2026-12-09), read sentence by sentence; this finishes Ezekiel. Ezekiel 38:4 and 39:9 already render *tsinnah* and *magen* as *large shield* and *small shield*. The same pair stood as *buckler* and *shield* in three places, with *buckler* standing for a different one of the two each time, and *buckler* is a word few readers know; all three now take the wording of Ezekiel 38:4. Left standing on purpose: the measurements and terms of the temple vision (40–48); *raised My hand* (44:12, 47:14), the book's oath formula; 47:22–23 *guest* (fixed term).

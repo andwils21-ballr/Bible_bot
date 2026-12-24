@@ -2,6 +2,16 @@
 
 Changes to chapters already rendered, newest at the top. Format: CLAUDE.md, section 5.
 
+## Notes added: double meanings and lost connections, 2 Chronicles (Bible Main, 2026-12-24)
+
+**Request:** “provide INTERESTING notes about how the books translations may have alternate meanings … or connections that may be lost after translation (like Able and Vapor...)” (Andrew, 2026-12-24)
+
+Only notes were added; no verse was changed. Each was checked against the source text.
+
+| Where | Before | After |
+|---|---|---|
+| 26, v19 | no note | "blight broke out on his forehead" — *zarechah*, the verb of the sun coming up; The forehead is where the high priest wore the gold plate engraved *Holy to the LORD* |
+
 ## Reading pass, 2 Chronicles 1–36 (Bible 2, 9:40 AM CST, 2026-12-10)
 
 **Request:** the reading pass (readability item 8, with Andrew's corrections). Kings parallels kept in step. Left standing on purpose: *His heart was lifted up in the ways of the LORD* (17:6), the phrase of Uzziah's and Hezekiah's pride (26:16; 32:25), here turned to good; *between blood and blood* (19:10), the words of Deuteronomy 17:8; *May the LORD see and require it* (24:22), the word of Luke 11:50–51; *God has counseled to destroy you* (25:16), the play on *counselor* in the same verse; *he had let Judah loose* (28:19), the words of Exodus 32:25; *until the land had been paid its sabbaths* (36:21), the words of Leviticus 26:34; *destroyed all the royal seed* (22:10), as at 2 Kings 11:1; *corpses and precious things* (20:25), a Hebrew reading that needs its own note, not a wording change.

@@ -2,6 +2,19 @@
 
 Changes to chapters already rendered, newest at the top. Format: CLAUDE.md, section 5.
 
+## Notes added: double meanings and lost connections, 2 Samuel (Bible Main, 2026-12-24)
+
+**Request:** “provide INTERESTING notes about how the books translations may have alternate meanings … or connections that may be lost after translation (like Able and Vapor...)” (Andrew, 2026-12-24)
+
+Only notes were added; no verse was changed. Each was checked against the source text.
+
+| Where | Before | After |
+|---|---|---|
+| 1, v19 | no note | "Your glory, O Israel, lies slain" — *ha-tsevi*, which is both **glory** and **gazelle**, the swift animal of the hills; The song mourns its two dead as the beauty of Israel and as gazelles shot on the high places, in one word |
+| 1, v21 | no note | "the shield of Saul, no longer anointed with oil" — *beli mashiach ba-shamen*; A leather shield was oiled for battle, *Rise up, commanders; anoint the shield!* (Isaiah 21:5), and *mashiach*, **anointed**, is the word of *the LORD's anointed* (v14) |
+| 6, vv20, 22 | no note | "honored himself… undignified… held in honor" — *nikhbad… neqalloti… ikkavedah*; Honor in Hebrew is **weight**, and its opposite is to be **light** |
+| 13, vv6, 8, 10 | no note | "heart-cakes" — *levivot*, from *levav*, **heart**, with a verb made from it, *telabbev*, that is not found with this sense outside this chapter |
+
 ## 2 Samuel 13:9, *send everyone out from me* (Bible Main, 7:28 AM CST, 2026-12-18)
 
 **Request:** Andrew, 2026-12-18: "let everyone go out from me. So they went out from him" is far from how people talk; change the phrase everywhere it appears. The Hebrew is *hotsi'u kol ish me'alai*, "bring every man out from upon me": clearing the room. The same words, letter for letter, are Joseph's in Genesis 45:1, and Judges 3:19 has the second half (*va-yetse'u me'alav*, "they went out from upon him"). The searches turned up no other place. Genesis 45:1 and 2 Samuel 13:9 keep the same English, so the echo between Joseph's room and Amnon's still shows. 2 Samuel 13:17 already read "out of my presence" and is unchanged.

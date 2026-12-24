@@ -3,6 +3,16 @@
 Changes to chapters already rendered, filed under the book the request started in (a word decision can reach into other books; its table lists every verse). Newest at the top. Each entry: the request, the options, and a `Where | Before | After` table.
 
 
+## Notes added: double meanings and lost connections, Joshua (Bible Main, 2026-12-24)
+
+**Request:** “provide INTERESTING notes about how the books translations may have alternate meanings … or connections that may be lost after translation (like Able and Vapor...)” (Andrew, 2026-12-24)
+
+Only notes were added; no verse was changed. Each was checked against the source text.
+
+| Where | Before | After |
+|---|---|---|
+| 1, v1 | no note | "Joshua" — *Yehoshua*, **the LORD saves**; In the Greek Bible the name is *Iēsous*, and this book is titled with it |
+
 ## Reading pass: common words in old senses, Joshua 1–24 (Bible Main, 12:46 AM CST, 2026-12-10)
 
 **Request:** Reading pass, item 8, second reading at reading pace (Bible 2, 2026-12-10). Joshua 1–24 read sentence by sentence. Kept: *coming on in days* (13:1, 23:1–2), the Genesis formula (18:11, 24:1); *sharpened his tongue* (10:21), which matches Exodus 11:7; *the lip of the sea* (11:4), the promise image of Genesis 22:17.

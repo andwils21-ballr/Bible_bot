@@ -2,6 +2,17 @@
 
 Changes to chapters already rendered, newest at the top. Format: CLAUDE.md, section 5.
 
+## Notes added: double meanings and lost connections, Daniel (Bible Main, 2026-12-24)
+
+**Request:** “provide INTERESTING notes about how the books translations may have alternate meanings … or connections that may be lost after translation (like Able and Vapor...)” (Andrew, 2026-12-24)
+
+Only notes were added; no verse was changed. Each was checked against the source text.
+
+| Where | Before | After |
+|---|---|---|
+| 1, vv2, 9, 17 | no note | "gave" — *natan*, three times in the chapter, and God is the giver each time; He *gave* the king of Judah to Babylon, He *gave* Daniel favor with his captors, and He *gave* the four their learning |
+| 12, v3 | no note | "Those who are wise… those who make the many righteous" — *ha-maskilim* and *matsdiqei ha-rabbim*, both taken from Isaiah's servant; *My servant will act wisely* (*yaskil*, Isaiah 52:13), and *the righteous one, My servant, will make the many righteous* (Isaiah 53:11) |
+
 ## Reading pass, Daniel 1–14 (Bible 2, 1:40 PM CST, 2026-12-10)
 
 **Request:** Andrew's reading pass for common words in old senses (2026-12-09), read sentence by sentence. *Tow* follows Isaiah 1:31 and Sirach 21:9 (*tinder*); *exactor* (*noges*, the one who presses for tribute) is a word few readers know. Left standing on purpose: 2:1, 3 *his spirit was beaten* (the echo of Genesis 41:8, in its note); 5:27 *found wanting* (the phrase English still knows); 3:58 and the Song's *messengers* (fixed term); 3:57–90, the Song's refrain; 10:19 *be strong, be strong* (the Hebrew doubles it).

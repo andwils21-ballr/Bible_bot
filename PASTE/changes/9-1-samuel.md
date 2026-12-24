@@ -2,6 +2,19 @@
 
 Changes to chapters already rendered, newest at the top. Format: CLAUDE.md, section 5.
 
+## Notes added: double meanings and lost connections, 1 Samuel (Bible Main, 2026-12-24)
+
+**Request:** “provide INTERESTING notes about how the books translations may have alternate meanings … or connections that may be lost after translation (like Able and Vapor...)” (Andrew, 2026-12-24)
+
+Only notes were added; no verse was changed. Each was checked against the source text.
+
+| Where | Before | After |
+|---|---|---|
+| 16, v12 | no note | "He was ruddy" — *admoni*, a word the Bible uses of two people only; David, and Esau, *The first came out ruddy* (Genesis 25:25) |
+| 16, v23 | no note | "the spirit… Saul would find relief" — *ruach* and *ravach*; **Spirit** and **relief** are built on the same three letters; to find relief is to have room to breathe |
+| 28, vv1–2 | no note | "you will know what your servant will do… I will make you my bodyguard for life" — David's answer can be heard two ways, as loyalty or as a warning, and Achish hears loyalty; In the next chapter David does it again |
+| 28, v14 | no note | "he is wrapped in a robe" — *me'il*; Saul sees nothing; he knows Samuel by the robe; It is the word for the *little robe* his mother brought him year by year (2:19), and for the robe that tore in Saul's hand when Samuel told him the kingdom was torn from him (15:27–28). |
+
 ## *Lifted up his voice* and its kin, every book (Bible 3, 7:53 AM CST, 2026-12-11)
 
 **Request:** Andrew, 2026-12-11: "All of the phrases that say 'lifted up his voice' or something closely similar, change to yelled or screamed or cried out, or whatever you think fits each unique scenario the best."

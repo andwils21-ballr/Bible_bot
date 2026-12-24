@@ -2,6 +2,17 @@
 
 Changes to chapters already rendered, newest at the top. Format: CLAUDE.md, section 5.
 
+## Notes added: double meanings and lost connections, Ruth (Bible Main, 2026-12-24)
+
+**Request:** “provide INTERESTING notes about how the books translations may have alternate meanings … or connections that may be lost after translation (like Able and Vapor...)” (Andrew, 2026-12-24)
+
+Only notes were added; no verse was changed. Each was checked against the source text.
+
+| Where | Before | After |
+|---|---|---|
+| 1, v1 | no note | "there was a famine in the land, and a man of Bethlehem" — *Beit Lechem* is **house of bread**; The story opens with no bread in the House of Bread, and Naomi turns home when she hears that the LORD had *visited His people and given them bread* (v6). |
+| 4, vv14–15 | no note | "a redeemer… a restorer of life… better to you than seven sons" — the redeemer the women bless is not Boaz but the baby; *Meshiv nefesh*, **one who brings back life**, answers Naomi's bitter word when she came home, *the LORD has brought me back empty* (1:21), with the same verb |
+
 ## Reading pass: common words in old senses, Ruth 1–4 (Bible Main, 12:49 AM CST, 2026-12-10)
 
 **Request:** Second reading at reading pace (readability item 8): change only what stops a modern reader.

@@ -2,6 +2,25 @@
 
 Changes to chapters already rendered, newest at the top. Format: CLAUDE.md, section 5.
 
+## Notes added: double meanings and lost connections, Isaiah (Bible Main, 2026-12-24)
+
+**Request:** “provide INTERESTING notes about how the books translations may have alternate meanings … or connections that may be lost after translation (like Able and Vapor...)” (Andrew, 2026-12-24)
+
+Only notes were added; no verse was changed. Each was checked against the source text.
+
+| Where | Before | After |
+|---|---|---|
+| 21, vv11–12 | no note | "The oracle concerning Dumah… what of the night?" — *dumah* is **silence**; It stands here for Edom, whose mountain is Seir, and whose name it echoes |
+| 22, vv23–25 | no note | "a throne of honor… the whole weight of his father's house… the load" — *kavod* is both **honor** and **weight**; The peg is given a seat of honor, and the family hangs its whole *kavod* on it until it gives way |
+| 24, vv17–18 | no note | "Terror and the pit and the snare" — *pachad va-fachat va-fach*; The three words are nearly one word, as if the trap were in the sound |
+| 26, v3 | no note | "in peace, peace" — *shalom shalom*; Hebrew says a word twice to say it completely, and most Bibles print *perfect peace* |
+| 26, v21 | no note | "the earth will uncover the blood shed on it" — *dameha*, **its bloods**, the plural God used to Cain; *The voice of your brother's bloods is crying out to Me from the ground* (Genesis 4:10) |
+| 30, v33 | no note | "a Topheth… for the king" — *Topheth* was the place in the valley of Hinnom where children were burned to Molech (2 Kings 23:10) |
+| 40, v31 | no note | "will renew their strength" — *yachalifu koach*, **they will exchange strength**, the verb for changing one set of clothes for another |
+| 51, vv9, 17; 52:1 | no note | "Awake, awake… Rouse yourself, rouse yourself" — three doubled calls; In the first, the people tell God to wake up; In the next two it is said back to them |
+| 55, v1 | no note | "Come" — *hoy*; It is the word that opens Isaiah's curses, *Woe*, some twenty times; Here it is a street-seller's shout, and he is giving the goods away |
+| 61, v3 | no note | "a garland instead of ashes" — *pe'er tachat efer*, **פאר** in place of **אפר**; The two words have the same three letters |
+
 ## Reading pass, Isaiah 53–66 (Bible 2, 12:45 PM CST, 2026-12-10)
 
 **Request:** Andrew's reading pass for common words in old senses (2026-12-09), read sentence by sentence; this finishes Isaiah. *Lay to heart* follows Ecclesiastes 7:2; *moan and moan* is a doubled verb (*hagoh nehgeh*). Left standing on purpose: 53:3 *acquainted with sickness* and 53:10 *He made him sick* (their notes); 57:8 *you gazed on a hand* (the Hebrew's euphemism); 59:16 and 63:5 *appalled*; 62:10 *Go through, go through* and *build up, build up*, and 65:1 *Here I am, here I am* (the Hebrew doubles them for weight); 63:9 *envoy or messenger*.

@@ -5,6 +5,22 @@ Changes to chapters already rendered, newest at the top. Format: CLAUDE.md, sect
 
 
 
+## Notes added: double meanings and lost connections, Numbers (Bible Main, 2026-12-24)
+
+**Request:** “provide INTERESTING notes about how the books translations may have alternate meanings … or connections that may be lost after translation (like Able and Vapor...)” (Andrew, 2026-12-24)
+
+Only notes were added; no verse was changed. Each was checked against the source text.
+
+| Where | Before | After |
+|---|---|---|
+| 1, v2 | no note | "Take a count" — *se'u et rosh*, literally **lift the head**; It is what Joseph told the two prisoners Pharaoh would do |
+| 7, v10 | no note | "the dedication of the altar" — *chanukkat ha-mizbeach*; *Chanukkah*, **dedication**, is the word that later named the festival of the rededicated temple |
+| 11, vv4, 34 | no note | "felt a craving… Kibroth-hattaavah" — *hit'avu ta'avah*, **they craved a craving**, and *Qivrot ha-Ta'avah* is **the Graves of Craving** |
+| 17, v2 | no note | "a staff for each fathers' house" — *matteh* is both **staff** and **tribe**; *the tribe of Levi* in 18:2 is *matteh Levi*; The question is which *matteh* God has chosen, and twelve of them are laid in front of Him to answer it. |
+| 18, v2 | no note | "Levi… so that they may be joined to you" — *Levi… ve-yillavu*, a play on the name; Leah named her third son for it; *this time my husband will be joined to me* (Genesis 29:34) |
+| 20, vv1, 12–13 | no note | "Kadesh… to show Me holy… He showed Himself holy among them" — *Qadesh… le-haqdisheni… va-yiqqadesh*, one root, *qadash*, **holy**; At the place called Holy, Moses and Aaron do not show God to be holy, and so He shows it Himself, by judging them |
+| 22, vv23–31 | no note | "The donkey saw… Then the LORD uncovered Balaam's eyes" — three times *va-tere ha-aton*, **the donkey saw** (vv23, 25, 27), and the man hired for what he sees sees nothing until God *uncovers* his eyes, *va-yegal* |
+
 ## Reading pass: common words in old senses, Numbers 1–36 (Bible Main, 12:42 AM CST, 2026-12-10)
 
 **Request:** Reading pass, item 8, second reading at reading pace (Bible 2, 2026-12-10). Numbers 1–36 read sentence by sentence (chapter 22 was done earlier tonight). Idioms carried word for word and doubled words made plain; *be-yad Moshe* in chapter 4 brought into line with *through Moses* everywhere else in Leviticus and Numbers. Kept: *bdellium* (11:7), which matches Genesis 2:12, the only other place the word occurs.

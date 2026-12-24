@@ -2,6 +2,27 @@
 
 Changes to chapters already rendered, newest at the top. Format: CLAUDE.md, section 5.
 
+## Notes added: double meanings and lost connections, Psalms (Bible Main, 2026-12-24)
+
+**Request:** “provide INTERESTING notes about how the books translations may have alternate meanings … or connections that may be lost after translation (like Able and Vapor...)” (Andrew, 2026-12-24)
+
+Only notes were added; no verse was changed. Each was checked against the source text.
+
+| Where | Before | After |
+|---|---|---|
+| 2, v1 | no note | "the peoples plot in vain" — *yehgu*, the verb of the psalm before; *on His law he meditates day and night* (1:2); *Hagah* is to **murmur**, to say a thing over under the breath |
+| 19, v4 | no note | "their line has gone out" — *qavvam*, **their line**, the cord a builder stretches to measure; The Greek has *phthongos*, **sound**, and Paul quotes it |
+| 23, v3 | no note | "He brings back my soul… paths of righteousness" — both halves carry a second sense; *Nafshi yeshovev* is also **He brings me back to life**, as the women tell Naomi her grandson will be *a restorer of life* (Ruth 4:15) |
+| 34, v8 | no note | "Taste" — one word, *ta'am*; **taste**, and also **sense, judgment**; The title says David *changed his ta'am*, pretended to lose his senses, before the king |
+| 39, vv5–6, 11 | no note | "only a breath" — *akh kol hevel kol adam*; *Hevel*, **breath**, is the name *Abel*, and *adam*, **man**, is the name *Adam*, so the Hebrew can be heard as **every Adam is an Abel** |
+| 49, vv12, 20 | no note | "does not stay the night… without understanding" — the two verses are the same line with one letter of the verb changed; *bal yalin*, **he does not stay the night**, and *ve-lo yavin*, **he does not understand** |
+| 56, v8 | no note | "my wanderings… Your flask" — *nodi*, **my wandering**, and *nodekha*, **Your flask**, sound the same; David has counted his life in flights from place to place, and asks that every *nod* be kept in God's *nod*. |
+| 84, v6 | no note | "the Valley of Baca" — *emeq ha-bakha*, which sounds like *bekhi*, **weeping**, and the Greek translates it so; **the valley of weeping** |
+| 96, v5 | no note | "idols" — *elilim*, **worthless things**, a word made to sound like *elohim*, **gods**; The Greek says something different |
+| 126, v1 | no note | "we were like those who dream" — *ke-cholemim*; The verb *chalam* is **to dream**, and it is also **to grow strong, be well again**, as Hezekiah says when he recovers, *You restore me to health* (Isaiah 38:16) |
+| 137, v5 | no note | "let my right hand forget!" — the Hebrew stops there and does not say what the hand would forget; The singers have hung up their lyres (v2), and most Bibles fill the gap with *its skill* |
+| 144, v4 | no note | "Man is like a breath" — *adam la-hevel damah*, which is also **Adam is like Abel**; *Hevel*, **breath**, is the name of the first human being to die (Genesis 4:2) |
+
 ## Reading pass, Psalms 141–151 (Bible 2, 11:08 AM CST, 2026-12-10)
 
 **Request:** Andrew's reading pass for common words in old senses (2026-12-09), read sentence by sentence; this finishes the Psalms. Left standing on purpose: 146:2 *while I have being* (the same line as 104:33, kept in step); 146:9 *guests* and 148:2 *messengers* (fixed terms for *ger* and *mal'akh*); 141:6 and 151:3 (the Hebrew and Ge'ez are that obscure).

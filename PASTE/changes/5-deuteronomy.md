@@ -3,6 +3,18 @@
 Changes to chapters already rendered, filed under the book the request started in (a word decision can reach into other books; its table lists every verse). Newest at the top. Each entry: the request, the options, and a `Where | Before | After` table.
 
 
+## Notes added: double meanings and lost connections, Deuteronomy (Bible Main, 2026-12-24)
+
+**Request:** “provide INTERESTING notes about how the books translations may have alternate meanings … or connections that may be lost after translation (like Able and Vapor...)” (Andrew, 2026-12-24)
+
+Only notes were added; no verse was changed. Each was checked against the source text.
+
+| Where | Before | After |
+|---|---|---|
+| 27, v16 | no note | "dishonors" — *maqleh*, **makes light of**; The commandment it answers, *Honor your father and your mother* (5:16), is *kabbed*, **make heavy**, give weight to |
+| 32, vv10–11 | no note | "in the empty howling waste… hovers over its young" — *tohu… yerachef*; Both words are from the second verse of the Bible, *the earth was wild and waste… and the breath of God was hovering over the face of the waters* (Genesis 1:2) |
+| 32, v15 | no note | "Jeshurun" — *Yeshurun*, a name for Israel from *yashar*, **upright**; The song uses it with irony; the Upright One grew fat and kicked |
+
 ## Reading pass: common words in old senses, Deuteronomy 1–34 (Bible Main, 12:45 AM CST, 2026-12-10)
 
 **Request:** Reading pass, item 8, second reading at reading pace (Bible 2, 2026-12-10). Deuteronomy 1–34 read sentence by sentence. Most changes are the Hebrew doubled verb for emphasis (*shamor tishmerun*, *keep, keep*), which the readability pass turns into the plain verb with *surely*, *well*, *carefully*, *wide* or *freely*; the doubled verb-and-noun (*plaster them with plaster*); and idioms carried word for word (*your eye is evil toward*, *brings out a bad name on her*, *the kidneys of wheat*). Kept: *every standing thing* (11:6), which matches Genesis 7:4, 23; *a violent witness* (19:16), which matches Exodus 23:1. Jeremiah 19:9 echoes 28:53; Bible 2 has been told so it can match.

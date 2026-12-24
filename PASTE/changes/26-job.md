@@ -2,6 +2,21 @@
 
 Changes to chapters already rendered, newest at the top. Format: CLAUDE.md, section 5.
 
+## Notes added: double meanings and lost connections, Job (Bible Main, 2026-12-24)
+
+**Request:** “provide INTERESTING notes about how the books translations may have alternate meanings … or connections that may be lost after translation (like Able and Vapor...)” (Andrew, 2026-12-24)
+
+Only notes were added; no verse was changed. Each was checked against the source text.
+
+| Where | Before | After |
+|---|---|---|
+| 3, v8 | no note | "Let those who curse the day damn it, those who are ready to rouse Leviathan" — *orerei yom*; *Yom*, **day**, is one vowel away from *yam*, **sea**, and Leviathan lives in the sea, so the ear hears both |
+| 3, v23 | no note | "whom God has hedged in" — *va-yasekh ba'ado*; The accuser had used nearly the same words as a complaint; *Have You not put a hedge around him…?* (1:10) |
+| 23, vv8–9 | no note | "forward… backward… left… right" — *qedem, achor, semol, yamin*; A Hebrew finds his way facing the sunrise, so these are also the words for **east**, **west**, **north** and **south** |
+| 38, v31 | no note | "loosen the cords of Orion" — *Kesil*, the Hebrew name of this constellation, is the ordinary word for a **fool**, the one the Proverbs warn against |
+| 39, v13 | no note | "the wings and plumage of the stork" — *chasidah*, **stork**, is from *chesed*, **loyal love**; the Hebrew name of the bird is **the faithful one** |
+| 42, vv10, 12–13 | no note | "twice as much… He also had seven sons and three daughters" — every number of animals is exactly double what it was in 1:3: fourteen thousand sheep for seven, six thousand camels for three |
+
 ## Reading pass, Job 11–42 (Bible 2, 10:42 AM CST, 2026-12-10)
 
 **Request:** the reading pass (readability item 8, with Andrew's corrections). The poetry already reads plainly; only the LORD's challenge needed new wording, matched in both places it is spoken. Left standing on purpose: *Why should I take my flesh in my teeth* (13:14), Job's own image; *if his loins have not blessed me* (31:20), the poor man's body warmed by the fleece.
