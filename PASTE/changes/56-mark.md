@@ -2,6 +2,18 @@
 
 Changes to chapters already rendered, newest at the top. Format: CLAUDE.md, section 5.
 
+## Notes added: double meanings and lost connections, Mark (Bible Main, 2026-12-24)
+
+**Request:** “provide INTERESTING notes about how the books translations may have alternate meanings … or connections that may be lost after translation (like Able and Vapor...)” (Andrew, 2026-12-24)
+
+Only notes were added; no verse was changed. Each was checked against the source text.
+
+| Where | Before | After |
+|---|---|---|
+| 4, v39 | no note | "Be still!" — *pephimōso*, **be muzzled**, the command He gave the unclean spirit in 1:25, *phimōthēti*; He speaks to the storm as He spoke to the demon, and it obeys as fast. |
+| 6, vv39–40 | no note | "in groups on the green grass… in companies" — *symposia symposia* and *prasiai prasiai*; The first is **banquet by banquet**, and the second **garden bed by garden bed** |
+| 14, vv51–52 | no note | "left the linen cloth and fled naked" — only Mark tells it, and the young man is not named; Amos ends a list of those who cannot get away with a man like him |
+
 ## Reading pass: common words in old senses, Mark 1–16 (Bible Main, 12:52 AM CST, 2026-12-10)
 
 **Request:** Second reading at reading pace (readability item 8): change only what stops a modern reader. Mark 7:7 and 12:14 follow the Matthew 15:9 and 22:16 changes (same Greek); the Isaiah 29:13 note's quotation of Matthew 15:9 updated to match.

@@ -2,6 +2,20 @@
 
 Changes to chapters already rendered, newest at the top. Format: CLAUDE.md, section 5.
 
+## Notes added: double meanings and lost connections, John (Bible Main, 2026-12-24)
+
+**Request:** “provide INTERESTING notes about how the books translations may have alternate meanings … or connections that may be lost after translation (like Able and Vapor...)” (Andrew, 2026-12-24)
+
+Only notes were added; no verse was changed. Each was checked against the source text.
+
+| Where | Before | After |
+|---|---|---|
+| 12, v27 | no note | "'Father, save Me from this hour'?" — Greek manuscripts had no question marks; As rendered, Jesus considers the prayer and does not pray it |
+| 19, v5 | no note | "Here is the man!" — *idou ho anthrōpos*; In the Greek Bible these are the words God spoke to Samuel when Israel's first king walked into view, *There is the man of whom I spoke to you!* (1 Samuel 9:17) |
+| 19, v34 | no note | "pierced His side" — *pleura*, the **side** or **rib**, the word of the Greek Genesis for what God took from Adam while he slept, and built into a woman (Genesis 2:21–22) |
+| 20, v15 | no note | "Thinking He was the gardener" — only John says that Jesus was buried in a garden (19:41); It is the first day of the week, and a man and a woman are standing in a garden |
+| 21, v9 | no note | "a charcoal fire" — *anthrakia*, a word found in only one other place in the New Testament; the fire in the high priest's courtyard where Peter warmed himself and said three times that he did not know Jesus (18:18) |
+
 ## Reading pass: common words in old senses, John 1–21 (Bible Main, 12:54 AM CST, 2026-12-10)
 
 **Request:** Second reading at reading pace (readability item 8): change only what stops a modern reader.

@@ -2,6 +2,31 @@
 
 Changes to chapters already rendered, newest at the top. Format: CLAUDE.md, section 5.
 
+## Notes added: double meanings and lost connections, Matthew (Bible Main, 2026-12-24)
+
+**Request:** “provide INTERESTING notes about how the books translations may have alternate meanings … or connections that may be lost after translation (like Able and Vapor...)” (Andrew, 2026-12-24)
+
+Only notes were added; no verse was changed. Each was checked against the source text.
+
+| Where | Before | After |
+|---|---|---|
+| 1, v17 | no note | "fourteen generations" — Hebrew letters are also numbers, and the letters of *David*, ד‑ו‑ד, add up to fourteen; 4 + 6 + 4. The list is three sets of David's number, and to get there it is cut |
+| 3, v9 | no note | "from these stones to raise up children for Abraham" — in Hebrew **children** are *banim* and **stones** are *avanim*; The saying comes down to us in Greek, where the likeness is gone |
+| 5, v5 | no note | "inherit the earth" — Psalm 37:11, *the humble will inherit the land*; The Hebrew *erets* and the Greek *gē* both mean **land** and **earth** |
+| 5, v13 | no note | "loses its taste" — *mōranthē*, **becomes foolish**, from the same root as *You fool* in v22, and as our word *moron* |
+| 5, v18 | no note | "not one iota" — the smallest Greek letter stands for *yod*, the smallest Hebrew one, hardly more than a dot of ink |
+| 6, v24 | no note | "God and wealth" — *mamōnas*, an Aramaic word for **money, property**, left untranslated in the Greek as if it were a name |
+| 10, v25 | no note | "the master of the house Beelzebul" — *oikodespotēs*, **master of the house**; *Baal* is **master**, and *zevul* is the word Solomon used for the temple, *an exalted house* (1 Kings 8:13) |
+| 16, v19 | "bind… loose" — ended at *The same words are given to all the disciples in 18:18.* | the same note now also gives the other reading of *estai dedemenon*: *will have been bound in heaven* |
+| 21, v9 | no note | "Hosanna" — a cry for help before it was a cry of praise; It is the Hebrew *hoshi'ah na*, **save us, please**, from the psalm the crowd is singing |
+
+**Choices for you:**
+
+- **16:19 and 18:18, *estai dedemenon***
+  - (a) **whatever you bind on earth will be bound in heaven** (now): heaven confirms what is decided on earth.
+  - (b) **whatever you bind on earth will have been bound in heaven**: heaven decided first, and earth follows it.
+  - Recommend (a): both are sound. The Greek is a rare, built-up form that points toward (b), but it can also mean simply *will stand bound*, and (a) reads without a stumble. The note at 16:19 gives the reader (b).
+
 ## Reading pass: common words in old senses, Matthew 1–28 (Bible Main, 12:51 AM CST, 2026-12-10)
 
 **Request:** Second reading at reading pace (readability item 8): change only what stops a modern reader.

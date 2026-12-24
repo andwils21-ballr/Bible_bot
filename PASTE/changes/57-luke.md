@@ -2,6 +2,23 @@
 
 Changes to chapters already rendered, newest at the top. Format: CLAUDE.md, section 5.
 
+## Notes added: double meanings and lost connections, Luke (Bible Main, 2026-12-24)
+
+**Request:** “provide INTERESTING notes about how the books translations may have alternate meanings … or connections that may be lost after translation (like Able and Vapor...)” (Andrew, 2026-12-24)
+
+Only notes were added; no verse was changed. Each was checked against the source text.
+
+| Where | Before | After |
+|---|---|---|
+| 1, v35 | no note | "will overshadow you… the child to be born will be called holy" — *episkiasei*, **overshadow**, is the verb of the cloud that settled over the tent when the glory of the LORD filled it (Exodus 40:35, in the Greek) |
+| 1, vv72–73 | no note | "to show mercy… to remember… the oath" — turned back into Hebrew, the three lines are the family's three names; *John*, *Yochanan*, is **the LORD has been gracious** |
+| 12, v29 | no note | "do not be anxious" — *mē meteōrizesthe*, not the usual word (v22) but one found only here in the New Testament; **do not be up in the air** |
+| 15, v20 | no note | "was filled with compassion" — *esplanchnisthē*, from *splanchna*, the **insides**, the gut; In the Gospels it is said of Jesus, and in His stories of three people only |
+| 16, v20 | no note | "a poor man named Lazarus" — apart from Abraham in this same story, no one in Jesus' parables is given a name; *Lazaros* is the Greek form of *Eleazar*, **God has helped** |
+| 19, v2 | no note | "Zacchaeus" — *Zakchaios*, the Hebrew *Zakkai*, **pure, innocent** (Ezra 2:9 has a family of the name); The crowd calls the man named Innocent *a sinner* (v7). |
+| 19, v8 | no note | "I give to the poor… I pay back" — *didōmi… apodidōmi*, both in the present tense; As a promise, he is changed on the spot by the visit |
+| 22, v70 | no note | "You say that I am" — *hymeis legete hoti egō eimi*; It can be **You are right, I am**, or **That is your word, not Mine** |
+
 ## Reading pass: common words in old senses, Luke 1–24 (Bible Main, 12:53 AM CST, 2026-12-10)
 
 **Request:** Second reading at reading pace (readability item 8): change only what stops a modern reader.

@@ -2,6 +2,20 @@
 
 Changes to chapters already rendered, filed under the book the request started in (a word decision can reach into other books; its table lists every verse). Newest at the top. Each entry: the request, the options, and a `Where | Before | After` table.
 
+## Notes added: double meanings and lost connections, Acts (Bible Main, 2026-12-24)
+
+**Request:** “provide INTERESTING notes about how the books translations may have alternate meanings … or connections that may be lost after translation (like Able and Vapor...)” (Andrew, 2026-12-24)
+
+Only notes were added; no verse was changed. Each was checked against the source text.
+
+| Where | Before | After |
+|---|---|---|
+| 2, v24 | no note | "the pangs of death" — *ōdines*, **birth pains**; The psalm Peter has in mind says in Hebrew *The cords of death surrounded me* (Psalm 18:4) |
+| 9, vv36, 40 | no note | "Tabitha… get up" — *Tabitha* is Aramaic and *Dorcas* Greek, and both mean **gazelle**; Peter had been in another house when Jesus put the mourners out, took a dead girl by the hand and said, *Talitha koum* (Mark 5:40–41) |
+| 13, vv6–10 | no note | "Bar-Jesus… You son of the devil" — *Bar-Iēsous* is Aramaic for **son of Jesus**; Paul answers with the name he has earned; In the same breath the book changes Paul's own name |
+| 13, v18 | no note | "He put up with them" — *etropophorēsen*; One letter different, *etrophophorēsen*, it is **He carried them**, as a nurse carries a child, and that is the word of the Greek Deuteronomy for these same years |
+| 17, v18 | no note | "this babbler… a proclaimer of foreign divinities" — *spermologos*, **seed-picker**, a bird that lives on scraps, and so a man with scraps of learning |
+
 ## Reading pass: common words in old senses, Acts 1–28 (Bible Main, 12:55 AM CST, 2026-12-10)
 
 **Request:** Second reading at reading pace (readability item 8): change only what stops a modern reader.
