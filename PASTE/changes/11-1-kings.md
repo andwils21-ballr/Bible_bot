@@ -2,6 +2,14 @@
 
 Changes to chapters already rendered, newest at the top. Format: CLAUDE.md, section 5.
 
+## Leftover old phrases, 1 Kings (Bible Main, 2026-12-24)
+
+**Request:** part of Andrew's request of 2026-12-24, that the text be easier to read and lose nothing. The verse gives the LORD's words in Joshua 23:12, now *mix with*, as in Joshua 23:7.
+
+| Where | Before | After |
+|---|---|---|
+| 11:2 | You shall not go in among them, and they shall not come in among you | You shall not mix with them, and they shall not mix with you |
+
 ## Old words, 1 Kings (Bible Main, 2026-12-24)
 
 **Request:** part of Andrew's request of 2026-12-24, that the text be easier to read and lose nothing. Every word in the canon was checked against how common it is in English today; these were the ones left over from older Bibles. *Warred* is old; the same verb is *fought* in 2 Kings 13:12 and 14:15, the same formula.

@@ -2,6 +2,16 @@
 
 Changes to chapters already rendered, filed under the book the request started in (a word decision can reach into other books; its table lists every verse). Newest at the top. Each entry: the request, the options, and a `Where | Before | After` table.
 
+## Leftover old phrases, Deuteronomy (Bible Main, 2026-12-24)
+
+**Request:** part of Andrew's request of 2026-12-24, that the text be easier to read and lose nothing. *Went in to* a woman reads *slept with* everywhere (Andrew's ruling; 2 Samuel 12:24); these places had been missed. In 25:5 the brother *goes to her*, as in Genesis 38:8, *Come to your brother's wife and do the brother's duty by her*; the marriage is named next.
+
+| Where | Before | After |
+|---|---|---|
+| 21:13 | After that you may go in to her and be her husband | After that you may sleep with her and be her husband |
+| 22:13 | If a man takes a wife and goes in to her, and then hates her | If a man takes a wife and sleeps with her, and then hates her |
+| 25:5 | Her husband's brother shall go in to her and take her as his wife | Her husband's brother shall go to her and take her as his wife |
+
 ## Notes: quotations brought up to date, Deuteronomy (Bible Main, 2026-12-24)
 
 **Request:** part of Andrew's request of 2026-12-24 on the notes. Every note in the canon that quotes another verse was compared with the verse as it reads now. Only notes were changed; no verse was changed.

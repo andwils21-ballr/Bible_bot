@@ -2,6 +2,14 @@
 
 Changes to chapters already rendered, newest at the top. Format: CLAUDE.md, section 5.
 
+## Leftover old phrases, 1 Meqabyan (Bible Main, 2026-12-24)
+
+**Request:** part of Andrew's request of 2026-12-24, that the text be easier to read and lose nothing. *Went in to* a woman reads *slept with* everywhere (Andrew's ruling; 2 Samuel 12:24); these places had been missed.
+
+| Where | Before | After |
+|---|---|---|
+| 12:28 | by going in to a man's wife, and fornicating | by sleeping with another man's wife, and fornicating |
+
 ## Old words, 1 Meqabyan (Bible Main, 2026-12-24)
 
 **Request:** part of Andrew's request of 2026-12-24, that the text be easier to read and lose nothing. Every word in the canon was checked against how common it is in English today; these were the ones left over from older Bibles. *Perdition* is the old Bible word for *destruction*. The Ge'ez has *walda ḫagwəl* in 13:2 and 4, the name Paul and Jesus use, and those verses read *the son of destruction* (John 17:12; 2 Thessalonians 2:3), so the link now shows.

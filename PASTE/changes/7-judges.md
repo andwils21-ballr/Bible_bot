@@ -2,6 +2,15 @@
 
 Changes to chapters already rendered, filed under the book the request started in (a word decision can reach into other books; its table lists every verse). Newest at the top. Each entry: the request, the options, and a `Where | Before | After` table.
 
+## Leftover old phrases, Judges (Bible Main, 2026-12-24)
+
+**Request:** part of Andrew's request of 2026-12-24, that the text be easier to read and lose nothing. *Went in to* a woman reads *slept with* everywhere (Andrew's ruling; 2 Samuel 12:24); these places had been missed.
+
+| Where | Before | After |
+|---|---|---|
+| 16:1 | saw a prostitute there, and he went in to her | saw a prostitute there, and he slept with her |
+| 16, note on v21 | the town where he first went in to a prostitute | the town where he slept with a prostitute |
+
 ## Notes added: double meanings and lost connections, Judges (Bible Main, 2026-12-24)
 
 **Request:** “provide INTERESTING notes about how the books translations may have alternate meanings … or connections that may be lost after translation (like Able and Vapor...)” (Andrew, 2026-12-24)

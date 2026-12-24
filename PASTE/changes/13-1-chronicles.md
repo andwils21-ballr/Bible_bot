@@ -2,6 +2,14 @@
 
 Changes to chapters already rendered, newest at the top. Format: CLAUDE.md, section 5.
 
+## Leftover old phrase, 1 Chronicles (Bible Main, 2026-12-24)
+
+**Request:** part of Andrew's request of 2026-12-24, that the text be easier to read and lose nothing. *Over against* is old English for *opposite* (Hebrew *le-negdam*).
+
+| Where | Before | After |
+|---|---|---|
+| 5:11 | The sons of Gad lived over against them | The sons of Gad lived opposite them |
+
 ## Notes added: double meanings and lost connections, 1 Chronicles (Bible Main, 2026-12-24)
 
 **Request:** “provide INTERESTING notes about how the books translations may have alternate meanings … or connections that may be lost after translation (like Able and Vapor...)” (Andrew, 2026-12-24)

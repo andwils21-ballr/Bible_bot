@@ -2,6 +2,13 @@
 
 Changes to chapters already rendered, filed under the book the request started in (a word decision can reach into other books; its table lists every verse). Newest at the top. Each entry: the request, the options, and a `Where | Before | After` table.
 
+## Leftover old phrases, Joshua (Bible Main, 2026-12-24)
+
+**Request:** part of Andrew's request of 2026-12-24, that the text be easier to read and lose nothing. The same Hebrew verb and preposition read *mix with* in 23:7 already.
+
+| Where | Before | After |
+|---|---|---|
+| 23:12 | and you go in to them and they to you | and you mix with them and they with you |
 
 ## Notes added: double meanings and lost connections, Joshua (Bible Main, 2026-12-24)
 
