@@ -714,5 +714,256 @@
    "tier": "english-only",
    "done": 42
   }
+ ],
+ "visuals": [
+  {
+   "title": "The House of Terah",
+   "about": "The family tree behind Genesis: every wife in the covenant line comes from one family.",
+   "books": [
+    {
+     "slug": "genesis",
+     "title": "Genesis",
+     "n": 1
+    }
+   ]
+  },
+  {
+   "title": "The Journeys of the Fathers",
+   "about": "A map that moves: follow Abraham, Isaac, Jacob and Joseph from place to place.",
+   "books": [
+    {
+     "slug": "genesis",
+     "title": "Genesis",
+     "n": 2
+    }
+   ]
+  },
+  {
+   "title": "Names That Speak",
+   "about": "What a Hebrew reader hears in the names, from Adam to Jesus.",
+   "books": [
+    {
+     "slug": "genesis",
+     "title": "Genesis",
+     "n": 3
+    }
+   ]
+  },
+  {
+   "title": "Table of Nations",
+   "about": "The peoples of Genesis and Exodus as one family, from Shem, Ham and Japheth.",
+   "books": [
+    {
+     "slug": "exodus",
+     "title": "Exodus",
+     "n": 1
+    }
+   ]
+  },
+  {
+   "title": "The Camp and the Tent",
+   "about": "The camp of Israel drawn from Numbers 2, with God's tent in the middle, beside the city of Revelation 21.",
+   "books": [
+    {
+     "slug": "numbers",
+     "title": "Numbers",
+     "n": 1
+    },
+    {
+     "slug": "revelation",
+     "title": "Revelation",
+     "n": 1
+    }
+   ]
+  },
+  {
+   "title": "The Taking of Ai",
+   "about": "A picture book of Joshua 7 and 8: the defeat, the ambush and the victory.",
+   "books": [
+    {
+     "slug": "joshua",
+     "title": "Joshua",
+     "n": 1
+    }
+   ]
+  },
+  {
+   "title": "Judges, the Long Way Down",
+   "about": "The same story over and over, a little worse each time.",
+   "books": [
+    {
+     "slug": "judges",
+     "title": "Judges",
+     "n": 1
+    }
+   ]
+  },
+  {
+   "title": "The Four Houses",
+   "about": "Who is who in Samuel: the families of Eli, Samuel, Saul and David.",
+   "books": [
+    {
+     "slug": "1-samuel",
+     "title": "1 Samuel",
+     "n": 1
+    },
+    {
+     "slug": "2-samuel",
+     "title": "2 Samuel",
+     "n": 1
+    }
+   ]
+  },
+  {
+   "title": "Two Thrones",
+   "about": "The kings of Israel and Judah side by side in time, with the prophets who spoke to them.",
+   "books": [
+    {
+     "slug": "1-kings",
+     "title": "1 Kings",
+     "n": 1
+    },
+    {
+     "slug": "2-kings",
+     "title": "2 Kings",
+     "n": 1
+    }
+   ]
+  },
+  {
+   "title": "Three Cubes",
+   "about": "The inner room of the tent, the inner room of the temple, and the city of God have the same shape.",
+   "books": [
+    {
+     "slug": "1-kings",
+     "title": "1 Kings",
+     "n": 2
+    },
+    {
+     "slug": "revelation",
+     "title": "Revelation",
+     "n": 2
+    }
+   ]
+  },
+  {
+   "title": "The Year of Enoch and Jubilees",
+   "about": "A year of 364 days, where every date keeps its day of the week.",
+   "books": [
+    {
+     "slug": "jubilees",
+     "title": "Jubilees",
+     "n": 1
+    },
+    {
+     "slug": "1-enoch",
+     "title": "1 Enoch",
+     "n": 1
+    }
+   ]
+  },
+  {
+   "title": "Who Is Speaking in Job",
+   "about": "The whole argument laid out, speech by speech, so you never lose track.",
+   "books": [
+    {
+     "slug": "job",
+     "title": "Job",
+     "n": 1
+    }
+   ]
+  },
+  {
+   "title": "The Hidden Alphabet",
+   "about": "The poems that run through the Hebrew letters in order, which English cannot show.",
+   "books": [
+    {
+     "slug": "psalms",
+     "title": "Psalms",
+     "n": 1
+    },
+    {
+     "slug": "lamentations",
+     "title": "Lamentations",
+     "n": 1
+    }
+   ]
+  },
+  {
+   "title": "David's Life in the Psalms",
+   "about": "The day in Samuel, and the psalm its title ties to that day.",
+   "books": [
+    {
+     "slug": "psalms",
+     "title": "Psalms",
+     "n": 2
+    }
+   ]
+  },
+  {
+   "title": "Jeremiah in Order",
+   "about": "The chapters jump around in time. Here they are put back in order.",
+   "books": [
+    {
+     "slug": "jeremiah",
+     "title": "Jeremiah",
+     "n": 1
+    }
+   ]
+  },
+  {
+   "title": "Daniel's Kingdoms",
+   "about": "The statue, the four beasts, and the ram and the goat, lined up. Try each answer for the fourth.",
+   "books": [
+    {
+     "slug": "daniel",
+     "title": "Daniel",
+     "n": 1
+    }
+   ]
+  },
+  {
+   "title": "The Two Family Lines of Jesus",
+   "about": "Matthew's list and Luke's list: where they agree, where they part, and where they touch.",
+   "books": [
+    {
+     "slug": "matthew",
+     "title": "Matthew",
+     "n": 1
+    },
+    {
+     "slug": "luke",
+     "title": "Luke",
+     "n": 1
+    }
+   ]
+  },
+  {
+   "title": "The Family of Herod",
+   "about": "Several men called Herod, in one family tree.",
+   "books": [
+    {
+     "slug": "matthew",
+     "title": "Matthew",
+     "n": 2
+    },
+    {
+     "slug": "acts",
+     "title": "Acts",
+     "n": 1
+    }
+   ]
+  },
+  {
+   "title": "The Sevens of Revelation",
+   "about": "Seals, trumpets and bowls side by side, and the storm that grows between them.",
+   "books": [
+    {
+     "slug": "revelation",
+     "title": "Revelation",
+     "n": 3
+    }
+   ]
+  }
  ]
 }

@@ -2,6 +2,14 @@
 
 Choices Andrew has ruled on, moved here from `PASTE/renders/26-job.md` once marked ✅, under the heading of the run that raised them. Newest at the top. Format: CLAUDE.md, section 5.
 
+## Job 42 — rendered 2026-10-07, 2:13 PM CDT (book complete)
+
+- ✅ Decided 2026-12-24 (Andrew): (a), *of Me*, as the text has it. **42:7–8, *elai***
+  - Now, 42:7: *for you have not spoken of Me what is right, as My servant Job has*
+  - (a) **of Me** (now), noted.
+  - (b) **to Me**: *for you have not spoken to Me what is right, as My servant Job has*.
+  - Recommend (b) (Bible Main, 2026-12-24, after counting the speeches for the chart *Who Is Speaking in Job*). Everywhere else in Job this verb with this preposition is *speak to* (2:13; 4:2; 13:3; 41:3; 42:9), and the same verse has just used the pair for the LORD speaking *to* Job. The Greek has *enōpion mou*, *before Me*. It fits the book: the friends and Elihu never once speak to God, and Job does so in 79 verses before the storm. *Of Me* is possible (the preposition can stand for *about*), and it is what most English Bibles have.
+
 ## Job 39–41 — rendered 2026-10-07, 2:09 PM CDT
 
 - ✅ Decided 2026-11-22 (settled by the council, item 109): (a), as the text has it. **41:12, written *lo*, "not", read *lo*, "about him"**

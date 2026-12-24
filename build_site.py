@@ -150,6 +150,7 @@ def main():
     os.makedirs(os.path.join(DOCS, "data"), exist_ok=True)
 
     rail = []
+    visuals = {}        # title -> entry; one list of every chart, in book order
     for book in manifest["books"]:
         folder = os.path.join(BOOKS_DIR, f"{book['order']}-{book['slug']}")
         chapters, supps = [], []
@@ -166,6 +167,7 @@ def main():
                         "n": int(meta.get("order", 1)),
                         "title": meta.get("title", ""),
                         "html": body.strip(),
+                        "about": meta.get("about", ""),
                     })
                     continue
                 chapters.append({
@@ -181,12 +183,20 @@ def main():
                   encoding="utf-8") as f:
             json.dump({"book": book, "chapters": chapters,
                        "supplements": supps}, f, ensure_ascii=False)
+        for c in supps:
+            # A chart that belongs to two books is the same file in both, with
+            # the same title: list it once, and name both books.
+            v = visuals.setdefault(c["title"], {"title": c["title"],
+                                                "about": c["about"], "books": []})
+            v["books"].append({"slug": book["slug"], "title": book["title"],
+                               "n": c["n"]})
         rail.append({**book, "done": len([c for c in chapters
                                           if c["status"] == "rendered"])})
 
     with open(os.path.join(DOCS, "data", "manifest.json"), "w",
               encoding="utf-8") as f:
-        json.dump({"books": rail}, f, ensure_ascii=False, indent=1)
+        json.dump({"books": rail, "visuals": list(visuals.values())}, f,
+                  ensure_ascii=False, indent=1)
 
     # A fingerprint of the data, added to every data URL, so a browser holding
     # an old copy of a book fetches the new one as soon as the content changes.
@@ -234,6 +244,8 @@ SHELL = r"""<!doctype html>
   nav a.pending{color:var(--muted)}
   nav a.mk{background:rgba(200,168,106,.22);border-left-color:var(--accent)}
   nav a.mk::before{content:"\2605\00a0";color:var(--accent)}
+  nav a.vis{border-top:1px solid var(--rule);margin-top:8px;padding:12px 18px 18px}
+  nav{padding-bottom:76px}          /* so the read-aloud bar never covers the last entry */
   main{flex:1;min-width:0;padding:44px 6vw 140px;max-width:820px}
   /* a supplement is a chart, not a reading column - let it have the room */
   main.wide{max-width:1500px;padding-left:3vw;padding-right:3vw}
@@ -297,6 +309,12 @@ SHELL = r"""<!doctype html>
     margin-right:8px}
   .mkbar button:hover{border-color:var(--accent);color:var(--accent)}
   .chips a.sup{min-width:0;font-style:italic}
+  .vlist a{display:block;padding:14px 16px;margin:0 0 10px;text-decoration:none;
+           border:1px solid var(--rule);border-radius:6px;color:var(--ink)}
+  .vlist a:hover{border-color:var(--accent)}
+  .vlist b{display:block;font-size:17px;font-weight:600;color:var(--accent)}
+  .vlist span{display:block;font-size:15px;line-height:1.5;margin:2px 0 5px}
+  .vlist small{color:var(--muted);font:12.5px/1.4 ui-sans-serif,system-ui,sans-serif}
   .supp{margin:0 0 30px}
   .supp img{max-width:100%}
   a.resume{display:inline-block;padding:11px 16px;border-radius:8px;
@@ -312,7 +330,7 @@ SHELL = r"""<!doctype html>
     nav{max-height:30vh}
     #wrap{display:block}
     nav{width:auto;height:auto;position:static;border-right:0;
-        border-bottom:1px solid var(--rule);max-height:42vh}
+        border-bottom:1px solid var(--rule);max-height:42vh;padding-bottom:0}
     main{padding:28px 20px 190px}
   }
 </style>
@@ -336,7 +354,7 @@ SHELL = r"""<!doctype html>
   <span id="ptxt"></span>
 </div>
 <script>
-let BOOKS=[], cache={};
+let BOOKS=[], VIS=[], cache={};      // VIS: every chart, listed under #/visuals
 const rail=document.getElementById('rail'), view=document.getElementById('view');
 
 function markHash(){ return (say('mark')||'').split('|')[0]; }   // the bookmark you set
@@ -345,7 +363,9 @@ function drawRail(slug){
   const mk=focusSlug();     // your set bookmark's book, else the book last read
   rail.innerHTML='<h1>The Ethiopian Canon</h1>'+BOOKS.map(b=>
     `<a href="#/${b.slug}" class="${b.slug===slug?'on':''}${b.slug===mk?' mk':''}${b.done?'':' pending'}">`+
-    `${b.order}. ${b.title}<span class="ct">${b.done||'—'}</span></a>`).join('');
+    `${b.order}. ${b.title}<span class="ct">${b.done||'—'}</span></a>`).join('')+
+    `<a href="#/visuals" class="vis${slug==='visuals'?' on':''}">Visuals`+
+    `<span class="ct">${VIS.length}</span></a>`;
 }
 async function load(slug){
   if(!cache[slug]) cache[slug]=await (await fetch(`data/${slug}.json?v=__BUILD__`)).json();
@@ -413,6 +433,43 @@ function refreshMark(){
 }
 function setMark(){ keep('mark',location.hash); refreshMark(); }
 function clearMark(){ try{localStorage.removeItem('mark')}catch(e){} refreshMark(); }
+function showChart(top,s,foot){       // draw a chart between its links
+  view.innerHTML=top+(s?`<div class="supp">${s.html}</div>`
+                       :'<p class="stub">Not found.</p>')+foot;
+  // innerHTML leaves a script inert; a chart that moves (the Joshua map) needs it run
+  view.querySelectorAll('.supp script').forEach(o=>{
+    const n=document.createElement('script');
+    for(const a of o.attributes) n.setAttribute(a.name,a.value);
+    n.textContent=o.textContent; o.replaceWith(n);
+  });
+  window.scrollTo(0,0); stop(); P.q=[]; bar.classList.remove('on');
+}
+const inBooks=v=>v.books.map(b=>`<a href="#/${b.slug}">${b.title}</a>`).join(' and ');
+async function visuals(ch){            // the Visuals tab: its list, then one at a time
+  // Addresses are #/visuals/s1, s2... in book order. Keep the s: the Genesis map
+  // reads the address, and shows its print version without it.
+  if(!ch){
+    view.innerHTML=`<h1>Visuals</h1><p class="lede">${VIS.length} charts, maps and `+
+      'pictures. Each one also comes after the last chapter of its book.</p>'+
+      '<div class="vlist">'+VIS.map((v,i)=>`<a href="#/visuals/s${i+1}"><b>${v.title}</b>`+
+        `<span>${v.about}</span><small>${v.books.map(b=>b.title).join(' and ')}</small></a>`
+      ).join('')+'</div>';
+    window.scrollTo(0,0);
+    if(innerWidth<=760) view.scrollIntoView({block:'start'});
+    return;
+  }
+  const i=Number(ch.slice(1))-1, v=VIS[i], b=v&&v.books[0];
+  const s=b&&(await load(b.slug)).supplements.find(x=>x.n===b.n);
+  const cell=(j,cls,label)=>VIS[j]
+    ? `<a class="${cls}" href="#/visuals/s${j+1}"><small>${label}</small><b>${VIS[j].title}</b></a>`:'';
+  showChart('<div class="chips">'+VIS.map((x,j)=>
+      `<a href="#/visuals/s${j+1}" class="sup${j===i?' on':''}">${x.title}</a>`).join('')+'</div>',
+    s,(v?`<p class="lede">Goes with ${inBooks(v)}.</p>`:'')+'<div class="pager">'+
+      cell(i-1,'pv','Previous')+'<a class="up" href="#/visuals"><small>All</small><b>Visuals</b></a>'+
+      cell(i+1,'nx','Next')+'</div>');
+  const c=view.querySelector('.supp');       // on a phone, start at the chart itself
+  if(innerWidth<=760 && c) c.scrollIntoView({block:'start'});
+}
 async function route(){
   const [,slug,ch]=(location.hash||'').replace(/^#/,'').split('/');
   view.classList.toggle('wide',/^s\d+$/.test(ch||''));   // charts get the full width
@@ -427,6 +484,7 @@ async function route(){
       `<p class="lede">${done} of ${all} chapters rendered.</p>`+resumeLink();
     return;
   }
+  if(slug==='visuals') return visuals(ch);
   const d=await load(slug);
   if(!ch){
     view.innerHTML=`<h1>${d.book.title}</h1><p class="lede">`+
@@ -437,9 +495,7 @@ async function route(){
   if(/^s\d+$/.test(ch)){                              // a supplement, not a chapter
     const sl=d.supplements||[], si=sl.findIndex(x=>'s'+x.n===ch), s=sl[si];
     const sp=sl[si-1], sn=sl[si+1];                  // Genesis has two: a chart, then a map
-    view.innerHTML=chips(d,ch)+
-      (s?`<div class="supp">${s.html}</div>`:'<p class="stub">Not found.</p>')+
-      `<div class="pager">`+
+    showChart(chips(d,ch),s,`<div class="pager">`+
       (sp ? `<a class="pv" href="#/${slug}/s${sp.n}"><small>Previous</small><b>${sp.title}</b></a>`
       : d.chapters.length
         ? `<a class="pv" href="#/${slug}/${d.chapters[d.chapters.length-1].n}">`+
@@ -448,14 +504,7 @@ async function route(){
       `<a class="up" href="#/${slug}">`+
       `<small>All</small><b>${d.book.title}</b></a>`+
       (s && sn ? `<a class="nx" href="#/${slug}/s${sn.n}"><small>Next</small><b>${sn.title}</b></a>` : '')+
-      `</div>`;
-    // innerHTML leaves a script inert; a chart that moves (the Joshua map) needs it run
-    view.querySelectorAll('.supp script').forEach(o=>{
-      const n=document.createElement('script');
-      for(const a of o.attributes) n.setAttribute(a.name,a.value);
-      n.textContent=o.textContent; o.replaceWith(n);
-    });
-    window.scrollTo(0,0); stop(); P.q=[]; bar.classList.remove('on');
+      `</div>`);
     keep('last','#/'+slug+'/'+ch);
     return;
   }
@@ -603,8 +652,9 @@ function resumeLink(){
     if(!h) return '';
     const [,slug,ch]=h.split('/'); if(!slug||!ch) return '';
     const b=BOOKS.find(x=>x.slug===slug); if(!b) return '';
+    const s=VIS.find(v=>v.books.some(x=>x.slug===slug && 's'+x.n===ch));
     return `<p class="lede"><a class="resume" href="${h}">`+
-           `${label} &middot; ${b.title} ${ch}</a></p>`;
+           `${label} &middot; ${b.title} ${s?'&middot; '+s.title:ch}</a></p>`;
   };
   const m=markHash(), l=say('last');
   return one(m,'Your bookmark')+(l&&l!==m?one(l,'Continue reading'):'');
@@ -614,7 +664,7 @@ function resumeLink(){
 let restoring=false;
 addEventListener('scroll',()=>{
   if(restoring) return;
-  const h=location.hash; if(h.split('/').length<3) return;
+  const h=location.hash; if(h.split('/').length<3||/^#\/visuals/.test(h)) return;
   keep('pos', h+'|'+Math.round(scrollY));
 },{passive:true});
 function restoreScroll(){
@@ -628,9 +678,11 @@ function restoreScroll(){
 
 addEventListener('hashchange',route);
 (async()=>{
-  BOOKS=(await (await fetch('data/manifest.json?v=__BUILD__')).json()).books;
+  const m=await (await fetch('data/manifest.json?v=__BUILD__')).json();
+  BOOKS=m.books; VIS=m.visuals||[];
   // a fresh open goes to the bookmarked chapter, unless the link names a chapter
-  const back=(location.hash||'').split('/').length<3 && (markHash()||say('last'));
+  const back=(location.hash||'').split('/').length<3 && location.hash!=='#/visuals'
+             && (markHash()||say('last'));
   if(back && back!==location.hash){ history.replaceState(null,'',back); }
   await route();
   if(back) restoreScroll();

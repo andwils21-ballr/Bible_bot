@@ -143,5 +143,11 @@ with Andrew apart from render work where it can.
   draws a supplement with no web address, which the map and the book take as
   print mode (the book shows every page), and it puts the book's pictures into
   the page itself.
+- **The Visuals tab** (Andrew, 2026-12-24) sits after the last book in the site's
+  book list. `build_site.py` fills it from every `books/*/S*.md`, in book order;
+  a new visual appears there by itself. Give its front matter an `about:` line,
+  the one sentence shown in the list. A visual filed in two books is listed once
+  if both files have the same `title:`. Its addresses are `#/visuals/s1`, `s2`…;
+  keep the *s* and number, because the Genesis map reads the address.
 - **The website caches by a content fingerprint**, so a normal refresh shows
   new chapters once GitHub Pages has deployed.
