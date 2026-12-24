@@ -9,7 +9,7 @@
   6. ✅ *Built 2026-12-24, after Psalms 151, beside The Hidden Alphabet.* **David's Life in the Psalms.** Thirteen psalms have titles that name a moment in David's life (3, 7, 18, 34, 51, 52, 54, 56, 57, 59, 60, 63, 142), with Psalm 151 after them, set beside the chapters of Samuel.
   7. ✅ *Built 2026-12-24, after Job 42.* **Who Is Speaking in Job.** Three rounds of speeches as bars, one for each speaker. The friends run out of words: in the last round Bildad has six verses (chapter 25) and Zophar has none.
   8. ✅ *Built 2026-12-24, after Numbers 36 and Revelation 22.* **The Camp and the Tent (Numbers 2–3).** Three tribes on each side, the Levites inside them, the tent in the middle; beside it the city with three gates on each side (Revelation 21:12–13).
-  9. **Three Cubes.** The inner room of Solomon's temple, twenty cubits each way (1 Kings 6:20), and the New Jerusalem, its length and width and height equal (Revelation 21:16): the whole city is the Most Holy Place.
+  9. ✅ *Built 2026-12-24, after 1 Kings 22 and Revelation 22.* **Three Cubes.** The inner room of Solomon's temple, twenty cubits each way (1 Kings 6:20), and the New Jerusalem, its length and width and height equal (Revelation 21:16): the whole city is the Most Holy Place.
   10. **Judges, the Long Way Down.** Years of oppression and years of rest: 8 and 40, 18 and 80, 20 and 40, 7 and 40. After Gideon (8:28) the land is never said to have rest again.
   11. **Jeremiah in Order.** The chapters are not in time order; the dated ones laid out by king and year.
   12. **Daniel's Kingdoms (Daniel 2, 7 and 8).** The statue, the beasts, and the ram and goat side by side, marking what the text names (Babylon, Media and Persia, Greece) and what it leaves unnamed.
