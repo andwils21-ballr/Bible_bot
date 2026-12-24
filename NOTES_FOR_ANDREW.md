@@ -11,7 +11,7 @@
   8. ✅ *Built 2026-12-24, after Numbers 36 and Revelation 22.* **The Camp and the Tent (Numbers 2–3).** Three tribes on each side, the Levites inside them, the tent in the middle; beside it the city with three gates on each side (Revelation 21:12–13).
   9. ✅ *Built 2026-12-24, after 1 Kings 22 and Revelation 22.* **Three Cubes.** The inner room of Solomon's temple, twenty cubits each way (1 Kings 6:20), and the New Jerusalem, its length and width and height equal (Revelation 21:16): the whole city is the Most Holy Place.
   10. ✅ *Built 2026-12-24, after Judges 21.* **Judges, the Long Way Down.** Years of oppression and years of rest: 8 and 40, 18 and 80, 20 and 40, 7 and 40. After Gideon (8:28) the land is never said to have rest again.
-  11. **Jeremiah in Order.** The chapters are not in time order; the dated ones laid out by king and year.
+  11. ✅ *Built 2026-12-24, after Jeremiah 52.* **Jeremiah in Order.** The chapters are not in time order; the dated ones laid out by king and year.
   12. **Daniel's Kingdoms (Daniel 2, 7 and 8).** The statue, the beasts, and the ram and goat side by side, marking what the text names (Babylon, Media and Persia, Greece) and what it leaves unnamed.
   13. **The Year of Enoch and Jubilees.** The 364-day year (1 Enoch 72:32; Jubilees 6:32), exactly fifty-two weeks, so a feast falls on the same weekday every year. Only a Bible with these books needs this one.
   14. **The Sevens of Revelation.** Seals, trumpets and bowls; the seventh seal opens into the seven trumpets (8:1–2).
