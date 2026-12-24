@@ -2,6 +2,14 @@
 
 Changes to chapters already rendered, newest at the top. Format: CLAUDE.md, section 5.
 
+## Notes: quotations brought up to date, 2 Meqabyan (Bible Main, 2026-12-24)
+
+**Request:** part of Andrew's request of 2026-12-24 on the notes. Every note in the canon that quotes another verse was compared with the verse as it reads now. Only notes were changed; no verse was changed.
+
+| Where | Before | After |
+|---|---|---|
+| 10, note | And now please come and curse this people for me | Now please come and curse this people for me |
+
 ## Reading pass, 2 Meqabyan 1–21 (Bible 2, 10:37 AM CST, 2026-12-10)
 
 **Request:** the reading pass (readability item 8, with Andrew's corrections). The book already reads plainly.

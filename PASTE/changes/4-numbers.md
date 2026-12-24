@@ -2,8 +2,14 @@
 
 Changes to chapters already rendered, newest at the top. Format: CLAUDE.md, section 5.
 
+## Notes: quotations brought up to date, Numbers (Bible Main, 2026-12-24)
 
+**Request:** part of Andrew's request of 2026-12-24 on the notes. Every note in the canon that quotes another verse was compared with the verse as it reads now. Only notes were changed; no verse was changed.
 
+| Where | Before | After |
+|---|---|---|
+| 9, note | *a bone of Him shall not be broken* | *Not one of His bones will be broken* |
+| 23, note | *your seed shall be as the dust of the earth*, which *if a man could count*, could be counted | *I will make your seed like the dust of the earth, so that if a man could count the dust of the earth, then your seed also could be counted* |
 
 ## Notes added: double meanings and lost connections, Numbers (Bible Main, 2026-12-24)
 

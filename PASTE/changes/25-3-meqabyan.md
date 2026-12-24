@@ -2,6 +2,14 @@
 
 Changes to chapters already rendered, newest at the top. Format: CLAUDE.md, section 5.
 
+## Notes: quotations brought up to date, 3 Meqabyan (Bible Main, 2026-12-24)
+
+**Request:** part of Andrew's request of 2026-12-24 on the notes. Every note in the canon that quotes another verse was compared with the verse as it reads now. Only notes were changed; no verse was changed.
+
+| Where | Before | After |
+|---|---|---|
+| 5, note | according to what they had done | according to their works |
+
 ## Reading pass, 3 Meqabyan 1–10 (Bible 2, 10:41 AM CST, 2026-12-10)
 
 **Request:** the reading pass (readability item 8, with Andrew's corrections). Read in full; no wording read as stumbling, so nothing was changed. The repeated line in 2:5–6 is left as rendered.

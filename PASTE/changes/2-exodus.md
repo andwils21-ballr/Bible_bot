@@ -2,6 +2,16 @@
 
 Changes to chapters already rendered, filed under the book the request started in (a word decision can reach into other books; its table lists every verse). Newest at the top. Each entry: the request, the options, and a `Where | Before | After` table.
 
+## Notes: quotations brought up to date, Exodus (Bible Main, 2026-12-24)
+
+**Request:** part of Andrew's request of 2026-12-24 on the notes. Every note in the canon that quotes another verse was compared with the verse as it reads now. Only notes were changed; no verse was changed.
+
+| Where | Before | After |
+|---|---|---|
+| 3, note | *God will surely visit you, and bring you up from this land* | *God will surely attend to you, and bring you up from this land* |
+| 1, note | *a great and numerous nation* | *a great and mighty nation* |
+| 32, note | where *the LORD regretted that He had made man* | where *the LORD was sorry that He had made humankind* |
+
 ## Reading pass: common words in old senses, Exodus 1–40 (Bible Main, 9:15 AM CST, 2026-12-10)
 
 **Request:** Second reading at reading pace (readability item 8): change only what stops a modern reader. Exodus is closed, so only who-is-who and broken grammar; noted renderings (*Who and who*, *grown horns*, *toward the sea*, the unfinished 18:11 and 19:25) stand.

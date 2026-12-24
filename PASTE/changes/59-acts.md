@@ -2,6 +2,15 @@
 
 Changes to chapters already rendered, filed under the book the request started in (a word decision can reach into other books; its table lists every verse). Newest at the top. Each entry: the request, the options, and a `Where | Before | After` table.
 
+## Notes: quotations brought up to date, Acts (Bible Main, 2026-12-24)
+
+**Request:** part of Andrew's request of 2026-12-24 on the notes. Every note in the canon that quotes another verse was compared with the verse as it reads now. Only notes were changed; no verse was changed.
+
+| Where | Before | After |
+|---|---|---|
+| 4, note | The stone the builders rejected has become the cornerstone | The stone that the builders rejected has become the head of the corner |
+| 8, note | the Spirit of the LORD will carry you I know not where | the Spirit of the LORD will carry you off who knows where |
+
 ## Notes added: double meanings and lost connections, Acts (Bible Main, 2026-12-24)
 
 **Request:** “provide INTERESTING notes about how the books translations may have alternate meanings … or connections that may be lost after translation (like Able and Vapor...)” (Andrew, 2026-12-24)

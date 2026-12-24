@@ -2,6 +2,17 @@
 
 Changes to chapters already rendered, newest at the top. Format: CLAUDE.md, section 5.
 
+## Notes: quotations brought up to date, Isaiah (Bible Main, 2026-12-24)
+
+**Request:** part of Andrew's request of 2026-12-24 on the notes. Every note in the canon that quotes another verse was compared with the verse as it reads now. Only notes were changed; no verse was changed.
+
+| Where | Before | After |
+|---|---|---|
+| 7, note | half of each one's beard | half of each man's beard |
+| 25, note | and death shall be no more | and death will be no more |
+| 65, note | I have held out My hands | I have spread out My hands |
+| 57, note | You shall not give any of your children to pass over to Molech | You shall not hand over any of your children to Molech |
+
 ## Notes added: double meanings and lost connections, Isaiah (Bible Main, 2026-12-24)
 
 **Request:** “provide INTERESTING notes about how the books translations may have alternate meanings … or connections that may be lost after translation (like Able and Vapor...)” (Andrew, 2026-12-24)

@@ -2,6 +2,15 @@
 
 Changes to chapters already rendered, newest at the top. Format: CLAUDE.md, section 5.
 
+## Notes: quotations brought up to date, 1 Meqabyan (Bible Main, 2026-12-24)
+
+**Request:** part of Andrew's request of 2026-12-24 on the notes. Every note in the canon that quotes another verse was compared with the verse as it reads now. Only notes were changed; no verse was changed.
+
+| Where | Before | After |
+|---|---|---|
+| 24, note | lay along the valley like locusts for number, and their camels could not be counted | lay along the valley as many as locusts, and their camels could not be counted |
+| 36, note | "Abraham believed God, and it was counted to him as righteousness" | "Abraham believed God, and because of this it was counted to him as righteousness" |
+
 ## Reading pass, 1 Meqabyan 1–36 (Bible 2, 10:32 AM CST, 2026-12-10)
 
 **Request:** the reading pass (readability item 8, with Andrew's corrections). The book already reads plainly in its own sermon style.

@@ -2,6 +2,24 @@
 
 Changes to chapters already rendered, newest at the top. Format: CLAUDE.md, section 5. The entries below 2026-09-26 were added afterward, on Andrew's request, as a record of every change made to 1 Enoch 1–28 since each chapter was first rendered. They are built from the repository history, verse by verse.
 
+## Notes: quotations brought up to date, 1 Enoch (Bible Main, 2026-12-24)
+
+**Request:** part of Andrew's request of 2026-12-24 on the notes. Every note in the canon that quotes another verse was compared with the verse as it reads now. Only notes were changed; no verse was changed.
+
+| Where | Before | After |
+|---|---|---|
+| 100, note | up to the horses' bridles, for a distance of sixteen hundred stadia | as high as the horses' bridles, for sixteen hundred stadia |
+| 106, note | and His eyes like a flame of fire | and His eyes were like a flame of fire |
+| 108, note | To him who overcomes I will grant to sit with Me on My throne, as I also overcame and sat with My Father on His throne | The one who overcomes, I will give him a place to sit with Me on My throne, as I also overcame and sat down with My Father on His throne |
+| 46, note | His head and His hair were white like wool | His head and His hair were white like white wool |
+| 47, note | until You judge and avenge our blood | before You judge and avenge our blood |
+| 47, note | the books were opened, and another book was opened, which is the book of life | books were opened. Another book was opened, which is the book of life |
+| 61, note | Rise and measure the temple of God and the altar, and those who worship in it | Get up and measure the temple of God and the altar, and those who worship there |
+| 86, note | I saw a star fallen from heaven to the earth | I saw a star that had fallen from heaven to the earth |
+| 97, note | I am rich, and have become wealthy, and need nothing | I am rich; I have prospered, and I need nothing |
+| 90, note | and He opened those books" | and opened those books" |
+| 5, note | "there is no peace for you" | "there will be no peace for you" |
+
 ## Notes added: double meanings and lost connections, 1 Enoch (Bible Main, 2026-12-24)
 
 **Request:** “provide INTERESTING notes about how the books translations may have alternate meanings … or connections that may be lost after translation (like Able and Vapor...)” (Andrew, 2026-12-24)

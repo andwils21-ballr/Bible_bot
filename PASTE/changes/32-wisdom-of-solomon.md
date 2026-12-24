@@ -2,6 +2,14 @@
 
 Changes to chapters already rendered, newest at the top. Format: CLAUDE.md, section 5.
 
+## Notes: quotations brought up to date, Wisdom of Solomon (Bible Main, 2026-12-24)
+
+**Request:** part of Andrew's request of 2026-12-24 on the notes. Every note in the canon that quotes another verse was compared with the verse as it reads now. Only notes were changed; no verse was changed.
+
+| Where | Before | After |
+|---|---|---|
+| 16, note | a person does not live on bread alone | a person shall not live on bread alone |
+
 ## Reading pass, Wisdom of Solomon 1–19 (Bible 2, 11:45 AM CST, 2026-12-10)
 
 **Request:** Andrew's reading pass for common words in old senses (2026-12-09), read sentence by sentence. *Slips* (cuttings) and *bastard* read today in other senses; *terribly* now means *badly*, so 6:5 keeps the word as an adjective in its old force; *want* in 16:3–4 is the hunger of the quail story; *the last of condemnation* is its end or full measure. Left standing on purpose: *visitation* (3:7, 3:13, 14:11, 19:15), the book's term for God's coming to judge or reward; 19:10 *their stay as guests* (fixed term); 2:7 *flower of the air*; 7:22–23, the list of wisdom's qualities.

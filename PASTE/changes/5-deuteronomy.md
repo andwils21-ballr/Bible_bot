@@ -2,6 +2,13 @@
 
 Changes to chapters already rendered, filed under the book the request started in (a word decision can reach into other books; its table lists every verse). Newest at the top. Each entry: the request, the options, and a `Where | Before | After` table.
 
+## Notes: quotations brought up to date, Deuteronomy (Bible Main, 2026-12-24)
+
+**Request:** part of Andrew's request of 2026-12-24 on the notes. Every note in the canon that quotes another verse was compared with the verse as it reads now. Only notes were changed; no verse was changed.
+
+| Where | Before | After |
+|---|---|---|
+| 32, note | *Rejoice, nations, with His people* | *Rejoice, Gentiles, with His people* |
 
 ## Notes added: double meanings and lost connections, Deuteronomy (Bible Main, 2026-12-24)
 

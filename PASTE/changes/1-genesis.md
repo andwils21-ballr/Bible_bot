@@ -2,6 +2,14 @@
 
 Changes to chapters already rendered, filed under the book the request started in (a word decision can reach into other books; its table lists every verse). Newest at the top. Each entry: the request, the options, and a `Where | Before | After` table.
 
+## Notes: quotations brought up to date, Genesis (Bible Main, 2026-12-24)
+
+**Request:** part of Andrew's request of 2026-12-24 on the notes. Every note in the canon that quotes another verse was compared with the verse as it reads now. Only notes were changed; no verse was changed.
+
+| Where | Before | After |
+|---|---|---|
+| 24, note | "a gold ring… two bracelets" | "a gold nose-ring… two bracelets" |
+
 ## Reading pass: common words in old senses, Genesis 1–50 (Bible Main, 9:13 AM CST, 2026-12-10)
 
 **Request:** Second reading at reading pace (readability item 8): change only what stops a modern reader. Genesis is closed, so only who-is-who, rule breaks and one provable error (32:26, speakers swapped against the Hebrew and the chapter's own note).

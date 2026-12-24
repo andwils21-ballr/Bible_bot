@@ -4,6 +4,14 @@ Changes to chapters already rendered, newest at the top. Format: CLAUDE.md, sect
 
 **Asmara repair progress** (JUBILEES_REPAIR_LOOP.md): done: 1–50. Complete.
 
+## Notes: quotations brought up to date, Jubilees (Bible Main, 2026-12-24)
+
+**Request:** part of Andrew's request of 2026-12-24 on the notes. Every note in the canon that quotes another verse was compared with the verse as it reads now. Only notes were changed; no verse was changed.
+
+| Where | Before | After |
+|---|---|---|
+| 20, note | he may charge his sons | he may command his sons |
+| 26, note | "you will sin a complete sin to death" | "you will commit a complete sin, one that leads to death" |
 
 ## Reading pass, Jubilees 37–50 (Bible 2, 9:42 AM CST, 2026-12-10)
 

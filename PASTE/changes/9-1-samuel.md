@@ -2,6 +2,17 @@
 
 Changes to chapters already rendered, newest at the top. Format: CLAUDE.md, section 5.
 
+## Notes: quotations brought up to date, 1 Samuel (Bible Main, 2026-12-24)
+
+**Request:** part of Andrew's request of 2026-12-24 on the notes. Every note in the canon that quotes another verse was compared with the verse as it reads now. Only notes were changed; no verse was changed.
+
+| Where | Before | After |
+|---|---|---|
+| 16, note | the lords of Shechem | the leading men of Shechem |
+| 13, note | Jonathan's armor-bearer says *I am with you, as your heart is* (14:7) | Jonathan's armor-bearer says *I am with you*, **according to your heart** (14:7) |
+| 15, note | and of Saul's *I listened to their voice* (v24) | and of Saul, who *listened to their voice* (v24) |
+| 10, note | And this shall be the sign to you" | This shall be the sign to you" |
+
 ## Notes added: double meanings and lost connections, 1 Samuel (Bible Main, 2026-12-24)
 
 **Request:** “provide INTERESTING notes about how the books translations may have alternate meanings … or connections that may be lost after translation (like Able and Vapor...)” (Andrew, 2026-12-24)

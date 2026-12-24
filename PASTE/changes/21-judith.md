@@ -2,6 +2,14 @@
 
 Changes to chapters already rendered, newest at the top. Format: CLAUDE.md, section 5.
 
+## Notes: quotations brought up to date, Judith (Bible Main, 2026-12-24)
+
+**Request:** part of Andrew's request of 2026-12-24 on the notes. Every note in the canon that quotes another verse was compared with the verse as it reads now. Only notes were changed; no verse was changed.
+
+| Where | Before | After |
+|---|---|---|
+| 3, note | for *all peoples, nations and languages* to worship | for all *peoples, nations and languages* to worship |
+
 ## Reading pass, Judith 1–16 (Bible 2, 10:26 AM CST, 2026-12-10)
 
 **Request:** the reading pass (readability item 8, with Andrew's corrections). Left standing on purpose: *Her sandal ravished his eyes* (16:9), the song's own strong word; *no man knew her* (16:22), the plain old idiom for marriage.
