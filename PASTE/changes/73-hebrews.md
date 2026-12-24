@@ -2,6 +2,19 @@
 
 Changes to chapters already rendered, newest at the top. Format: CLAUDE.md, section 5.
 
+## Notes added: double meanings and lost connections, Hebrews (Bible Main, 2026-12-24)
+
+**Request:** “provide INTERESTING notes about how the books translations may have alternate meanings … or connections that may be lost after translation (like Able and Vapor...)” (Andrew, 2026-12-24)
+
+Only notes were added; no verse was changed. Each was checked against the source text.
+
+| Where | Before | After |
+|---|---|---|
+| 2, v10 | no note | "the founder of their salvation" — *archēgos*, the one who goes **first** and leads the way; In the Greek of Numbers it is the word for each *chief* sent ahead to scout the land (Numbers 13:2), and for the man the people wanted when they lost heart |
+| 4, v12 | no note | "able to judge the thoughts" — *kritikos*, found only here in the New Testament, and the word English borrowed as *critic* |
+| 5, v8 | no note | "He learned obedience through what He suffered" — in Greek the two verbs rhyme, *emathen… epathen*, **He learned… He suffered**, one letter apart in sound |
+| 10, v20 | no note | "the new and living way" — *prosphatos* in common use is **new, fresh**, as of grapes (Numbers 6:3, in the Greek); Taken by its parts it is **freshly slain** |
+
 ## Council item 103 applied (Bible 2, 3:23 PM CST, 2026-11-22)
 
 **Request:** council item 103, settled 2026-11-17: `μέτοχοι` is *companions* as at 1:9; `πειρασθείς… πειραζομένοις` is the root of 3:8–9's *testing*.

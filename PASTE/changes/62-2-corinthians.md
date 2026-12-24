@@ -2,6 +2,17 @@
 
 Changes to chapters already rendered, newest at the top. Format: CLAUDE.md, section 5.
 
+## Notes added: double meanings and lost connections, 2 Corinthians (Bible Main, 2026-12-24)
+
+**Request:** “provide INTERESTING notes about how the books translations may have alternate meanings … or connections that may be lost after translation (like Able and Vapor...)” (Andrew, 2026-12-24)
+
+Only notes were added; no verse was changed. Each was checked against the source text.
+
+| Where | Before | After |
+|---|---|---|
+| 1, v22 | no note | "as a pledge" — *arrabōn* is a Hebrew word, *eravon*, that traders carried into Greek; the first payment, or the thing left in hand until the rest is paid |
+| 4, v6 | no note | "Light will shine out of darkness" — no verse says exactly this; It joins the first day, *"Light — be." And light was* (Genesis 1:3), to Isaiah's promise to *the people who walked in darkness*, whose Greek has the same words, *phōs lampsei*, **light will shine** (Isaiah 9:2) |
+
 ## Reading pass: common words in old senses, 2 Corinthians 1–13 (Bible Main, 12:57 AM CST, 2026-12-10)
 
 **Request:** Second reading at reading pace (readability item 8): change only what stops a modern reader.

@@ -2,6 +2,25 @@
 
 Changes to chapters already rendered, newest at the top. Format: CLAUDE.md, section 5.
 
+## Notes added: double meanings and lost connections, 1 Corinthians (Bible Main, 2026-12-24)
+
+**Request:** “provide INTERESTING notes about how the books translations may have alternate meanings … or connections that may be lost after translation (like Able and Vapor...)” (Andrew, 2026-12-24)
+
+Only notes were added; no verse was changed. Each was checked against the source text.
+
+| Where | Before | After |
+|---|---|---|
+| 3, v9 | no note | "we are God's fellow workers" — *theou esmen synergoi*; It can mean that they work **together with God**, or that they work together and **belong to God**, as the field and the building do |
+| 4, v13 | no note | "the scum of the world" — *perikatharmata*, what is scrubbed off when something is made clean; In the Greek Bible the word is found in one other place, where the Hebrew has *kofer*, **ransom** |
+| 15, v8 | no note | "as to one born out of time" — *tō ektrōmati*, **the miscarriage**, a child born dead; It is the word Aaron uses of Miriam's ruined skin, *like a dead thing… when it comes out of its mother's womb* (Numbers 12:12), and Job of himself, *Or why was I not like a hidden stillborn child* (Job 3:16) |
+
+**Choices for you:**
+
+- **15:8, *tō ektrōmati***
+  - (a) **Last of all, as to one born out of time, He appeared also to me** (now): the King James wording. Today it sounds like someone who came late.
+  - (b) **Last of all, as to a stillborn child, He appeared also to me**: a child born dead. It is the word in the Greek of Numbers 12:12 and Job 3:16, where our text has *a hidden stillborn child*.
+  - Recommend (b): it is what the word means each time the Greek Bible uses it, it reads without a stumble, and it puts back the force of what Paul says about himself.
+
 ## Reading pass: common words in old senses, 1 Corinthians 1–16 (Bible Main, 12:56 AM CST, 2026-12-10)
 
 **Request:** Second reading at reading pace (readability item 8): change only what stops a modern reader.

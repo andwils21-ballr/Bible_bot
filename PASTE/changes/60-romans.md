@@ -2,6 +2,19 @@
 
 Changes to chapters already rendered, newest at the top. Format: CLAUDE.md, section 5.
 
+## Notes added: double meanings and lost connections, Romans (Bible Main, 2026-12-24)
+
+**Request:** “provide INTERESTING notes about how the books translations may have alternate meanings … or connections that may be lost after translation (like Able and Vapor...)” (Andrew, 2026-12-24)
+
+Only notes were added; no verse was changed. Each was checked against the source text.
+
+| Where | Before | After |
+|---|---|---|
+| 2, v29 | no note | "A Jew… His praise" — a pun that only Hebrew can hear; *Jew*, *Yehudi*, comes from *Judah*, and Leah named Judah from the verb that means to **praise** or **thank** |
+| 5, v1 | no note | "we have peace with God" — *echomen*, **we have**; With a long *o* in place of the short one, *echōmen*, it is **let us have**, and the edition marks the word as a place where manuscripts differ |
+| 6, v17 | no note | "the pattern of teaching to which you were handed over" — the reader expects the teaching to be handed to them; Paul turns it around; *Typos* is the mark or **mold** left by a blow, and *handed over* is the verb he used three times in chapter 1, when God *handed them over* to their desires (1:24, 26, 28) |
+| 12, v2 | no note | "be transformed" — *metamorphousthe*, from which English has *metamorphosis*; The Gospels use it of one moment only, when Jesus *was transfigured* on the mountain and *His face shone like the sun* (Matthew 17:2; Mark 9:2) |
+
 ## Reading pass: common words in old senses, Romans 1–16 (Bible Main, 8:08 AM CST, 2026-12-09)
 
 **Request:** Andrew, 2026-12-09, readability item 8 (`COUNCIL.md`, Review cursors): read each sentence as someone hearing it today; where they would pause on a common word used in an old sense, say it as they would. Never trade for a less common word.
