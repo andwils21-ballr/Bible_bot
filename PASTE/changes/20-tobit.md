@@ -2,6 +2,16 @@
 
 Changes to chapters already rendered, newest at the top. Format: CLAUDE.md, section 5.
 
+## Notes added: double meanings and lost connections, Tobit (Bible Main, 2026-12-24)
+
+**Request:** “provide INTERESTING notes about how the books translations may have alternate meanings … or connections that may be lost after translation (like Able and Vapor...)” (Andrew, 2026-12-24)
+
+Only notes were added; no verse was changed. Each was checked against the source text.
+
+| Where | Before | After |
+|---|---|---|
+| 5, v13 | no note | "I am Azarias, son of Ananias" — the angel gives a false name that is true; *Azariah* is Hebrew for **the LORD has helped**, and *Ananiah* for **the LORD has been gracious** |
+
 ## Reading pass, Tobit 1–14 (Bible 2, 10:26 AM CST, 2026-12-10)
 
 **Request:** the reading pass (readability item 8, with Andrew's corrections). Tobit already reads plainly.

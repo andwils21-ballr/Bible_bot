@@ -2,6 +2,16 @@
 
 Changes to chapters already rendered, newest at the top. Format: CLAUDE.md, section 5.
 
+## Notes added: double meanings and lost connections, Sirach (Bible Main, 2026-12-24)
+
+**Request:** “provide INTERESTING notes about how the books translations may have alternate meanings … or connections that may be lost after translation (like Able and Vapor...)” (Andrew, 2026-12-24)
+
+Only notes were changed; no verse was changed.
+
+| Where | Before | After |
+|---|---|---|
+| 6, v22 | "wisdom is like her name": said that the play on words does not show | the play on words is now given: *musar*, **discipline** and **removed** |
+
 ## Reading pass, Sirach 45–51 (Bible 2, 12:12 PM CST, 2026-12-10)
 
 **Request:** Andrew's reading pass for common words in old senses (2026-12-09), read sentence by sentence; this finishes Sirach. 45:8's *periskelē* is the Greek of Exodus 28:42, which reads *linen undergarments*. *Committed offense* follows the *offend* rule; *lays to heart* follows Ecclesiastes 7:2. 51:6 had a capital *My* in mid-sentence for the speaker himself. Left standing on purpose: 51:6 *my soul gave praise even to death* (the Greek has *ēnesen*, *praised*); 47:19 *You laid your loins beside women* (the image); 48:17 and 50:3 (the Greek is obscure); 51:10 *the Father of my lord*.

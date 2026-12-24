@@ -2,6 +2,16 @@
 
 Changes to chapters already rendered, newest at the top. Format: CLAUDE.md, section 5.
 
+## Notes added: double meanings and lost connections, Esther (Bible Main, 2026-12-24)
+
+**Request:** “provide INTERESTING notes about how the books translations may have alternate meanings … or connections that may be lost after translation (like Able and Vapor...)” (Andrew, 2026-12-24)
+
+Only notes were changed; no verse was changed.
+
+| Where | Before | After |
+|---|---|---|
+| 2, v7 | "Hadassah, that is Esther": ended with the Greek reading | adds that *Esther* is close to *astir*, **I will hide**, in a book whose Hebrew never names God |
+
 ## Spot-check follow-up, Esther 14–16 (Bible 2, 2026-12-14)
 
 **Request:** the fixes found in the spot check of 2026-12-13 (`PASTE/spot-checks/2026-12-13.md`). The Greek repeats *hyperēphania*, **pride** (13:12, 14; 14:16), *akmē*, **height** (15:5, 7), and *metebalen*, **changed** (15:7, 8); the text now keeps each. The 14:17 note said the Hebrew is silent on what Esther ate, but 2:9 gives her portions. Andrew decided 14:4 on 2026-12-14: (a), as the text has it, with no note (`PASTE/decided/22-esther.md`).

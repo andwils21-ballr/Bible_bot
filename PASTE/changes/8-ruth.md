@@ -10,6 +10,7 @@ Only notes were added; no verse was changed. Each was checked against the source
 
 | Where | Before | After |
 |---|---|---|
+| 3, v11 | the note quoted Proverbs 31:10 as *A woman of worth, who can find?* | the note quotes it as our text has it, *A capable wife, who can find?* |
 | 1, v1 | no note | "there was a famine in the land, and a man of Bethlehem" — *Beit Lechem* is **house of bread**; The story opens with no bread in the House of Bread, and Naomi turns home when she hears that the LORD had *visited His people and given them bread* (v6). |
 | 4, vv14–15 | no note | "a redeemer… a restorer of life… better to you than seven sons" — the redeemer the women bless is not Boaz but the baby; *Meshiv nefesh*, **one who brings back life**, answers Naomi's bitter word when she came home, *the LORD has brought me back empty* (1:21), with the same verb |
 

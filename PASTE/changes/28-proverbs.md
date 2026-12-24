@@ -2,6 +2,16 @@
 
 Changes to chapters already rendered, newest at the top. Format: CLAUDE.md, section 5.
 
+## Notes added: double meanings and lost connections, Proverbs (Bible Main, 2026-12-24)
+
+**Request:** “provide INTERESTING notes about how the books translations may have alternate meanings … or connections that may be lost after translation (like Able and Vapor...)” (Andrew, 2026-12-24)
+
+Only notes were added; no verse was changed. Each was checked against the source text.
+
+| Where | Before | After |
+|---|---|---|
+| 5, vv19, 20, 23 | no note | "be captivated… be captivated… goes astray" — one Hebrew verb, *shagah*, all three times; to **reel**, to lose one's way; It is the verb for the man led astray by drink (20:1) |
+
 ## Reading pass, Proverbs 23–24 (Bible 2, 11:24 AM CST, 2026-12-10)
 
 **Request:** Andrew's reading pass for common words in old senses (2026-12-09), read sentence by sentence; this finishes Proverbs (chapters 25–31 are the book of Reproof). No change. Left standing on purpose: 23:7 *as he thinks within himself, so is he* (the Hebrew is obscure); 24:14 *wisdom is such to your soul* (points back to the honey of v13); 24:21 *those who are given to change*; 24:26 *kisses the lips* (the image).

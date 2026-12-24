@@ -2,6 +2,17 @@
 
 Changes to chapters already rendered, newest at the top. Format: CLAUDE.md, section 5.
 
+## Notes added: double meanings and lost connections, 1 Chronicles (Bible Main, 2026-12-24)
+
+**Request:** “provide INTERESTING notes about how the books translations may have alternate meanings … or connections that may be lost after translation (like Able and Vapor...)” (Andrew, 2026-12-24)
+
+Only notes were added; no verse was changed. Each was checked against the source text.
+
+| Where | Before | After |
+|---|---|---|
+| 4, v18 | no note | "Bithiah the daughter of Pharaoh" — *Bityah*, **daughter of the LORD**; In a long list of fathers and sons stands an Egyptian princess who married into Judah |
+| 13, vv2, 11 | no note | "let us send word far and wide… the LORD had broken out against Uzza" — one Hebrew verb, *parats*, **to break out**, runs through these three chapters, and English has to change it each time |
+
 ## Reading pass, 1 Chronicles 1–29 (Bible 2, 9:38 AM CST, 2026-12-10)
 
 **Request:** the reading pass (readability item 8, with Andrew's corrections). Parallels in Samuel and Kings were matched in earlier runs; the 2 Chronicles verses below share the same words. Left standing on purpose: *men of worth* (*gibborei chayil*, throughout the lists), which holds both *warrior* and *man of standing*; *guests* (22:2; 29:15), the fixed term for *ger*; *to lift up his horn* (25:5), whose meaning is uncertain (exalting Heman, or the horn he played); *to fill his hand* (29:5), the ordination words the note follows; *every shaping of the thoughts* (28:9; 29:18), the word of Genesis 6:5.
