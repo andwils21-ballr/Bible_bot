@@ -2,6 +2,15 @@
 
 Changes to chapters already rendered, newest at the top. Format: CLAUDE.md, section 5.
 
+## 1 Corinthians 15:8, *a stillborn child* (Bible Main, 2026-12-24)
+
+**Request:** Andrew, 2026-12-24: the choice below, (b).
+
+| Where | Before | After |
+|---|---|---|
+| 15:8 | Last of all, as to one born out of time, He appeared also to me. | Last of all, as to a stillborn child, He appeared also to me. |
+| 15, note on v8 | *one born out of time* | *a stillborn child*; the old wording is named and explained |
+
 ## Notes added: double meanings and lost connections, 1 Corinthians (Bible Main, 2026-12-24)
 
 **Request:** “provide INTERESTING notes about how the books translations may have alternate meanings … or connections that may be lost after translation (like Able and Vapor...)” (Andrew, 2026-12-24)
@@ -16,7 +25,7 @@ Only notes were added; no verse was changed. Each was checked against the source
 
 **Choices for you:**
 
-- **15:8, *tō ektrōmati***
+- ✅ Decided 2026-12-24: (b). **15:8, *tō ektrōmati***
   - (a) **Last of all, as to one born out of time, He appeared also to me** (now): the King James wording. Today it sounds like someone who came late.
   - (b) **Last of all, as to a stillborn child, He appeared also to me**: a child born dead. It is the word in the Greek of Numbers 12:12 and Job 3:16, where our text has *a hidden stillborn child*.
   - Recommend (b): it is what the word means each time the Greek Bible uses it, it reads without a stumble, and it puts back the force of what Paul says about himself.

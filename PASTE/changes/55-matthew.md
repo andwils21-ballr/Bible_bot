@@ -22,7 +22,7 @@ Only notes were added; no verse was changed. Each was checked against the source
 
 **Choices for you:**
 
-- **16:19 and 18:18, *estai dedemenon***
+- ✅ Decided 2026-12-24: (a), as the text has it. **16:19 and 18:18, *estai dedemenon***
   - (a) **whatever you bind on earth will be bound in heaven** (now): heaven confirms what is decided on earth.
   - (b) **whatever you bind on earth will have been bound in heaven**: heaven decided first, and earth follows it.
   - Recommend (a): both are sound. The Greek is a rare, built-up form that points toward (b), but it can also mean simply *will stand bound*, and (a) reads without a stumble. The note at 16:19 gives the reader (b).

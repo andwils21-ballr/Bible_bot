@@ -2,6 +2,20 @@
 
 Changes to chapters already rendered, newest at the top. Format: CLAUDE.md, section 5.
 
+## *A woman of worth*, everywhere the same words stand (Bible Main, 2026-12-24)
+
+**Request:** Andrew, 2026-12-24: the choice below, (b). A ruling covers the same words everywhere: Sirach has *gynē andreia*, the Greek for *eshet chayil* in Proverbs 12:4 and in the poem.
+
+| Where | Before | After |
+|---|---|---|
+| Reproof 7:10 | A capable wife, who can find? Her worth is far above jewels. | A woman of worth, who can find? Her price is far above jewels. |
+| Reproof 7:29 | Many daughters have done capably | Many daughters have done worthily |
+| Reproof 7, note on vv10–31 | A capable wife | A woman of worth; the blessing on Boaz (Ruth 4:11) added |
+| Proverbs 12:4 | A capable wife is her husband's crown | A woman of worth is her husband's crown |
+| Sirach 26:2 | A capable wife gladdens her husband | A woman of worth gladdens her husband |
+| Sirach 28:15 | has driven out capable wives | has driven out women of worth |
+| Ruth 3, note on v11; Didascalia 3, note on v1 | A capable wife | A woman of worth |
+
 ## Notes added: double meanings and lost connections, Reproof (Tegsat) (Bible Main, 2026-12-24)
 
 **Request:** “provide INTERESTING notes about how the books translations may have alternate meanings … or connections that may be lost after translation (like Able and Vapor...)” (Andrew, 2026-12-24)
@@ -14,7 +28,7 @@ Only notes were changed; no verse was changed.
 
 **Choices for you:**
 
-- **Proverbs 31:10 and 12:4 (31:10 is Reproof 7:10 here), *eshet chayil***
+- ✅ Decided 2026-12-24: (b). **Proverbs 31:10 and 12:4 (31:10 is Reproof 7:10 here), *eshet chayil***
   - (a) **A capable wife, who can find? Her worth is far above jewels.** (now), and *A capable wife is her husband's crown* (12:4).
   - (b) **A woman of worth, who can find? Her price is far above jewels.**, *A woman of worth is her husband's crown* (12:4), and in 31:29 *Many daughters have done worthily*.
   - (c) **A woman of valor, who can find?**: nearest to the soldier's word in the Hebrew.

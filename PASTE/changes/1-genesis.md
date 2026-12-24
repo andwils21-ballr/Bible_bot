@@ -2,6 +2,14 @@
 
 Changes to chapters already rendered, filed under the book the request started in (a word decision can reach into other books; its table lists every verse). Newest at the top. Each entry: the request, the options, and a `Where | Before | After` table.
 
+## Genesis 31:27, *timbrel* (Bible Main, 2026-12-24)
+
+**Request:** Andrew, 2026-12-24: change *timbrel* to *tambourine*. The Hebrew word (*tof*) is *tambourine* everywhere else.
+
+| Where | Before | After |
+|---|---|---|
+| 31:27 | with timbrel and with lyre | with tambourine and with lyre |
+
 ## Leftover old phrases, Genesis (Bible Main, 2026-12-24)
 
 **Request:** part of Andrew's request of 2026-12-24, that the text be easier to read and lose nothing. The note quotes Deuteronomy 25:5; it follows the new wording there.

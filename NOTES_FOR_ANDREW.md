@@ -15,7 +15,7 @@
   12. **Daniel's Kingdoms (Daniel 2, 7 and 8).** The statue, the beasts, and the ram and goat side by side, marking what the text names (Babylon, Media and Persia, Greece) and what it leaves unnamed.
   13. **The Year of Enoch and Jubilees.** The 364-day year (1 Enoch 72:32; Jubilees 6:32), exactly fifty-two weeks, so a feast falls on the same weekday every year. Only a Bible with these books needs this one.
   14. **The Sevens of Revelation.** Seals, trumpets and bowls; the seventh seal opens into the seven trumpets (8:1–2).
-- **2026-12-24, three small things in the closed books, for Andrew's yes or no (Bible Main).** Nothing was changed.
+- ✅ *Decided 2026-12-24: Exodus 32:25 left alone; Genesis 31:27 changed to* tambourine. **2026-12-24, three small things in the closed books, for Andrew's yes or no (Bible Main).**
   - **Exodus 32:25, a note that is missing.** *Moses saw the people, that they were let loose — for Aaron had let them loose*: the second *let loose* is spelled with exactly the letters of *Pharaoh* (*פרעה*). The people have just left Pharaoh, and Aaron has "pharaohed" them. Only the Hebrew shows it.
   - **Genesis 31:27**, *with timbrel and with lyre*: the same Hebrew word (*tof*) is *tambourine* everywhere else, Exodus 15:20 included.
   - **Genesis 38**, a quotation in the note on v8 was brought into line with Deuteronomy 25:5 (*shall go to her*); that one is done, since a note must match the text.
