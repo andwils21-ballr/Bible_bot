@@ -19,8 +19,8 @@ Reports on newly rendered chapters, newest at the top. Format: CLAUDE.md, sectio
 - **42:7–8, *elai***
   - Now, 42:7: *for you have not spoken of Me what is right, as My servant Job has*
   - (a) **of Me** (now), noted.
-  - (b) **to Me**.
-  - No recommendation was given.
+  - (b) **to Me**: *for you have not spoken to Me what is right, as My servant Job has*.
+  - Recommend (b) (Bible Main, 2026-12-24, after counting the speeches for the chart *Who Is Speaking in Job*). Everywhere else in Job this verb with this preposition is *speak to* (2:13; 4:2; 13:3; 41:3; 42:9), and the same verse has just used the pair for the LORD speaking *to* Job. The Greek has *enōpion mou*, *before Me*. It fits the book: the friends and Elihu never once speak to God, and Job does so in 79 verses before the storm. *Of Me* is possible (the preposition can stand for *about*), and it is what most English Bibles have.
 
 **Noted:** the Greek adds a closing passage after 42:17 (Job will rise again; he is Jobab of Edom). Not rendered; the note mentions it.
 
