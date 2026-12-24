@@ -9,6 +9,7 @@ Changes to chapters already rendered, newest at the top. Format: CLAUDE.md, sect
 | Where | Before | After |
 |---|---|---|
 | 11:2 | You shall not go in among them, and they shall not come in among you | You shall not mix with them, and they shall not mix with you |
+| 11, note on vv1–2 | You shall not go in among them… | You shall not mix with them… |
 
 ## Old words, 1 Kings (Bible Main, 2026-12-24)
 

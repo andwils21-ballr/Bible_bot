@@ -4,11 +4,11 @@ Changes to chapters already rendered, newest at the top. Format: CLAUDE.md, sect
 
 ## Leftover old phrase, Numbers (Bible Main, 2026-12-24)
 
-**Request:** part of Andrew's request of 2026-12-24, that the text be easier to read and lose nothing. *By reason of* is old English for *because of*.
+**Request:** part of Andrew's request of 2026-12-24, that the text be easier to read and lose nothing. *By reason of* is an old phrase; the Hebrew is *al*, *on account of*.
 
 | Where | Before | After |
 |---|---|---|
-| 6:11 | because he sinned by reason of the dead | because he sinned through the dead |
+| 6:11 | because he sinned by reason of the dead | because he sinned on account of the dead |
 
 ## Notes: quotations brought up to date, Numbers (Bible Main, 2026-12-24)
 
