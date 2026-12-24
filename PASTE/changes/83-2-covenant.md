@@ -2,6 +2,14 @@
 
 Changes to chapters already rendered, newest at the top. Format: CLAUDE.md, section 5.
 
+## Old words, 2nd Book of the Covenant (Bible Main, 2026-12-24)
+
+**Request:** part of Andrew's request of 2026-12-24, that the text be easier to read and lose nothing. Every word in the canon was checked against how common it is in English today; these were the ones left over from older Bibles. *Hungered* is old.
+
+| Where | Before | After |
+|---|---|---|
+| 49:2 | while they hungered and thirsted | while they were hungry and thirsty |
+
 ## Reading pass: common words in old senses, 2nd Book of the Covenant (Bible Main, 8:13 AM CST, 2026-12-09)
 
 **Request:** Andrew, 2026-12-09, readability item 8 (`COUNCIL.md`, Review cursors): read each sentence as someone hearing it today; where they would pause on a common word used in an old sense, say it as they would. Never trade for a less common word.

@@ -2,6 +2,16 @@
 
 Changes to chapters already rendered, newest at the top. Format: CLAUDE.md, section 5.
 
+## Old words, 2 Meqabyan (Bible Main, 2026-12-24)
+
+**Request:** part of Andrew's request of 2026-12-24, that the text be easier to read and lose nothing. Every word in the canon was checked against how common it is in English today; these were the ones left over from older Bibles. *Perdition* is the old Bible word for *destruction*; 9:22 now matches the verse its own note quotes, *broad the road that leads to destruction* (Matthew 7:13). *Pigs* is the word everywhere else.
+
+| Where | Before | After |
+|---|---|---|
+| 9:22 | which leads to perdition | which leads to destruction |
+| 20:12 | carry into perdition | carry into destruction |
+| 9:21 | swine and camel | pigs and camels |
+
 ## Notes: quotations brought up to date, 2 Meqabyan (Bible Main, 2026-12-24)
 
 **Request:** part of Andrew's request of 2026-12-24 on the notes. Every note in the canon that quotes another verse was compared with the verse as it reads now. Only notes were changed; no verse was changed.

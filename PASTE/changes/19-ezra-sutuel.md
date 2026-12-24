@@ -2,6 +2,14 @@
 
 Changes to chapters already rendered, newest at the top. Format: CLAUDE.md, section 5.
 
+## Old words, Ezra Sutuel (Bible Main, 2026-12-24)
+
+**Request:** part of Andrew's request of 2026-12-24, that the text be easier to read and lose nothing. Every word in the canon was checked against how common it is in English today; these were the ones left over from older Bibles. *Travail* is old; the Latin is *laborem*, toil.
+
+| Where | Before | After |
+|---|---|---|
+| 5:35 | the travail of Jacob | the toil of Jacob |
+
 ## Reading pass, Ezra Sutuel 3–14 (Bible 2, 10:25 AM CST, 2026-12-10)
 
 **Request:** the reading pass (readability item 8, with Andrew's corrections). The book already reads plainly; chapters 1–2 and 15–16 have no rendered text.

@@ -2,6 +2,15 @@
 
 Changes to chapters already rendered, newest at the top. Format: CLAUDE.md, section 5.
 
+## Old words, Jeremiah (Bible Main, 2026-12-24)
+
+**Request:** part of Andrew's request of 2026-12-24, that the text be easier to read and lose nothing. Every word in the canon was checked against how common it is in English today; these were the ones left over from older Bibles. *Ravening* is old and is not the Hebrew, which has *mashchit*, destroying; *sated* is *satisfied* in 50:10 and 50:19, the same verb.
+
+| Where | Before | After |
+|---|---|---|
+| 46:10 | devour and be sated | devour and be satisfied |
+| 2:30 | like a ravening lion | like a destroying lion |
+
 ## Notes: quotations brought up to date, Jeremiah (Bible Main, 2026-12-24)
 
 **Request:** part of Andrew's request of 2026-12-24 on the notes. Every note in the canon that quotes another verse was compared with the verse as it reads now. Only notes were changed; no verse was changed.

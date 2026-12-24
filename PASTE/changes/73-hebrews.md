@@ -2,6 +2,14 @@
 
 Changes to chapters already rendered, newest at the top. Format: CLAUDE.md, section 5.
 
+## Old words, Hebrews (Bible Main, 2026-12-24)
+
+**Request:** part of Andrew's request of 2026-12-24, that the text be easier to read and lose nothing. Every word in the canon was checked against how common it is in English today; these were the ones left over from older Bibles. *Exhort* is old; the same verb is *encouraging one another* in Hebrews 10:25 (*parakaleō* both times).
+
+| Where | Before | After |
+|---|---|---|
+| 3:13 | But exhort one another | But encourage one another |
+
 ## Notes added: double meanings and lost connections, Hebrews (Bible Main, 2026-12-24)
 
 **Request:** “provide INTERESTING notes about how the books translations may have alternate meanings … or connections that may be lost after translation (like Able and Vapor...)” (Andrew, 2026-12-24)

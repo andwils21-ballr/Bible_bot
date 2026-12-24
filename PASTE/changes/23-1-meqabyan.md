@@ -2,6 +2,16 @@
 
 Changes to chapters already rendered, newest at the top. Format: CLAUDE.md, section 5.
 
+## Old words, 1 Meqabyan (Bible Main, 2026-12-24)
+
+**Request:** part of Andrew's request of 2026-12-24, that the text be easier to read and lose nothing. Every word in the canon was checked against how common it is in English today; these were the ones left over from older Bibles. *Perdition* is the old Bible word for *destruction*. The Ge'ez has *walda ḫagwəl* in 13:2 and 4, the name Paul and Jesus use, and those verses read *the son of destruction* (John 17:12; 2 Thessalonians 2:3), so the link now shows.
+
+| Where | Before | After |
+|---|---|---|
+| 13:2, 4, note | son of perdition | son of destruction |
+| 13:9 | into perdition, punishment and ruin | into destruction, punishment and ruin |
+| 24:22 | running into evil and perdition | running into evil and destruction |
+
 ## Notes: quotations brought up to date, 1 Meqabyan (Bible Main, 2026-12-24)
 
 **Request:** part of Andrew's request of 2026-12-24 on the notes. Every note in the canon that quotes another verse was compared with the verse as it reads now. Only notes were changed; no verse was changed.

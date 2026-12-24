@@ -2,6 +2,14 @@
 
 Changes to chapters already rendered, newest at the top. Format: CLAUDE.md, section 5. The entries below 2026-09-26 were added afterward, on Andrew's request, as a record of every change made to 1 Enoch 1–28 since each chapter was first rendered. They are built from the repository history, verse by verse.
 
+## Old words, 1 Enoch (Bible Main, 2026-12-24)
+
+**Request:** part of Andrew's request of 2026-12-24, that the text be easier to read and lose nothing. Every word in the canon was checked against how common it is in English today; these were the ones left over from older Bibles. *Coney* is the old name of the rock badger (Leviticus 11:5); *pigs* is the word everywhere else.
+
+| Where | Before | After |
+|---|---|---|
+| 89:10 | foxes, conies, swine, falcons | foxes, rock badgers, pigs, falcons |
+
 ## Notes: quotations brought up to date, 1 Enoch (Bible Main, 2026-12-24)
 
 **Request:** part of Andrew's request of 2026-12-24 on the notes. Every note in the canon that quotes another verse was compared with the verse as it reads now. Only notes were changed; no verse was changed.

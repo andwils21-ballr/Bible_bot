@@ -2,6 +2,19 @@
 
 Changes to chapters already rendered, newest at the top. Format: CLAUDE.md, section 5.
 
+## Old words, 3 Meqabyan (Bible Main, 2026-12-24)
+
+**Request:** part of Andrew's request of 2026-12-24, that the text be easier to read and lose nothing. Every word in the canon was checked against how common it is in English today; these were the ones left over from older Bibles. *Perdition* is the old Bible word for *destruction* (Ge'ez *ḫagwəl*), the word used everywhere else.
+
+| Where | Before | After |
+|---|---|---|
+| 1:5 | with me into perdition | with me into destruction |
+| 1:16 | draw into perdition | draw into destruction |
+| 2:7 | with me into perdition | with me into destruction |
+| 2:8 | You perdition and destroyer | You destruction and destroyer |
+| 4:2 | with you into perdition | with you into destruction |
+| 4:29, note | your own perdition | your own destruction |
+
 ## Notes: quotations brought up to date, 3 Meqabyan (Bible Main, 2026-12-24)
 
 **Request:** part of Andrew's request of 2026-12-24 on the notes. Every note in the canon that quotes another verse was compared with the verse as it reads now. Only notes were changed; no verse was changed.

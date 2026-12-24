@@ -2,6 +2,15 @@
 
 Changes to chapters already rendered, newest at the top. Format: CLAUDE.md, section 5.
 
+## Old words, 1 Kings (Bible Main, 2026-12-24)
+
+**Request:** part of Andrew's request of 2026-12-24, that the text be easier to read and lose nothing. Every word in the canon was checked against how common it is in English today; these were the ones left over from older Bibles. *Warred* is old; the same verb is *fought* in 2 Kings 13:12 and 14:15, the same formula.
+
+| Where | Before | After |
+|---|---|---|
+| 14:19 | how he warred and how he reigned | how he fought and how he reigned |
+| 22:45 | that he showed and how he warred | that he showed and how he fought |
+
 ## Notes added: double meanings and lost connections, 1 Kings (Bible Main, 2026-12-24)
 
 **Request:** “provide INTERESTING notes about how the books translations may have alternate meanings … or connections that may be lost after translation (like Able and Vapor...)” (Andrew, 2026-12-24)
