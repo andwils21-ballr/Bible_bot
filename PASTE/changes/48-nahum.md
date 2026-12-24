@@ -2,6 +2,16 @@
 
 Changes to chapters already rendered, newest at the top. Format: CLAUDE.md, section 5.
 
+## Notes added: double meanings and lost connections, Nahum (Bible Main, 2026-12-24)
+
+**Request:** “provide INTERESTING notes about how the books translations may have alternate meanings … or connections that may be lost after translation (like Able and Vapor...)” (Andrew, 2026-12-24)
+
+Only notes were added; no verse was changed. Each was checked against the source text.
+
+| Where | Before | After |
+|---|---|---|
+| 3, v7 | no note | "Where shall I seek comforters for you?" — *menachamim*, from *nacham*, **comfort**, the root of the prophet's own name; A man called Comfort looks for anyone who will comfort Nineveh, and finds no one. |
+
 ## Reading pass, Nahum 1–3 (Bible 2, 2026-12-14)
 
 **Request:** Andrew's reading pass for common words in old senses (2026-12-09), read sentence by sentence. *Brace yourself* and *beautiful* follow the earlier rulings for *gird up your loins* and *fair*. Left standing on purpose: *not leaving it unpunished* (1:3, the formula of Exodus 34:7); *make a full end* (1:8–9, as Isaiah 10:23 and Jeremiah 5:18); 2:7 *It is fixed* (the Hebrew is obscure).

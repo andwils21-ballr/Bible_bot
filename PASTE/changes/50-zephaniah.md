@@ -2,6 +2,17 @@
 
 Changes to chapters already rendered, newest at the top. Format: CLAUDE.md, section 5.
 
+## Notes added: double meanings and lost connections, Zephaniah (Bible Main, 2026-12-24)
+
+**Request:** “provide INTERESTING notes about how the books translations may have alternate meanings … or connections that may be lost after translation (like Able and Vapor...)” (Andrew, 2026-12-24)
+
+Only notes were added; no verse was changed. Each was checked against the source text.
+
+| Where | Before | After |
+|---|---|---|
+| 2, v4 | no note | "Gaza will be forsaken… Ekron uprooted" — *Azzah azuvah… Eqron te'aqer*; Each city's sentence is made out of its name; English can only report it |
+| 3, v1 | no note | "the oppressing city" — *ha-ir ha-yonah*; *Yonah* as a verb form is **oppressing**; as a noun it is **dove**, and the name of Jonah, the prophet sent to the other city this passage has just condemned, Nineveh (2:13–15) |
+
 ## Reading pass, Zephaniah 1–3 (Bible 2, 2026-12-14)
 
 **Request:** Andrew's reading pass for common words in old senses (2026-12-09), read sentence by sentence (2:7 was done 2026-12-10). *Again and again* for the rising-early idiom is Jeremiah's (7:13); here the sense is eagerness. Left standing on purpose: *And it shall come to pass* at 1:8, 10, 12 (each opens a new time: *on the day*, *on that day*, *at that time*); *make a full end* (1:18, as Nahum 1:8); 3:9 *a pure lip* (the word of Babel, with its note); *fear evil* (3:15, as Psalm 23:4).

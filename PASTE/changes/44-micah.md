@@ -2,6 +2,16 @@
 
 Changes to chapters already rendered, newest at the top. Format: CLAUDE.md, section 5.
 
+## Notes added: double meanings and lost connections, Micah (Bible Main, 2026-12-24)
+
+**Request:** “provide INTERESTING notes about how the books translations may have alternate meanings … or connections that may be lost after translation (like Able and Vapor...)” (Andrew, 2026-12-24)
+
+Only notes were added; no verse was changed. Each was checked against the source text.
+
+| Where | Before | After |
+|---|---|---|
+| 1, vv13–14 | no note | "steeds… parting gifts to Moresheth-gath… Achzib will be a deceitful brook" — the towns go on hearing their names; *Lakhish* answers to *rekhesh*, **steeds**; *Moreshet* sounds like *me'orasah*, **engaged**, and *shilluchim*, **parting gifts**, is a bride's dowry |
+
 ## Reading pass, Micah 4:11 (Bible 2, 2026-12-14)
 
 **Request:** Andrew's reading pass for common words in old senses (2026-12-09). Micah was read on 2026-12-10 with no change; *gloat over* now follows Obadiah 12–13, the same idiom of looking on a fallen enemy.

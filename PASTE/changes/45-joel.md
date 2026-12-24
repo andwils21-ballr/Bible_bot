@@ -2,6 +2,17 @@
 
 Changes to chapters already rendered, newest at the top. Format: CLAUDE.md, section 5.
 
+## Notes added: double meanings and lost connections, Joel (Bible Main, 2026-12-24)
+
+**Request:** “provide INTERESTING notes about how the books translations may have alternate meanings … or connections that may be lost after translation (like Able and Vapor...)” (Andrew, 2026-12-24)
+
+Only notes were added; no verse was changed. Each was checked against the source text.
+
+| Where | Before | After |
+|---|---|---|
+| 1, v15 | no note | "like destruction from the Almighty" — *ke-shod mi-Shaddai*; *Shaddai*, the name by which God promised Abraham children, is heard here inside *shod*, **destruction**, as if the name itself had turned. |
+| 3, v10 | no note | "Beat your plowshares into swords" — the most famous promise of peace in the prophets, run backward; Isaiah and Micah both say *they shall beat their swords into plowshares, and their spears into pruning hooks* (Isaiah 2:4; Micah 4:3) |
+
 ## Reading pass, Joel 1–3 (Bible 2, 2026-12-14)
 
 **Request:** Andrew's reading pass for common words in old senses (2026-12-09), read sentence by sentence (1:8 and 1:13 were done 2026-12-10). Left standing on purpose: *Consecrate a fast… Consecrate war!* (1:14; 2:15; 3:9, the same verb turned on the nations); *He relents of the evil* (2:13, the formula of Exodus 32:12, 14 and Jonah 4:2); *Put in the sickle* (3:13, as Mark 4:29 has it).

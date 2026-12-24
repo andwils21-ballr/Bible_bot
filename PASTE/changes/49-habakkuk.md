@@ -2,6 +2,17 @@
 
 Changes to chapters already rendered, newest at the top. Format: CLAUDE.md, section 5.
 
+## Notes added: double meanings and lost connections, Habakkuk (Bible Main, 2026-12-24)
+
+**Request:** “provide INTERESTING notes about how the books translations may have alternate meanings … or connections that may be lost after translation (like Able and Vapor...)” (Andrew, 2026-12-24)
+
+Only notes were added; no verse was changed. Each was checked against the source text.
+
+| Where | Before | After |
+|---|---|---|
+| 2, v7 | no note | "your creditors" — *noshkhekha*, **those who bite you**; Hebrew uses one verb, *nashakh*, for biting and for charging interest |
+| 2, vv18–20 | no note | "mute idols… silence before Him, all the earth!" — *elilim illemim*, **worthless, wordless**, two words of nearly one sound; The maker shouts *Wake up!* at a thing that cannot speak |
+
 ## Reading pass, Habakkuk 1–3 (Bible 2, 2026-12-14)
 
 **Request:** Andrew's reading pass for common words in old senses (2026-12-09), read sentence by sentence. In 1:4 and 1:7 the same verb stays the same, so *his justice* still answers *justice comes out crooked*. Left standing on purpose: 1:6 *bitter and hasty* (the note is on the two words' sound); 2:6 *a figure* (as Proverbs 1:6); 2:9 *evil gain… the hand of evil* (the same word turned back on him); 1:9 and 3:9 (the Hebrew is obscure).

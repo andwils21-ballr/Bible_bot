@@ -2,6 +2,19 @@
 
 Changes to chapters already rendered, newest at the top. Format: CLAUDE.md, section 5.
 
+## Notes added: double meanings and lost connections, Zechariah (Bible Main, 2026-12-24)
+
+**Request:** “provide INTERESTING notes about how the books translations may have alternate meanings … or connections that may be lost after translation (like Able and Vapor...)” (Andrew, 2026-12-24)
+
+Only notes were added; no verse was changed. Each was checked against the source text.
+
+| Where | Before | After |
+|---|---|---|
+| 3, v1 | no note | "Joshua the high priest" — *Yehoshua*, in the Greek Bible *Iēsous*; A Greek-speaking Christian opened this chapter and read of **Jesus the great priest**, standing in filthy clothes with *the devil* at his right hand to oppose him, and then dressed in clean robes |
+| 5, vv9–11 | no note | "wings like the wings of a stork… a house for her in the land of Shinar" — *Shinar* is where the tower of Babel was built (Genesis 11:2), and *bayit*, **house**, is also a **temple** |
+| 10, v3 | no note | "punish the he-goats… cared for His flock" — *paqad* both times; The Hebrew verb is to come and see to someone, for good or for harm, and what it means depends on who is being visited |
+| 14, vv20–21 | no note | "'Holy to the LORD'… no longer be a Canaanite" — the words engraved on the gold plate of the high priest (Exodus 28:36) are now on harness bells and cooking pots |
+
 ## Reading pass, Zechariah 1–14 (Bible 2, 2026-12-14)
 
 **Request:** Andrew's reading pass for common words in old senses (2026-12-09), read sentence by sentence. *Brand* (3:2) is Amos's word (Amos 4:11), so both change together; Matthew 21's note quotes Zechariah 9:9, so it follows. Left standing on purpose: *I lifted up my eyes and looked* (the formula of each vision, 1:18–6:1); *keep My watch* (3:7, as Malachi 3:14); 8:6 *too wondrous* (Genesis 18:14); *And it shall come to pass on that day* (12:3, 9; 13:2, 4; 14:6, 8, 13, each opening a new time); 11:13 *the lordly price* (the irony is the point).

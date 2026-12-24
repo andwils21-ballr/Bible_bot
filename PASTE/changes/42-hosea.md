@@ -2,6 +2,21 @@
 
 Changes to chapters already rendered, newest at the top. Format: CLAUDE.md, section 5.
 
+## Notes added: double meanings and lost connections, Hosea (Bible Main, 2026-12-24)
+
+**Request:** “provide INTERESTING notes about how the books translations may have alternate meanings … or connections that may be lost after translation (like Able and Vapor...)” (Andrew, 2026-12-24)
+
+Only notes were added; no verse was changed. Each was checked against the source text.
+
+| Where | Before | After |
+|---|---|---|
+| 2, vv5, 12 | no note | "who give me my bread… These are my wages" — *etnah*, **wages**, a prostitute's pay, chimes with *te'enah*, **fig tree**, in the same line |
+| 2, v15 | no note | "the Valley of Achor a door of hope" — *Akhor* is **trouble**; It is the valley where Achan was stoned, Israel's first sin inside the land (Joshua 7:26) |
+| 6, v8 | no note | "tracked with blood" — *aqubbah*, **heel-marked**, from *aqev*, **heel**, the word that gave Jacob his name; The town leaves the footprints of Jacob, and they are red. |
+| 8, v7 | no note | "the sprout will yield no flour" — *tsemach beli ya'aseh qemach*, a rhyme, **sprout… flour**, in a line that reads like a proverb |
+| 8, v9 | no note | "a wild donkey wandering alone" — *pere*, **wild donkey**, is heard inside the name beside it, *Efrayim*; The tribe named for being fruitful is heard as a stray animal, the word once said of Ishmael, *a wild donkey of a man* (Genesis 16:12). |
+| 14, v5 | no note | "I will be like the dew to Israel" — twice in this book dew is what does not last; Israel's *loyal love* is *like the dew that goes early away* (6:4), and so are the people themselves (13:3) |
+
 ## Reading pass, Hosea 1–14 (Bible 2, 1:48 PM CST, 2026-12-10)
 
 **Request:** Andrew's reading pass for common words in old senses (2026-12-09), read sentence by sentence. *Silly* in its old sense is *simple, easily led* (*pothah*); today it means ridiculous. *Fair* in its old sense is *beautiful*. Left standing on purpose: 12:4 *the messenger* (fixed term); 14:2 *the bulls of our lips* (its note); 4:12 *their piece of wood*; 5:11, 7:4–6 and 9:8 (the Hebrew is obscure).
