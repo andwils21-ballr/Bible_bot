@@ -2,6 +2,23 @@
 
 Changes to chapters already rendered, newest at the top. Format: CLAUDE.md, section 5.
 
+## Two kings, one name: Joash and Jehoash (Bible 2, 2026-12-25)
+
+**Request:** the readability pass, item 5 (who is who; Andrew, 2026-12-17, *Which king?*). Judah and Israel each had a king named Joash, a few years apart, and the Hebrew spells both men's names two ways, *Yo'ash* and *Yeho'ash*, sometimes in one verse. In 2 Kings 13:9–25 a reader could not tell them apart. Now Judah's king is always **Joash** and Israel's always **Jehoash**. One note says so (2 Kings 13:1).
+
+| Where | Before | After |
+|---|---|---|
+| 2 Kings 11:21; 12:1, 2, 4, 6, 7, 18, title and two headings (Judah's king) | Jehoash | Joash |
+| 2 Kings 13:9, 12, 13 (twice), 14, 25 (Israel's king) | Joash | Jehoash |
+| 2 Kings 14:1 | Joash son of Joahaz, king of Israel | Jehoash son of Jehoahaz, king of Israel |
+| 2 Kings 14:13 | king of Judah, son of Jehoash son of Ahaziah | king of Judah, son of Joash son of Ahaziah |
+| 2 Kings 14:23, 27; Hosea 1:1; Amos 1:1 | Jeroboam son of Joash | Jeroboam son of Jehoash |
+| 2 Chronicles 25:17, 18, 20, 21, 23, 25, heading (Israel's king) | Joash | Jehoash |
+| 2 Chronicles 25:23, with a note | son of Joash, son of Jehoahaz | son of Joash, son of Ahaziah |
+| The kings pages (1 and 2 Kings, S1), Israel's king | Joash | Jehoash |
+
+**Choices for you:** none new.
+
 ## Spot-check loop, 2 Kings 5 (Bible 2, 3:09 AM CST, 2026-12-25)
 
 **Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. *Na'ar qaton* in v14 answers *na'arah qetannah* in v2; the echo carries the story.
