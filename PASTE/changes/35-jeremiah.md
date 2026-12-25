@@ -2,6 +2,17 @@
 
 Changes to chapters already rendered, newest at the top. Format: CLAUDE.md, section 5.
 
+## Spot-check loop, Jeremiah 23 (Bible 2, 1:29 PM CST, 2026-12-25)
+
+**Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. One verb ties 23:2–4 together, and English cannot show it. 48:45 had *from the midst of*.
+
+| Where | Before | After |
+|---|---|---|
+| Jeremiah 48:45 | a flame from the midst of Sihon; | a flame from within Sihon; |
+| Jeremiah 23, note on vv2–4 | - **v5 "a righteous Branch… and do justice and righteousness in the land"** — *tsemach*, what sprouts from the ground: Isaiah's *branch of the LORD* (Isaiah 4:2). Zechariah makes it a name, *My servant the Branch* (Zechariah 3:8), *a man whose name is Branch* (6:12). The king will do what was asked of the house of David, *Do justice and righteousness* (22:3), and what Josiah did (22:15). | - **vv2–4 "you have not cared for them. I am about to punish you… nor will any be missing"** — one verb three times, *paqad*, **to look after, to call to account, to count**. The shepherds did not look after the flock, so God calls them to account, and under the new shepherds He counts, and none is gone. / - **v5 "a righteous Branch… and do justice and righteousness in the land"** — *tsemach*, what sprouts from the ground: Isaiah's *branch of the LORD* (Isaiah 4:2). Zechariah makes it a name, *My servant the Branch* (Zechariah 3:8), *a man whose name is Branch* (6:12). The king will do what was asked of the house of David, *Do justice and righteousness* (22:3), and what Josiah did (22:15). |
+
+**Choices for you:** none new.
+
 ## Spot-check loop, Jeremiah 33 (Bible 2, 1:14 PM CST, 2026-12-25)
 
 **Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. V2 has an *it* with nothing to point to, and no note said so. V24 can mean two pairs.

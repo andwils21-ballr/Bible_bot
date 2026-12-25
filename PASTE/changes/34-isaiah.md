@@ -2,6 +2,18 @@
 
 Changes to chapters already rendered, newest at the top. Format: CLAUDE.md, section 5.
 
+## Spot-check loop, Isaiah 30 (Bible 2, 1:29 PM CST, 2026-12-25)
+
+**Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. V22 threw out many idols and spoke to one, and *an unclean thing* hid the Hebrew word, *davah*, the Law's word for a woman in her period (Leviticus 15:33); *battles of brandishing* (v32) says nothing in English. 32:16 had the banned word *abide*.
+
+| Where | Before | After |
+|---|---|---|
+| Isaiah 30:22 | you will scatter them like an unclean thing; "Out!" you will say to it. | you will scatter them like a menstrual cloth; "Out!" you will say to them. |
+| Isaiah 30:32 | in battles of brandishing He will fight against them. | and with His arm raised in battle He will fight against them. |
+| Isaiah 32:16 | and righteousness abide in the fruitful field. | and righteousness will live in the fruitful field. |
+
+**Choices for you:** none new.
+
 ## Spot-check loop, Isaiah 5 (Bible 2, 1:03 PM CST, 2026-12-25)
 
 **Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. Jesus' parable of the vineyard is this song, and no note said so. V14 did not say whose splendor (Jerusalem, v3), and *the fat ones* (v17) read like animals; the Hebrew means the well-fed owners of v8.

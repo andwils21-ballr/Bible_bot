@@ -2,6 +2,18 @@
 
 Changes to chapters already rendered, newest at the top. Format: CLAUDE.md, section 5.
 
+## Spot-check loop, Job 39 (Bible 2, 1:29 PM CST, 2026-12-25)
+
+**Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. *His snorting is terrible* reads now as *very bad*. The word for Job's *taskmaster* (3:18) is in v7, and the text had hidden it. Jesus uses the saying of v30.
+
+| Where | Before | After |
+|---|---|---|
+| Job 39:20 | The majesty of his snorting is terrible. | The majesty of his snorting is terrifying. |
+| Job 39:7 | he does not hear the shouts of the driver. | he does not hear the shouts of the taskmaster. |
+| Job 39, notes on vv5–7, 19 and 30 | - **v13 "the wings and plumage of the stork"** — *chasidah*, **stork**, is from *chesed*, **loyal love**: the Hebrew name of the bird is **the faithful one**. The line can also be heard as a question about the ostrich, *are hers wings and plumage of faithfulness?*, and the next verses answer it: she leaves her eggs on the ground. | - **vv5–7 "Who has let the wild donkey go free?… the shouts of the taskmaster"** — Job's own words about the grave, given back to him. There, he had said, prisoners *do not hear the voice of the taskmaster*, and *the slave is free from his master* (3:18–19). God shows him a creature that is alive and free. / - **v13 "the wings and plumage of the stork"** — *chasidah*, **stork**, is from *chesed*, **loyal love**: the Hebrew name of the bird is **the faithful one**. The line can also be heard as a question about the ostrich, *are hers wings and plumage of faithfulness?*, and the next verses answer it: she leaves her eggs on the ground. / - **v19 "with a mane"** — *ra'mah*, found only here. *Ra'am* is **thunder**, as in v25, and older English Bibles have *clothed his neck with thunder*. / - **v30 "where the slain are, there he is"** — Jesus has the saying too: *Wherever the corpse is, there the vultures will gather* (Matthew 24:28). It is the last thing the LORD shows Job in this speech. |
+
+**Choices for you:** none new.
+
 ## Spot-check loop, Job 32 (Bible 2, 1:23 PM CST, 2026-12-25)
 
 **Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. Elihu says beforehand what God will say, and v12 has the word for the arbiter Job asked for. V8 can be read two ways.

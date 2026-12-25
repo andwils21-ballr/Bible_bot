@@ -2,6 +2,16 @@
 
 Changes to chapters already rendered, newest at the top. Format: CLAUDE.md, section 5.
 
+## Spot-check loop, Ezekiel 37 (Bible 2, 1:29 PM CST, 2026-12-25)
+
+**Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. V23 has a second reading, settled for the text by the council, that no note gave. The one shepherd and the dwelling place are taken up in John and Revelation.
+
+| Where | Before | After |
+|---|---|---|
+| Ezekiel 37, note on v23 | - **vv22, 24 "one king… king over them"** — *melekh*, where 34:24 said *a prince*; v25 says *prince* again. The Greek has *archōn*, **ruler**, in vv22 and 24. | - **vv22, 24 "one king… king over them"** — *melekh*, where 34:24 said *a prince*; v25 says *prince* again. The Greek has *archōn*, **ruler**, in vv22 and 24. / - **v23 "all their dwelling places where they sinned"** — *moshvoteihem*. With two letters changed about it is *meshuvoteihem*, **their faithlessness**, and the Greek has *all their lawless deeds, by which they sinned*. / - **vv24, 27 "one shepherd… My dwelling place will be over them"** — two promises the New Testament takes up: Jesus says *there will be one flock, one shepherd* (John 10:16), and Revelation ends, *The tent of God is with mankind* (21:3). |
+
+**Choices for you:** none new.
+
 ## Spot-check loop, Ezekiel 24 (Bible 2, 1:08 PM CST, 2026-12-25)
 
 **Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. V5 had *wood*, which no witness has: the Hebrew and the Greek both have *bones*. V14 had a *they* with no one to point to. No note said that the wife and the temple are named with the same words. 25:2 now follows Andrew's ruling: *the sons of Ammon* once, then *the Ammonites*.
