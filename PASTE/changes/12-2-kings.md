@@ -2,6 +2,18 @@
 
 Changes to chapters already rendered, newest at the top. Format: CLAUDE.md, section 5.
 
+## Spot-check loop, 2 Kings 13 (Bible 2, 3:14 AM CST, 2026-12-25)
+
+**Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. V21 had a dead man who *went down*. The v20 note was a small point; vv14 and 23 matter and had none.
+
+| Where | Before | After |
+|---|---|---|
+| 2 Kings 13:14 | Now Elisha had fallen sick with the sickness of which he would die, | Now Elisha had fallen sick with the sickness he would die of, |
+| 2 Kings 13:21 | The man went down and touched the bones of Elisha, and he came to life and stood up on his feet. | When the body touched the bones of Elisha, the man came to life and stood up on his feet. |
+| 2 Kings 13, notes on vv14 and 23 (in place of v20) | - **v20 "as the year came in"** — *ba shanah*, **a year came**, with no article; the Greek has *as the year came*. When in the year is meant is not said. | - **v14 "My father, my father! The chariots of Israel and its horsemen!"** — word for word what Elisha cried when Elijah was taken up (2:12). The king, whose own chariots have been cut down to ten (v7), says it to Elisha: the prophet was the army Israel had. / - **v23 "He has not cast them out from His presence until now"** — the line can mean that He had still not done it, or that He did not do it until now, when He has. The same verb falls in 17:20, *until He had cast them out from His presence*. |
+
+**Choices for you:** none new.
+
 ## Two kings, one name: Joash and Jehoash (Bible 2, 2026-12-25)
 
 **Request:** the readability pass, item 5 (who is who; Andrew, 2026-12-17, *Which king?*). Judah and Israel each had a king named Joash, a few years apart, and the Hebrew spells both men's names two ways, *Yo'ash* and *Yeho'ash*, sometimes in one verse. In 2 Kings 13:9–25 a reader could not tell them apart. Now Judah's king is always **Joash** and Israel's always **Jehoash**. One note says so (2 Kings 13:1).

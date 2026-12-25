@@ -2,6 +2,16 @@
 
 Changes to chapters already rendered, newest at the top. Format: CLAUDE.md, section 5.
 
+## Spot-check loop, Isaiah 28 (Bible 2, 3:14 AM CST, 2026-12-25)
+
+**Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. V14 has a second honest reading with no note; the vowels of v16 were left without saying so.
+
+| Where | Before | After |
+|---|---|---|
+| Isaiah 28, note on v14 | - **v16 "I am laying in Zion a stone… whoever believes will not be in haste"** — *ha-ma'amin lo yachish*, "will not hurry, will not flee in panic." The Greek has *will not be put to shame*, and Peter and Paul quote that: *whoever believes in Him will not be put to shame* (1 Peter 2:6; Romans 9:33). Paul joins it to *a stone of stumbling* from 8:14. | - **v14 "you scoffers, who rule this people"** — *moshelei* is **rulers** and also **makers of sayings**: *you scoffers, who make up sayings for this people*, a jab at the jingle of v10. / - **v16 "I am laying in Zion a stone… whoever believes will not be in haste"** — *ha-ma'amin lo yachish*, "will not hurry, will not flee in panic." The Greek has *will not be put to shame*, and Peter and Paul quote that: *whoever believes in Him will not be put to shame* (1 Peter 2:6; Romans 9:33). Paul joins it to *a stone of stumbling* from 8:14. The vowels of the Hebrew say **I have laid**, a stone already there; the text follows the Greek, *I am laying*. |
+
+**Choices for you:** none new.
+
 ## Spot-check loop, Isaiah 11 (Bible 2, 2:52 AM CST, 2026-12-25)
 
 **Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. The guest and host in v6 open the picture; the end of the v15 note was a small point.

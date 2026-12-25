@@ -2,6 +2,17 @@
 
 Changes to chapters already rendered, newest at the top. Format: CLAUDE.md, section 5.
 
+## Spot-check loop, Galatians 4 (Bible 2, 3:14 AM CST, 2026-12-25)
+
+**Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. What Paul does with Hagar and Sinai is the heart of the passage and had no note.
+
+| Where | Before | After |
+|---|---|---|
+| Galatians 4:24 | These things are said as an allegory: these women are two covenants. | These things have a second meaning, as an allegory: the women are two covenants. |
+| Galatians 4, note on vv24–26 | - **vv29–30 "persecuted… Drive out the slave woman"** — Genesis says that Sarah saw Hagar's son *laughing* (21:9), *metsacheq*, from the root of Isaac's name; the Greek has *playing with Isaac her son*. The words Paul calls *the Scripture* are Sarah's (21:10), with *the son of the free woman* where she said *my son, with Isaac*, and God told Abraham, *All that Sarah says to you — listen to her voice* (21:12). | - **vv24–26 "she is Hagar… the present Jerusalem"** — Paul turns the family tree over. The covenant of Sinai was made with the children of Isaac, but he gives it to Hagar, because it *bears children for slavery*. Birth from the free woman comes by the promise (v28), not by descent. / - **vv29–30 "persecuted… Drive out the slave woman"** — Genesis says that Sarah saw Hagar's son *laughing* (21:9), *metsacheq*, from the root of Isaac's name; the Greek has *playing with Isaac her son*. The words Paul calls *the Scripture* are Sarah's (21:10), with *the son of the free woman* where she said *my son, with Isaac*, and God told Abraham, *All that Sarah says to you — listen to her voice* (21:12). |
+
+**Choices for you:** none new.
+
 ## Spot-check loop, Galatians 3 (Bible 2, 1:20 AM CST, 2026-12-25)
 
 **Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. *Works mighty works* was a doubled word; vv6–7 was a sentence broken over two verses; v15 put the object first.

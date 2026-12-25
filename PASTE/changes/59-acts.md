@@ -2,6 +2,19 @@
 
 Changes to chapters already rendered, filed under the book the request started in (a word decision can reach into other books; its table lists every verse). Newest at the top. Each entry: the request, the options, and a `Where | Before | After` table.
 
+## Spot-check loop, Acts 21 (Bible 2, 3:14 AM CST, 2026-12-25)
+
+**Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. *He* and *him* ran together in vv33–35. The chapter had no notes.
+
+| Where | Before | After |
+|---|---|---|
+| Acts 21:33 | He asked who he was and what he had done. | He asked who the man was and what he had done. |
+| Acts 21:34 | he ordered him to be brought into the barracks. | he ordered Paul to be brought into the barracks. |
+| Acts 21:35 | When he came to the steps, he had to be carried | When Paul came to the steps, he had to be carried |
+| Acts 21, notes | ## Notes / | ## Notes / - **v4 "Through the Spirit they told Paul not to go up to Jerusalem"** — Paul is going because he is *bound in the Spirit* (20:22). Either the Spirit forbade the journey and he went anyway, or the Spirit showed them the danger, as Agabus shows it in v11, and the plea was their own. / - **vv11, 14, 36 "hand him over into the hands of the Gentiles… The will of the Lord be done… Away with him!"** — Luke tells Paul's last journey to Jerusalem in the words of Jesus' own: *He will be handed over to the Gentiles* (Luke 18:32), *not My will, but Yours be done* (22:42), *Away with this man!* (23:18). / |
+
+**Choices for you:** none new.
+
 ## Spot-check loop, Acts 24 (Bible 2, 2:40 AM CST, 2026-12-25)
 
 **Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. V19 said *were there*, which is not in the Greek.
