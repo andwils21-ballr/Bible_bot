@@ -2,6 +2,19 @@
 
 Changes to chapters already rendered, newest at the top. Format: CLAUDE.md, section 5.
 
+## Spot-check loop, 1 Meqabyan 3 (Bible 2, 1:21 PM CST, 2026-12-25)
+
+**Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. V35 kept *maʿāra gerā* as a word not known. It is known: 1 Enoch 1:6 and 52:6 and Ezra Sutuel 13:4 have it for what melts near fire, and the text of 1 Enoch 1 and Ezra Sutuel already says *honeycomb*. 1 Enoch 52:6 had *wax* for the same words. In v4, *frighten* made no sense of the martyrs.
+
+| Where | Before | After |
+|---|---|---|
+| 1 Meqabyan 3:4 | They went to the king's servants, and did not frighten them, but were like a lamb without evil. | They went to the king's servants, and did not threaten them, but were like a lamb without evil. |
+| 1 Meqabyan 3:35 | pitch and papyrus, fat, *maʿāra gerā*, *ʾaflāṭis* and sulfur. | pitch and papyrus, fat, honeycomb, *ʾaflāṭis* and sulfur. |
+| 1 Meqabyan 3, note on v35 | - **v38 "the bosom of Abraham"** — *ḥəḍna ʾAbrəhām*, where the angels carried Lazarus (Luke 16:22). | - **v35 "honeycomb, *ʾaflāṭis*"** — *maʿāra gerā*, **honeycomb**, wax and all, is what melts before the flame in 1 Enoch 1:6. *ʾAflāṭis* is not known. / - **v38 "the bosom of Abraham"** — *ḥəḍna ʾAbrəhām*, where the angels carried Lazarus (Luke 16:22). |
+| 1 Enoch 52:6 | like wax before the fire, | like honeycomb before the fire, |
+
+**Choices for you:** none new.
+
 ## Spot-check loop, 1 Meqabyan 15 (Bible 2, 3:21 AM CST, 2026-12-25)
 
 **Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. V12 did not say who *he* was. The chapter had no notes.

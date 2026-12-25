@@ -2,6 +2,18 @@
 
 Changes to chapters already rendered, newest at the top. Format: CLAUDE.md, section 5.
 
+## Spot-check loop, 1 Samuel 3 (Bible 2, 1:21 PM CST, 2026-12-25)
+
+**Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. *Not… forever* is said in English as *never*. V1 differs from the usual English and had no note; v19 can be read two ways.
+
+| Where | Before | After |
+|---|---|---|
+| 1 Samuel 3:14 | shall not be atoned for by sacrifice or offering forever. | shall never be atoned for by sacrifice or offering. |
+| 1 Samuel 3, note on v1 | - **vv4, 10 "Here I am… Samuel! Samuel!"** — *hinneni*, the answer of Abraham at the binding of Isaac and of Moses at the bush, and the name called twice, as they were called (Genesis 22:11, Exodus 3:4). | - **v1 "there was no vision breaking through"** — *nifrats*, from *parats*, **to break through** or **to spread**. English Bibles take the second: visions were not *widespread*, or not *frequent*. David uses the verb of God, *The LORD has broken through my enemies* (2 Samuel 5:20). By the end of the chapter the silence is broken. / - **vv4, 10 "Here I am… Samuel! Samuel!"** — *hinneni*, the answer of Abraham at the binding of Isaac and of Moses at the bush, and the name called twice, as they were called (Genesis 22:11, Exodus 3:4). |
+| 1 Samuel 3, note on v19 | - **v13 "his sons were speaking evil of God… he did not restrain them"** — so the Greek. The Hebrew has *meqallelim lahem*, **bringing a curse on themselves**; *lahem*, **themselves**, differs from *Elohim*, **God**, by two letters. *Did not restrain*, *lo kihah*, is from the root of Eli's *dim* eyes in v2: he did not see, and he did not check them. | - **v13 "his sons were speaking evil of God… he did not restrain them"** — so the Greek. The Hebrew has *meqallelim lahem*, **bringing a curse on themselves**; *lahem*, **themselves**, differs from *Elohim*, **God**, by two letters. *Did not restrain*, *lo kihah*, is from the root of Eli's *dim* eyes in v2: he did not see, and he did not check them. / - **v19 "let none of his words fall to the ground"** — Samuel's words, or *His words*, the LORD's. The Hebrew can say either, and in a prophet they are the same words. |
+
+**Choices for you:** none new.
+
 ## Spot-check loop, 1 Samuel 13 (Bible 2, 1:08 PM CST, 2026-12-25)
 
 **Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. *For now* reads like *for the time being*; the Hebrew means what would have been. *Pim* had no explanation, and v12 has a second honest reading. *Stench* in 27:12 is the word of 13:4 and 2 Samuel 10:6. *See* in 14:33 is cut by the *hinneh* rule.

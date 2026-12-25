@@ -2,6 +2,18 @@
 
 Changes to chapters already rendered, newest at the top. Format: CLAUDE.md, section 5.
 
+## Spot-check loop, Reproof 2 (Bible 2, 1:21 PM CST, 2026-12-25)
+
+**Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. The v10 note said the verse was hard and the Greek different, and did not say how. Two other notes (1:27, 5:10) hedged.
+
+| Where | Before | After |
+|---|---|---|
+| Reproof 5, note on v10 | - **v10 "and the upright seek his life"** — the Hebrew is followed; "seek his life" here likely means the upright look after the blameless man. Many change the line to make "men of blood" the subject of both halves. | - **v10 "and the upright seek his life"** — to *seek* a man's *life* is elsewhere to try to kill him (1 Samuel 20:1). Here the upright do it, so it is to look out for it. The line can also be divided *and as for the upright, they seek their life*: then the men of blood are after both. |
+| Reproof 1, note on v27 | - **v27 "nor is it glory to search out one's own glory"** — the Hebrew is terse and uncertain, "and searching out their glory, glory"; the line may mean that too much of a good thing, even honor, cloys. | - **v27 "nor is it glory to search out one's own glory"** — the Hebrew has only *and the searching out of their glory, glory*; the *not* is carried over from the first line. The Greek has *but one should honor glorious words*. |
+| Reproof 2, notes on vv10 and 11 | - **v10 "Like an archer who wounds everyone"** — one of the hardest verses in the book; *rav* may be "archer" or "master," and the Greek reads it very differently. | - **v10 "Like an archer who wounds everyone"** — *rav mecholel kol* is hard. *Rav* is **an archer** or **a great one**, and *mecholel* is **wounding** or **bringing to birth**, so older English Bibles have *The great God that formed all things*, who pays the fool what he has earned. The Greek has *All the flesh of fools is storm-tossed*. / - **v11 "As a dog returns to its vomit"** — Peter quotes it of those who come to know Christ and then go back (2 Peter 2:22). |
+
+**Choices for you:** none new.
+
 ## *A woman of worth*, everywhere the same words stand (Bible Main, 2026-12-24)
 
 **Request:** Andrew, 2026-12-24: the choice below, (b). A ruling covers the same words everywhere: Sirach has *gynē andreia*, the Greek for *eshet chayil* in Proverbs 12:4 and in the poem.
