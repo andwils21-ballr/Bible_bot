@@ -2,6 +2,17 @@
 
 Changes to chapters already rendered, newest at the top. Format: CLAUDE.md, section 5.
 
+## Spot-check loop, 1 Corinthians 6 (Bible 2, 2:05 AM CST, 2026-12-25)
+
+**Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. *Other* is not in the Greek, and no note said so.
+
+| Where | Before | After |
+|---|---|---|
+| 1 Corinthians 6:18 | Every other sin a person commits is outside the body, | Every sin a person commits is outside the body, |
+| 1 Corinthians 6, note on v18 | - **v9 "effeminate men, nor men who lie with men"** — *malakoi*, word for word **soft ones**, the word of *soft clothing* in Jesus' question about John (Matthew 11:8). In this list it stands beside the next word, and whether it means effeminate men in general or the passive partner in sex between men is not settled. *Arsenokoitai* is made of the two words of the Greek of Leviticus 20:13, *meta arsenos koitēn*, **lying with a male**: *A man who lies with a male as one lies with a woman*. | - **v9 "effeminate men, nor men who lie with men"** — *malakoi*, word for word **soft ones**, the word of *soft clothing* in Jesus' question about John (Matthew 11:8). In this list it stands beside the next word, and whether it means effeminate men in general or the passive partner in sex between men is not settled. *Arsenokoitai* is made of the two words of the Greek of Leviticus 20:13, *meta arsenos koitēn*, **lying with a male**: *A man who lies with a male as one lies with a woman*. / - **v18 "Every sin a person commits is outside the body"** — the Greek has no *other*, though many English Bibles add it. The sentence may be one more saying from Corinth, like *All things are lawful for me* (v12), which Paul quotes and answers; or Paul may be speaking broadly, with the sin he names next set apart from the rest. |
+
+**Choices for you:** none new.
+
 ## Spot-check loop, 1 Corinthians 7 (Bible 2, 1:26 AM CST, 2026-12-25)
 
 **Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. Two places did not follow the edition: v14 prints *the brother*, v15 prints *us*. In v39 *lives… falls asleep* could be heard as ordinary sleep; *fall asleep* stays where Paul is teaching about the dead (11:30; 15:6, 18, 20, 51).

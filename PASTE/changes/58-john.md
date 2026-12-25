@@ -2,6 +2,16 @@
 
 Changes to chapters already rendered, newest at the top. Format: CLAUDE.md, section 5.
 
+## Spot-check loop, John 17 (Bible 2, 2:05 AM CST, 2026-12-25)
+
+**Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. *Perfected into one* is not something anyone says.
+
+| Where | Before | After |
+|---|---|---|
+| John 17:23 | that they may be perfected into one, so that | that they may be made perfectly one, so that |
+
+**Choices for you:** none new.
+
 ## Notes: quotations brought up to date, John (Bible Main, 2026-12-24)
 
 **Request:** part of Andrew's request of 2026-12-24 on the notes. Every note in the canon that quotes another verse was compared with the verse as it reads now. Only notes were changed; no verse was changed.

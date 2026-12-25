@@ -2,6 +2,16 @@
 
 Changes to chapters already rendered, newest at the top. Format: CLAUDE.md, section 5.
 
+## Spot-check loop, Ezekiel 38 (Bible 2, 2:05 AM CST, 2026-12-25)
+
+**Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. A doubled word (readability item 1).
+
+| Where | Before | After |
+|---|---|---|
+| Ezekiel 38:20 | every creeping thing that creeps on the ground | everything that creeps on the ground |
+
+**Choices for you:** none new.
+
 ## Spot-check loop, Ezekiel 21 (Bible 2, 1:54 AM CST, 2026-12-25)
 
 **Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. *Zakhar*, **remember**, runs through vv23, 24 and 32, and the English now says it each time; *to them… to them* (v23) left the reader asking who.
