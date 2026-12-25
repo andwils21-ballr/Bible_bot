@@ -2,6 +2,17 @@
 
 Changes to chapters already rendered, newest at the top. Format: CLAUDE.md, section 5.
 
+## Spot-check loop, 2 Corinthians 10 (Bible 2, 3:09 AM CST, 2026-12-25)
+
+**Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. V2 could not be followed. The chapter had no notes, though it is built on two lines of Jeremiah.
+
+| Where | Before | After |
+|---|---|---|
+| 2 Corinthians 10:2 | I beg you that when I come I may not have to be bold with the confidence I reckon on daring to show against some who reckon that we walk according to the flesh. | I beg you that when I am with you I may not have to be as bold as I reckon I will dare to be against some who reckon that we walk according to the flesh. |
+| 2 Corinthians 10, notes on vv5, 8 and 17 | ## Notes / | ## Notes / - **v5 "to obey Christ"** — word for word **to the obedience of Christ**. It can be the obedience given to Christ, or His own. / - **vv8, 17 "for building you up and not for tearing you down… let him who boasts boast in the Lord"** — both lines are Jeremiah's. God set him *to destroy and to overthrow, to build and to plant* (Jeremiah 1:10), and promised, *I will build them up and not overthrow them* (24:6). *Let him who boasts boast in this, that he understands and knows Me, that I am the LORD* (9:24). Paul says it of the Lord Jesus, who gave him his authority. / |
+
+**Choices for you:** none new.
+
 ## Spot-check loop, 2 Corinthians 11 (Bible 2, 1:59 AM CST, 2026-12-25)
 
 **Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. One old turn of phrase.

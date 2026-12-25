@@ -2,6 +2,18 @@
 
 Changes to chapters already rendered, newest at the top. Format: CLAUDE.md, section 5.
 
+## Spot-check loop, 2 Kings 5 (Bible 2, 3:09 AM CST, 2026-12-25)
+
+**Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. *Na'ar qaton* in v14 answers *na'arah qetannah* in v2; the echo carries the story.
+
+| Where | Before | After |
+|---|---|---|
+| 2 Kings 5:14 | his flesh was restored like the flesh of a little child, and he was clean. | his flesh was restored like the flesh of a little boy, and he was clean. |
+| 2 Kings 5, note on vv1–14 | - **v7 "Am I God, to put to death and to make alive?"** — the words of the Song of Moses, *I put to death and I make alive* (Deuteronomy 32:39). | - **vv1–2, 13–14 "a great man… a little girl… some great thing… a little boy"** — *ish gadol*, **a great man**, is sent on his way by *na'arah qetannah*, **a little girl**, a captive with no name. He would have done *some great thing*. He is told only to wash, and his flesh is made like that of *na'ar qaton*, **a little boy**. / - **v7 "Am I God, to put to death and to make alive?"** — the words of the Song of Moses, *I put to death and I make alive* (Deuteronomy 32:39). |
+| 2 Kings 5, note on v17 | - **v15 "there is no God in all the earth except in Israel"** — a foreign commander says it after seven dips in Israel's river. Jesus names him: *there were many lepers in Israel in the time of Elisha the prophet, and none of them was made clean, but only Naaman the Syrian* (Luke 4:27). | - **v15 "there is no God in all the earth except in Israel"** — a foreign commander says it after seven dips in Israel's river. Jesus names him: *there were many lepers in Israel in the time of Elisha the prophet, and none of them was made clean, but only Naaman the Syrian* (Luke 4:27). / - **v17 "two mules' load of earth"** — the text does not say what it is for. The Law asks for *an altar of earth* (Exodus 20:24), and Naaman means to sacrifice to the LORD in Aram. |
+
+**Choices for you:** none new.
+
 ## Notes added: double meanings and lost connections, 2 Kings (Bible Main, 2026-12-24)
 
 **Request:** “provide INTERESTING notes about how the books translations may have alternate meanings … or connections that may be lost after translation (like Able and Vapor...)” (Andrew, 2026-12-24)

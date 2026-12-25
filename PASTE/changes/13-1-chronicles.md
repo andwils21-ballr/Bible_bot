@@ -2,6 +2,19 @@
 
 Changes to chapters already rendered, newest at the top. Format: CLAUDE.md, section 5.
 
+## Spot-check loop, 1 Chronicles 25 (Bible 2, 3:09 AM CST, 2026-12-25)
+
+**Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. V3 said *six* and named five; the Greek has the sixth. Vv5 and 6 could not be followed.
+
+| Where | Before | After |
+|---|---|---|
+| 1 Chronicles 25:3 | Gedaliah, Zeri, Jeshaiah, Hashabiah and Mattithiah, six, | Gedaliah, Zeri, Jeshaiah, Shimei, Hashabiah and Mattithiah, six, |
+| 1 Chronicles 25:5 | All these were sons of Heman, the king's seer in the words of God, to lift up his horn. | All these were sons of Heman, the king's seer, given by the words of God to lift up his horn. |
+| 1 Chronicles 25:6 | under the direction of the king: Asaph, Jeduthun and Heman. | under the direction of the king, and of Asaph, Jeduthun and Heman. |
+| 1 Chronicles 25, note on v3 (in place of vv9–31) | - **vv9–31 the twenty-four lots** — twenty-four courses of twelve, the two hundred and eighty-eight of v7, matching the twenty-four courses of priests (24:7–18). The first line gives no count for Joseph. Some names differ in form from vv2–4: *Izri* for *Zeri*, *Jesharelah* for *Asharelah*, *Azarel* for *Uzziel*, *Shubael* for *Shebuel*, *Jeremoth* for *Jerimoth*. | - **v3 "Shimei"** — the Hebrew counts *six* and names five. The Greek has him here, and in the Hebrew he draws the tenth lot (v17). |
+
+**Choices for you:** none new.
+
 ## Spot-check loop, 1 Chronicles 16 (Bible 2, 2:34 AM CST, 2026-12-25)
 
 **Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. V4 left out what was remembered and by whom. V38 read as if *their* meant Obed-edom alone.
