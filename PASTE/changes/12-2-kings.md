@@ -2,6 +2,24 @@
 
 Changes to chapters already rendered, newest at the top. Format: CLAUDE.md, section 5.
 
+## Two slips the spot-check loop turned up (Bible 2, 2026-12-25)
+
+**Request:** the word rules. The town is *Harran* and the man is *Haran* (two Hebrew words); a place is *entered*, not *come into* (Andrew, 2026-10-17).
+
+| Where | Before | After |
+|---|---|---|
+| 2 Kings 19:12 | Gozan, Haran, Rezeph | Gozan, Harran, Rezeph |
+| Isaiah 37:12 | Gozan, Haran, Rezeph | Gozan, Harran, Rezeph |
+| Ezekiel 27:23 | Haran, Canneh and Eden | Harran, Canneh and Eden |
+| Acts 7:2 | before he lived in Haran | before he lived in Harran |
+| Acts 7:4 | and lived in Haran. From | and lived in Harran. From |
+| 2 Kings 19:32 | He shall not come into this city or | He shall not enter this city or |
+| 2 Kings 19:33 | and he shall not come into this city, | and he shall not enter this city, |
+| Isaiah 37:33 | He shall not come into this city or | He shall not enter this city or |
+| Isaiah 37:34 | and he shall not come into this city, | and he shall not enter this city, |
+
+**Choices for you:** none new.
+
 ## Spot-check loop, 2 Kings 13 (Bible 2, 3:14 AM CST, 2026-12-25)
 
 **Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. V21 had a dead man who *went down*. The v20 note was a small point; vv14 and 23 matter and had none.
