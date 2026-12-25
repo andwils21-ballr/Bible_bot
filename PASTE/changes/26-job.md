@@ -2,6 +2,23 @@
 
 Changes to chapters already rendered, newest at the top. Format: CLAUDE.md, section 5.
 
+## Spot-check loop, Job 12 and 24 (Bible 2, 1:59 AM CST, 2026-12-25)
+
+**Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. The render report says the second readings of 12:6 and 24:22 were in the notes; the notes sweep had cut them. Places with two honest meanings get a note (Andrew, 2026-11-14), so they are back.
+
+| Where | Before | After |
+|---|---|---|
+| Job 12:3 | But I have understanding as well as you; | But I have understanding too, as you do; |
+| Job 12:18 | and binds a waistcloth on their hips. | and ties a loincloth around their waists. |
+| Job 12, note on v6 | - **v9 "the hand of the LORD | - **v6 "those who carry their god in their hand"** — an idol, or their own strength. The words can also be read with God acting: **those to whom God's hand has brought it**, so that the robbers' peace is His doing. / - **v9 "the hand of the LORD |
+| Job 12, note on vv21, 24 | line is word for word Isaiah 41:20. | line is word for word Isaiah 41:20. / - **vv21, 24 "He pours contempt on nobles… and makes them wander in a trackless waste"** — put together, these two lines are Psalm 107:40, word for word. The psalm goes on at once, *But He lifts the needy out of affliction*. Job leaves that out. |
+| Job 24:10 | They go about naked, without clothing; | The poor go about naked, without clothing; |
+| Job 24:14 | The murderer rises before daylight | At first light the murderer rises |
+| Job 24:21 | He wrongs the barren woman who does not bear, | He wrongs the barren woman, who has no child, |
+| Job 24, note on v22 | - **vv18–24** | - **v22 "Yet He drags off the mighty"** — *mashakh*, **draw**, goes two ways: *Do not drag me away with the wicked* (Psalm 28:3), or drawing out long, *Continue Your loyal love* (Psalm 36:10). So the line can also say that God **prolongs the life of the mighty**, who rise again when they had given up on living. / - **vv18–24** |
+
+**Choices for you:** none new.
+
 ## Notes added: double meanings and lost connections, Job (Bible Main, 2026-12-24)
 
 **Request:** “provide INTERESTING notes about how the books translations may have alternate meanings … or connections that may be lost after translation (like Able and Vapor...)” (Andrew, 2026-12-24)

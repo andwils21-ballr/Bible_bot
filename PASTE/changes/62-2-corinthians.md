@@ -2,6 +2,16 @@
 
 Changes to chapters already rendered, newest at the top. Format: CLAUDE.md, section 5.
 
+## Spot-check loop, 2 Corinthians 11 (Bible 2, 1:59 AM CST, 2026-12-25)
+
+**Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. One old turn of phrase.
+
+| Where | Before | After |
+|---|---|---|
+| 2 Corinthians 11:24 | the forty lashes less one. | the forty lashes minus one. |
+
+**Choices for you:** none new.
+
 ## Leftover old phrases, 2 Corinthians (Bible Main, 2026-12-24)
 
 **Request:** part of Andrew's request of 2026-12-24, that the text be easier to read and lose nothing. *I seek not* is old English word order.
