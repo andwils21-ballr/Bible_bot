@@ -2,6 +2,17 @@
 
 Changes to chapters already rendered, newest at the top. Format: CLAUDE.md, section 5.
 
+## Spot-check loop, 1 Corinthians 12 (Bible 2, 12:41 PM CST, 2026-12-25)
+
+**Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. *The showing of the Spirit* is word for word. Vv4–6 and 12 open main ideas and had no note.
+
+| Where | Before | After |
+|---|---|---|
+| 1 Corinthians 12:7 | To each one is given the showing of the Spirit for the common good. | To each one is given a display of the Spirit for the common good. |
+| 1 Corinthians 12, notes on vv4–6 and 12 | - **v31 "earnestly desire the greater gifts"** — *zēloute* can be a command, **earnestly desire**, or a statement, **you are eager for the greater gifts**, Paul describing what the Corinthians are already doing before he shows them *a still more excellent way*. 14:1 has the same verb as a command, *earnestly desire the spiritual gifts*. | - **vv4–6 "the same Spirit… the same Lord… the same God"** — three lines built alike, naming Spirit, Lord and God side by side as the one source of every gift. / - **v12 "so it is with Christ"** — the reader expects *so it is with the church*. Paul had heard it on the road to Damascus, when he was hunting the believers: *Why are you persecuting Me?* (Acts 9:4). / - **v31 "earnestly desire the greater gifts"** — *zēloute* can be a command, **earnestly desire**, or a statement, **you are eager for the greater gifts**, Paul describing what the Corinthians are already doing before he shows them *a still more excellent way*. 14:1 has the same verb as a command, *earnestly desire the spiritual gifts*. |
+
+**Choices for you:** none new.
+
 ## Spot-check loop, 1 Corinthians 6 (Bible 2, 2:05 AM CST, 2026-12-25)
 
 **Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. *Other* is not in the Greek, and no note said so.

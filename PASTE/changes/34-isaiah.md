@@ -2,6 +2,17 @@
 
 Changes to chapters already rendered, newest at the top. Format: CLAUDE.md, section 5.
 
+## Spot-check loop, Isaiah 37 (Bible 2, 12:41 PM CST, 2026-12-25)
+
+**Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. *All the lands and their land* stopped the reader. The note listed small differences between the two copies.
+
+| Where | Before | After |
+|---|---|---|
+| Isaiah 37:18 | the kings of Assyria have laid waste all the lands and their land, | the kings of Assyria have laid waste all the countries and their land, |
+| Isaiah 37, note on vv1–38 | - **vv1–38 and 2 Kings 19** — the same account, nearly word for word. Isaiah numbers it one verse longer, dividing Hezekiah's prayer after *saying* (vv15–16). The differences: *the LORD of hosts* in the prayer (v16); *that You alone are the LORD* where Kings has *that You, O LORD, are God alone* (v20); no *I have heard* after the prayer, so that the answer runs straight on, *Because you have prayed to Me… this is the word* (vv21–22); *by your servants* for Kings' *by your messengers* (v24); *waters* where Kings has *foreign waters* (v25); *a field* (*shedemah*) where Kings has *scorched* (*shedefah*) (v27); and no *And it came to pass that night* (v36). | - **vv1–38 and 2 Kings 19** — the same account, nearly word for word. Isaiah numbers it one verse longer, dividing Hezekiah's prayer after *saying* (vv15–16). |
+
+**Choices for you:** none new.
+
 ## Spot-check loop, Isaiah 28 (Bible 2, 3:14 AM CST, 2026-12-25)
 
 **Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. V14 has a second honest reading with no note; the vowels of v16 were left without saying so.

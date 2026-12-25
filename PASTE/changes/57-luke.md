@@ -2,6 +2,18 @@
 
 Changes to chapters already rendered, newest at the top. Format: CLAUDE.md, section 5.
 
+## Spot-check loop, Luke 8 (Bible 2, 12:41 PM CST, 2026-12-25)
+
+**Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. Vv36–50 turn on one verb with two meanings, and v39 on two names; neither had a note.
+
+| Where | Before | After |
+|---|---|---|
+| Luke 8:29 | For He was commanding the unclean spirit to come out of the man. Many times it had seized him; he was bound with chains and shackles and kept under guard, but he would break the bonds | For Jesus was commanding the unclean spirit to come out of the man. Many times it had seized him, and though he was bound with chains and shackles and kept under guard, he would break the bonds |
+| Luke 8:38 | begged Him that he might be with Him; but He sent him away, | begged to go with Him; but Jesus sent him away, |
+| Luke 8, notes | - **vv1–3 "Mary, called Magdalene, from whom seven demons had gone out… Joanna the wife of Chuza, Herod's steward… who provided for them out of their own means"** — only Luke names these women here. *Diēkonoun*, **provided for**, the word of *serve* (4:39). Mark's longer ending also says of Mary that *He had driven out seven demons* (Mark 16:9). *Epitropos*, **steward**, the manager of a household. | - **vv1–3 "some women… who provided for them out of their own means"** — only Luke says how Jesus and the twelve lived on the road, and names the women who paid for it. Two of them will find the tomb empty (24:10). / - **v39 "tell how much God has done for you… how much Jesus had done for him"** — told to say what God did, the man says what Jesus did. Luke sets the two side by side and does not correct him. / - **vv36, 48, 50 "saved… made you well… made well"** — one verb, *sōzō*, **to save** and **to heal**. What Jesus says to the sick woman is word for word what He said to the forgiven one, *Your faith has saved you; go in peace* (7:50). |
+
+**Choices for you:** none new.
+
 ## Spot-check loop, Luke 12 (Bible 2, 2:20 AM CST, 2026-12-25)
 
 **Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. Old phrases in the parable. The v29 note ended in trivia, which the notes rule turns away.
