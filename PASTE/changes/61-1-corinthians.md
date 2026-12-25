@@ -2,6 +2,22 @@
 
 Changes to chapters already rendered, newest at the top. Format: CLAUDE.md, section 5.
 
+## Spot-check loop, 1 Corinthians 7 (Bible 2, 1:26 AM CST, 2026-12-25)
+
+**Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. Two places did not follow the edition: v14 prints *the brother*, v15 prints *us*. In v39 *lives… falls asleep* could be heard as ordinary sleep; *fall asleep* stays where Paul is teaching about the dead (11:30; 15:6, 18, 20, 51).
+
+| Where | Before | After |
+|---|---|---|
+| 1 Corinthians 7:7 | one of one kind and one of another. | one has this gift, another has that. |
+| 1 Corinthians 7:9 | But if they cannot control themselves | But if they do not control themselves |
+| 1 Corinthians 7:14 | is made holy through her husband. | is made holy through her husband, the brother. |
+| 1 Corinthians 7:15 | God has called you to peace. | God has called us to peace. |
+| 1 Corinthians 7:17 | Only, let each one live the life the Lord has assigned him, as God has called him. | But each one should live the life the Lord has assigned him, as God has called him. |
+| 1 Corinthians 7:39 | But if her husband falls asleep, she | But if her husband dies, she |
+| 1 Corinthians 7, note on vv10, 12 | - **v21 "if you can gain | - **vv10, 12 "not I, but the Lord… I, not the Lord"** — Paul marks which words come from Jesus, who forbade divorce: *What God has joined together, let no man separate* (Matthew 19:6). On marriage to an unbeliever he has no saying of Jesus to hand on, and he says so. / - **v21 "if you can gain |
+
+**Choices for you:** none new.
+
 ## 1 Corinthians 15:8, *a stillborn child* (Bible Main, 2026-12-24)
 
 **Request:** Andrew, 2026-12-24: the choice below, (b).

@@ -2,6 +2,22 @@
 
 Changes to chapters already rendered, newest at the top. Format: CLAUDE.md, section 5.
 
+## Spot-check loop, Revelation 21 (Bible 2, 1:26 AM CST, 2026-12-25)
+
+**Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. *Gegonan* is plural, unlike the *It is done* of 16:17. The 2 Samuel 7:14 quotation follows its verse, where *Father* was capitalized on 2026-12-17; the same quotation stood in three other places.
+
+| Where | Before | After |
+|---|---|---|
+| Revelation 21:6 | He said to me, "It is done. I am | He said to me, "All is done. I am |
+| Revelation 21, note on v6 | - **v7 "I will be his God | - **v6 "All is done"** — *gegonan*, **they have come to be**, is plural. When the last bowl was poured out the voice from the throne said *It is done!* (16:17), *gegonen*, singular. That was judgment finished; this is the *all things* God is making new (v5). / - **v7 "I will be his God |
+| Revelation 21, note on v7 | *I will be his father, and he shall be My son* (2 Samuel 7:14) | *I will be his Father, and he shall be My son* (2 Samuel 7:14) |
+| Revelation 21, note on vv9–10 | - **v16 "Its length | - **vv9–10 "Come, I will show you the bride… He carried me away in the Spirit"** — the words that opened the vision of Babylon, spoken by one of the same seven angels: *Come, I will show you the judgment of the great prostitute*, and *he carried me away in the Spirit into a wilderness* (17:1, 3). The two women are two cities, set side by side. / - **v16 "Its length |
+| Psalm 2, note | *I will be his father, and he shall be My son* (2 Samuel 7:14 | *I will be his Father, and he shall be My son* (2 Samuel 7:14 |
+| 2 Corinthians 6, note | *I will be his father, and he shall be My son* (2 Samuel 7:14 | *I will be his Father, and he shall be My son* (2 Samuel 7:14 |
+| 1 Chronicles 22:10 | and I will be his father, | and I will be his Father, |
+
+**Choices for you:** none new.
+
 ## Notes: quotations brought up to date, Revelation (Bible Main, 2026-12-24)
 
 **Request:** part of Andrew's request of 2026-12-24 on the notes. Every note in the canon that quotes another verse was compared with the verse as it reads now. Only notes were changed; no verse was changed.
