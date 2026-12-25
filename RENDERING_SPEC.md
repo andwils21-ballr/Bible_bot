@@ -502,6 +502,10 @@ canon"). Chapter and verse follow that edition, as `source_text.py` prints them.
 - Every chapter ends with the **Source text** note naming the edition and
   translator (all public domain), and *English translation by this project*.
 
+### Kings, Chronicles (2026-12-25)
+
+- Judah's king is **Joash**, Israel's **Jehoash**, whatever the Hebrew has.
+
 ### Daniel (Andrew, 2026-12-09)
 
 - **Chapter 3 follows the Greek numbering**: 3:24–90 are the Greek prayer and
@@ -521,8 +525,7 @@ canon"). Chapter and verse follow that edition, as `source_text.py` prints them.
   wherever the Hebrew's forms show the speaker (*dodekha* to a man, *ra'yati*
   to a woman; *you charged us*, 5:9). Where they do not, the heading is
   *Speaker not marked*. A change inside a verse breaks the verse at the change
-  (7:9; 8:5). The note on 1:2 tells the reader the headings are not in the
-  Hebrew.
+  (7:9; 8:5). The note on 1:2 says they are not in the Hebrew.
 
 ### Tier `witnesses`: 1 Enoch, Jubilees, Ezra Sutuel, 4 Baruch
 
