@@ -2,6 +2,27 @@
 
 Changes to chapters already rendered, newest at the top. Format: CLAUDE.md, section 5.
 
+## Spot-check loop, the two Jehorams (Bible 2, 1:14 PM CST, 2026-12-25)
+
+**Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. Two kings, one of Israel and one of Judah, share the name Jehoram, and the text called each of them now *Jehoram*, now *Joram*. As with Joash and Jehoash, each now keeps one form. *Rebelled* and *revolted* (8:22) are one verb.
+
+| Where | Before | After |
+|---|---|---|
+| 2 Kings 1:17 | had spoken. Jehoram reigned in his place, | had spoken. Joram reigned in his place, |
+| 2 Kings 1, note on v17 | - **v17 "Jehoram reigned in his place, in the second year of Jehoram son of Jehoshaphat"** — two kings named Jehoram, one in Israel and one in Judah. Later the text puts Jehoram of Israel's accession | - **v17 "Joram reigned in his place, in the second year of Jehoram son of Jehoshaphat"** — two kings with one name. The Hebrew writes it long or short for either; here Israel's king is always **Joram** and Judah's **Jehoram**. Later the text puts Joram's accession |
+| 2 Kings 3, heading | ## Jehoram King of Israel | ## Joram King of Israel |
+| 2 Kings 3:1 | **1** Jehoram son of Ahab | **1** Joram son of Ahab |
+| 2 Kings 3:6 | So King Jehoram went | So King Joram went |
+| 2 Kings 3:8 | Jehoram answered, | Joram answered, |
+| 2 Kings 8:21 | **21** Then Joram crossed | **21** Then Jehoram crossed |
+| 2 Kings 8:22 | Libnah revolted at | Libnah rebelled at |
+| 2 Kings 8:23 | the acts of Joram and | the acts of Jehoram and |
+| 2 Kings 8:24 | **24** Joram lay down | **24** Jehoram lay down |
+| 2 Kings 11:2 | daughter of King Joram and | daughter of King Jehoram and |
+| spec Part 2, Kings and Chronicles | - Judah's king is **Joash**, Israel's **Jehoash**, whatever the Hebrew has. | - Judah: **Joash**, **Jehoram**. Israel: **Jehoash**, **Joram**, whatever the Hebrew has. |
+
+**Choices for you:** none new.
+
 ## Spot-check loop, 2 Kings 20 (Bible 2, 12:56 PM CST, 2026-12-25)
 
 **Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. *From where did they come to you* is word for word (and Isaiah 39:3, the same words). V9 followed the Greek without saying so. 18:17 had *Washer's Field* for Isaiah's *Launderer's Field*, and a note in Isaiah 39 misquoted 20:19.

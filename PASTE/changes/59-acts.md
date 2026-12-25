@@ -2,6 +2,16 @@
 
 Changes to chapters already rendered, filed under the book the request started in (a word decision can reach into other books; its table lists every verse). Newest at the top. Each entry: the request, the options, and a `Where | Before | After` table.
 
+## Spot-check loop, Acts 11 (Bible 2, 1:14 PM CST, 2026-12-25)
+
+**Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. The v18 note said nothing. *Hellenists* means Jews in 6:1 and cannot mean that here.
+
+| Where | Before | After |
+|---|---|---|
+| Acts 11, notes on vv2, 12 and 20 | - **v18 "they fell silent… God has given to the Gentiles also the repentance that leads to life"** — *hēsychasan*, **they fell silent**. | - **vv2, 12 "took issue… making no distinction"** — one verb, *diakrinō*, **to divide, to judge between**. They were *dividing* from Peter over the very thing the Spirit had told him not to *divide*. / - **v20 "the Hellenists also"** — *Hellēnistas*, those who speak Greek. In 6:1 they are Jews; here they are set against the *Jews* of v19, so they are Gentiles. This is the first church where the two are one, and it needs a new name (v26). |
+
+**Choices for you:** none new.
+
 ## Spot-check loop, Acts 21 (Bible 2, 3:14 AM CST, 2026-12-25)
 
 **Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. *He* and *him* ran together in vv33–35. The chapter had no notes.

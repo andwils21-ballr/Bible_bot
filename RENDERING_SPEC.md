@@ -504,7 +504,7 @@ canon"). Chapter and verse follow that edition, as `source_text.py` prints them.
 
 ### Kings, Chronicles (2026-12-25)
 
-- Judah's king is **Joash**, Israel's **Jehoash**, whatever the Hebrew has.
+- Judah: **Joash**, **Jehoram**. Israel: **Jehoash**, **Joram**, whatever the Hebrew has.
 
 ### Daniel (Andrew, 2026-12-09)
 

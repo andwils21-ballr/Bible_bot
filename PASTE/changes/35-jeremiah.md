@@ -2,6 +2,17 @@
 
 Changes to chapters already rendered, newest at the top. Format: CLAUDE.md, section 5.
 
+## Spot-check loop, Jeremiah 33 (Bible 2, 1:14 PM CST, 2026-12-25)
+
+**Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. V2 has an *it* with nothing to point to, and no note said so. V24 can mean two pairs.
+
+| Where | Before | After |
+|---|---|---|
+| Jeremiah 33, note on v2 | - **vv4–5 "the houses… torn down to hold off the siege ramps and the sword"** — as Isaiah said of Jerusalem under threat, *and tore down the houses to fortify the wall* (Isaiah 22:10). The Hebrew of these two verses is broken in places, and the English follows the sense. | - **v2 "the One who made it"** — the Hebrew does not say what *it* is. The Greek does: **the earth**, as in *who formed the earth and made it (He established it)* (Isaiah 45:18). Or it is what He is about to do and has long planned, as in *Long ago I made it; from days of old I formed it; now I have brought it to pass* (Isaiah 37:26). / - **vv4–5 "the houses… torn down to hold off the siege ramps and the sword"** — as Isaiah said of Jerusalem under threat, *and tore down the houses to fortify the wall* (Isaiah 22:10). The Hebrew of these two verses is broken in places, and the English follows the sense. |
+| Jeremiah 33, note on v24 | - **vv17–22 "David will never lack a man to sit on the throne… the sand of the sea cannot be measured"** — the promise to David, *you shall not lack a man on the throne of Israel* (1 Kings 2:4), and to Abraham, *I will multiply your seed as the stars of the heavens and as the sand that is on the lip of the sea* (Genesis 22:17). The covenant with day and night is the one made after the flood, *day and night shall not cease* (Genesis 8:22). | - **vv17–22 "David will never lack a man to sit on the throne… the sand of the sea cannot be measured"** — the promise to David, *you shall not lack a man on the throne of Israel* (1 Kings 2:4), and to Abraham, *I will multiply your seed as the stars of the heavens and as the sand that is on the lip of the sea* (Genesis 22:17). The covenant with day and night is the one made after the flood, *day and night shall not cease* (Genesis 8:22). / - **v24 "The two clans that the LORD chose"** — Israel and Judah, or the two houses just named, David's and the Levites'. The LORD's answer in v26 joins them: *the seed of Jacob and of David*. |
+
+**Choices for you:** none new.
+
 ## Spot-check loop, Jeremiah 20 (Bible 2, 2:34 AM CST, 2026-12-25)
 
 **Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. *Dread warrior* is old English. V17 does not say who *he* is.

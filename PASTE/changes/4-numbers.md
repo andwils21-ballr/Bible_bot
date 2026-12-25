@@ -2,6 +2,20 @@
 
 Changes to chapters already rendered, newest at the top. Format: CLAUDE.md, section 5.
 
+## Spot-check loop, Numbers 4 (Bible 2, 1:14 PM CST, 2026-12-25)
+
+**Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. V15 is why Uzzah died, and no note said so. (The note in 2 Samuel 6 that quotes it had a broken sentence.) *Serve in the service* was a doubled word (4:23, 8:24). V20 has a second honest reading.
+
+| Where | Before | After |
+|---|---|---|
+| Numbers 4:23 | all who enter to serve in the service, to do the work in the tent of meeting. | all who enter the service to do the work in the tent of meeting. |
+| Numbers 8:24 | a man shall come to serve in the service of the tent of meeting. | a man shall come to do the service of the tent of meeting. |
+| Numbers 4, notes on vv3, 15 and 20 | - **v3 "from thirty years old"** — the Greek reads *twenty-five* here and in vv23, 30, 35, 39, 43 and 47. The Hebrew says thirty in all seven places. In 8:24 the Hebrew itself gives twenty-five as the age a Levite begins. The two ages stand in the Hebrew text as written, and the chapters do not explain the difference. | - **v3 "from thirty years old"** — the Greek reads *twenty-five* here and in vv23, 30, 35, 39, 43 and 47. The Hebrew says thirty in all seven places. In 8:24 the Hebrew itself gives twenty-five as the age a Levite begins. The two ages stand in the Hebrew text as written, and the chapters do not explain the difference. / - **vv3, 23, 30 "the service"** — *tsava*, **an army**, the word of the first count, *all in Israel who can go out to war* (1:3). The Levites were left out of that count (1:49). This is their army, and what it carries is the dwelling of God. |
+| Numbers 4, notes on vv3, 15 and 20 (2) | - **v14 the altar's load** — the Greek adds a sentence at the end of this verse: *and they shall take a purple cloth and cover the basin and its stand*, and put them in a leather covering. The Hebrew has no instructions for the bronze basin anywhere in the chapter. | - **v14 the altar's load** — the Greek adds a sentence at the end of this verse: *and they shall take a purple cloth and cover the basin and its stand*, and put them in a leather covering. The Hebrew has no instructions for the bronze basin anywhere in the chapter. / - **v15 "they shall not touch the holy things, or they will die"** — the ark travels on poles, on men's shoulders, and unseen under its coverings (vv5–6, 20). David puts it on a cart instead, and Uzzah, who takes hold of it when the oxen stumble, dies beside it (2 Samuel 6:3–7). / - **v20 "even for an instant"** — *ke-valla*, word for word **as swallowing**: the time it takes to swallow, as in *let me alone long enough to swallow my spit* (Job 7:19). Or the holy things are what is swallowed, and the Kohathites may not watch *as they are covered*. |
+| 2 Samuel 6, note on vv6–7 | The law warned that the Kohathites *they shall not touch | The law had said of the Levites who carried it, *they shall not touch |
+
+**Choices for you:** none new.
+
 ## Spot-check loop, Numbers 12 (Bible 2, 1:10 PM CST, 2026-12-25)
 
 **Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. Hebrews 3 rests on v7, and no note said so. The v8 note had a broken sentence; the v3 note talked about spelling; the play on *speak against, through, with* had no note.

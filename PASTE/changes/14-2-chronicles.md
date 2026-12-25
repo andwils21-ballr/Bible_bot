@@ -2,6 +2,19 @@
 
 Changes to chapters already rendered, newest at the top. Format: CLAUDE.md, section 5.
 
+## Spot-check loop, 2 Chronicles 21 (Bible 2, 1:14 PM CST, 2026-12-25)
+
+**Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. The story turns on how close David's line comes to ending. V19 can be read *two days*. In chapter 22 two kings shared a name, and one of them went by both forms of it.
+
+| Where | Before | After |
+|---|---|---|
+| 2 Chronicles 21, note on v17 | - **v17 "Jehoahaz, the youngest of his sons"** — the king called *Ahaziah* in 22:1. *Yeho-achaz* and *Achaz-yahu* are the same two parts, the divine name and *achaz*, **he has grasped**, in reverse order. | - **v17 "Jehoahaz, the youngest of his sons"** — the king called *Ahaziah* in 22:1. *Yeho-achaz* and *Achaz-yahu* are the same two parts, the divine name and *achaz*, **he has grasped**, in reverse order. Jehoram had killed all his brothers (v4), so the *lamp* promised to David (v7) now hangs on this one son. / - **v19 "at the end of two years"** — *le-yamim shenayim*, word for word **for two days**. *Days* can stand for years, but the Greek has *two days*: when the end came, it took two days. |
+| 2 Chronicles 22:5 | went with Jehoram son of Ahab king | went with Joram son of Ahab king |
+| 2 Chronicles 22:6 | to see Jehoram son of Ahab in | to see Joram son of Ahab in |
+| 2 Chronicles 22:7 | went out with Jehoram against | went out with Joram against |
+
+**Choices for you:** none new.
+
 ## Spot-check loop, 2 Chronicles 14 (Bible 2, 3:03 AM CST, 2026-12-25)
 
 **Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. *Large* and *small shield* (2026-12-10). V11 could not be followed; vv7 and 11 each have a second reading in the Greek.
