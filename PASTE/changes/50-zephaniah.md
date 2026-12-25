@@ -2,6 +2,18 @@
 
 Changes to chapters already rendered, newest at the top. Format: CLAUDE.md, section 5.
 
+## Spot-check loop, Zephaniah 2 (Bible 2, 2:45 AM CST, 2026-12-25)
+
+**Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. *Shake his hand* reads today as a greeting. The last note was a list of small parallels; the one that matters stays.
+
+| Where | Before | After |
+|---|---|---|
+| Zephaniah 2:12 | You too, Cushites — / they are slain by My sword. | You too, Cushites, / will be slain by My sword. |
+| Zephaniah 2:15 | will hiss and shake his hand. | will hiss and shake his fist. |
+| Zephaniah 2, note on vv14–15 | - **vv14–15 "the pelican and the hedgehog… I am, and there is none besides me… Everyone who passes by her will hiss"** — *qa'at ve-qippod*, **the pelican and the hedgehog**, are the creatures of ruined Edom in Isaiah, *The pelican and the hedgehog will possess it* (Isaiah 34:11). *Kaftoreha*, **the tops of her pillars**, the word of *Strike the capitals* (Amos 9:1). The rest of v14 is obscure: *chorev ba-saf*, **desolation on the threshold**, where the Greek has *ravens*, *orev*, nearly the same letters; *arzah*, **cedar work**, is found only here. Nineveh's boast is Babylon's in Isaiah, *who sits secure, who says in her heart, "I am, and there is none besides me"* (Isaiah 47:8). *Ha-alizah*, **exultant**, as in *an exultant town* (Isaiah 22:2). The hissing is that of ruins, *everyone who passes by it will be horrified and will hiss* (Jeremiah 49:17). | - **v15 "I am, and there is none besides me"** — Babylon's boast in Isaiah, word for word (Isaiah 47:8). It is what the LORD says of Himself, *there is none besides Me* (Isaiah 45:6): Nineveh has put herself in God's place. / - **v14 "desolation will be on the threshold"** — *chorev*, **desolation**; the Greek has *ravens*, *orev* in Hebrew, nearly the same letters. |
+
+**Choices for you:** none new.
+
 ## Notes added: double meanings and lost connections, Zephaniah (Bible Main, 2026-12-24)
 
 **Request:** “provide INTERESTING notes about how the books translations may have alternate meanings … or connections that may be lost after translation (like Able and Vapor...)” (Andrew, 2026-12-24)

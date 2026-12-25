@@ -2,6 +2,17 @@
 
 Changes to chapters already rendered, newest at the top. Format: CLAUDE.md, section 5.
 
+## Spot-check loop, Sirach 5 (Bible 2, 2:45 AM CST, 2026-12-25)
+
+**Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. *Let your word be one* is word for word. V14 has a second honest reading with no note.
+
+| Where | Before | After |
+|---|---|---|
+| Sirach 5:10 | and let your word be one. | and let your word stay the same. |
+| Sirach 5, notes on vv4–6 and 14 | - **v15** | - **vv4–6 "the Lord is patient… His compassion is great"** — *makrothymos* and *oiktirmos*, the words the Greek Exodus has when the LORD tells Moses who He is, *merciful and gracious, slow to anger* (Exodus 34:6). The sinner has his scripture right, and uses it as an excuse. / - **v14 "do not lie in ambush with your tongue"** — the verb is passive in form, and can be read **do not be ambushed by your tongue**: *a man's tongue is his downfall* (v13). / - **v15** |
+
+**Choices for you:** none new.
+
 ## Spot-check loop, Sirach 27 and 32 (Bible 2, 2:11 AM CST, 2026-12-25)
 
 **Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. 27:22 did not say what the edition prints, and no witness was named.

@@ -2,6 +2,19 @@
 
 Changes to chapters already rendered, newest at the top. Format: CLAUDE.md, section 5.
 
+## Spot-check loop, Job 6 (Bible 2, 2:45 AM CST, 2026-12-25)
+
+**Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. *Chesed* is *loyal love* elsewhere in Job (10:12; 37:13). The report on this chapter says the other reading of v14 is in the note, and the note was missing.
+
+| Where | Before | After |
+|---|---|---|
+| Job 6:13 | Is it not that there is no help in me, / and success has been driven from me? | There is no help left in me, / and success has been driven from me. |
+| Job 6:14 | The one who is fainting should have kindness from his friend, | The one who is fainting should have loyal love from his friend, |
+| Job 6:19 | The caravans of Tema look, / the travelers of Sheba hope for them. | The caravans of Tema look for the water; / the travelers of Sheba hope for it. |
+| Job 6, note on v14 | - **v21 "you have become | - **v14 "even if he forsakes the fear of the Almighty"** — word for word **and the fear of the Almighty he forsakes**; the Hebrew does not say who *he* is. He may be the sufferer, whose friend owes him *chesed*, **loyal love**, even when his faith is giving way. He may be the friend, who forsakes God by withholding it. The text takes the first. / - **v21 "you have become |
+
+**Choices for you:** none new.
+
 ## Spot-check loop, Job 9 (Bible 2, 2:34 AM CST, 2026-12-25)
 
 **Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. V35 stopped the reader. *Rahab* could be taken for the woman of Jericho. V23 has a second honest reading, with no note.
