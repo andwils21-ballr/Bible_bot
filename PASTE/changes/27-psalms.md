@@ -2,6 +2,20 @@
 
 Changes to chapters already rendered, newest at the top. Format: CLAUDE.md, section 5.
 
+## Spot-check loop, Psalms 50 and 118 (Bible 2, 5:57 PM CST, 2026-12-25)
+
+**Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. Psalm 50 is the root of *a sacrifice of praise*. In Psalm 118, v14 is a quotation, and the crowds' other words, v26, had no note; v27 can be read two ways. The New Testament quotes Psalm 118:22 five times in the same Greek, and four of the five said *the head of the corner* where the psalm and 1 Peter say *the cornerstone*. The note on 49:11 named a Syriac text we do not hold.
+
+| Where | Before | After |
+|---|---|---|
+| Matthew 21:42 | has become the head of the corner; | has become the cornerstone; |
+| Mark 12:10 | has become the head of the corner; | has become the cornerstone; |
+| Luke 20:17 | has become the head of the corner'? | has become the cornerstone'? |
+| Acts 4:11 | which has become the head of the corner. | which has become the cornerstone. |
+| Acts 4, note on vv5–12 | has become the head of the corner*, as Jesus | has become the cornerstone*, as Jesus |
+
+**Choices for you:** none new.
+
 ## Spot-check loop, Psalm 68 (Bible 2, 1:17 PM CST, 2026-12-25)
 
 **Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. The v18 note leaned on the Aramaic Targum, which we do not hold. V31 names Ethiopia, and no note said so.

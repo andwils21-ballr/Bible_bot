@@ -2,6 +2,16 @@
 
 Changes to chapters already rendered, newest at the top. Format: CLAUDE.md, section 5.
 
+## Spot-check loop, Revelation 11 (Bible 2, 5:57 PM CST, 2026-12-25)
+
+**Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. The ark is seen in heaven, and no note said why that matters.
+
+| Where | Before | After |
+|---|---|---|
+| Revelation 11, note on v19 | - **v17 "who is and who was"** — the name of 1:4, 1:8 and 4:8 without its last words, *who is to come*: He *has taken* His great power and *begun to reign*. | - **v17 "who is and who was"** — the name of 1:4, 1:8 and 4:8 without its last words, *who is to come*: He *has taken* His great power and *begun to reign*. / - **v19 "the ark of His covenant was seen in His temple"** — Jeremiah had said that the ark *will not be made again*, and that no one would miss it (Jeremiah 3:16). On earth one man saw it, on one day of the year (Leviticus 16:2, 34). Here heaven stands open, and it is seen. |
+
+**Choices for you:** none new.
+
 ## Spot-check loop, Revelation 21 (Bible 2, 1:26 AM CST, 2026-12-25)
 
 **Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. *Gegonan* is plural, unlike the *It is done* of 16:17. The 2 Samuel 7:14 quotation follows its verse, where *Father* was capitalized on 2026-12-17; the same quotation stood in three other places.

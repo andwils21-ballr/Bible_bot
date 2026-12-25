@@ -2,6 +2,18 @@
 
 Changes to chapters already rendered, newest at the top. Format: CLAUDE.md, section 5.
 
+## Spot-check loop, 1 Meqabyan 25 (Bible 2, 5:57 PM CST, 2026-12-25)
+
+**Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. V16 had *a dream*, but *təmāləm* is **yesterday**, and the line is Psalm 90:4. In v18 *yābitu* is **keep overnight**, the Law's own rule.
+
+| Where | Before | After |
+|---|---|---|
+| 1 Meqabyan 25:16 | all passes away like a dream of a day that is gone. | all passes away like yesterday, a day that is gone. |
+| 1 Meqabyan 25:18 | do not withhold the wage of the hired man, | do not keep the wage of the hired man overnight, |
+| 1 Meqabyan 25, note on vv16 and 18 | - **v9 "He will judge the living and the dead, with Nubia and Saba, Ethiopia and India"** — *Christ Jesus, who is to judge the living and the dead* (2 Timothy 4:1); *may the kings of Sheba and Seba offer gifts* (Psalm 72:10); *Cush will run to stretch out its hands to God* (Psalm 68:31). *Ḥəndake* is India, as in 28:38, *from India to Ethiopia*, the same pairing as Esther 1:1, *from India to Cush*. | - **v9 "He will judge the living and the dead, with Nubia and Saba, Ethiopia and India"** — *Christ Jesus, who is to judge the living and the dead* (2 Timothy 4:1); *may the kings of Sheba and Seba offer gifts* (Psalm 72:10); *Cush will run to stretch out its hands to God* (Psalm 68:31). *Ḥəndake* is India, as in 28:38, *from India to Ethiopia*, the same pairing as Esther 1:1, *from India to Cush*. / - **vv16, 18 "like yesterday, a day that is gone… the wage of the hired man overnight"** — the psalm's *like yesterday when it is past* (Psalm 90:4), and the Law's *The wages of a hired man shall not stay with you overnight* (Leviticus 19:13). |
+
+**Choices for you:** none new.
+
 ## Spot-check loop, 1 Meqabyan 12 (Bible 2, 1:36 PM CST, 2026-12-25)
 
 **Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. V9 had *hills*, but the Ge'ez is *ʾaʿwām*, **trees**, given as *forests* in 21:28 and 36:26 (and *trees* in 1 Enoch 83:4). Vv39–40 did not say who *her* was. **Two words swapped through the book:** *ṣug* was *robbery* and *təʿəglət* was *wickedness*. 2 Meqabyan 15:6 repays *the evil man as he did evil, the pure as he did purity, and the harsh (ṣawāg) as he did ṣug*, so *ṣug* is harshness, **wickedness**; and *təʿəglət* stands beside theft and plunder in 2 Meqabyan 21:3, so it is **robbery**. *ʾElofli* is the Greek name for the Philistines, and is now *the Philistines* where David or Dagon is named (in 5:20, Gideon's enemies, it stays *the foreigners*).
