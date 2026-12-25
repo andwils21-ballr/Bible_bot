@@ -2,6 +2,20 @@
 
 Changes to chapters already rendered, newest at the top. Format: CLAUDE.md, section 5.
 
+## Spot-check loop, Numbers 6 and 8 (Bible 2, 2:57 AM CST, 2026-12-25)
+
+**Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. V7 is the heart of the Nazirite law and had no note; the grape's seeds and skins (6:4) and the count of a phrase (8:19) were small points.
+
+| Where | Before | After |
+|---|---|---|
+| Numbers 6:3 | he shall keep apart from wine and strong drink. | he shall keep himself apart from wine and strong drink. |
+| Numbers 6:11 | because he sinned on account of the dead. | because he sinned by being near the dead body. |
+| Numbers 6, note on v4 (cut) and v7 | - **v4 "from the seeds to the skin"** — *chartsannim* and *zag* occur here and nowhere else. The usual reading is seeds and skins, the two parts of the grape left after pressing. The Greek has them the other way round: *from the pressed skins to the seed*. Either way the line covers the whole fruit, inside and out. | - **v7 "the crown of his God is on his head"** — *nezer* is **being set apart**, from the root of *Nazirite*, and it is also a **crown**, the gold plate on the high priest's turban (Exodus 29:6). The rule against going near even a dead father or mother is the high priest's too, for the same reason (Leviticus 21:11–12). For as long as the vow lasts, any man or woman in Israel may live as only he does. |
+| Numbers 6, note on v27 | The priests speak, and God is the one who blesses. | (cut) |
+| Numbers 8, note on v19 (cut) and vv10–16 | - **v19 "the sons of Israel," five times** — the phrase is repeated five times in one verse, where one mention and pronouns would have done. The verse is about who is served and protected, and it names them every time. | - **vv10–16 "the sons of Israel shall lean their hands on the Levites… as a wave offering"** — the Levites are handled as an offering. A man *shall lean his hand on the head of the burnt offering* he brings (Leviticus 1:4); here the people lean their hands on the Levites, and the Levites lean theirs on the bulls. They are given to God alive, in place of the firstborn who are His. |
+
+**Choices for you:** none new.
+
 ## Spot-check loop, Numbers 13 (Bible 2, 1:54 AM CST, 2026-12-25)
 
 **Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. A word that can honestly be read two ways gets a note.

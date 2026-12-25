@@ -2,6 +2,20 @@
 
 Changes to chapters already rendered, newest at the top. Format: CLAUDE.md, section 5.
 
+## Spot-check loop, Romans 15 (Bible 2, 2:57 AM CST, 2026-12-25)
+
+**Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. Vv23–25 were one broken sentence. V27 did not say who owed whom.
+
+| Where | Before | After |
+|---|---|---|
+| Romans 15:23–24 | But now, since I no longer have room for work in these regions, and since I have longed for many years to come to you, | But now I no longer have room for work in these regions, and I have longed for many years to come to you. |
+| Romans 15:24 | I hope to see you in passing as I go to Spain, and to be sent on my way there by you, once I have enjoyed your company for a while — | I hope to see you in passing as I go to Spain, and to be sent on my way there by you, once I have enjoyed your company for a while. |
+| Romans 15:25 | **25** but now I am going to Jerusalem, to serve the saints. | **25** But now I am going to Jerusalem, to serve the saints. |
+| Romans 15:27 | and indeed they owe it to them. For if | and indeed they are in debt to those saints. For if |
+| Romans 15, note on v16 | - **vv9–12 "I will praise You among the Gentiles… Rejoice, Gentiles, with His people… Praise the Lord, all you Gentiles… in Him the Gentiles will hope"** — four witnesses, from the Psalms (18:49; 117:1), the Law (Deuteronomy 32:43, Moses' song, quoted in this letter for the third time, after 10:19 and 12:19) and the Prophets (Isaiah 11:10). Each has the word *ethnē*, **nations**, **Gentiles**. Isaiah's line is in the Greek, *the One who rises to rule the nations; in Him the nations will hope*; the Hebrew has *the nations will seek the root of Jesse*. | - **vv9–12 "I will praise You among the Gentiles… Rejoice, Gentiles, with His people… Praise the Lord, all you Gentiles… in Him the Gentiles will hope"** — four witnesses, from the Psalms (18:49; 117:1), the Law (Deuteronomy 32:43, Moses' song, quoted in this letter for the third time, after 10:19 and 12:19) and the Prophets (Isaiah 11:10). Each has the word *ethnē*, **nations**, **Gentiles**. Isaiah's line is in the Greek, *the One who rises to rule the nations; in Him the nations will hope*; the Hebrew has *the nations will seek the root of Jesse*. / - **v16 "the offering of the Gentiles"** — Paul speaks as a priest, and what he brings to God is people. Isaiah saw it coming: the nations *will bring all your brothers from all the nations as an offering to the LORD*, and He will take *some of them for priests* (Isaiah 66:20–21). The Greek can also mean what the Gentiles themselves offer. |
+
+**Choices for you:** none new.
+
 ## Notes: quotations brought up to date, Romans (Bible Main, 2026-12-24)
 
 **Request:** part of Andrew's request of 2026-12-24 on the notes. Every note in the canon that quotes another verse was compared with the verse as it reads now. Only notes were changed; no verse was changed.
