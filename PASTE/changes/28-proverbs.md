@@ -2,6 +2,18 @@
 
 Changes to chapters already rendered, newest at the top. Format: CLAUDE.md, section 5.
 
+## Spot-check loop, Proverbs 20 (Bible 2, 5:50 PM CST, 2026-12-25)
+
+**Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. *Break out* into what? V11 can say the opposite of what the text has, and no note said so.
+
+| Where | Before | After |
+|---|---|---|
+| Proverbs 20:3 | but every fool will break out. | but every fool will break out in a quarrel. |
+| Proverbs 20, note on v11 | - **v16 "a foreign woman"** — the read form *nokhriyyah*; the written form *nokhrim*, "foreigners." Repeated at 27:13. | - **v11 "makes himself known by his acts"** — *yitnakker*. The same form is used of Joseph, who hid from his brothers who he was (Genesis 42:7), so the line can also say the opposite: *Even a child can disguise himself by his acts*. / - **v16 "a foreign woman"** — the read form *nokhriyyah*; the written form *nokhrim*, "foreigners." Repeated at 27:13. |
+| Proverbs 20, note on v27 | - **v27 "The breath of man is the lamp of the LORD"** — *nishmat adam*, the breath God gave (Genesis 2:7), searching the inner self. | - **v27 "The breath of man is the lamp of the LORD"** — *nishmat adam*, the breath God gave (Genesis 2:7), searching the inner self. Most English Bibles have *the spirit of man*; the word is *neshamah*, **breath**. |
+
+**Choices for you:** none new.
+
 ## Spot-check loop, Proverbs 18 (Bible 2, 1:08 PM CST, 2026-12-25)
 
 **Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. V11 did not run as a sentence. The v19 note told how it was made, not what the verse says, and cut the Greek short; v24 has a second honest reading.

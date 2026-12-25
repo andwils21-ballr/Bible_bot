@@ -2,6 +2,16 @@
 
 Changes to chapters already rendered, newest at the top. Format: CLAUDE.md, section 5.
 
+## Spot-check loop, Song of Songs 4 (Bible 2, 5:50 PM CST, 2026-12-25)
+
+**Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. V9 has a second reading with no note.
+
+| Where | Before | After |
+|---|---|---|
+| Song of Songs 4, note on v9 | - **vv12–13 "A garden locked… Your shoots are an orchard"** — *pardes*, an **orchard**, a walled park. The word came into Hebrew from Persian and is found three times in the Hebrew Bible. In Greek it is *paradeisos*, **paradise**, and the Greek Bible uses that word for the garden of Eden (Genesis 2:8). The closed garden of the Song and the garden God closed are, in Greek, one word, the word Jesus says on the cross: *today you will be with Me in Paradise* (Luke 23:43). | - **v9 "You have taken my heart"** — *libbavtini*, one word made from *lev*, **heart**. It can also be the opposite, **You have given me heart**, made me brave. / - **vv12–13 "A garden locked… Your shoots are an orchard"** — *pardes*, an **orchard**, a walled park. The word came into Hebrew from Persian and is found three times in the Hebrew Bible. In Greek it is *paradeisos*, **paradise**, and the Greek Bible uses that word for the garden of Eden (Genesis 2:8). The closed garden of the Song and the garden God closed are, in Greek, one word, the word Jesus says on the cross: *today you will be with Me in Paradise* (Luke 23:43). |
+
+**Choices for you:** none new.
+
 ## Notes added: double meanings and lost connections, Song of Songs (Bible Main, 2026-12-24)
 
 **Request:** “provide INTERESTING notes about how the books translations may have alternate meanings … or connections that may be lost after translation (like Able and Vapor...)” (Andrew, 2026-12-24)
