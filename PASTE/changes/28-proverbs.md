@@ -2,6 +2,20 @@
 
 Changes to chapters already rendered, newest at the top. Format: CLAUDE.md, section 5.
 
+## Spot-check loop, Proverbs 17 (Bible 2, 2:20 AM CST, 2026-12-25)
+
+**Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. V27 followed the written form; the rule is to follow the read form (2026-09-26).
+
+| Where | Before | After |
+|---|---|---|
+| Proverbs 17:12 | Let a man meet a bear robbed of her cubs / rather than a fool in his folly. | Better to meet a bear robbed of her cubs / than a fool in his folly. |
+| Proverbs 17:20 | and one with a perverse tongue falls into evil. | and one with a perverse tongue falls into trouble. |
+| Proverbs 17:23 | The wicked takes a bribe from the bosom | The wicked man takes a bribe from under a cloak |
+| Proverbs 17:27 | and one who is cool in spirit is a man of understanding. | and a man of understanding has a rare spirit. |
+| Proverbs 17, notes on vv15 and 27 | - **v27 "one who is cool in spirit"** — the read form *yeqar ruach*, "cool," or "precious," of spirit; the written form has *veqar ruach*, "and cool of spirit." | - **v15 "Whoever justifies the wicked"** — *matsdiq rasha*, a judge who declares the guilty man in the right. God says of Himself, with the same verb, *I will not acquit the guilty* (Exodus 23:7). Paul calls God *Him who justifies the ungodly* (Romans 4:5), the very thing this proverb calls detestable. / - **v27 "has a rare spirit"** — the read form is *yeqar ruach*, **precious** or **rare** of spirit, as *the word of the LORD was rare* (1 Samuel 3:1). The written form is *ve-qar ruach*, **cool of spirit**, one who does not grow heated. |
+
+**Choices for you:** none new.
+
 ## Notes added: double meanings and lost connections, Proverbs (Bible Main, 2026-12-24)
 
 **Request:** “provide INTERESTING notes about how the books translations may have alternate meanings … or connections that may be lost after translation (like Able and Vapor...)” (Andrew, 2026-12-24)

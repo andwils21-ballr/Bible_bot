@@ -2,6 +2,19 @@
 
 Changes to chapters already rendered, newest at the top. Format: CLAUDE.md, section 5.
 
+## Spot-check loop, Luke 12 (Bible 2, 2:20 AM CST, 2026-12-25)
+
+**Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. Old phrases in the parable. The v29 note ended in trivia, which the notes rule turns away.
+
+| Where | Before | After |
+|---|---|---|
+| Luke 12:19 | take your ease, eat, drink, be merry. | rest, eat, drink, be merry. |
+| Luke 12:20 | This night your soul is required of you; | This night your soul will be demanded back from you; |
+| Luke 12, note on v29 | It is from the root of *meteor*. | (cut) |
+| Luke 12, note on vv19–23 | - **v29 "do not be anxious" | - **vv19–23 "I will say to my soul… your soul will be demanded back… do not worry about your life"** — one word, *psychē*, is both **soul** and **life**. The rich man speaks to it as if it were his own to keep; *apaitousin*, **they demand back**, is the word for calling in a loan. / - **v29 "do not be anxious" |
+
+**Choices for you:** none new.
+
 ## Notes added: double meanings and lost connections, Luke (Bible Main, 2026-12-24)
 
 **Request:** “provide INTERESTING notes about how the books translations may have alternate meanings … or connections that may be lost after translation (like Able and Vapor...)” (Andrew, 2026-12-24)

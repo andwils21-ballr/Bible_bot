@@ -2,6 +2,19 @@
 
 Changes to chapters already rendered, newest at the top. Format: CLAUDE.md, section 5.
 
+## Spot-check loop, 1 Kings 10 (Bible 2, 2:20 AM CST, 2026-12-25)
+
+**Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. *Tsinnah* and *magen* are *large* and *small shield* everywhere (2026-12-10). *The Arabs* (v15) departs from the vowels, with no note.
+
+| Where | Before | After |
+|---|---|---|
+| 1 Kings 10:9 | Because the LORD loved Israel forever, | Because the LORD loves Israel forever, |
+| 1 Kings 10:17 | He made three hundred shields of beaten gold; | He made three hundred small shields of beaten gold; |
+| 2 Chronicles 9:16 | He made three hundred shields of beaten gold; | He made three hundred small shields of beaten gold; |
+| 1 Kings 10, notes on vv5 and 15 | - **vv11–12 "almug wood" | - **v5 "his burnt offerings that he offered at the house of the LORD"** — *olato asher ya'aleh*. The words can also be read **his ascent by which he went up**, and Chronicles tells it that way (2 Chronicles 9:4). The Greek has *his burnt offering*. / - **v15 "the kings of the Arabs"** — the Hebrew is vowelled *ha-erev*, **the mixed peoples**. The same letters are *arav*, **Arabia**, as Chronicles reads them (2 Chronicles 9:14). / - **vv11–12 "almug wood" |
+
+**Choices for you:** none new.
+
 ## Leftover old phrases, 1 Kings (Bible Main, 2026-12-24)
 
 **Request:** part of Andrew's request of 2026-12-24, that the text be easier to read and lose nothing. The verse gives the LORD's words in Joshua 23:12, now *mix with*, as in Joshua 23:7.

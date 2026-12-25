@@ -2,6 +2,23 @@
 
 Changes to chapters already rendered, filed under the book the request started in (a word decision can reach into other books; its table lists every verse). Newest at the top. Each entry: the request, the options, and a `Where | Before | After` table.
 
+## Spot-check loop, Judges 20 (Bible 2, 2:20 AM CST, 2026-12-25)
+
+**Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. *The sons of Benjamin my brother* stopped the reader; Israel speaks as one man, and English says *our brothers*. V10 followed the Greek with no note.
+
+| Where | Before | After |
+|---|---|---|
+| Judges 20:10 | We will take ten men of a hundred from all the tribes of Israel, and a hundred of a thousand, and a thousand of ten thousand, to bring | We will take ten men out of every hundred from all the tribes of Israel, a hundred out of every thousand, and a thousand out of every ten thousand, to bring |
+| Judges 20:23 | "Shall we again go near to battle against the sons of Benjamin my brother?" | "Shall we again go into battle against our brothers, the sons of Benjamin?" |
+| Judges 20:28 | "Shall I go out once more to battle against the sons of Benjamin my brother, or shall I stop?" The LORD said, "Go up, for tomorrow I will give him into your hand." | "Shall we go out once more to battle against our brothers, the sons of Benjamin, or shall we stop?" The LORD said, "Go up, for tomorrow I will give them into your hand." |
+| Judges 20:40 | and the whole city was going up to heaven. | and the whole city was going up to heaven in smoke. |
+| Judges 20:42 | toward the way of the wilderness, | toward the wilderness, |
+| Judges 20:43 | and trod them down at their resting place, as far as opposite Gibeah toward the sunrise. | and trampled them at their resting place, as far as the east side of Gibeah. |
+| Judges 20, notes on vv10 and 34 | - **v18 "Who shall go up first | - **v10 "Gibeah of Benjamin"** — the Hebrew is written *Geva*, **Geba**, a town close by. The crime was at Gibeah, and the Greek has *Gabaa*, its name for Gibeah. / - **v18 "Who shall go up first |
+| Judges 20, note on vv34, 41 | - **vv43, 45 "at their | - **vv34, 41 "disaster was close upon them… disaster had come upon them"** — *ra'ah* is **disaster**, and it is **evil**, the word of vv3, 12 and 13, where Benjamin will not let Israel *purge the evil*. The evil they kept is what reaches them. / - **vv43, 45 "at their |
+
+**Choices for you:** none new.
+
 ## Leftover old phrases, Judges (Bible Main, 2026-12-24)
 
 **Request:** part of Andrew's request of 2026-12-24, that the text be easier to read and lose nothing. *Went in to* a woman reads *slept with* everywhere (Andrew's ruling; 2 Samuel 12:24); these places had been missed.
