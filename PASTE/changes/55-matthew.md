@@ -2,6 +2,16 @@
 
 Changes to chapters already rendered, newest at the top. Format: CLAUDE.md, section 5.
 
+## Spot-check loop, Matthew 20 (Bible 2, 1:28 PM CST, 2026-12-25)
+
+**Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. *Is your eye evil* had no note here, and the right and the left of v21 are met again at the cross.
+
+| Where | Before | After |
+|---|---|---|
+| Matthew 20, notes on vv15 and 21 | - **v28 "a ransom for many"** — *lytron*, the price paid to set a slave or captive free. *For many* is the language of the servant in Isaiah: *the righteous one, My servant, will make the many righteous, and he will bear their iniquities… he carried the sin of many* (Isaiah 53:11–12, *le-rabbim… chet rabbim nasa*). | - **v15 "is your eye evil because I am good?"** — an *evil eye* is a grudging one, that cannot bear to see another given something (see 6:22–23). / - **vv21–23 "one at Your right hand and one at Your left"** — when Jesus is crucified under the words *the King of the Jews*, those places are taken: *two robbers were crucified with Him, one on the right and one on the left* (27:37–38). The mother who asked is there to see it (27:56). / - **v28 "a ransom for many"** — *lytron*, the price paid to set a slave or captive free. *For many* is the language of the servant in Isaiah: *the righteous one, My servant, will make the many righteous, and he will bear their iniquities… he carried the sin of many* (Isaiah 53:11–12, *le-rabbim… chet rabbim nasa*). |
+
+**Choices for you:** none new.
+
 ## Spot-check loop, Matthew 11 (Bible 2, 1:03 PM CST, 2026-12-25)
 
 **Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. The answer to John is made of Isaiah's words. The v12 note ended in talk about the rendering. *Look* in 23:34 broke the sentence and added nothing.

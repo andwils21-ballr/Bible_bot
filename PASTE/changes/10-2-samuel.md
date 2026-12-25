@@ -2,6 +2,17 @@
 
 Changes to chapters already rendered, newest at the top. Format: CLAUDE.md, section 5.
 
+## Spot-check loop, 2 Samuel 8 (Bible 2, 1:28 PM CST, 2026-12-25)
+
+**Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. The last thing the reader heard of Moab was that its king had sheltered David's parents.
+
+| Where | Before | After |
+|---|---|---|
+| 2 Samuel 8, note on v2 | - **v1 "David took Metheg-ammah"** — *meteg ha-ammah*, **the bridle of the forearm**, or **of the mother city**: a place name or a figure for control of the Philistine capital. Chronicles has *he took Gath and its villages* (1 Chronicles 18:1). | - **v1 "David took Metheg-ammah"** — *meteg ha-ammah*, **the bridle of the forearm**, or **of the mother city**: a place name or a figure for control of the Philistine capital. Chronicles has *he took Gath and its villages* (1 Chronicles 18:1). / - **v2 "He struck the Moabites and measured them with a line"** — when Saul was hunting him, David had left his father and mother in the care of the king of Moab (1 Samuel 22:3–4). The text does not say what changed. |
+| 1 Chronicles 18:2 | He struck Moab, and the Moabites became | He struck the Moabites, and they became |
+
+**Choices for you:** none new.
+
 ## Spot-check follow-up, 2 Samuel 11 (Bible 2, 2026-12-25)
 
 **Request:** Andrew asked for another blind re-render of a random chapter, checking for drift and stumbling phrases. These are the fixes from `PASTE/spot-checks/2026-12-25-2-samuel-11.md`. *Laid waste the land* says what the army did before the siege, in the words of 1 Chronicles 20:1. *Lay down* keeps the word the chapter sets between David and Uriah (vv4, 9, 11, 13).
