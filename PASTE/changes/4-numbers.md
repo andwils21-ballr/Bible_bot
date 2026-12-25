@@ -2,6 +2,16 @@
 
 Changes to chapters already rendered, newest at the top. Format: CLAUDE.md, section 5.
 
+## Spot-check loop, Numbers 13 (Bible 2, 1:54 AM CST, 2026-12-25)
+
+**Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. A word that can honestly be read two ways gets a note.
+
+| Where | Before | After |
+|---|---|---|
+| Numbers 13, note on v31 | - **v33 "the Nephilim" | - **v31 "stronger than we are"** — *mimmennu* is both **than we** and **than he**, as in *one stronger than he* (Jeremiah 31:11). The scouts mean the first. But Caleb answers that *the LORD is with us* (14:9), and the same words can be heard as *they are stronger than He is*. / - **v33 "the Nephilim" |
+
+**Choices for you:** none new.
+
 ## Spot-check loop, Numbers 16 (Bible 2, 1:47 AM CST, 2026-12-25)
 
 **Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. The Hebrew is *those men*, and the question can honestly be read two ways, so it gets a note.

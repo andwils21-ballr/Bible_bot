@@ -2,6 +2,17 @@
 
 Changes to chapters already rendered, newest at the top. Format: CLAUDE.md, section 5.
 
+## Spot-check loop, Psalm 31 (Bible 2, 1:54 AM CST, 2026-12-25)
+
+**Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. *Oved* is **lost**, not **broken**.
+
+| Where | Before | After |
+|---|---|---|
+| Psalm 31:12 | I have become like a broken vessel. | I have become like a thing that is lost. |
+| Psalm 31, note on v12 | - **v22 "I am cut off | - **v12 "like a thing that is lost"** — *keli oved*. English Bibles have *a broken vessel*, but *avad* is **to be lost**, the word of the *lost sheep* (119:176). The line says what the one before it says: forgotten, and no one is looking. / - **v22 "I am cut off |
+
+**Choices for you:** none new.
+
 ## Spot-check loop, Psalm 105 (Bible 2, 1:20 AM CST, 2026-12-25)
 
 **Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. *Hail for rain* could be read as rain that was wanted. The vv1–15 note told how the English was made; it now says only what differs. Vv25 and 28 can honestly be read two ways, so each gets a note.

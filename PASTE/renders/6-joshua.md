@@ -2,6 +2,15 @@
 
 Reports on newly rendered chapters, newest at the top. Format: CLAUDE.md, section 5.
 
+## Spot-check loop, Joshua 15:59 (Bible 2, 2026-12-25)
+
+**Choices for you:**
+
+- **15:59, the cities only the Greek has**
+  - (a) **six cities with their villages** (now): the Hebrew, with the Greek's eleven cities in the note.
+  - (b) **six cities with their villages; Tekoa, Ephrathah, that is, Bethlehem, Peor, Etam, Kulon, Tatam, Eobes, Karem, Galem, Thether and Manocho: eleven cities with their villages**: the Greek's group added to the verse.
+  - Recommend (b): your rule keeps a detail one witness has when the rest of the Bible supports it. Judges calls the town *Bethlehem in Judah* (17:7), and Rehoboam *built Bethlehem, Etam, Tekoa* in Judah (2 Chronicles 11:5–6), three of the eleven side by side.
+
 ## Joshua 22–24 (routine ping, 7:54 AM Central, 2026-09-29)
 
 **Landed:** Joshua 22, 23, 24. **Joshua is finished.** Progress 402 → **405 of 1,989 (20.4%)**. Next is Judges 1.

@@ -2,6 +2,20 @@
 
 Changes to chapters already rendered, newest at the top. Format: CLAUDE.md, section 5.
 
+## Spot-check loop, Ezekiel 21 (Bible 2, 1:54 AM CST, 2026-12-25)
+
+**Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. *Zakhar*, **remember**, runs through vv23, 24 and 32, and the English now says it each time; *to them… to them* (v23) left the reader asking who.
+
+| Where | Before | After |
+|---|---|---|
+| Ezekiel 21:20 | to Rabbah of the Ammonites, and to Judah, to Jerusalem the fortified. | to Rabbah of the Ammonites, and to Judah, to fortified Jerusalem. |
+| Ezekiel 21:23 | To them it will seem a false divination; they have sworn solemn oaths to them. But he brings their iniquity to remembrance, so that they will be taken. | To the people of Jerusalem it will seem a false divination; they have their solemn oaths. But he makes their iniquity remembered, so that they will be taken. |
+| Ezekiel 21:24 | because you have come to remembrance, you will be taken in hand. | because you have been remembered, you will be taken in hand. |
+| Ezekiel 21:31 | the hands of brutish men, | the hands of brutal men, |
+| Ezekiel 21, note on v25 | - **v27 "until he comes | - **v25 "profane and wicked prince"** — *chalal* is **profane**, and it is also **slain**, the word of *the sword for the slain* (v14) and *the wicked slain, whose day has come* (v29). The prince can be called **slain** while he still wears the crown. / - **v27 "until he comes |
+
+**Choices for you:** none new.
+
 ## Spot-check loop, Ezekiel 10 (Bible 2, 1:42 AM CST, 2026-12-25)
 
 **Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. Smoother sentences where the Hebrew word order stopped the reader.

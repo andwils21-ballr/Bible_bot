@@ -2,6 +2,16 @@
 
 Changes to chapters already rendered, filed under the book the request started in (a word decision can reach into other books; its table lists every verse). Newest at the top. Each entry: the request, the options, and a `Where | Before | After` table.
 
+## Spot-check loop, Joshua 15:59 (Bible 2, 1:54 AM CST, 2026-12-25)
+
+**Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. A correction to run 4: the Greek of Joshua is held, in `sources/swete-src/`. The text is unchanged; the note tells what the Greek has.
+
+| Where | Before | After |
+|---|---|---|
+| Joshua 15, note on v59 | - **v63 "could not drive out"** | - **v59 "six cities with their villages"** — here the Greek has eleven more: *Tekoa, and Ephrathah, that is, Bethlehem, and Peor, and Etam, and Kulon, and Tatam, and Eobes, and Karem, and Galem, and Thether, and Manocho, eleven cities and their villages*. Both groups end with the same words, and a scribe's eye may have passed from one ending to the other. Without them Judah's list has no Bethlehem. / - **v63 "could not drive out"** |
+
+**Choices for you:** in `PASTE/renders/6-joshua.md`.
+
 ## Spot-check loop, Joshua 15 (Bible 2, 1:36 AM CST, 2026-12-25)
 
 **Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. Who is who (readability item 5) and word order (item 2). Judges 1:11–14 tells the Achsah story in the same words and changes with it.
