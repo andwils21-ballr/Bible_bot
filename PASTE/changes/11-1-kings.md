@@ -2,6 +2,18 @@
 
 Changes to chapters already rendered, newest at the top. Format: CLAUDE.md, section 5.
 
+## Spot-check loop, 1 Kings 4 (Bible 2, 1:10 PM CST, 2026-12-25)
+
+**Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. Seen from Jerusalem, *beyond the River* is the wrong side: Gaza and Tiphsah are west of the Euphrates. Three places would stop a reader who had just read chapter 2 or knew the Law of the king.
+
+| Where | Before | After |
+|---|---|---|
+| 1 Kings 4:24 | For he had dominion over all the region beyond the River, from Tiphsah to Gaza, over all the kings beyond the River, | For he had dominion over all the region west of the River, from Tiphsah to Gaza, over all the kings west of the River, |
+| 1 Kings 4, notes on vv4 and 19 | - **vv21–34 in the Hebrew** — the Hebrew numbers these verses 5:1–14; the English numbering, used here, places them at the end of chapter 4. The Greek sets much of this material elsewhere, some of it after 2:46. | - **v4 "Zadok and Abiathar were priests"** — Solomon had already driven Abiathar out and put Zadok in his place (2:27, 35); the list still names him. / - **v19 "one officer who was in the land"** — the Hebrew does not say which land. The Greek has *one officer in the land of Judah*, the king's own tribe, which is missing from the twelve. / - **vv21–34 in the Hebrew** — the Hebrew numbers these verses 5:1–14; the English numbering, used here, places them at the end of chapter 4. The Greek sets much of this material elsewhere, some of it after 2:46. |
+| 1 Kings 4, note on v26 | - **v25 "each man under his vine and under his fig tree"** — words the prophets use of the age to come: *But they shall sit, each man under his vine and under his fig tree, and no one shall make them afraid* (Micah 4:4). | - **v25 "each man under his vine and under his fig tree"** — words the prophets use of the age to come: *But they shall sit, each man under his vine and under his fig tree, and no one shall make them afraid* (Micah 4:4). / - **v26 "forty thousand stalls of horses"** — Chronicles has *four thousand* (2 Chronicles 9:25). The Law had said of the king, *he shall not multiply horses for himself* (Deuteronomy 17:16). |
+
+**Choices for you:** none new.
+
 ## Spot-check loop, 1 Kings 2 (Bible 2, 12:48 PM CST, 2026-12-25)
 
 **Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. *He* and *him* ran together between Benaiah, Joab and the king.

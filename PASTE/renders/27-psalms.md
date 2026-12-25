@@ -2,6 +2,15 @@
 
 Reports on newly rendered chapters, newest at the top. Format: CLAUDE.md, section 5.
 
+## Spot-check loop, Psalm 7 (Bible 2, 2026-12-25)
+
+**Choices for you:**
+
+- **7:4, *va-achalletsah tsoreri reqam***: David swears that he is innocent, and calls down punishment on himself if he is lying.
+  - (a) **or plundered my enemy without cause** (now): a second wrong he denies. The usual English.
+  - (b) **I, who rescued my enemy without cause**: he breaks in to say that he did the reverse, and spared the man who hunts him, as he spared Saul (1 Samuel 24:10–11).
+  - Recommend (b): the verb means *rescue* everywhere else in the Psalms (6:4, 18:19, 34:7, 50:15, 91:15 and others). Until you rule, the text stays as it is and the note gives both.
+
 ## Psalms 147–151 — rendered 2026-10-07, 4:04 PM CDT — Psalms complete
 
 **Source:** Hebrew (Westminster Leningrad Codex) for 147–150; no titles, no offsets. Written and read forms at 147:19 ("His words" read, noted) and 148:2 (spelling only). **Psalm 151 is rendered from the Greek** (Swete's Septuagint): it is not in the Hebrew, and the Ethiopian Psalter counts it. *Kyrios* "Lord" and *angelos* "angel," as in Tobit and the other books from the Greek.

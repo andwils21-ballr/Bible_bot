@@ -2,6 +2,17 @@
 
 Changes to chapters already rendered, newest at the top. Format: CLAUDE.md, section 5.
 
+## Spot-check loop, Numbers 12 (Bible 2, 1:10 PM CST, 2026-12-25)
+
+**Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. Hebrews 3 rests on v7, and no note said so. The v8 note had a broken sentence; the v3 note talked about spelling; the play on *speak against, through, with* had no note.
+
+| Where | Before | After |
+|---|---|---|
+| Numbers 12, notes on vv3 and 7 | - **v3 "very humble"** — *anav*. The written text spells it without the letter *yod*, and the reading tradition adds it: one of the places where the written and the read forms differ. The word is from the root of *ani*, the poor and lowly: a man who does not defend himself, and here the LORD defends him. | - **vv1–2, 6, 8 "spoke against Moses… spoken only through Moses"** — one Hebrew phrase, *dibber be-*, can mean to speak **against**, **through** or **with** someone. They speak *against* Moses, saying that God speaks *through* them too. God answers that He speaks *with* a prophet in dreams, but *with* Moses mouth to mouth. / - **v3 "very humble"** — *anav*, from the root of *ani*, the poor and lowly: a man who does not defend himself, and here the LORD defends him. / - **v7 "He is trusted in all My house"** — *ne'eman*, **trusted** or **faithful**. Hebrews sets Jesus beside this verse: *Moses was faithful in all God's house as a servant… but Christ is faithful over God's house as a Son* (Hebrews 3:5–6). |
+| Numbers 12, note on v8 | At Horeb the people *You heard the sound of words, but you saw no form*, the same word (Deuteronomy 4:12). Moses sees | Moses reminds the people of Horeb, *You heard the sound of words, but you saw no form*, the same word (Deuteronomy 4:12). He sees |
+
+**Choices for you:** none new.
+
 ## Spot-check loop, Numbers 6 and 8 (Bible 2, 2:57 AM CST, 2026-12-25)
 
 **Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. V7 is the heart of the Nazirite law and had no note; the grape's seeds and skins (6:4) and the count of a phrase (8:19) were small points.
