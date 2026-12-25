@@ -2,6 +2,17 @@
 
 Changes to chapters already rendered, filed under the book the request started in (a word decision can reach into other books; its table lists every verse). Newest at the top. Each entry: the request, the options, and a `Where | Before | After` table.
 
+## Spot-check loop, Acts 24 (Bible 2, 2:40 AM CST, 2026-12-25)
+
+**Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. V19 said *were there*, which is not in the Greek.
+
+| Where | Before | After |
+|---|---|---|
+| Acts 24:19 | But some Jews from Asia were there, who ought to be here before you to bring charges, if they have anything against me. | But there are some Jews from Asia who ought to be here before you to bring charges, if they have anything against me. |
+| Acts 24:26 | At the same time he hoped that money would be given him by Paul. So he | At the same time he hoped that Paul would give him money. So he |
+
+**Choices for you:** none new.
+
 ## Notes: quotations brought up to date, Acts (Bible Main, 2026-12-24)
 
 **Request:** part of Andrew's request of 2026-12-24 on the notes. Every note in the canon that quotes another verse was compared with the verse as it reads now. Only notes were changed; no verse was changed.

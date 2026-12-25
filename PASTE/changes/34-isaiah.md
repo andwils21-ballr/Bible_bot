@@ -2,6 +2,19 @@
 
 Changes to chapters already rendered, newest at the top. Format: CLAUDE.md, section 5.
 
+## Spot-check loop, Isaiah 26 (Bible 2, 2:40 AM CST, 2026-12-25)
+
+**Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. V19 speaks to the LORD (*Your dead*), and the note calls it His dew, so *Your* takes the capital.
+
+| Where | Before | After |
+|---|---|---|
+| Isaiah 26:18 | we gave birth, as it were, to wind. | it was as if we gave birth to wind. |
+| Isaiah 26, note on vv17–19 | - **vv17–19 "we gave birth, as it were, to wind… the earth will give birth to the shades"** — *naphal*, "fall," is used for being born: in v18 no inhabitants *fell*, were born; in v19 the earth *makes fall*, gives birth to, the dead. Israel's labor brought forth nothing; the LORD's dew brings forth the dead. | - **vv17–19 "it was as if we gave birth to wind… the earth will give birth to the shades"** — *naphal*, "fall," is used for being born: in v18 no inhabitants *fell*, were born; in v19 the earth *makes fall*, gives birth to, the dead. Israel's labor brought forth nothing; the LORD's dew brings forth the dead. |
+| Isaiah 26:19 | For your dew is a dew of lights, | For Your dew is a dew of lights, |
+| 1 Meqabyan 8, note on vv33–35 | *your dew is a dew of lights, | *Your dew is a dew of lights, |
+
+**Choices for you:** none new.
+
 ## Spot-check loop, Isaiah 51 (Bible 2, 2:28 AM CST, 2026-12-25)
 
 **Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. *Insults*, not *revilings*, as elsewhere. V23 did not say over whom they walked. V6 has a second honest reading with no note.

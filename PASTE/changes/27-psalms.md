@@ -2,6 +2,16 @@
 
 Changes to chapters already rendered, newest at the top. Format: CLAUDE.md, section 5.
 
+## Spot-check loop, Psalm 18 (Bible 2, 2:40 AM CST, 2026-12-25)
+
+**Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. *Torrents of worthlessness* has no plain meaning in English. V35 is one of the psalm's great lines and had no note here.
+
+| Where | Before | After |
+|---|---|---|
+| 2 Samuel 22:5 | the torrents of worthlessness terrified me. | the torrents of destruction terrified me. |
+
+**Choices for you:** none new.
+
 ## Spot-check loop, Psalm 31 (Bible 2, 1:54 AM CST, 2026-12-25)
 
 **Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. *Oved* is **lost**, not **broken**.

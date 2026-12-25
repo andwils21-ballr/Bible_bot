@@ -2,6 +2,18 @@
 
 Changes to chapters already rendered, newest at the top. Format: CLAUDE.md, section 5.
 
+## Spot-check loop, Matthew 18 (Bible 2, 2:40 AM CST, 2026-12-25)
+
+**Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. V18 has the same second reading as 16:19, with no note. The two debts are the point of the parable, and the sums mean nothing to a reader today.
+
+| Where | Before | After |
+|---|---|---|
+| Matthew 18:25 | and all that he had, and payment to be made. | and all that he had, and the debt to be paid. |
+| Matthew 18, note on v18 | - **v22 "seventy-seven times"** | - **v18 "will be bound in heaven… will be loosed in heaven"** — word for word **will be having been bound**, as in 16:19. It can mean that heaven confirms what they decide, or that heaven has decided first: *whatever you bind on earth will have been bound in heaven*. / - **v22 "seventy-seven times"** |
+| Matthew 18, note on vv24, 28 | he exact words of the Greek of Genesis 4:24, Lamech's boast of revenge: *For sevenfold Cain is avenged, and Lamech seventy-seven*. The Hebrew there, *shiv'im ve-shiv'ah*, is seventy-seven; the Greek words can also be read *seventy times seven*. Lamech's endless vengeance is turned into endless forgiveness. | he exact words of the Greek of Genesis 4:24, Lamech's boast of revenge: *For sevenfold Cain is avenged, and Lamech seventy-seven*. The Hebrew there, *shiv'im ve-shiv'ah*, is seventy-seven; the Greek words can also be read *seventy times seven*. Lamech's endless vengeance is turned into endless forgiveness. / - **vv24, 28 "ten thousand talents… a hundred denarii"** — a denarius was a day's pay (20:2), and a talent was worth about six thousand of them. The slave is forgiven sixty million days of work and will not forgive a hundred. |
+
+**Choices for you:** none new.
+
 ## Spot-check loop, Matthew 1 (Bible 2, 2:28 AM CST, 2026-12-25)
 
 **Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. The Gospel opens on the Greek heading of Genesis, and no note said so.
