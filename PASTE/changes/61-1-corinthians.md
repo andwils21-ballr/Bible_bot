@@ -2,6 +2,16 @@
 
 Changes to chapters already rendered, newest at the top. Format: CLAUDE.md, section 5.
 
+## Spot-check loop, 1 Corinthians 2 (Bible 2, 12:56 PM CST, 2026-12-25)
+
+**Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. V16 rests on a difference between the Hebrew and the Greek that no note told.
+
+| Where | Before | After |
+|---|---|---|
+| 1 Corinthians 2, notes on vv6–8 and 16 | - **vv13–15 "spiritual things in spiritual words… The natural person… The spiritual person"** — *pneumatikois pneumatika synkrinontes* can be read **explaining spiritual things in spiritual words**, **to spiritual people**, or **comparing spiritual things with spiritual**. *Psychikos*, **natural**, is from *psychē*, the life every human being has; *pneumatikos*, **spiritual**, from *pneuma*, the Spirit God gives. The same pair returns in 15:44, *a natural body… a spiritual body*. | - **vv6–8 "the rulers of this age"** — *archontes*. They can be the men who condemned Jesus, as Peter says, *you acted in ignorance, as did also your rulers* (Acts 3:17). They can be the powers behind such men, for the same word is in *the ruler of this world* (John 12:31). / - **vv13–15 "spiritual things in spiritual words… The natural person… The spiritual person"** — *pneumatikois pneumatika synkrinontes* can be read **explaining spiritual things in spiritual words**, **to spiritual people**, or **comparing spiritual things with spiritual**. *Psychikos*, **natural**, is from *psychē*, the life every human being has; *pneumatikos*, **spiritual**, from *pneuma*, the Spirit God gives. The same pair returns in 15:44, *a natural body… a spiritual body*. / - **v16 "the mind of the Lord"** — Isaiah 40:13 in the Greek. The Hebrew has *Who has marked out the Spirit of the LORD*: where one has **mind** the other has **Spirit**, and that is Paul's argument in this chapter. |
+
+**Choices for you:** none new.
+
 ## Spot-check loop, 1 Corinthians 12 (Bible 2, 12:41 PM CST, 2026-12-25)
 
 **Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. *The showing of the Spirit* is word for word. Vv4–6 and 12 open main ideas and had no note.

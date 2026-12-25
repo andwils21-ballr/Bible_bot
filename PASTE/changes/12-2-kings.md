@@ -2,6 +2,20 @@
 
 Changes to chapters already rendered, newest at the top. Format: CLAUDE.md, section 5.
 
+## Spot-check loop, 2 Kings 20 (Bible 2, 12:56 PM CST, 2026-12-25)
+
+**Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. *From where did they come to you* is word for word (and Isaiah 39:3, the same words). V9 followed the Greek without saying so. 18:17 had *Washer's Field* for Isaiah's *Launderer's Field*, and a note in Isaiah 39 misquoted 20:19.
+
+| Where | Before | After |
+|---|---|---|
+| 2 Kings 18:17 | Washer's Field | Launderer's Field |
+| Isaiah 39, note on vv1–8 | where Kings has it as a question, *Is it not so, if there will be peace and security in my days?* | where Kings has it as a question, *Why not, if there will be peace and security in my days?* |
+| 2 Kings 20:14 | "What did these men say? From where did they come to you?" | "What did these men say, and where did they come from?" |
+| Isaiah 39:3 | "What did these men say? From where did they come to you?" | "What did these men say, and where did they come from?" |
+| 2 Kings 20, note on vv9–11 | - **vv9–11 "ten steps… the steps of Ahaz"** — *ma'alot*, **steps**, the word of the stairway. The *steps of Ahaz* are named nowhere else. *Ma'alot* is also the word of the *Songs of Ascents* (Psalms 120–134). | - **v9 "shall the shadow go forward ten steps, or go back ten steps?"** — the Hebrew as it is marked says *the shadow has gone forward ten steps*. Hezekiah's answer shows that he was offered a choice, and the text asks the question with the Greek, *the shadow will go*. |
+
+**Choices for you:** none new.
+
 ## Spot-check loop, 2 Kings 17 (Bible 2, 12:55 PM CST, 2026-12-25)
 
 **Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. *Take there* is word for word. The helper also found a Hebrew word called Greek in the note on 16:15, and three slips in 1 Kings.

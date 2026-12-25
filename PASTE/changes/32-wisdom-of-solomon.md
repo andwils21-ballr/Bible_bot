@@ -2,6 +2,17 @@
 
 Changes to chapters already rendered, newest at the top. Format: CLAUDE.md, section 5.
 
+## Spot-check loop, Wisdom of Solomon 18 (Bible 2, 12:56 PM CST, 2026-12-25)
+
+**Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. V3 did not say instead of what, or to whom.
+
+| Where | Before | After |
+|---|---|---|
+| Wisdom of Solomon 18, note on v13 | - **vv14–16 "Your all-powerful word leaped from heaven… a stern warrior… touched heaven while it stood on the earth"** — the destroyer of the Passover night (Exodus 12:23, 29), drawn like *the messenger of the LORD standing between earth and heaven, with a drawn sword in his hand* (1 Chronicles 21:16). Revelation names a rider *the Word of God*, from whose mouth comes *a sharp sword* (Revelation 19:13, 15). | - **v13 "they acknowledged Your people to be God's son"** — the first message Moses was given for Pharaoh: *Israel is My son, My firstborn* (Exodus 4:22). Only the death of their own firstborn brings the Egyptians to say it. / - **vv14–16 "Your all-powerful word leaped from heaven… a stern warrior… touched heaven while it stood on the earth"** — the destroyer of the Passover night (Exodus 12:23, 29), drawn like *the messenger of the LORD standing between earth and heaven, with a drawn sword in his hand* (1 Chronicles 21:16). Revelation names a rider *the Word of God*, from whose mouth comes *a sharp sword* (Revelation 19:13, 15). |
+| Wisdom of Solomon 18:3 | Instead of this You gave a pillar of flaming fire | Instead of that darkness You gave Your people a pillar of flaming fire |
+
+**Choices for you:** none new.
+
 ## Notes: quotations brought up to date, Wisdom of Solomon (Bible Main, 2026-12-24)
 
 **Request:** part of Andrew's request of 2026-12-24 on the notes. Every note in the canon that quotes another verse was compared with the verse as it reads now. Only notes were changed; no verse was changed.

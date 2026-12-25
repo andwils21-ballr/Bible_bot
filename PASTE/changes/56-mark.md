@@ -2,6 +2,16 @@
 
 Changes to chapters already rendered, newest at the top. Format: CLAUDE.md, section 5.
 
+## Spot-check loop, Mark 9 (Bible 2, 12:56 PM CST, 2026-12-25)
+
+**Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. Sinai stands behind the whole scene, and many readers know v29 with *and fasting*.
+
+| Where | Before | After |
+|---|---|---|
+| Mark 9, notes on vv2–7 and 29 | - **vv42–48 "a great millstone… Gehenna… where their worm does not die, and the fire is not quenched"** — *mylos onikos*, **a great millstone**, word for word **a donkey's millstone**, turned by an animal. *Geenna*, **Gehenna**, from the name of *the Valley of the Son of Hinnom* beside Jerusalem (Joshua 15:8). vv44 and 46 are not in the edition, so the numbering here skips them. v48 is the last verse of Isaiah, *their worm will not die, and their fire will not be quenched* (Isaiah 66:24). | - **vv2–7 "After six days… up a high mountain… A cloud came"** — as at Sinai: *the cloud covered it six days. On the seventh day He called to Moses from inside the cloud* (Exodus 24:16). *Listen to Him* is what Moses said of the prophet to come: *To him you shall listen* (Deuteronomy 18:15). Moses is there to hear it. / - **vv9–10, 26–27 "what this rising from the dead might mean… raised him, and he stood up"** — the disciples come down the mountain asking, and the next scene answers in the same words: the boy is *like a corpse*, they say *He is dead*, and Jesus *raised him*, *ēgeiren*, and he *stood up*, *anestē*, the verb of **rising**. / - **v29 "by nothing but prayer"** — the King James Version has *prayer and fasting*. The edition followed here marks the word as a place where manuscripts differ. / - **vv42–48 "a great millstone… Gehenna… where their worm does not die, and the fire is not quenched"** — *mylos onikos*, **a great millstone**, word for word **a donkey's millstone**, turned by an animal. *Geenna*, **Gehenna**, from the name of *the Valley of the Son of Hinnom* beside Jerusalem (Joshua 15:8). vv44 and 46 are not in the edition, so the numbering here skips them. v48 is the last verse of Isaiah, *their worm will not die, and their fire will not be quenched* (Isaiah 66:24). |
+
+**Choices for you:** none new.
+
 ## Notes: quotations brought up to date, Mark (Bible Main, 2026-12-24)
 
 **Request:** part of Andrew's request of 2026-12-24 on the notes. Every note in the canon that quotes another verse was compared with the verse as it reads now. Only notes were changed; no verse was changed.
