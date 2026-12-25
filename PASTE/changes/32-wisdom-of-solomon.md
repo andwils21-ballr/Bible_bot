@@ -2,6 +2,17 @@
 
 Changes to chapters already rendered, newest at the top. Format: CLAUDE.md, section 5.
 
+## Spot-check loop, Wisdom 1 (Bible 2, 1:01 PM CST, 2026-12-25)
+
+**Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. V3 did not say who is separated; v9 changed from *the ungodly* to *his* in one sentence.
+
+| Where | Before | After |
+|---|---|---|
+| Wisdom of Solomon 1:3 | For crooked thoughts separate from God, | For crooked thoughts separate people from God, |
+| Wisdom of Solomon 1:9 | into the plans of the ungodly, | into the plans of the ungodly man, |
+
+**Choices for you:** none new.
+
 ## Spot-check loop, Wisdom of Solomon 18 (Bible 2, 12:56 PM CST, 2026-12-25)
 
 **Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. V3 did not say instead of what, or to whom.

@@ -2,6 +2,18 @@
 
 Changes to chapters already rendered, newest at the top. Format: CLAUDE.md, section 5.
 
+## Spot-check loop, Job 41 (Bible 2, 1:01 PM CST, 2026-12-25)
+
+**Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. V15 had *His back*, which no witness we hold has: the Hebrew is *ga'avah*, **pride**. The v12 note explained the rendering and not the text.
+
+| Where | Before | After |
+|---|---|---|
+| Job 41:15 | His back is rows of shields, | His rows of shields are his pride, |
+| Job 41, note on vv1, 25, 34 | - **v11 "Who has first given to Me, that I should repay him?"** — quoted by Paul in Romans 11:35. **Whatever is under the whole heaven is Mine** (Exodus 19:5; Psalm 50:12). | - **vv1–34 "Leviathan"** — the sea monster God crushed (Psalm 74:14) and will kill at the end (Isaiah 27:1); the psalm also has it playing in the sea He made (Psalm 104:26). Job had wanted someone to rouse it against the day of his birth (3:8). Now God shows it to him, *made without fear*, and it is His. / - **v11 "Who has first given to Me, that I should repay him?"** — quoted by Paul in Romans 11:35. **Whatever is under the whole heaven is Mine** (Exodus 19:5; Psalm 50:12). |
+| Job 41, notes on vv12 and 34 | - **v12 "I will not keep silent about him"** — the written text has *lo*, **not**; the read form has *lo*, **about him**. The verse is rendered to carry both, since the description follows at once. | - **v12 "I will not keep silent about him"** — read *lo*, **about him**. The written form is another *lo*, **not**, which makes it a question: *Will I not silence his boasting?* The word for **limbs** can also be **boasts**. / - **v34 "He looks on everything that is high; he is king over all the sons of pride"** — God had dared Job to do this: *Look on everyone who is proud, and humble him* (40:12). The speech ends with a creature that can, and he is God's. |
+
+**Choices for you:** none new.
+
 ## Spot-check loop, Job 29 (Bible 2, 12:55 PM CST, 2026-12-25)
 
 **Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. The report on this chapter says the other reading of v18 is in the note, and it was not.

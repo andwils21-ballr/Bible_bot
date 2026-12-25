@@ -2,6 +2,19 @@
 
 Changes to chapters already rendered, newest at the top. Format: CLAUDE.md, section 5.
 
+## Spot-check loop, Ezekiel 28 (Bible 2, 1:01 PM CST, 2026-12-25)
+
+**Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. The lament of 26:17–18 had no quotation marks, though its twin in 27:32 does. (Acts 4:15 did not say who conferred.)
+
+| Where | Before | After |
+|---|---|---|
+| Acts 4:15 | So they ordered them to go outside the council, and conferred with one another, | So they ordered Peter and John to go outside, and the council conferred, |
+| Ezekiel 26:17 | How you have perished, / | 'How you have perished, / |
+| Ezekiel 26:18 | are dismayed at your passing. / | are dismayed at your passing.' / |
+| Ezekiel 28, note on vv7–18 | - **v13 "carnelian, topaz and diamond, beryl, onyx and jasper, sapphire, turquoise and emerald"** — nine of the twelve stones of the high priest's breastpiece, in Exodus's names (Exodus 28:17–20); the third row, *jacinth, agate and amethyst*, is missing. The Greek lists all twelve. *Your settings and your sockets*, *tuppekha u-neqavekha*, is uncertain: the words can also mean "your tambourines and your pipes." | - **vv7–18 "profane your splendor… the slain… I cast you out as profane… you profaned your sanctuaries"** — two words that sound alike run through the chapter: *chillel*, **to profane**, and *chalal*, **the slain**, one who is pierced. He profaned what was holy, and he is profaned and pierced. / - **v13 "carnelian, topaz and diamond, beryl, onyx and jasper, sapphire, turquoise and emerald"** — nine of the twelve stones of the high priest's breastpiece, in Exodus's names (Exodus 28:17–20); the third row, *jacinth, agate and amethyst*, is missing. The Greek lists all twelve. *Your settings and your sockets*, *tuppekha u-neqavekha*, is uncertain: the words can also mean "your tambourines and your pipes." |
+
+**Choices for you:** none new.
+
 ## Spot-check loop, Ezekiel 8 and 39 (Bible 2, 12:48 PM CST, 2026-12-25)
 
 **Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. *Bury the travelers* could not be followed: the travelers are Gog's dead. The report on this chapter says a note explains the name, and the note was missing. (1 Meqabyan 16:1 is the town, *Karan* in Ge'ez, not the man.)
