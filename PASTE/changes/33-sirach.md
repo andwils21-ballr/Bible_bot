@@ -2,6 +2,18 @@
 
 Changes to chapters already rendered, newest at the top. Format: CLAUDE.md, section 5.
 
+## Spot-check loop, Sirach 5:15–6:37 (Bible 2, 1:31 AM CST, 2026-12-25)
+
+**Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. The chapter opened in the middle of a sentence begun in chapter 5.
+
+| Where | Before | After |
+|---|---|---|
+| Sirach 5:15 | do not act in ignorance, | do not act in ignorance. |
+| Sirach 6:1 | and do not become an enemy instead of a friend; | Do not become an enemy instead of a friend; |
+| Sirach 6:7 | If you would gain a friend, | If you want to gain a friend, |
+
+**Choices for you:** none new.
+
 ## Notes added: double meanings and lost connections, Sirach (Bible Main, 2026-12-24)
 
 **Request:** “provide INTERESTING notes about how the books translations may have alternate meanings … or connections that may be lost after translation (like Able and Vapor...)” (Andrew, 2026-12-24)

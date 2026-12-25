@@ -2,6 +2,23 @@
 
 Changes to chapters already rendered, filed under the book the request started in (a word decision can reach into other books; its table lists every verse). Newest at the top. Each entry: the request, the options, and a `Where | Before | After` table.
 
+## Spot-check loop, Leviticus 18 (Bible 2, 1:31 AM CST, 2026-12-25)
+
+**Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. Readability item 10 says *approach* where sex is meant, and gives this very law as its example. V5 is quoted by Paul, and the note did not say so.
+
+| Where | Before | After |
+|---|---|---|
+| Leviticus 18:6 | No man shall come near to anyone of his own flesh | No man shall approach anyone of his own flesh |
+| Leviticus 18:14 | you shall not come near his wife | you shall not approach his wife |
+| Leviticus 18:19 | You shall not come near a woman in | You shall not approach a woman in |
+| Leviticus 18, heading | ## And These | ## What Makes a Person Unclean |
+| Leviticus 18:29 | For whoever does any of these detestable things — those who do them shall be cut off from among their people. | For all who do any of these detestable things shall be cut off from among their people. |
+| Leviticus 18:30 | You shall keep My charge, not to do any of the detestable statutes that were done before you, and not to make yourselves unclean by them. | You shall keep My charge. You shall not follow any of the detestable statutes that were followed before you, and you shall not make yourselves unclean by them. |
+| Leviticus 18, note on v5 | - **v5 "live by them"** — *va-chai bahem*, two words that became one of the most argued sentences in the Bible: the statutes are given so that a person may **live** by them. Ezekiel 20 quotes the exact phrase three times in one chapter (vv11, 13, 21) and then, at v25, says God gave them statutes that were not good and rules by which they could not live. The Hebrew here says only what it says, and does not define the living. | - **v5 "shall live by them"** — *va-chai bahem*: the statutes are given so that a person may **live** by them. Ezekiel says it three times in one chapter (Ezekiel 20:11, 13, 21), and then that God gave them *statutes that were not good and judgments by which they could not live* (20:25). Paul quotes the line twice (Romans 10:5; Galatians 3:12) for the righteousness that comes by doing the Law, and sets against it the righteousness that comes by faith. / - **v7 "the nakedness of your father, or the nakedness of your mother"** — the Hebrew joins the two with *ve-*, **and**. It can name two acts, or one: **your father's nakedness, that is, your mother's**. V8 says of a father's wife, *It is your father's nakedness*. |
+| Deuteronomy 22:14 | when I came near her I did not find | when I approached her I did not find |
+
+**Choices for you:** none new.
+
 ## Spot-check follow-up, Leviticus 11 (Bible 2, 9 PM CST, 2026-12-24)
 
 **Request:** Andrew, 2026-12-24: re-render finished chapters blind, checking for drift and for phrases that might make a reader stumble. These are the fixes from `PASTE/spot-checks/2026-12-24.md`.

@@ -2,6 +2,18 @@
 
 Changes to chapters already rendered, newest at the top. Format: CLAUDE.md, section 5.
 
+## Spot-check loop, Hebrews 7 (Bible 2, 1:31 AM CST, 2026-12-25)
+
+**Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. *Loins* is an old word for the body (v5 already says *descended from*); *By so much* made the reader hunt back two verses for what it measured.
+
+| Where | Before | After |
+|---|---|---|
+| Hebrews 7:10 | he was still in the loins of his ancestor when | he was still in the body of his ancestor when |
+| Hebrews 7:22 | By so much Jesus has become the guarantor of a better covenant. | So much better is the covenant of which Jesus has become the guarantor. |
+| Hebrews 7:27 | when He offered up Himself. | when He offered Himself up. |
+
+**Choices for you:** none new.
+
 ## Old words, Hebrews (Bible Main, 2026-12-24)
 
 **Request:** part of Andrew's request of 2026-12-24, that the text be easier to read and lose nothing. Every word in the canon was checked against how common it is in English today; these were the ones left over from older Bibles. *Exhort* is old; the same verb is *encouraging one another* in Hebrews 10:25 (*parakaleō* both times).
