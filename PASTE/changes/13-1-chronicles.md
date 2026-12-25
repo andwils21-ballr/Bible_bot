@@ -2,6 +2,19 @@
 
 Changes to chapters already rendered, newest at the top. Format: CLAUDE.md, section 5.
 
+## Spot-check loop, 1 Chronicles 23 (Bible 2, 1:37 PM CST, 2026-12-25)
+
+**Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. V4 opened a speech with no speaker. The two ages looked like a contradiction. (28:6 had God's *father* small, against 22:10 and 2 Samuel 7:14; 9:32 had *Sabbath*.)
+
+| Where | Before | After |
+|---|---|---|
+| 1 Chronicles 23:4 | **4** "Of these, twenty-four thousand | **4** David said, "Of these, twenty-four thousand |
+| 1 Chronicles 23, note on vv3 and 24–27 | - **v13 "Aaron was set apart to consecrate him as most holy"** — *le-hakdisho qodesh qodashim*. It can mean that Aaron himself is consecrated as **most holy**, or that he is set apart **to consecrate the most holy things**, as the priests alone handle *the most holy things* in the law (Numbers 4:4, 19). The Greek reads the first way: *to be sanctified, holy of holies*. | - **vv3, 24–27 "from thirty years old… from twenty years old"** — the Levites had been counted from thirty to carry the tent through the wilderness (Numbers 4:3). Now the LORD has come to rest in Jerusalem, there is nothing to carry, and David lowers the age. / - **v13 "Aaron was set apart to consecrate him as most holy"** — *le-hakdisho qodesh qodashim*. It can mean that Aaron himself is consecrated as **most holy**, or that he is set apart **to consecrate the most holy things**, as the priests alone handle *the most holy things* in the law (Numbers 4:4, 19). The Greek reads the first way: *to be sanctified, holy of holies*. |
+| 1 Chronicles 28:6 | and I will be his father. | and I will be his Father. |
+| 1 Chronicles 9:32 | to prepare them every Sabbath. | to prepare them every sabbath. |
+
+**Choices for you:** none new.
+
 ## Spot-check loop, 1 Chronicles 6 (Bible 2, 12:48 PM CST, 2026-12-25)
 
 **Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. Vv54–55 broke off in the middle.

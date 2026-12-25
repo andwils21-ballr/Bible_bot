@@ -2,6 +2,19 @@
 
 Changes to chapters already rendered, newest at the top. Format: CLAUDE.md, section 5.
 
+## Spot-check loop, 2 Chronicles 30 (Bible 2, 1:37 PM CST, 2026-12-25)
+
+**Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. *Pardon* (v18) hid the word for **atonement**. *Laughed them to scorn* is Bible English, and *they* was two groups in one sentence. V22 can be read two ways.
+
+| Where | Before | After |
+|---|---|---|
+| 2 Chronicles 30:10 | but they laughed them to scorn and mocked them. | but the people laughed at them and mocked them. |
+| 2 Chronicles 30:18 | yet they ate the Passover otherwise than as it is written. But Hezekiah prayed for them, saying, "May the good LORD pardon everyone | yet they ate the Passover, though not as it is written. But Hezekiah prayed for them, saying, "May the good LORD make atonement for everyone |
+| 2 Chronicles 30:19 | even though not according to the purity of the sanctuary." | even though he is not clean as the sanctuary requires." |
+| 2 Chronicles 30, notes on vv18–20 and 22 | - **vv18–20 "May the good LORD pardon everyone who sets his heart to seek God… The LORD heard Hezekiah and healed the people"** — the uncleanness of those who ate is not denied; the king asks that a heart that seeks be counted over it, and the LORD answers. *Healed*, *va-yirpa*, the word of the promise at the dedication, *I will hear from heaven… and heal their land* (7:14). | - **vv18–20 "May the good LORD make atonement for everyone who sets his heart to seek God… The LORD heard Hezekiah and healed the people"** — the uncleanness of those who ate is not denied; the king asks that a heart that seeks be counted over it, and the LORD answers. *Yekhapper*, **make atonement**, is the priest's work with blood; here the king asks the LORD to do it Himself. *Healed*, *va-yirpa*, the word of the promise at the dedication, *I will hear from heaven… and heal their land* (7:14). / - **v22 "giving thanks to the LORD"** — *mitvaddim*. The root means **to give thanks** and also **to confess**. Joy and peace offerings suggest thanks; but in Ezra and Nehemiah this form of the verb is the confession of sin (Ezra 10:1, Nehemiah 9:3), so it can also be read *making confession*. |
+
+**Choices for you:** none new.
+
 ## Spot-check loop, 2 Chronicles 21 (Bible 2, 1:14 PM CST, 2026-12-25)
 
 **Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. The story turns on how close David's line comes to ending. V19 can be read *two days*. In chapter 22 two kings shared a name, and one of them went by both forms of it.

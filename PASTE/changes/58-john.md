@@ -2,6 +2,18 @@
 
 Changes to chapters already rendered, newest at the top. Format: CLAUDE.md, section 5.
 
+## Spot-check loop, John 9 (Bible 2, 1:37 PM CST, 2026-12-25)
+
+**Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. V3 has a second honest reading that changes what Jesus says about suffering, and no note gave it. *Give glory to God* is a formula English readers do not know.
+
+| Where | Before | After |
+|---|---|---|
+| John 9:28 | They reviled him and said, | They insulted him and said, |
+| John 9, note on vv3–4 | - **vv6–7 "made mud with the saliva… the pool of Siloam (which is translated Sent)"** — *pēlos*, **mud**, clay; *The LORD God shaped the human of dust from the ground* (Genesis 2:7). *Siloam* is Isaiah's *waters of Shiloah that flow gently* (Isaiah 8:6), *Seilōam* in the Greek of Isaiah; John gives its meaning, *Apestalmenos*, **Sent**, the word of *the One who sent Me* (v4). As Naaman was told, *Go and wash in the Jordan* (2 Kings 5:10). | - **vv3–4 "but it was so that the works of God might be revealed in him"** — *it was* is supplied; the Greek has only *but so that*. The oldest Greek copies had little punctuation, and the line can also run on into v4: *But so that the works of God may be revealed in him, we must work the works of the One who sent Me*. Read that way, Jesus gives no reason for the blindness. He says what He is about to do about it. / - **vv6–7 "made mud with the saliva… the pool of Siloam (which is translated Sent)"** — *pēlos*, **mud**, clay; *The LORD God shaped the human of dust from the ground* (Genesis 2:7). *Siloam* is Isaiah's *waters of Shiloah that flow gently* (Isaiah 8:6), *Seilōam* in the Greek of Isaiah; John gives its meaning, *Apestalmenos*, **Sent**, the word of *the One who sent Me* (v4). As Naaman was told, *Go and wash in the Jordan* (2 Kings 5:10). |
+| John 9, note on v24 | - **vv8–12 "Is this not the man who used to sit and beg?… I am the man"** — *Egō eimi*, **I am the man**, word for word **I am**, the same words Jesus says of Himself, here on a plain man's lips. | - **vv8–12 "Is this not the man who used to sit and beg?… I am the man"** — *Egō eimi*, **I am the man**, word for word **I am**, the same words Jesus says of Himself, here on a plain man's lips. / - **v24 "Give glory to God"** — an order to confess, as Joshua says to Achan: *please give glory to the LORD… Tell me now what you have done* (Joshua 7:19). They want the man to admit that he lied, or that Jesus is a sinner. |
+
+**Choices for you:** none new.
+
 ## Spot-check loop, John 10 (Bible 2, 1:36 PM CST, 2026-12-25)
 
 **Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. *If he called them gods*: nothing said who *he* was, and *to whom* came too late. Ezekiel 34 has both halves of vv11–16, and no note on *one shepherd* said so. Vv24 and 29 have second readings.
