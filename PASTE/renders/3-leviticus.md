@@ -7,11 +7,7 @@ The "In the text now" column shows each chapter as first rendered. The 2026-09-2
 ## Spot check, Leviticus 11 (Bible 2, 8:51 PM Central, 2026-12-24)
 
 **Choices for you:**
-
-- **11:34, *asher yavo alav mayim***
-  - (a) **Any food that could be eaten, on which water has come, becomes unclean** (now): any water. Wet food takes in uncleanness and dry food does not, as with the seed of vv37–38.
-  - (b) **Any food that could be eaten, on which water from such a pot has come, becomes unclean**: only water out of the unclean pot of v33.
-  - Recommend (a): the Hebrew says only *water*, and vv37–38 make the same difference between wet and dry.
+- *All decided; moved to `PASTE/decided/3-leviticus.md`.*
 
 ## Leviticus 26–27 (routine fired 1:01 PM Central, 2026-09-24; reported with Numbers 1–2)
 

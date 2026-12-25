@@ -27,7 +27,7 @@ Changes to chapters already rendered, filed under the book the request started i
 | Leviticus 11, note on v44 | the first time this sentence appears… Israel is being made to resemble somebody | the root three times; the only reason given; 1 Peter 1:16 |
 | Leviticus 20:7 | You shall set yourselves apart and be holy | You shall make yourselves holy and be holy |
 
-**Choices for you:** 11:34, in `PASTE/renders/3-leviticus.md`.
+**Choices for you:** all decided; 11:34 is in `PASTE/decided/3-leviticus.md`.
 
 ## Notes: quotations brought up to date, Leviticus (Bible Main, 2026-12-24)
 

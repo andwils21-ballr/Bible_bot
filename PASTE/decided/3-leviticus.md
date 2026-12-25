@@ -2,6 +2,13 @@
 
 Choices Andrew has ruled on, moved here from `PASTE/renders/3-leviticus.md` once marked ✅, under the heading of the run that raised them. Newest at the top. Format: CLAUDE.md, section 5.
 
+## Spot check, Leviticus 11 (Bible 2, 8:51 PM Central, 2026-12-24)
+
+- ✅ Decided 2026-12-24: (a), as the text has it. **11:34, *asher yavo alav mayim***
+  - (a) **Any food that could be eaten, on which water has come, becomes unclean** (now): any water. Wet food takes in uncleanness and dry food does not, as with the seed of vv37–38.
+  - (b) **Any food that could be eaten, on which water from such a pot has come, becomes unclean**: only water out of the unclean pot of v33.
+  - Recommend (a): the Hebrew says only *water*, and vv37–38 make the same difference between wet and dry.
+
 ## Leviticus 26–27 (routine fired 1:01 PM Central, 2026-09-24; reported with Numbers 1–2)
 
 - ✅ Decided 2026-11-22 (settled by the council, item 108): (a) **the shekel of the holy place** in Leviticus and Numbers; Exodus is closed, so Exodus 30:13, 24 stay as they are; applied (`PASTE/changes/3-leviticus.md`). ***sheqel ha-qodesh*, the shekel weight** (Exodus, Leviticus and Numbers)
