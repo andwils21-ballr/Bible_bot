@@ -2,6 +2,19 @@
 
 Changes to chapters already rendered, newest at the top. Format: CLAUDE.md, section 5.
 
+## Spot-check loop, 1 Kings 6 (Bible 2, 1:17 PM CST, 2026-12-25)
+
+**Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. V27 had a house inside a house. The cube of v20 is the shape of the city in Revelation 21.
+
+| Where | Before | After |
+|---|---|---|
+| 1 Kings 6:27 | He put the cherubim inside the innermost house. | He put the cherubim in the inner room of the house. |
+| 1 Kings 6:38 | He was seven years in building it. | It took him seven years to build it. |
+| 1 Kings 6, note on v20 | - **vv11–13 "I will dwell among the sons of Israel"** — *ve-shakhanti be-tokh*, the promise of the tabernacle, *Let them make Me a sanctuary, and I will dwell among them* (Exodus 25:8), here tied to a condition. The Greek lacks vv11–14. | - **vv11–13 "I will dwell among the sons of Israel"** — *ve-shakhanti be-tokh*, the promise of the tabernacle, *Let them make Me a sanctuary, and I will dwell among them* (Exodus 25:8), here tied to a condition. The Greek lacks vv11–14. / - **v20 "twenty cubits long, twenty cubits wide and twenty cubits high"** — a cube, covered with gold. The new Jerusalem in Revelation has the same shape: *Its length and width and height are equal*, and *the city was pure gold* (Revelation 21:16, 18). There the whole city is the Most Holy Place. |
+| 1 Kings 6, note on v7 | from the same root. | from the same root. *Whole* may mean *finished* at the quarry, as here, or left uncut: the Greek has *argois*, **unworked**. |
+
+**Choices for you:** none new.
+
 ## Spot-check loop, 1 Kings 4 (Bible 2, 1:10 PM CST, 2026-12-25)
 
 **Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. Seen from Jerusalem, *beyond the River* is the wrong side: Gaza and Tiphsah are west of the Euphrates. Three places would stop a reader who had just read chapter 2 or knew the Law of the king.

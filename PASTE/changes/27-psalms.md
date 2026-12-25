@@ -2,6 +2,16 @@
 
 Changes to chapters already rendered, newest at the top. Format: CLAUDE.md, section 5.
 
+## Spot-check loop, Psalm 68 (Bible 2, 1:17 PM CST, 2026-12-25)
+
+**Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. The v18 note leaned on the Aramaic Targum, which we do not hold. V31 names Ethiopia, and no note said so.
+
+| Where | Before | After |
+|---|---|---|
+| Psalm 66:7 | let not the rebellious exalt themselves. | let the rebellious not exalt themselves. |
+
+**Choices for you:** none new.
+
 ## Spot-check loop, Psalm 18 (Bible 2, 2:40 AM CST, 2026-12-25)
 
 **Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. *Torrents of worthlessness* has no plain meaning in English. V35 is one of the psalm's great lines and had no note here.

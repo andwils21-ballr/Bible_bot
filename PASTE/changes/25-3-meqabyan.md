@@ -2,6 +2,20 @@
 
 Changes to chapters already rendered, newest at the top. Format: CLAUDE.md, section 5.
 
+## Spot-check loop, 3 Meqabyan 9 (Bible 2, 1:17 PM CST, 2026-12-25)
+
+**Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. V3 had *the beast of the earth*, but the Ge'ez phrase is the one for **serpent** in Jubilees 3 and 1 Meqabyan 11:8, and the line is Proverbs 30:19. V35 did not make sense at its end. In v30 a word left out as not understood is one letter from *there*.
+
+| Where | Before | After |
+|---|---|---|
+| 3 Meqabyan 9:3 | the way of the beast of the earth on the rock, | the way of the serpent on the rock, |
+| 3 Meqabyan 9:35 | and their deeds will be laid bare, from their youth until the time they did them. | and their deeds will be laid bare, all that they did from their youth until that day. |
+| 3 Meqabyan 9, notes on vv2–3, 12 and 30 | - **v30 "so that it stands before God"** — the Ge'ez has *kama bahyəb*, not understood, before "stands"; it is left out. | - **vv2–3 "the track of the eagle… the serpent on the rock… a ship in the sea"** — three of the four ways that were too wonderful for Agur: *the way of an eagle in the sky, the way of a serpent on a rock, the way of a ship on the high seas* (Reproof 6:19; Proverbs 30:19). What he did not know, God directs. / - **v12 "the male waters"** — Enoch explains it: *The water above the heavens is the male, and the water beneath the earth is the female* (1 Enoch 54:8). / - **v30 "it stands there before God"** — the Ge'ez prints *ba-həyb*, read here as *ba-həyya*, **there**. |
+| 3 Meqabyan 9:30 | so that it stands before God and accuses them | so that it stands there before God and accuses them |
+| 3 Meqabyan 7, note on v2 | One thing I have asked of the LORD"** | One thing I have asked of the Lord"** |
+
+**Choices for you:** none new.
+
 ## Old words, 3 Meqabyan (Bible Main, 2026-12-24)
 
 **Request:** part of Andrew's request of 2026-12-24, that the text be easier to read and lose nothing. Every word in the canon was checked against how common it is in English today; these were the ones left over from older Bibles. *Perdition* is the old Bible word for *destruction* (Ge'ez *ḫagwəl*), the word used everywhere else.

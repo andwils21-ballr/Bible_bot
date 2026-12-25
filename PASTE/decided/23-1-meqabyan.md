@@ -112,6 +112,7 @@ Choices Andrew has ruled on, moved here from `PASTE/renders/23-1-meqabyan.md` on
   - (b) **Another English form**, if you know one.
   - No recommendation was given.
 - ✅ Decided 2026-11-22 (settled by the council, item 109): (a), as the text has it. **3:35, two words not known: *maʿāra gerā* and *ʾaflāṭis*** (two of the things thrown in to feed the furnace)
+  - **Changed 2026-12-25:** *honeycomb, ʾaflāṭis*. *Maʿāra gerā* is what melts before the flame in 1 Enoch 1:6 and 52:6 and near the fire in Ezra Sutuel 13:4, so it is no longer unknown. *ʾAflāṭis* still is.
   - (a) **Kept as Ge'ez words**, in italics, with a note (now).
   - (b) **A guess put in the text**, with the Ge'ez in the note.
   - No recommendation was given.

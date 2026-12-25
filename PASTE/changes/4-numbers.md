@@ -2,6 +2,19 @@
 
 Changes to chapters already rendered, newest at the top. Format: CLAUDE.md, section 5.
 
+## Spot-check loop, Numbers 14 (Bible 2, 1:17 PM CST, 2026-12-25)
+
+**Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. *Said to stone them* was awkward. Psalm 95 and Hebrews 3 both rest on this chapter. (Numbers 13:2 is an order for one task; Deuteronomy 1:22 had *came near to me*.)
+
+| Where | Before | After |
+|---|---|---|
+| Numbers 14:10 | But the whole congregation said to stone them. | But the whole congregation said that they should be stoned. |
+| Numbers 14, note on vv22–32 | - **vv17–18 "as You have spoken, saying"** — Moses quotes God's own words from Exodus 34:6–7 back to Him, the words spoken when God passed before him on the mountain. He quotes them as the ground of his plea, and leaves some out: *merciful and gracious*, *and truth*, *keeping loyal love for thousands*. | - **vv17–18 "as You have spoken, saying"** — Moses quotes God's own words from Exodus 34:6–7 back to Him, the words spoken when God passed before him on the mountain. He quotes them as the ground of his plea, and leaves some out: *merciful and gracious*, *and truth*, *keeping loyal love for thousands*. / - **vv18–19, 33–34 "carrying guilt… You have carried this people… you shall carry your guilt"** — one verb, *nasa*, **to carry**, which with *guilt* also means **to forgive**. God has carried them and what they did all the way from Egypt. Now they must carry it themselves. / - **vv22–23, 29 "None of those who despised Me shall see it… your bodies shall fall"** — the oath of Psalm 95:11, *So I swore in My anger*. Hebrews takes it as a warning to every reader: *whose bodies fell in the wilderness? To whom did He swear that they would not enter His rest, but to those who disobeyed?* (Hebrews 3:17–18). |
+| Numbers 13:2 | You shall send one man from each tribe | Send one man from each tribe |
+| Deuteronomy 1:22 | Then all of you came near to me and said | Then all of you came up to me and said |
+
+**Choices for you:** none new.
+
 ## Spot-check loop, Numbers 4 (Bible 2, 1:14 PM CST, 2026-12-25)
 
 **Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. V15 is why Uzzah died, and no note said so. (The note in 2 Samuel 6 that quotes it had a broken sentence.) *Serve in the service* was a doubled word (4:23, 8:24). V20 has a second honest reading.
