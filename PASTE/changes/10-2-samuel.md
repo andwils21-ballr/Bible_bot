@@ -2,6 +2,26 @@
 
 Changes to chapters already rendered, newest at the top. Format: CLAUDE.md, section 5.
 
+## Spot-check follow-up, 2 Samuel 11 (Bible 2, 2026-12-25)
+
+**Request:** Andrew asked for another blind re-render of a random chapter, checking for drift and stumbling phrases. These are the fixes from `PASTE/spot-checks/2026-12-25-2-samuel-11.md`. *Laid waste the land* says what the army did before the siege, in the words of 1 Chronicles 20:1. *Lay down* keeps the word the chapter sets between David and Uriah (vv4, 9, 11, 13).
+
+| Where | Before | After |
+|---|---|---|
+| 2 Samuel 11:1 | at the time when kings go out, that David | at the time when kings go out to war, that David |
+| 2 Samuel 11:1 | They destroyed the sons of Ammon and besieged Rabbah. | They laid waste the land of the sons of Ammon and besieged Rabbah. |
+| 2 Samuel 11:9 | But Uriah slept at the entrance | But Uriah lay down at the entrance |
+| 2 Samuel 11:16 | where he knew there were men of valor. | where he knew the enemy's men of valor were. |
+| 2 Samuel 11:20 | if the king's anger rises and he says to you, | if the king becomes angry and says to you, |
+| 2 Samuel 11:25 | So encourage him." | Encourage him." |
+| 2 Samuel 11, note on v1 | "at the time when kings go out… But David | "at the time when kings go out to war… But David |
+| 2 Samuel 11, note on v1 | *at the time when kings go out* (1 Chronicles 20:1) | *at the time when kings go out to war* (1 Chronicles 20:1) |
+| 2 Samuel 11, note on v4 | - **v4 "she had been purifying | - **v4 "sent messengers and took her"** — *laqach*, **take**, is Samuel's warning about what a king will do: *He will take your daughters* (1 Samuel 8:13). Nathan gives the word back to David: the rich man *took the poor man's ewe lamb* (12:4), and *you have… taken the wife of Uriah the Hittite* (12:10). - **v4 "she had been purifying |
+| 2 Samuel 11, note on v4 | the purification after her monthly separation (Leviticus 15:19, 28). It places the conception after that separation, so the child of v5 is David's. | the Hebrew does not say which uncleanness. If it is her monthly one (Leviticus 15:19, 28), she was not pregnant when David sent for her, and the child of v5 is his. If it is the one that follows lying with a man (Leviticus 15:18), she washed before she went home. |
+| 1 Chronicles 20:1 | at the time when kings go out, that Joab | at the time when kings go out to war, that Joab |
+
+**Choices for you:** 11:4, in `PASTE/renders/10-2-samuel.md`.
+
 ## Old words, 2 Samuel (Bible Main, 2026-12-24)
 
 **Request:** part of Andrew's request of 2026-12-24, that the text be easier to read and lose nothing. Every word in the canon was checked against how common it is in English today; these were the ones left over from older Bibles. *Wayfarer* is old; the same Hebrew word is *traveler* in Judges 19:17 and Jeremiah 14:8.

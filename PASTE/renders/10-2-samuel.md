@@ -2,6 +2,15 @@
 
 Reports on newly rendered chapters, newest at the top. Format: CLAUDE.md, section 5.
 
+## Spot check, 2 Samuel 11 (Bible 2, 2026-12-25)
+
+**Choices for you:**
+
+- **11:4, *ve-hi mitqaddeshet mi-tum'atah***
+  - (a) **she had been purifying herself from her uncleanness** (now): the background to the scene, the bath David saw. It is her monthly uncleanness (Leviticus 15:19), so she was not pregnant by Uriah, and the child is David's.
+  - (b) **and she purified herself from her uncleanness**: what she did afterward, the washing the Law asks for after lying with a man (Leviticus 15:18), before she went home.
+  - Recommend (a): the Hebrew breaks off its chain of actions here to say how things stood, and the story turns on whose child it is.
+
 ## 2 Samuel 21–24 (loop, cycle 16, 1:30 PM Central, 2026-09-30)
 
 **Landed:** 2 Samuel 21, 22, 23, 24. **2 Samuel is complete.** Progress 481 → **485 of 1,989 (24.4%)**. Next is 1 Kings 1.
