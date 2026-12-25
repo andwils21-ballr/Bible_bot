@@ -2,6 +2,17 @@
 
 Changes to chapters already rendered, newest at the top. Format: CLAUDE.md, section 5.
 
+## Spot-check loop, Romans 2 (Bible 2, 3:03 AM CST, 2026-12-25)
+
+**Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. The other reading of *physei* was settled by the council (item 112) but never told to the reader.
+
+| Where | Before | After |
+|---|---|---|
+| Romans 2, note on v14 | - **v24 "The name of God is blasphemed among the Gentiles because of you"** — Isaiah 52:5 in the Greek, *because of you… My name is blasphemed among the nations*. The Hebrew has neither *because of you* nor *among the nations*: *continually, all day long, My name is despised*, while Israel is in exile. Paul reads the Greek's *because of you* against the one who teaches the Law and breaks it. | - **v14 "Gentiles, who do not have the Law by birth, do what the Law requires"** — *physei*, **by birth** or **by nature**, stands between two clauses and can go with either. The text joins it to the first: they were not born to the Law. Joined to the second it is *Gentiles, who do not have the Law, do by nature what the Law requires*, a law known to every conscience. / - **v24 "The name of God is blasphemed among the Gentiles because of you"** — Isaiah 52:5 in the Greek, *because of you… My name is blasphemed among the nations*. The Hebrew has neither *because of you* nor *among the nations*: *continually, all day long, My name is despised*, while Israel is in exile. Paul reads the Greek's *because of you* against the one who teaches the Law and breaks it. |
+| Romans 2, note on v29 | - **v29 "A Jew… His praise"** — a pun that only Hebrew can hear. *Jew*, *Yehudi*, comes from *Judah*, and Leah named Judah from the verb that means to **praise** or **thank**: *This time I will give thanks to the LORD* (Genesis 29:35). So Paul's line runs: a man whose very name is *praise* gets his praise from God, not from people. | - **v29 "A Jew… His praise"** — a pun that only Hebrew can hear. *Jew*, *Yehudi*, comes from *Judah*, and Leah named Judah from the verb that means to **praise** or **thank**: *This time I will give thanks to the LORD* (Genesis 29:35). So Paul's line runs: a man whose very name is *praise* gets his praise from God, not from people. The *circumcision of the heart* is the Law's own promise (Deuteronomy 30:6). |
+
+**Choices for you:** none new.
+
 ## Spot-check loop, Romans 15 (Bible 2, 2:57 AM CST, 2026-12-25)
 
 **Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. Vv23–25 were one broken sentence. V27 did not say who owed whom.

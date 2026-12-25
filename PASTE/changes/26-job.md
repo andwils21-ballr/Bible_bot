@@ -2,6 +2,19 @@
 
 Changes to chapters already rendered, newest at the top. Format: CLAUDE.md, section 5.
 
+## Spot-check loop, Job 21 (Bible 2, 3:03 AM CST, 2026-12-25)
+
+**Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. V30 can be read two opposite ways, and *led away* did not show which. *My spirit… short* is a Hebrew idiom.
+
+| Where | Before | After |
+|---|---|---|
+| Job 21:4 | Why should my spirit not be short? | Why should I not be impatient? |
+| Job 21:29 | and do you not accept their signs, | and do you not accept their evidence, |
+| Job 21:30 | that he is led away in the day of wrath? | that he is led to safety in the day of wrath? |
+| Job 21, note on v30 | - **v7 "Why do the wicked live?"** — Job answers Zophar's teaching of 20:5, *the exulting of the wicked is short*; *Why does the way of the wicked prosper?* (Jeremiah 12:1; Psalm 73:3–12). | - **v7 "Why do the wicked live?"** — Job answers Zophar's teaching of 20:5, *the exulting of the wicked is short*; *Why does the way of the wicked prosper?* (Jeremiah 12:1; Psalm 73:3–12). / - **v30 "the evil man is spared in the day of disaster"** — *le-yom* can be **in the day** or **for the day**. The text takes the first, and *to safety* is added: the evil man escapes, which is Job's whole case. Read the other way, **the evil man is kept for the day of disaster, led to the day of wrath**, it is the friends' case: judgment is only delayed. |
+
+**Choices for you:** none new.
+
 ## Spot-check loop, Job 6 (Bible 2, 2:45 AM CST, 2026-12-25)
 
 **Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. *Chesed* is *loyal love* elsewhere in Job (10:12; 37:13). The report on this chapter says the other reading of v14 is in the note, and the note was missing.

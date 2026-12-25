@@ -2,6 +2,18 @@
 
 Changes to chapters already rendered, newest at the top. Format: CLAUDE.md, section 5.
 
+## Spot-check loop, 2 Chronicles 14 (Bible 2, 3:03 AM CST, 2026-12-25)
+
+**Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. *Large* and *small shield* (2026-12-10). V11 could not be followed; vv7 and 11 each have a second reading in the Greek.
+
+| Where | Before | After |
+|---|---|---|
+| 2 Chronicles 14:8 | Asa had an army that carried shield and spear: from Judah three hundred thousand, and from Benjamin two hundred and eighty thousand who carried shields and drew the bow. | Asa had an army of three hundred thousand from Judah, who carried large shields and spears, and two hundred and eighty thousand from Benjamin, who carried small shields and drew the bow. |
+| 2 Chronicles 14:11 | "O LORD, there is none besides You to help, between the mighty and those who have no strength. | "O LORD, there is none besides You to help those who have no strength against the mighty. |
+| 2 Chronicles 14, notes on vv7 and 11 | - **v1 the numbering** — in the Hebrew this verse is 13:23, and vv2–15 are 14:1–14. The text follows the English numbering. | - **v1 the numbering** — in the Hebrew this verse is 13:23, and vv2–15 are 14:1–14. The text follows the English numbering. / - **v7 "We have sought Him, and He has given us rest"** — with other vowels the same letters say **He has sought us**, and the Greek reads them so: *as we sought the Lord our God, He sought us out*. / - **v11 "there is none besides You to help"** — the Hebrew can also mean **it makes no difference to You whether You help the many or the powerless**, as the Greek takes it. Jonathan says the same: *nothing restrains the LORD from saving by many or by few* (1 Samuel 14:6). |
+
+**Choices for you:** none new.
+
 ## Spot-check loop, 2 Chronicles 23 (Bible 2, 1:20 AM CST, 2026-12-25)
 
 **Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. Plain English for *unclean in anything* and *the throne of the kingdom*; v16 can honestly be read two ways, so it gets a note.

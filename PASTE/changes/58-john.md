@@ -2,6 +2,17 @@
 
 Changes to chapters already rendered, newest at the top. Format: CLAUDE.md, section 5.
 
+## Spot-check loop, John 6 (Bible 2, 3:03 AM CST, 2026-12-25)
+
+**Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. V33 and the drinking of blood had no note. The small word notes on *draws* and *My flesh* went out to make room.
+
+| Where | Before | After |
+|---|---|---|
+| John 6, note on v33 | - **vv41–51 "the Jews grumbled | - **v33 "He who comes down from heaven"** — *ho katabainōn*. *Bread* is masculine in Greek, so the words can be **that which comes down** or **He who comes down**. The crowd hears bread and asks for it (v34); Jesus then says, *I am the bread*. / - **vv41–51 "the Jews grumbled |
+| John 6, note on vv53–56 | *Helkysē*, **draws**, the word of drawing a net or a sword; Jesus says it again of the cross (12:32). *Hē sarx mou*, **My flesh**, the word of 1:14, *The Word became flesh*. | / - **vv53–56 "drink His blood"** — the Law forbids anyone in Israel to eat blood, and gives the reason: *the life of the flesh is in the blood, and I have given it to you on the altar to make atonement for your lives* (Leviticus 17:11). What was kept from them because it is life, Jesus gives them, because it is life. |
+
+**Choices for you:** none new.
+
 ## Spot-check loop, John 17 (Bible 2, 2:05 AM CST, 2026-12-25)
 
 **Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. *Perfected into one* is not something anyone says.
