@@ -2,6 +2,22 @@
 
 Changes to chapters already rendered, newest at the top. Format: CLAUDE.md, section 5.
 
+## Spot-check loop, 2 Meqabyan 10 (Bible 2, 2:52 AM CST, 2026-12-25)
+
+**Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. *Sabsab* (v23) had been left in Ge'ez as an unknown word (council, item 109). It is the Ge'ez word for marriage: this project's own Didascalia has it at 14:2 (*a first marriage is pure*) and 22:1 (*in pure marriage*). In v21 *lāʿla rəʾson* is *over themselves*, the same words as *weep over their husbands*; *on their way* was wrong. Doubled verbs in vv9 and 11, as Numbers 23:11.
+
+| Where | Before | After |
+|---|---|---|
+| 2 Meqabyan 10:9 | because Balaam had blessed them, blessed them before him; and he ordered him to curse them. | because Balaam had blessed them to his face; and he ordered him to curse them. |
+| 2 Meqabyan 10:11 | you have blessed them, blessed them before me. I would have given you | you have done nothing but bless them to my face. I would have given you |
+| 2 Meqabyan 10:11, end | But you have blessed them, blessed them, and have not done well by me, | But you have done nothing but bless them, and have not done well by me, |
+| 2 Meqabyan 10:21 | for they themselves were taken captive and were on their way. | for they were captives, and had themselves to weep for. |
+| 2 Meqabyan 10:23 | nor on those in the *sabsab*, nor on the virgins. | nor on the married, nor on the virgins. |
+| 2 Meqabyan 10:28 | You too, so that your kingdom may stand upright | Do the same yourself, so that your kingdom may stand upright |
+| 2 Meqabyan 10, note on v23 | - **v8 "the dwelling of the Beloved who comes from on high"** — the book's own words in Balaam's blessing. Numbers has *Blessed are those who bless you, and cursed are those who curse you* (Numbers 24:9), and Balaam's later oracle, *A star shall march out of Jacob* (24:17). | - **v8 "the dwelling of the Beloved who comes from on high"** — the book's own words in Balaam's blessing. Numbers has *Blessed are those who bless you, and cursed are those who curse you* (Numbers 24:9), and Balaam's later oracle, *A star shall march out of Jacob* (24:17). / - **v23 "He first pulls down His sanctuary"** — so God told the destroyers, *Begin at My sanctuary* (Ezekiel 9:6), and so Peter says that *it is time for judgment to begin with the household of God* (1 Peter 4:17). The enemy did not defeat God; the judgment was His, and it started with His own house. |
+
+**Choices for you:** none new.
+
 ## Old words, 2 Meqabyan (Bible Main, 2026-12-24)
 
 **Request:** part of Andrew's request of 2026-12-24, that the text be easier to read and lose nothing. Every word in the canon was checked against how common it is in English today; these were the ones left over from older Bibles. *Perdition* is the old Bible word for *destruction*; 9:22 now matches the verse its own note quotes, *broad the road that leads to destruction* (Matthew 7:13). *Pigs* is the word everywhere else.

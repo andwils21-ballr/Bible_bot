@@ -2,6 +2,17 @@
 
 Changes to chapters already rendered, newest at the top. Format: CLAUDE.md, section 5.
 
+## Spot-check loop, Isaiah 11 (Bible 2, 2:52 AM CST, 2026-12-25)
+
+**Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. The guest and host in v6 open the picture; the end of the v15 note was a small point.
+
+| Where | Before | After |
+|---|---|---|
+| Isaiah 11, note on v6 | - **vv10, 12 "a signal for the peoples… He will raise a signal for the nations"** — *nes*, the signal of 5:26, where the LORD raises it to call the enemy *from the end of the earth*. Here it is raised to gather His own scattered people from its four corners. Paul quotes v10 from the Greek, which reads differently: *The root of Jesse will come, the One who rises to rule the Gentiles; in Him the Gentiles will hope* (Romans 15:12). | - **v6 "The wolf shall live as a guest with the lamb"** — *gar*, the verb for living on another man's land by his leave, as Abram went down to Egypt *to live there as a guest* (Genesis 12:10). The lamb is the host, and the wolf is the guest. / - **vv10, 12 "a signal for the peoples… He will raise a signal for the nations"** — *nes*, the signal of 5:26, where the LORD raises it to call the enemy *from the end of the earth*. Here it is raised to gather His own scattered people from its four corners. Paul quotes v10 from the Greek, which reads differently: *The root of Jesse will come, the One who rises to rule the Gentiles; in Him the Gentiles will hope* (Romans 15:12). |
+| Isaiah 11, note on v15 | - **v15 "completely destroy"** — *hecherim*, the verb of the ban, used of the cities of Canaan (*They destroyed everything in the city*, Joshua 6:21). Here it is laid on a sea. The Greek has *will lay waste*. "His scorching wind" — *ba'yam*, a word found only here; "scorching" is the sense the context gives, and the Greek has *a violent wind*. | - **v15 "completely destroy"** — *hecherim*, the verb of the ban, used of the cities of Canaan (*They destroyed everything in the city*, Joshua 6:21). Here it is laid on a sea. The Greek has *will lay waste*. |
+
+**Choices for you:** none new.
+
 ## Spot-check loop, Isaiah 26 (Bible 2, 2:40 AM CST, 2026-12-25)
 
 **Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. V19 speaks to the LORD (*Your dead*), and the note calls it His dew, so *Your* takes the capital.

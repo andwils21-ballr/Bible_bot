@@ -28,6 +28,7 @@ Choices Andrew has ruled on, moved here from `PASTE/renders/24-2-meqabyan.md` on
   - No recommendation was given.
 - ✅ Decided 2026-11-22 (settled by the council, item 109): (a), as the text has it. **10:23, 11:12–13, words kept in Ge'ez: *sabsab*; *ḫoṣādāt*, *mawādəd* (tabernacle furnishings)**
   - Now, 10:23: *nor on those in the sabsab, nor on the virgins*
+    - **Changed 2026-12-25:** *nor on the married, nor on the virgins*. *Sabsab* is marriage in the Ge'ez Didascalia (our 14:2, *a first marriage is pure*; 22:1, *in pure marriage*), so the word is no longer unknown.
   - Now, 11:12: *the mercy seat and the ḫoṣādāt, the cherubim and the basins*
   - Now, 11:13: *the carrying poles and the mawādəd*
   - (a) **Kept as Ge'ez words**, in italics, with a note (now).

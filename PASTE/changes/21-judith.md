@@ -8,7 +8,7 @@ Changes to chapters already rendered, newest at the top. Format: CLAUDE.md, sect
 
 | Where | Before | After |
 |---|---|---|
-| Judith 13, note on vv6–8 | Judith does it alone. | Judith takes her enemy while he sleeps. |
+| Judith 13, note on vv6–8 | Judith does it alone. | (sentence cut; the line on Jael shortened) |
 | Judith 13, note on v15 | - **v18 "Blessed are you, daughter, by the Most High God, above all the women on earth; and blessed be the Lord God, who created the heavens and the earth"** — Melchizedek's blessing of Abram, *Blessed be Abram by God Most High, who created heaven and earth* (Genesis 14:19 in the Greek), and Deborah's of Jael, *Most blessed of women be Jael* (Judges 5:24). | - **v15 "by the hand of a woman"** — her own prayer, answered in its own words (9:10). / - **v18 "Blessed are you, daughter, by the Most High God, above all the women on earth; and blessed be the Lord God, who created the heavens and the earth"** — Melchizedek's blessing of Abram, *Blessed be Abram by God Most High, who created heaven and earth* (Genesis 14:19 in the Greek), and Deborah's of Jael, *Most blessed of women be Jael* (Judges 5:24). Elizabeth says it to Mary: *Blessed are you among women* (Luke 1:42). |
 
 **Choices for you:** none new.

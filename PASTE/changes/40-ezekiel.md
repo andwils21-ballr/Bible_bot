@@ -2,6 +2,16 @@
 
 Changes to chapters already rendered, newest at the top. Format: CLAUDE.md, section 5.
 
+## Spot-check loop, Ezekiel 42 (Bible 2, 2:52 AM CST, 2026-12-25)
+
+**Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. V7 named the chambers twice and could not be followed.
+
+| Where | Before | After |
+|---|---|---|
+| Ezekiel 42:7 | There was a wall outside, alongside the chambers, toward the outer court, in front of the chambers; its length was fifty cubits. | An outer wall ran beside the chambers, on the side of the outer court; its length was fifty cubits. |
+
+**Choices for you:** none new.
+
 ## Spot-check loop, Ezekiel 14 (Bible 2, 2:11 AM CST, 2026-12-25)
 
 **Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. A doubled word (*guests who live as guests*), and a *for* that could be read two ways.
