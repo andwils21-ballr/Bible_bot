@@ -2,6 +2,15 @@
 
 Reports on newly rendered chapters, newest at the top. Format: CLAUDE.md, section 5.
 
+## Spot-check loop, Ecclesiastes 3 (with 1:3; 2:22; 5:18) (Bible 2, 2026-12-25)
+
+**Choices for you:**
+
+- **3:2, *et laledet***
+  - (a) **a time to be born, and a time to die** (now): the familiar line, one life from end to end.
+  - (b) **a time to give birth, and a time to die**: the verb is active, and like every other pair here it is something a person does. The Hebrew uses this form elsewhere of a mother (Genesis 25:24).
+  - Recommend (a), with the note giving (b): *to die* is not something chosen either, and it pairs with being born.
+
 ## Ecclesiastes 9–12 — rendered 2026-10-07, 5:52 PM CDT — Ecclesiastes complete
 
 **Source:** Hebrew (Westminster Leningrad Codex), prose, with the old-age poem of 12:1–7 kept as one long sentence the way the Hebrew runs it. Written and read forms: 9:4 ("is joined" read, "chooses" written) and 12:6 ("is snapped" read, "is removed" written), both noted because the meaning differs; 10:3, 10:10, 10:20 spelling only. Greek checked in Swete for every note that cites it (9:2, 9:4, 9:15, 11:9, 12:5).

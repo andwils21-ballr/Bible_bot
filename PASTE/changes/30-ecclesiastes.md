@@ -2,6 +2,23 @@
 
 Changes to chapters already rendered, newest at the top. Format: CLAUDE.md, section 5.
 
+## Spot-check loop, Ecclesiastes 3 (with 1:3; 2:22; 5:18) (Bible 2, 1:47 AM CST, 2026-12-25)
+
+**Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. *Miqreh*, **fate**, is the word the note on 2:14 follows to 3:19 and 9:2–3, but 3:19 had lost it. *Toil at which he toils* is a doubled word (readability item 1).
+
+| Where | Before | After |
+|---|---|---|
+| Ecclesiastes 3:5 | a time to cast away stones, and a time to gather stones together; | a time to throw stones away, and a time to gather stones together; |
+| Ecclesiastes 3:6 | a time to keep, and a time to cast away; | a time to keep, and a time to throw away; |
+| Ecclesiastes 3:9 | What gain has the worker from that at which he toils? | What does the worker gain from his toil? |
+| Ecclesiastes 3:19 | For what befalls the children of man and what befalls the beasts is one and the same; as one dies, so dies the other. | For the fate of the children of man and the fate of the beasts is one fate. As one dies, so dies the other. |
+| Ecclesiastes 3, note on v2 | - **v11 "He has also put | - **v2 "a time to be born"** — *laledet* is the active verb, **to give birth**, as the Hebrew uses it elsewhere of a mother (Genesis 25:24). *To be born* pairs it with *to die*. / - **v11 "He has also put |
+| Ecclesiastes 1:3 | What does a man gain from all his toil at which he toils under the sun? | What does a man gain from all his toil under the sun? |
+| Ecclesiastes 2:22 | What does a man get from all his toil and the striving of his heart at which he toils under the sun? | What does a man get from all his toil under the sun, and from the striving of his heart? |
+| Ecclesiastes 5:18 | see good in all the toil with which one toils under the sun | for a man to… see good in all his toil under the sun during the few days |
+
+**Choices for you:** in `PASTE/renders/30-ecclesiastes.md`.
+
 ## Notes: quotations brought up to date, Ecclesiastes (Bible Main, 2026-12-24)
 
 **Request:** part of Andrew's request of 2026-12-24 on the notes. Every note in the canon that quotes another verse was compared with the verse as it reads now. Only notes were changed; no verse was changed.

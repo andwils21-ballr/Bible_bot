@@ -2,6 +2,17 @@
 
 Changes to chapters already rendered, newest at the top. Format: CLAUDE.md, section 5.
 
+## Spot-check loop, Numbers 16 (Bible 2, 1:47 AM CST, 2026-12-25)
+
+**Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. The Hebrew is *those men*, and the question can honestly be read two ways, so it gets a note.
+
+| Where | Before | After |
+|---|---|---|
+| Numbers 16:14 | Will you put out the eyes of these men? | Will you put out the eyes of those men? |
+| Numbers 16, note on v14 | - **v30 "if the LORD creates | - **v14 "Will you put out the eyes of those men?"** — real blinding is a conqueror's punishment (Judges 16:21; 1 Samuel 11:2). Said here, it can mean **will you blind them to what you have done?**, or **even if you put out our eyes, we will not come**, with *those men* for *us*. / - **v30 "if the LORD creates |
+
+**Choices for you:** none new.
+
 ## Leftover old phrase, Numbers (Bible Main, 2026-12-24)
 
 **Request:** part of Andrew's request of 2026-12-24, that the text be easier to read and lose nothing. *By reason of* is an old phrase; the Hebrew is *al*, *on account of*.
