@@ -2,6 +2,21 @@
 
 Changes to chapters already rendered, newest at the top. Format: CLAUDE.md, section 5.
 
+## Spot-check loop, Judith 10 (Bible 2, 2:34 AM CST, 2026-12-25)
+
+**Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. V9 had *she*, where the Greek has *they*, with no note. *To the presence of* is word for word.
+
+| Where | Before | After |
+|---|---|---|
+| Judith 10:2 | that she rose from where she had fallen, | that she rose from where she lay, |
+| Judith 10:7 | When they saw her, her face changed and her clothing altered, they were amazed | When they saw Judith, with her face transformed and her clothing changed, they were amazed |
+| Judith 10:9 | to open it for her, as she had said. | to open it for her, as they had said. |
+| Judith 10:13 | I am on my way to the presence of Holofernes, | I am on my way to Holofernes, |
+| Judith 10:15 | by hurrying down to the presence of our lord. | by hurrying down to our lord. |
+| Judith 10, note on v19 | ## Notes / | ## Notes / - **v19 "they will be able to outwit the whole world"** — *katasophisasthai*, Pharaoh's word in the Greek of Exodus, *Come, let us deal shrewdly with them* (Exodus 1:10). He too feared what Israel might become. The one who will outwit them is standing in front of them. / |
+
+**Choices for you:** none new.
+
 ## Notes: quotations brought up to date, Judith (Bible Main, 2026-12-24)
 
 **Request:** part of Andrew's request of 2026-12-24 on the notes. Every note in the canon that quotes another verse was compared with the verse as it reads now. Only notes were changed; no verse was changed.

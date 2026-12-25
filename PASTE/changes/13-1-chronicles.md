@@ -2,6 +2,18 @@
 
 Changes to chapters already rendered, newest at the top. Format: CLAUDE.md, section 5.
 
+## Spot-check loop, 1 Chronicles 16 (Bible 2, 2:34 AM CST, 2026-12-25)
+
+**Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. V4 left out what was remembered and by whom. V38 read as if *their* meant Obed-edom alone.
+
+| Where | Before | After |
+|---|---|---|
+| 1 Chronicles 16:4 | to bring to remembrance, to thank and to praise the LORD, the God of Israel: | to call on the LORD, the God of Israel, to thank Him and to praise Him: |
+| 1 Chronicles 16:38 | and Obed-edom and their kinsmen, sixty-eight; Obed-edom | and Obed-edom, with sixty-eight of their kinsmen; Obed-edom |
+| 1 Chronicles 16, notes | - **vv8–36 and the Psalms** — David's song is made of three psalms: vv8–22 are Psalm 105:1–15, vv23–33 most of Psalm 96, and vv34–36 the opening and closing lines of Psalm 106 (106:1, 47–48). | - **vv8–36 and the Psalms** — David's song is made of three psalms: vv8–22 are Psalm 105:1–15, vv23–33 most of Psalm 96, and vv34–36 the opening and closing lines of Psalm 106 (106:1, 47–48). The psalm says of God, *He has remembered His covenant forever* (Psalm 105:8); here the people are told, **Remember His covenant forever** (v15). / - **v29 "in the splendor of holiness"** — *be-hadrat qodesh*. It can be the LORD's holiness, or what the worshipers wear, **in holy attire**. The same words stand in Psalms 29:2 and 96:9. |
+
+**Choices for you:** none new.
+
 ## Spot-check loop, 1 Chronicles 2 (Bible 2, 2:28 AM CST, 2026-12-25)
 
 **Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. The note gave the Greek as *went in to*; it has *came to* (*ēlthen eis*).

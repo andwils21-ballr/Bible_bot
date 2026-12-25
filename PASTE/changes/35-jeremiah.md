@@ -2,6 +2,18 @@
 
 Changes to chapters already rendered, newest at the top. Format: CLAUDE.md, section 5.
 
+## Spot-check loop, Jeremiah 20 (Bible 2, 2:34 AM CST, 2026-12-25)
+
+**Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. *Dread warrior* is old English. V17 does not say who *he* is.
+
+| Where | Before | After |
+|---|---|---|
+| Jeremiah 20:11 | But the LORD is with me as a dread warrior; | But the LORD is with me as a fearsome warrior; |
+| Jeremiah 20:17 | so my mother would have been my grave, | then my mother would have been my grave, |
+| Jeremiah 20, note on v17 | - **vv14–18 "Cursed be the day on which I was born!… Why did I come out of the womb"** — Job curses his birth in the same way, *Let the day perish on which I was born* (Job 3:3). *The cities that the LORD overturned* are Sodom and Gomorrah, *He overturned those cities* (Genesis 19:25). The last verse turns his call around: *before you came out of the womb I consecrated you* (1:5); now, *Why did I come out of the womb?* | - **vv14–18 "Cursed be the day on which I was born!… Why did I come out of the womb"** — Job curses his birth in the same way, *Let the day perish on which I was born* (Job 3:3). *The cities that the LORD overturned* are Sodom and Gomorrah, *He overturned those cities* (Genesis 19:25). The last verse turns his call around: *before you came out of the womb I consecrated you* (1:5); now, *Why did I come out of the womb?* In v17 *he did not kill me* is most naturally the man with the news; it can also be the LORD, named just before, who told Jeremiah that He formed him in the belly. |
+
+**Choices for you:** none new.
+
 ## Old words, Jeremiah (Bible Main, 2026-12-24)
 
 **Request:** part of Andrew's request of 2026-12-24, that the text be easier to read and lose nothing. Every word in the canon was checked against how common it is in English today; these were the ones left over from older Bibles. *Ravening* is old and is not the Hebrew, which has *mashchit*, destroying; *sated* is *satisfied* in 50:10 and 50:19, the same verb.

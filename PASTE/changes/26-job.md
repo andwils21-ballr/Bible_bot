@@ -2,6 +2,20 @@
 
 Changes to chapters already rendered, newest at the top. Format: CLAUDE.md, section 5.
 
+## Spot-check loop, Job 9 (Bible 2, 2:34 AM CST, 2026-12-25)
+
+**Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. V35 stopped the reader. *Rahab* could be taken for the woman of Jericho. V23 has a second honest reading, with no note.
+
+| Where | Before | After |
+|---|---|---|
+| Job 9:15 | Though I am in the right, I cannot answer; / I must plead for mercy with my judge. | Though I am in the right, I cannot answer; / I can only plead with my judge for mercy. |
+| Job 9:18 | but fills me with bitter things. | but fills me with bitterness. |
+| Job 9:35 | for I am not so in myself. | but it is not so with me. |
+| Job 9, note on vv2–3 | - **v2 "how can a man be in the right with God?"** — Job takes up the question of the night voice (4:17), but as a courtroom question: *tsadaq*, **be in the right**, **win the case**. The words of the law court run through the chapter: contend (v3), answer (vv14–16), judge (v15), summon (v19), condemn (v20), arbiter (v33). | - **v2 "how can a man be in the right with God?"** — Job takes up the question of the night voice (4:17), but as a courtroom question: *tsadaq*, **be in the right**, **win the case**. The words of the law court run through the chapter: contend (v3), answer (vv14–16), judge (v15), summon (v19), condemn (v20), arbiter (v33). V3 can also be read **He would not answer him**: God stays silent. |
+| Job 9, notes on vv8–13 and 17–23 | - **v33 "There is no arbiter between us"** — *mokhiach*, one who decides between two parties and can lay a hand on both; the Greek reads *Would that there were an arbiter between us*. Job's longing for a go-between returns in 16:19–21 and 19:25. | - **vv8, 11, 13 "treads on the back of the sea… If He passes by me… the helpers of Rahab"** — the Greek has *walking on the sea as on solid ground*. Mark uses both pictures when Jesus comes to His disciples *walking on the sea; and He meant to pass by them* (Mark 6:48). *Rahav* is the sea monster (26:12), not Rahab of Jericho, whose name is *Rachav*. / - **vv17, 23 "without cause… He mocks at the despair of the innocent"** — *chinnam*, **without cause**, is what the LORD said to Satan, *you incited Me against him to swallow him up without cause* (2:3); Job has reached the word without hearing it. *Massat* can also be **the testing**: *He mocks at the testing of the innocent*, which is what is happening to Job. / - **v33 "There is no arbiter between us"** — *mokhiach*, one who decides between two parties and can lay a hand on both; the Greek reads *Would that there were an arbiter between us*. Job's longing for a go-between returns in 16:19–21 and 19:25. The Greek word is *mesitēs*, as in *one mediator between God and men, the man Christ Jesus* (1 Timothy 2:5). |
+
+**Choices for you:** none new.
+
 ## Spot-check loop, Job 12 and 24 (Bible 2, 1:59 AM CST, 2026-12-25)
 
 **Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. The render report says the second readings of 12:6 and 24:22 were in the notes; the notes sweep had cut them. Places with two honest meanings get a note (Andrew, 2026-11-14), so they are back.
