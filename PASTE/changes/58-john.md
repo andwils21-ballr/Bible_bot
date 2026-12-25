@@ -2,6 +2,18 @@
 
 Changes to chapters already rendered, newest at the top. Format: CLAUDE.md, section 5.
 
+## Spot-check loop, John 10 (Bible 2, 1:36 PM CST, 2026-12-25)
+
+**Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. *If he called them gods*: nothing said who *he* was, and *to whom* came too late. Ezekiel 34 has both halves of vv11–16, and no note on *one shepherd* said so. Vv24 and 29 have second readings.
+
+| Where | Before | After |
+|---|---|---|
+| John 10:35 | If he called them gods to whom the word of God came — | If those to whom the word of God came were called gods — |
+| John 10, note on v16 | - **vv25–30 "My sheep listen to My voice… no one will snatch them out of My hand… I and the Father are one"** — *harpasei*, **will snatch**, the verb of the wolf (v12). *Hen*, **one**, is neuter: *one thing*, not *one person*, as the LORD is one (Deuteronomy 6:4). *Ho dedōken moi*, **who has given them to Me**, word for word **what He has given Me**; the edition marks the line as a place where manuscripts differ. | - **v16 "one flock, one shepherd"** — Ezekiel had promised both of these: the LORD, *I Myself will search for My sheep and look after them* (Ezekiel 34:11), and *one shepherd… My servant David* (34:23). When Jesus says *I am the good shepherd*, He is taking up the two promises at once. / - **v24 "How long will You keep us in suspense?"** — word for word **how long do You take up our soul?** The words are those of v18, *take up* and *life*, so it can also be heard as *How long will You take away our life?*, said to the one who has just told them He lays down His own. / - **vv25–30 "My sheep listen to My voice… no one will snatch them out of My hand… I and the Father are one"** — *harpasei*, **will snatch**, the verb of the wolf (v12). *Hen*, **one**, is neuter: *one thing*, not *one person*, as the LORD is one (Deuteronomy 6:4). *Ho dedōken moi*, **who has given them to Me**, word for word **what He has given Me**; the edition marks the line as a place where manuscripts differ. It can also be read *What My Father has given Me is greater than all*. |
+| Psalm 82, note on v6 | *If he called them gods to whom the word of God came… do you say | *If those to whom the word of God came were called gods… do you say |
+
+**Choices for you:** none new.
+
 ## Spot-check loop, John 6 (Bible 2, 3:03 AM CST, 2026-12-25)
 
 **Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. V33 and the drinking of blood had no note. The small word notes on *draws* and *My flesh* went out to make room.

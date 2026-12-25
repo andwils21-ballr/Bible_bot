@@ -2,6 +2,16 @@
 
 Changes to chapters already rendered, newest at the top. Format: CLAUDE.md, section 5.
 
+## Spot-check loop, Matthew 25 (Bible 2, 1:36 PM CST, 2026-12-25)
+
+**Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. A reader today hears *talents* as abilities. V40 rests on a proverb.
+
+| Where | Before | After |
+|---|---|---|
+| Matthew 25, notes on vv15 and 40 | - **v32 "as a shepherd separates the sheep from the goats"** — Ezekiel 34:17: *As for you, My flock, this is what the Lord GOD says: I will judge between one sheep and another, between the rams and the male goats*. | - **v15 "talents"** — a talent is a weight of silver, and a fortune: about six thousand days' pay (18:24, 28). English took its word *talent*, an ability, from this parable. / - **v32 "as a shepherd separates the sheep from the goats"** — Ezekiel 34:17: *As for you, My flock, this is what the Lord GOD says: I will judge between one sheep and another, between the rams and the male goats*. / - **v40 "you did for Me"** — *Whoever is gracious to the poor lends to the LORD* (Proverbs 19:17). Jesus puts Himself in the LORD's place in that saying. *These My brothers* can be anyone in need, or His disciples, whom He has called *My brothers* (12:49). |
+
+**Choices for you:** none new.
+
 ## Spot-check loop, Matthew 20 (Bible 2, 1:28 PM CST, 2026-12-25)
 
 **Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. *Is your eye evil* had no note here, and the right and the left of v21 are met again at the cross.

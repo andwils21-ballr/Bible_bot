@@ -2,6 +2,23 @@
 
 Changes to chapters already rendered, newest at the top. Format: CLAUDE.md, section 5.
 
+## Spot-check loop, two words in 2 Meqabyan (Bible 2, 1:36 PM CST, 2026-12-25)
+
+**Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. The same two words, *ṣug* (**wickedness**) and *təʿəglət* (**robbery**), were swapped here too; 15:6 and 21:3 show which is which.
+
+| Where | Before | After |
+|---|---|---|
+| 2 Meqabyan 1:9 | deeds of robbery, and they defiled | deeds of wickedness, and they defiled |
+| 2 Meqabyan 3:7 | turn back to robbery and sin | turn back to wickedness and sin |
+| 2 Meqabyan 5:8 | They walk in robbery and wickedness, | They walk in wickedness and robbery, |
+| 2 Meqabyan 5:10 | full of uncleanness and wickedness. | full of uncleanness and robbery. |
+| 2 Meqabyan 8:13 | taught him wickedness and robbery; | taught him robbery and wickedness; |
+| 2 Meqabyan 9:20 | the doing of robbery and wickedness, wrongdoing | the doing of wickedness and robbery, wrongdoing |
+| 2 Meqabyan 15:6 | the harsh as he did robbery, | the harsh as he did harshness, |
+| 2 Meqabyan 21:3 | by theft or wickedness, sinners like their fathers, or by robbery. | by theft or robbery, sinners like their fathers, or by plunder. |
+
+**Choices for you:** none new.
+
 ## Spot-check loop, 2 Meqabyan 10 (Bible 2, 2:52 AM CST, 2026-12-25)
 
 **Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. *Sabsab* (v23) had been left in Ge'ez as an unknown word (council, item 109). It is the Ge'ez word for marriage: this project's own Didascalia has it at 14:2 (*a first marriage is pure*) and 22:1 (*in pure marriage*). In v21 *lāʿla rəʾson* is *over themselves*, the same words as *weep over their husbands*; *on their way* was wrong. Doubled verbs in vv9 and 11, as Numbers 23:11.

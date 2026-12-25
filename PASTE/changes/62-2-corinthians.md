@@ -2,6 +2,16 @@
 
 Changes to chapters already rendered, newest at the top. Format: CLAUDE.md, section 5.
 
+## Spot-check loop, 2 Corinthians 8 (Bible 2, 1:36 PM CST, 2026-12-25)
+
+**Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. Paul's quotation in v15 had no note saying where it is from.
+
+| Where | Before | After |
+|---|---|---|
+| 2 Corinthians 8, note on v15 | - **vv1, 4, 6–7, 9, 19 "the grace of God… the grace of sharing… this act of grace… the grace of our Lord Jesus Christ"** — *charis*, **grace**, all through these chapters, for God's gift, for the believers' giving, and for Christ's own: the collection for Jerusalem is the same grace passed on. In v16 the same word is *thanks*. | - **vv1, 4, 6–7, 9, 19 "the grace of God… the grace of sharing… this act of grace… the grace of our Lord Jesus Christ"** — *charis*, **grace**, all through these chapters, for God's gift, for the believers' giving, and for Christ's own: the collection for Jerusalem is the same grace passed on. In v16 the same word is *thanks*. / - **v15 "The one who gathered much had nothing over"** — the manna in the wilderness (Exodus 16:18). There God evened out what each had gathered; here He asks His people to do it. |
+
+**Choices for you:** none new.
+
 ## Spot-check loop, 2 Corinthians 10 (Bible 2, 3:09 AM CST, 2026-12-25)
 
 **Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. V2 could not be followed. The chapter had no notes, though it is built on two lines of Jeremiah.

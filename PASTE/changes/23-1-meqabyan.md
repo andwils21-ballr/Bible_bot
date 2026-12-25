@@ -2,6 +2,37 @@
 
 Changes to chapters already rendered, newest at the top. Format: CLAUDE.md, section 5.
 
+## Spot-check loop, 1 Meqabyan 12 (Bible 2, 1:36 PM CST, 2026-12-25)
+
+**Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. V9 had *hills*, but the Ge'ez is *ʾaʿwām*, **trees**, given as *forests* in 21:28 and 36:26 (and *trees* in 1 Enoch 83:4). Vv39–40 did not say who *her* was. **Two words swapped through the book:** *ṣug* was *robbery* and *təʿəglət* was *wickedness*. 2 Meqabyan 15:6 repays *the evil man as he did evil, the pure as he did purity, and the harsh (ṣawāg) as he did ṣug*, so *ṣug* is harshness, **wickedness**; and *təʿəglət* stands beside theft and plunder in 2 Meqabyan 21:3, so it is **robbery**. *ʾElofli* is the Greek name for the Philistines, and is now *the Philistines* where David or Dagon is named (in 5:20, Gideon's enemies, it stays *the foreigners*).
+
+| Where | Before | After |
+|---|---|---|
+| 1 Meqabyan 12:9 | and climbs onto the mountains and the hills. | and climbs over the mountains and the forests. |
+| 1 Meqabyan 12:39 | you will be judged together, you with her, | you will be judged together, you with Sodom, |
+| 1 Meqabyan 12:40 | You and she, who did not keep | You and Sodom, who did not keep |
+| 1 Meqabyan 12:3 | wrongdoing and robbery and wickedness, the shedding | wrongdoing and wickedness and robbery, the shedding |
+| 1 Meqabyan 12:12 | Dagon of the foreigners, | Dagon of the Philistines, |
+| 1 Meqabyan 12:29 | full of all wrongdoing and robbery, | full of all wrongdoing and wickedness, |
+| 1 Meqabyan 12:33 | your deeds are robbery and wickedness, greed | your deeds are wickedness and robbery, greed |
+| 1 Meqabyan 13:4 | in all robbery, wickedness, wrongdoing and deceit, and in all who practice fornication, wickedness and lies. | in all wickedness, robbery, wrongdoing and deceit, and in all who practice fornication, robbery and lies. |
+| 1 Meqabyan 13:16 | of all wrongdoing and robbery, falsehood and wickedness, | of all wrongdoing and wickedness, falsehood and robbery, |
+| 1 Meqabyan 13:16, end | for you teach them robbery. | for you teach them wickedness. |
+| 1 Meqabyan 13:25 | run to wickedness and evil. | run to robbery and evil. |
+| 1 Meqabyan 13:25, end | wronging a neighbor, theft and wickedness." | wronging a neighbor, theft and robbery." |
+| 1 Meqabyan 14:10 | turn to robbery, falsehood, wrongdoing and wickedness, | turn to wickedness, falsehood, wrongdoing and robbery, |
+| 1 Meqabyan 14:19 | all evil and robbery. | all evil and wickedness. |
+| 1 Meqabyan 17:3 | only robbery and wickedness and every | only wickedness and robbery and every |
+| 1 Meqabyan 17:4 | robbery and wickedness, taking others | wickedness and robbery, taking others |
+| 1 Meqabyan 21:2 | from the foreigners, from the Amalekites | from the Philistines, from the Amalekites |
+| 1 Meqabyan 24:8 | every deed of robbery that | every deed of wickedness that |
+| 1 Meqabyan 28:25 | from the hand of the foreigners; | from the hand of the Philistines; |
+| 1 Meqabyan 35:2 | live in lewdness and robbery! | live in lewdness and wickedness! |
+| 1 Meqabyan 36:28 | greed and wickedness, in which | greed and robbery, in which |
+| 1 Meqabyan 36:29 | the carved images of the foreigners, Dagon | the carved images of the Philistines, Dagon |
+
+**Choices for you:** none new.
+
 ## Spot-check loop, 1 Meqabyan 3 (Bible 2, 1:21 PM CST, 2026-12-25)
 
 **Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. V35 kept *maʿāra gerā* as a word not known. It is known: 1 Enoch 1:6 and 52:6 and Ezra Sutuel 13:4 have it for what melts near fire, and the text of 1 Enoch 1 and Ezra Sutuel already says *honeycomb*. 1 Enoch 52:6 had *wax* for the same words. In v4, *frighten* made no sense of the martyrs.
