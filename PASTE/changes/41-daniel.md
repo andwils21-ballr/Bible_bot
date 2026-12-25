@@ -2,6 +2,16 @@
 
 Changes to chapters already rendered, newest at the top. Format: CLAUDE.md, section 5.
 
+## Spot-check loop, Daniel 1 (Bible 2, 5:51 PM CST, 2026-12-25)
+
+**Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. Shinar is Babel, and the reader is not told.
+
+| Where | Before | After |
+|---|---|---|
+| Daniel 1, note on v2 | - **vv2, 9, 17 "gave"** — *natan*, three times in the chapter, and God is the giver each time. He *gave* the king of Judah to Babylon, He *gave* Daniel favor with his captors, and He *gave* the four their learning. The conqueror thinks he took what he was handed. | - **v2 "the land of Shinar"** — the old name for Babylonia, where the tower of Babel was built (Genesis 11:2, 9). The book opens by sending the vessels of God's house to the place from which the nations were scattered. / - **vv2, 9, 17 "gave"** — *natan*, three times in the chapter, and God is the giver each time. He *gave* the king of Judah to Babylon, He *gave* Daniel favor with his captors, and He *gave* the four their learning. The conqueror thinks he took what he was handed. |
+
+**Choices for you:** none new.
+
 ## Notes added: double meanings and lost connections, Daniel (Bible Main, 2026-12-24)
 
 **Request:** “provide INTERESTING notes about how the books translations may have alternate meanings … or connections that may be lost after translation (like Able and Vapor...)” (Andrew, 2026-12-24)

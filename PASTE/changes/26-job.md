@@ -2,6 +2,17 @@
 
 Changes to chapters already rendered, newest at the top. Format: CLAUDE.md, section 5.
 
+## Spot-check loop, Job 27 (Bible 2, 5:51 PM CST, 2026-12-25)
+
+**Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. V19 follows the Greek, and no note said so. V8 has a second reading.
+
+| Where | Before | After |
+|---|---|---|
+| Job 27, note on v19 | - **vv13–23** — this account of the wicked man's ruin echoes Zophar's words of 20:29, and many readers take it as Zophar's missing third speech, or as Job quoting the friends' teaching. It is rendered as it stands. | - **vv13–23** — this account of the wicked man's ruin echoes Zophar's words of 20:29, and many readers take it as Zophar's missing third speech, or as Job quoting the friends' teaching. It is rendered as it stands. / - **v19 "but will not do so again"** — so the Greek. The Hebrew has *lo ye'asef*, **he will not be gathered**, to his fathers in burial: he lies down rich, and no one buries him. |
+| Job 27, notes on vv3 and 8 | - **v5 "I will not put away my integrity"** — *tummati*, the word God used of Job (2:3) and his wife threw at him (2:9). Job keeps it to the end. | - **v3 "the breath of God is in my nostrils"** — *ruach*, **breath** and also **spirit**: the life God blew into the first human's nostrils (Genesis 2:7). Job swears by God with the breath God gave him. / - **v5 "I will not put away my integrity"** — *tummati*, the word God used of Job (2:3) and his wife threw at him (2:9). Job keeps it to the end. / - **v8 "when He cuts him off"** — *yivtsa* is **cut off**, and of people it usually means to **make a profit**. So it can also be *though he makes his gain, when God takes away his life*, like the rich fool in Jesus' story (Luke 12:16–21). |
+
+**Choices for you:** none new.
+
 ## Spot-check loop, Job 39 (Bible 2, 1:29 PM CST, 2026-12-25)
 
 **Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. *His snorting is terrible* reads now as *very bad*. The word for Job's *taskmaster* (3:18) is in v7, and the text had hidden it. Jesus uses the saying of v30.
