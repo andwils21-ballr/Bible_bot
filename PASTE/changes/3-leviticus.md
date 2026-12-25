@@ -2,6 +2,16 @@
 
 Changes to chapters already rendered, filed under the book the request started in (a word decision can reach into other books; its table lists every verse). Newest at the top. Each entry: the request, the options, and a `Where | Before | After` table.
 
+## Spot-check loop, Leviticus 8 (Bible 2, 2:28 AM CST, 2026-12-25)
+
+**Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. The note ended in filler.
+
+| Where | Before | After |
+|---|---|---|
+| Leviticus 8, note on v8 | This verse is the installation of a device whose operation the text assumes everyone knows. | (cut) |
+
+**Choices for you:** none new.
+
 ## Spot-check loop, Leviticus 18 (Bible 2, 1:31 AM CST, 2026-12-25)
 
 **Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. Readability item 10 says *approach* where sex is meant, and gives this very law as its example. V5 is quoted by Paul, and the note did not say so.

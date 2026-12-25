@@ -2,6 +2,16 @@
 
 Changes to chapters already rendered, newest at the top. Format: CLAUDE.md, section 5.
 
+## Spot-check loop, Matthew 1 (Bible 2, 2:28 AM CST, 2026-12-25)
+
+**Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. The Gospel opens on the Greek heading of Genesis, and no note said so.
+
+| Where | Before | After |
+|---|---|---|
+| Matthew 1, note on v1 | - **v1 "the Messiah"** | - **v1 the opening words** — *biblos geneseōs*, **book of the origin**, are the words the Greek Genesis uses for the heavens and the earth (Genesis 2:4) and for mankind, at the head of Adam's line (Genesis 5:1). Matthew begins as Genesis does. The same word, *genesis*, opens the birth story in v18. / - **v1 "the Messiah"** |
+
+**Choices for you:** none new.
+
 ## Notes added: double meanings and lost connections, Matthew (Bible Main, 2026-12-24)
 
 **Request:** “provide INTERESTING notes about how the books translations may have alternate meanings … or connections that may be lost after translation (like Able and Vapor...)” (Andrew, 2026-12-24)

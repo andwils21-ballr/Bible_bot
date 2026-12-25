@@ -2,6 +2,16 @@
 
 Changes to chapters already rendered, newest at the top. Format: CLAUDE.md, section 5.
 
+## Spot-check loop, 1 Chronicles 2 (Bible 2, 2:28 AM CST, 2026-12-25)
+
+**Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. The note gave the Greek as *went in to*; it has *came to* (*ēlthen eis*).
+
+| Where | Before | After |
+|---|---|---|
+| 1 Chronicles 2, note on v24 | The Greek has *Caleb went in to Ephratha*, as if from *ba Khalev*, one letter more, | The Greek has *Caleb came to Ephratha*, as if from *ba Khalev*, one letter more; in Hebrew *came to* a woman is how a man is said to sleep with her, |
+
+**Choices for you:** none new.
+
 ## Leftover old phrase, 1 Chronicles (Bible Main, 2026-12-24)
 
 **Request:** part of Andrew's request of 2026-12-24, that the text be easier to read and lose nothing. *Over against* is old English for *opposite* (Hebrew *le-negdam*).

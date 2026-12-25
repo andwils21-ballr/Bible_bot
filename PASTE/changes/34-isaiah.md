@@ -2,6 +2,19 @@
 
 Changes to chapters already rendered, newest at the top. Format: CLAUDE.md, section 5.
 
+## Spot-check loop, Isaiah 51 (Bible 2, 2:28 AM CST, 2026-12-25)
+
+**Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. *Insults*, not *revilings*, as elsewhere. V23 did not say over whom they walked. V6 has a second honest reading with no note.
+
+| Where | Before | After |
+|---|---|---|
+| Isaiah 51:2 | for he was one when I called him, | for he was only one when I called him, |
+| Isaiah 51:7 | and do not be dismayed at their revilings. | and do not be dismayed at their insults. |
+| Isaiah 51:23 | who said to you, 'Bow down, that we may pass over,' / and you made your back like the ground, / like the street for those who pass over." | who said to you, 'Bow down, so that we may walk over you,' / and you made your back like the ground, / like a street for them to walk over." |
+| Isaiah 51, note on v6 | - **vv9, 17; 52:1 "Awake, awake | - **v6 "will die in the same way"** — *kemo khen*, **like so**: people will pass as the heavens and the earth pass, and the Greek reads it that way, *like these things*. *Ken* can also be taken as a **gnat**, the singular of the *kinnim* that came up from the dust of Egypt (Exodus 8:16–18): *its inhabitants will die like gnats*. / - **vv9, 17; 52:1 "Awake, awake |
+
+**Choices for you:** none new.
+
 ## Notes: quotations brought up to date, Isaiah (Bible Main, 2026-12-24)
 
 **Request:** part of Andrew's request of 2026-12-24 on the notes. Every note in the canon that quotes another verse was compared with the verse as it reads now. Only notes were changed; no verse was changed.
