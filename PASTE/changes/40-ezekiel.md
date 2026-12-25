@@ -2,6 +2,17 @@
 
 Changes to chapters already rendered, newest at the top. Format: CLAUDE.md, section 5.
 
+## Spot-check loop, Ezekiel 14 (Bible 2, 2:11 AM CST, 2026-12-25)
+
+**Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. A doubled word (*guests who live as guests*), and a *for* that could be read two ways.
+
+| Where | Before | After |
+|---|---|---|
+| Ezekiel 14:4 | I the LORD will answer him Myself, for the multitude of his idols, | I the LORD will answer him Myself, as his many idols deserve, |
+| Ezekiel 14:7 | or of the guests who live as guests in Israel, | or of the guests living in Israel, |
+
+**Choices for you:** none new.
+
 ## Spot-check loop, Ezekiel 38 (Bible 2, 2:05 AM CST, 2026-12-25)
 
 **Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. A doubled word (readability item 1).

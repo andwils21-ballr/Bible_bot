@@ -2,6 +2,23 @@
 
 Changes to chapters already rendered, newest at the top. Format: CLAUDE.md, section 5.
 
+## Spot-check loop, Sirach 27 and 32 (Bible 2, 2:11 AM CST, 2026-12-25)
+
+**Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. 27:22 did not say what the edition prints, and no witness was named.
+
+| Where | Before | After |
+|---|---|---|
+| Sirach 27:5 | The kiln tests the potter's vessels, | The kiln tests the potter's jars, |
+| Sirach 27:13 | and their laughter is wanton sin. | and their laughter revels in sin. |
+| Sirach 27:15 | and their abuse is grievous to hear. | and their abuse is painful to hear. |
+| Sirach 27:22 | and no one can keep him from it. | and no one will get free of him. |
+| Sirach 27, note on v22 | ## Notes | ## Notes / - **v22 "no one will get free of him"** — the Greek as printed has *hauton*, **himself**: no one will take himself away from such a man. With one breathing mark changed it is *auton*, **him**, and English Bibles have the like of *no one can keep him from it*. |
+| Sirach 32:2 | When you have done all your duty, recline, | When you have done all your duty, take your place at the table, |
+| Sirach 32:11 | Rise at the right time and do not be the last; | Get up to leave in good time, and do not be the last; |
+| Sirach 32, note on v13 | ## Notes | ## Notes / - **v13 "who gives you your fill of His good things"** — *methyskonta* is the plain word for **making drunk**, said here at the end of a banquet. God is the host, and what He pours can be taken without limit. |
+
+**Choices for you:** none new.
+
 ## Spot-check loop, Sirach 5:15–6:37 (Bible 2, 1:31 AM CST, 2026-12-25)
 
 **Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. The chapter opened in the middle of a sentence begun in chapter 5.
