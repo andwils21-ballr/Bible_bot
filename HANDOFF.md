@@ -72,8 +72,8 @@ things do (Andrew, 2026-10-03):
 3. **The session-start hook** (`.claude/hooks/session-start.sh`) installs the
    Python packages and puts the three rules above in front of every new cloud
    session on this repo.
-4. **The weekly spot check** (`SPOT_CHECK.md`): a fresh session re-renders the
-   latest cycle blind and reports the differences.
+4. **The weekly spot check** (`SPOT_CHECK.md`): a fresh session re-renders one
+   finished chapter, drawn at random, blind and reports the differences.
 
 A fresh session taking over should keep all four running, and should keep chat
 with Andrew apart from render work where it can.

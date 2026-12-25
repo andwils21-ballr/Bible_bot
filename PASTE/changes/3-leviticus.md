@@ -2,6 +2,33 @@
 
 Changes to chapters already rendered, filed under the book the request started in (a word decision can reach into other books; its table lists every verse). Newest at the top. Each entry: the request, the options, and a `Where | Before | After` table.
 
+## Spot-check follow-up, Leviticus 11 (Bible 2, 9 PM CST, 2026-12-24)
+
+**Request:** Andrew, 2026-12-24: re-render finished chapters blind, checking for drift and for phrases that might make a reader stumble. These are the fixes from `PASTE/spot-checks/2026-12-24.md`.
+
+*Shall* stays in the Law (readability item 10), as in Leviticus 12–15. *Make yourselves holy* keeps the root the Hebrew says three times, as Joshua 3:5 has the verb, and 20:7 has the same words. *Who brought you up* follows the same form at Deuteronomy 20:1.
+
+| Where | Before | After |
+|---|---|---|
+| Leviticus 11:10 | among all the living creatures in the water — they are loathsome to you. | among all the living creatures in the water, is loathsome to you. |
+| Leviticus 11:13 | Among the birds, these you shall loathe; they shall not be eaten, they are loathsome: | Among the birds you shall loathe these. They shall not be eaten; they are loathsome: |
+| Leviticus 11:24, 27 | Anyone who touches their carcasses will be unclean until evening | Anyone who touches their carcasses shall be unclean until evening |
+| Leviticus 11:25–26 | be unclean until evening — **26** every animal that has a divided hoof but not split in two, and does not bring up the cud. They are unclean for you; anyone who touches them will be unclean. | be unclean until evening. **26** Every animal that has a divided hoof but not split in two, and does not bring up the cud, is unclean for you. Anyone who touches them shall be unclean. |
+| Leviticus 11:31 | when they are dead will be unclean | when they are dead shall be unclean |
+| Leviticus 11:35 | They are unclean, and unclean they shall be for you. | They are unclean, and they shall be unclean for you. |
+| Leviticus 11:36 | stays clean; and whoever touches their carcass in it becomes unclean. | stays clean, but whoever touches their carcass becomes unclean. |
+| Leviticus 11:39 | whoever touches its carcass will be unclean | whoever touches its carcass shall be unclean |
+| Leviticus 11:43 | do not make yourselves unclean by them, and so become unclean. | do not make yourselves unclean with them or be made unclean by them. |
+| Leviticus 11:44 | Because I am the LORD your God. Set yourselves apart and be holy, | For I am the LORD your God. Make yourselves holy and be holy, |
+| Leviticus 11:45 | Because I am the LORD who is bringing you up from the land of Egypt, to be your God. | For I am the LORD, who brought you up from the land of Egypt to be your God. |
+| Leviticus 11, first note | *the chapter never says why* | cut; its one checkable point is now in the v44 note |
+| Leviticus 11, note on v21 | no note | the written and read forms, *no* legs or legs |
+| Leviticus 11, note on v42 | no note | the serpent's *belly* (Genesis 3:14) |
+| Leviticus 11, note on v44 | the first time this sentence appears… Israel is being made to resemble somebody | the root three times; the only reason given; 1 Peter 1:16 |
+| Leviticus 20:7 | You shall set yourselves apart and be holy | You shall make yourselves holy and be holy |
+
+**Choices for you:** 11:34, in `PASTE/renders/3-leviticus.md`.
+
 ## Notes: quotations brought up to date, Leviticus (Bible Main, 2026-12-24)
 
 **Request:** part of Andrew's request of 2026-12-24 on the notes. Every note in the canon that quotes another verse was compared with the verse as it reads now. Only notes were changed; no verse was changed.

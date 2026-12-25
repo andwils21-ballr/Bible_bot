@@ -1,8 +1,14 @@
 # The spot check
 
-A blind re-render of the latest render cycle by a fresh session, compared with
-what the cycle committed. It tests for drift: the slow slide away from the rules
-that a long-running session cannot see in itself. The first one was done by
+A blind re-render of one finished chapter, drawn at random, by a fresh session,
+compared with the committed one (Andrew, 2026-12-24: every chapter is now
+rendered, so there is no latest cycle to test). It looks for two things:
+
+- **drift**: the slow slide away from the rules that a long-running session
+  cannot see in itself;
+- **phrases that might make a reader stumble**, on either side.
+
+The first one was done by
 hand on 2026-10-03 (1 Chronicles 14–17); it found notes saying a word was
 "fixed as" something, wording copied from a parallel passage, and a broken
 sentence filled in, and it found mistakes of its own.
@@ -23,29 +29,32 @@ which needs no blindness. Any session that takes this over works the same way.
 
 ## The steps
 
-1. Sync the repo (`git fetch origin main && git reset --hard origin/main`).
-   Find the latest render cycle: `git log --format='%h %s' --grep='^Render ' -1`,
-   and note its chapters.
-2. Make a copy of the repo as it was before that cycle:
-   `git worktree add --detach <scratch>/spot <commit>~1`. That copy does not
-   contain the cycle's chapters.
+1. Sync the repo (`git pull --rebase origin main`). Draw one chapter at random
+   (`shuf -n 1`) from those with `tier: source` and at least 15 verses, leaving
+   out Genesis and Exodus (closed), the fixed model Leviticus 17, and chapters
+   already in `PASTE/spot-checks/`.
+2. Make a copy without it and without its history: `git archive HEAD | tar -x -C
+   <scratch>/spot`, then delete there the chapter's file, `docs/`, `COUNCIL.md`,
+   `NOTES_FOR_ANDREW.md`, `SPEC_TALLY.md`, `archive/` and everything in `PASTE/`.
 3. Give the rendering to a fresh helper agent, **on Opus** (pass the model
    explicitly, so a changed default can never put it on a smaller model),
-   with **only** this brief, filled in, and nothing about the cycle being
-   checked:
+   with **only** this brief, filled in, and nothing about the committed
+   chapter:
 
    > You are rendering chapters for the Bible_bot project in `<scratch>/spot`.
    > Work only in that folder. Read CLAUDE.md, RENDERING_SPEC.md and the fixed
-   > models in full, then render <Book> <first>–<last> exactly as
+   > models in full, then render <Book> <chapter> (its file is missing) exactly as
    > ROUTINE_PROMPT.md steps 1–6 say (print the source first, readability pass,
-   > `python3 check_chapters.py <files>`), writing each chapter file and a
-   > judgment-call table per chapter. Do not commit, push, or look at git
+   > `python3 check_chapters.py <files>`), writing the chapter file and a
+   > judgment-call table. Open no copy of the project outside it. Do not commit, push, or look at git
    > history. Reply with the list of files written and your choices for Andrew.
 
 4. Compare the helper's chapters with the committed ones, verse by verse and
    note by note. Run `python3 check_chapters.py` on both sets. Sort what
    differs:
    - **Rule breaks**: the rule's words, and which side broke it.
+   - **Phrases a reader would stumble on** in the committed chapter: read every
+     sentence as someone hearing it today (readability items 2, 5, 7 and 8).
    - **Translation differences**: where the meaning differs, with the Hebrew or
      Greek, and which one the source supports.
    - **Notes**: connections one side found and the other missed; notes that
@@ -55,18 +64,18 @@ which needs no blindness. Any session that takes this over works the same way.
 5. Write the report to `PASTE/spot-checks/<YYYY-MM-DD>.md`, under the header
    line `# Spot Checks`, and add one line to `NOTES_FOR_ANDREW.md` pointing to
    it. Times in Central. Commit only those two files
-   (`Spot check <Book> <first>–<last>`), then
+   (`Spot check <Book> <chapter>`), then
    `git pull --rebase origin main && git push origin main`. Remove the scratch
-   copy (`git worktree remove`).
-6. Tell Andrew in three or four lines: the chapters checked, the rule breaks on
-   each side, and the one finding that matters most.
+   copy.
+6. Tell Andrew in three or four lines: the chapter checked, the rule breaks on
+   each side, the phrases smoothed, and the one finding that matters most.
 
 Never change a chapter, the spec, CLAUDE.md or any script in a spot check.
 
-## Daily source check (Andrew, 2026-11-16)
+## Weekly source check (Andrew, 2026-11-16; weekly since 2026-12-17)
 
-Every morning at 8:55 AM Central, Bible 2 checks every `Render` commit of the
-last 24 hours (council item 104). Bible 2 does no original rendering; only
+Every Sunday at 8:55 AM Central, Bible 2 checks every `Render` commit of the
+past week (council item 104). Bible 2 does no original rendering; only
 Bible Main renders.
 
 1. For each new chapter, print the source (`python3 source_text.py <slug>
