@@ -2,6 +2,20 @@
 
 Changes to chapters already rendered, newest at the top. Format: CLAUDE.md, section 5.
 
+## Spot-check loop, Habakkuk 1 (Bible 2, 1:42 AM CST, 2026-12-25)
+
+**Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. In v5 *I am doing* is the Greek (and Acts 13:41); the Hebrew names no doer, and no witness was named for the change.
+
+| Where | Before | After |
+|---|---|---|
+| Habakkuk 1:5 | for I am doing a deed in your days | for a deed is being done in your days |
+| Habakkuk 1:9 | the set of their faces forward; | their faces set forward; |
+| Habakkuk 1:12 | Rock, You have founded him to rebuke. | Rock, You have established him to rebuke. |
+| Habakkuk 1, note on vv5–6 | the LORD's answer: the deed He is doing is the very thing the prophet fears. | the LORD's answer: the deed is the very thing the prophet fears. *Po'al po'el*, **a deed is being done**, does not say who does it until *I am about to raise up*; the Greek says *I am doing*. |
+| Habakkuk 1, note on vv9–11 | "the set of their faces forward… | "their faces set forward… |
+
+**Choices for you:** none new.
+
 ## Notes added: double meanings and lost connections, Habakkuk (Bible Main, 2026-12-24)
 
 **Request:** “provide INTERESTING notes about how the books translations may have alternate meanings … or connections that may be lost after translation (like Able and Vapor...)” (Andrew, 2026-12-24)

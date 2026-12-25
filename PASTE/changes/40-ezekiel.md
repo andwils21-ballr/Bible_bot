@@ -2,6 +2,18 @@
 
 Changes to chapters already rendered, newest at the top. Format: CLAUDE.md, section 5.
 
+## Spot-check loop, Ezekiel 10 (Bible 2, 1:42 AM CST, 2026-12-25)
+
+**Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. Smoother sentences where the Hebrew word order stopped the reader.
+
+| Where | Before | After |
+|---|---|---|
+| Ezekiel 10:8 | The cherubim were seen to have the form of a human hand under their wings. | Under the wings of the cherubim the form of a human hand could be seen. |
+| Ezekiel 10:11 | to the place the head faced, they followed it, without turning as they went. | whichever way the head faced, they followed it, without turning as they went. |
+| Ezekiel 10:22 | they were the faces I had seen by the river Chebar, their appearance and themselves. | they were the same faces whose appearance I had seen by the river Chebar. |
+
+**Choices for you:** none new.
+
 ## Notes added: double meanings and lost connections, Ezekiel (Bible Main, 2026-12-24)
 
 **Request:** “provide INTERESTING notes about how the books translations may have alternate meanings … or connections that may be lost after translation (like Able and Vapor...)” (Andrew, 2026-12-24)

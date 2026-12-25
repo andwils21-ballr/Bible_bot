@@ -2,6 +2,21 @@
 
 Changes to chapters already rendered, filed under the book the request started in (a word decision can reach into other books; its table lists every verse). Newest at the top. Each entry: the request, the options, and a `Where | Before | After` table.
 
+## Spot-check loop, Deuteronomy 12 (Bible 2, 1:42 AM CST, 2026-12-25)
+
+**Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. Word order (readability item 2): the object goes after the verb.
+
+| Where | Before | After |
+|---|---|---|
+| Deuteronomy 12:11 | then to the place that the LORD your God will choose, to make His name dwell there — there you shall bring all that I command you: | then you shall bring all that I command you to the place that the LORD your God will choose, to make His name dwell there: |
+| Deuteronomy 12:14 | but in the place that the LORD will choose in one of your tribes, there you shall offer your burnt offerings, | but offer your burnt offerings in the place that the LORD will choose in one of your tribes, |
+| Deuteronomy 12:16 | Only the blood you shall not eat; | Only, you shall not eat the blood; |
+| Deuteronomy 12:26 | Only your holy things that you have, and your vows, you shall take up and go to the place | But you shall take up your holy things and your vows, and go to the place |
+| Deuteronomy 12:27 | and the meat you may eat. | and you may eat the meat. |
+| Deuteronomy 12:31 | for every detestable thing that the LORD hates they have done for their gods. | for they have done for their gods every detestable thing that the LORD hates. |
+
+**Choices for you:** none new.
+
 ## Leftover old phrases, Deuteronomy (Bible Main, 2026-12-24)
 
 **Request:** part of Andrew's request of 2026-12-24, that the text be easier to read and lose nothing. *Went in to* a woman reads *slept with* everywhere (Andrew's ruling; 2 Samuel 12:24); these places had been missed. In 25:5 the brother *goes to her*, as in Genesis 38:8, *Come to your brother's wife and do the brother's duty by her*; the marriage is named next.
