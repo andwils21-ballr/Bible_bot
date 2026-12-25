@@ -2,6 +2,19 @@
 
 Changes to chapters already rendered, newest at the top. Format: CLAUDE.md, section 5.
 
+## Spot-check loop, Ezekiel 40 (Bible 2, 5:58 PM CST, 2026-12-25)
+
+**Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. *No will be broken open* (30:16) and *judgments on No* (30:14) name a city, Thebes. In 40:44 the Greek differs in a second word, and the note gave only the first.
+
+| Where | Before | After |
+|---|---|---|
+| Ezekiel 30:14 | and carry out judgments on No. | and carry out judgments on Thebes. |
+| Ezekiel 30:15 | and cut off the multitude of No. | and cut off the multitude of Thebes. |
+| Ezekiel 30:16 | No will be broken open, | Thebes will be broken open, |
+| Ezekiel 40, note on v44 | and vv45–46 give both to priests. | and vv45–46 give both to priests. The Greek also puts the second beside *the south gate*, where the Hebrew has *the east gate*. |
+
+**Choices for you:** none new.
+
 ## Spot-check loop, Ezekiel 37 (Bible 2, 1:29 PM CST, 2026-12-25)
 
 **Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. V23 has a second reading, settled for the text by the council, that no note gave. The one shepherd and the dwelling place are taken up in John and Revelation.
