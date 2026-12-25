@@ -2,6 +2,17 @@
 
 Changes to chapters already rendered, newest at the top. Format: CLAUDE.md, section 5.
 
+## Spot-check loop, Wisdom 15 (Bible 2, 1:03 PM CST, 2026-12-25)
+
+**Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. Romans 9 and Luke 12 stand close to these lines. V18 was tangled.
+
+| Where | Before | After |
+|---|---|---|
+| Wisdom of Solomon 15, notes on vv7 and 8 | - **v11 "breathed into him a living spirit"** — *emphysēsanta*, the verb of the Greek of Genesis 2:7, *He breathed into his face the breath of life*. The potter forgets the Potter who made him. | - **vv7–8 "from the same clay… the soul that was lent him is demanded back"** — Paul has the same picture, one potter and one lump, *one vessel for honor and another for dishonor* (Romans 9:21); there the potter is God. *Apaitētheis*, **demanded back**, is the word for a loan called in, and God's word to the rich fool, *This night your soul will be demanded back from you* (Luke 12:20). / - **v11 "breathed into him a living spirit"** — *emphysēsanta*, the verb of the Greek of Genesis 2:7, *He breathed into his face the breath of life*. The potter forgets the Potter who made him. |
+| Wisdom of Solomon 15:18 | which, compared with others for stupidity, are worse; | which, for stupidity, are worse than all the rest; |
+
+**Choices for you:** none new.
+
 ## Spot-check loop, Wisdom 1 (Bible 2, 1:01 PM CST, 2026-12-25)
 
 **Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. V3 did not say who is separated; v9 changed from *the ungodly* to *his* in one sentence.

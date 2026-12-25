@@ -2,6 +2,18 @@
 
 Changes to chapters already rendered, newest at the top. Format: CLAUDE.md, section 5.
 
+## Spot-check loop, Luke 11 (Bible 2, 1:03 PM CST, 2026-12-25)
+
+**Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. V8 has a second honest reading with no note. The chapter opened without saying who was praying. 7:34 now matches Matthew 11:19, the same saying.
+
+| Where | Before | After |
+|---|---|---|
+| Luke 11, note on v8 | - **vv14–23 "by the finger of God… one stronger than he… divides his plunder"** — *en daktylō theou*, **by the finger of God**, the words of Pharaoh's magicians, *This is the finger of God* (Exodus 8:19); Matthew has *by the Spirit of God* (Matthew 12:28). The stronger one is the one John promised, *stronger than I* (3:16). | - **v8 "because of his shamelessness"** — *anaideia*, **having no shame**. *His* can be the man at the door, who will not stop asking, or the man in bed, who would be shamed before the village if he refused. / - **vv14–23 "by the finger of God… one stronger than he… divides his plunder"** — *en daktylō theou*, **by the finger of God**, the words of Pharaoh's magicians, *This is the finger of God* (Exodus 8:19); Matthew has *by the Spirit of God* (Matthew 12:28). The stronger one is the one John promised, *stronger than I* (3:16). |
+| Luke 11:1 | Once He was praying in a certain place, and when He had finished, | Once Jesus was praying in a certain place, and when He had finished, |
+| Luke 7:34 | 'Look, a glutton and a drunkard, | 'A glutton and a drunkard, |
+
+**Choices for you:** none new.
+
 ## Spot-check loop, Luke 17 (Bible 2, 12:48 PM CST, 2026-12-25)
 
 **Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. The three words for what happened to the ten carry the point of the story, and English hides it. Luke 5 had no notes, and the spec asks for one where *leprosy* first comes (5:12).

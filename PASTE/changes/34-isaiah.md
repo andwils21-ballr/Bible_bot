@@ -2,6 +2,18 @@
 
 Changes to chapters already rendered, newest at the top. Format: CLAUDE.md, section 5.
 
+## Spot-check loop, Isaiah 5 (Bible 2, 1:03 PM CST, 2026-12-25)
+
+**Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. Jesus' parable of the vineyard is this song, and no note said so. V14 did not say whose splendor (Jerusalem, v3), and *the fat ones* (v17) read like animals; the Hebrew means the well-fed owners of v8.
+
+| Where | Before | After |
+|---|---|---|
+| Isaiah 5, note on vv1–7 | - **vv1–2 "my beloved… my love song… on a very fertile hill"** — *yedidi… shirat dodi*, the language of the Song of Songs; the prophet sings as the friend of the bridegroom. The hill is *qeren ben shamen*, "a horn, son of oil": a hilltop of rich soil. | - **vv1–2 "my beloved… my love song… on a very fertile hill"** — *yedidi… shirat dodi*, the language of the Song of Songs; the prophet sings as the friend of the bridegroom. The hill is *qeren ben shamen*, "a horn, son of oil": a hilltop of rich soil. *Be'ushim*, **rotten grapes**, is from the root *to stink*; English Bibles usually have *wild grapes*. Jesus tells the story again: *a vineyard, put a fence around it, dug a winepress in it and built a tower* (Matthew 21:33), and there it is the tenants who fail. |
+| Isaiah 5:14 | and down go her splendor and her multitude, | and down go Jerusalem's splendor and her multitude, |
+| Isaiah 5:17 | among the ruins of the fat ones. | among the ruins of the rich. |
+
+**Choices for you:** none new.
+
 ## Spot-check loop, Isaiah 37 (Bible 2, 12:41 PM CST, 2026-12-25)
 
 **Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. *All the lands and their land* stopped the reader. The note listed small differences between the two copies.

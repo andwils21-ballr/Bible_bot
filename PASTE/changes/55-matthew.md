@@ -2,6 +2,18 @@
 
 Changes to chapters already rendered, newest at the top. Format: CLAUDE.md, section 5.
 
+## Spot-check loop, Matthew 11 (Bible 2, 1:03 PM CST, 2026-12-25)
+
+**Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. The answer to John is made of Isaiah's words. The v12 note ended in talk about the rendering. *Look* in 23:34 broke the sentence and added nothing.
+
+| Where | Before | After |
+|---|---|---|
+| Matthew 11, note on v5 | - **v10 "I am sending My messenger ahead of You"** — two passages joined. The first words are the Greek of Exodus 23:20 exactly, *Kai idou egō apostellō ton angelon mou pro prosōpou sou*, God's promise to send a messenger before Israel on the way to the land: *I am sending a messenger before you, to guard you on the way*. The rest is Malachi 3:1, *I am sending My messenger, and he will clear the way before Me*. In Malachi the way is prepared *before Me*, before the LORD; in the Gospel it is *before You*, before Jesus. | - **v5 "the blind see again and the lame walk… the poor have good news preached to them"** — Jesus answers John in Isaiah's words: *the eyes of the blind will be opened… the lame will leap like a deer* (Isaiah 35:5–6), *to bring good news to the poor* (Isaiah 61:1). John is in prison, and Jesus leaves out how that verse goes on, *to proclaim liberty to the captives, and the opening of the prison to those who are bound*. / - **v10 "I am sending My messenger ahead of You"** — two passages joined. The first words are the Greek of Exodus 23:20 exactly, *Kai idou egō apostellō ton angelon mou pro prosōpou sou*, God's promise to send a messenger before Israel on the way to the land: *I am sending a messenger before you, to guard you on the way*. The rest is Malachi 3:1, *I am sending My messenger, and he will clear the way before Me*. In Malachi the way is prepared *before Me*, before the LORD; in the Gospel it is *before You*, before Jesus. |
+| Matthew 11, note on v12 | The Greek allows both readings, and the rendering keeps the ambiguity. | (cut) |
+| Matthew 23:34 | For this reason, look, I am sending you | For this reason I am sending you |
+
+**Choices for you:** none new.
+
 ## Spot-check loop, Matthew 27 (Bible 2, 3:21 AM CST, 2026-12-25)
 
 **Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. The v51 note only described the verse. The hand-washing and *the Son of God* had none.
