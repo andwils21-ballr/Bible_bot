@@ -2,6 +2,18 @@
 
 Changes to chapters already rendered, newest at the top. Format: CLAUDE.md, section 5.
 
+## Spot-check loop, Amos 2 (Bible 2, 12:48 PM CST, 2026-12-25)
+
+**Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. *Turn aside the way* is word for word. V13 has a second honest reading with no note. Jeremiah 49:27 repeats Amos 1:4 word for word.
+
+| Where | Before | After |
+|---|---|---|
+| Amos 2, note on v13 | - **v7 "They trample the head of the poor into the dust of the earth"** — *ha-sho'afim*: the verb is **trample** in the psalm, *man tramples on me* (Psalm 56:1), and the Greek has *treading*. It is also **pant**, as in *they pant for air like jackals* (Jeremiah 14:6); read that way, the line is *who pant after the dust of the earth on the head of the poor*, men greedy even for the dust a mourner puts on his head, as the elders of Israel *put dust on their heads* (Joshua 7:6). Amos uses the word again in 8:4. | - **v7 "They trample the head of the poor into the dust of the earth"** — *ha-sho'afim*: the verb is **trample** in the psalm, *man tramples on me* (Psalm 56:1), and the Greek has *treading*. It is also **pant**, as in *they pant for air like jackals* (Jeremiah 14:6); read that way, the line is *who pant after the dust of the earth on the head of the poor*, men greedy even for the dust a mourner puts on his head, as the elders of Israel *put dust on their heads* (Joshua 7:6). Amos uses the word again in 8:4. / - **v13 "I am about to press you down in your place"** — the Hebrew can also be read **I am pressed down under you, as a cart full of sheaves is pressed down**: God bearing the weight of Israel's sins. The text takes the first, because no one escapes what follows (vv14–16). |
+| Jeremiah 49:27 | and it will devour the palaces of Ben-hadad. | and it will devour the strongholds of Ben-hadad. |
+| Amos 2:7 | and turn aside the way of the humble; | and push the humble off the road; |
+
+**Choices for you:** none new.
+
 ## Notes: quotations brought up to date, Amos (Bible Main, 2026-12-24)
 
 **Request:** part of Andrew's request of 2026-12-24 on the notes. Every note in the canon that quotes another verse was compared with the verse as it reads now. Only notes were changed; no verse was changed.

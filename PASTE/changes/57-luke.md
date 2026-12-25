@@ -2,6 +2,17 @@
 
 Changes to chapters already rendered, newest at the top. Format: CLAUDE.md, section 5.
 
+## Spot-check loop, Luke 17 (Bible 2, 12:48 PM CST, 2026-12-25)
+
+**Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. The three words for what happened to the ten carry the point of the story, and English hides it. Luke 5 had no notes, and the spec asks for one where *leprosy* first comes (5:12).
+
+| Where | Before | After |
+|---|---|---|
+| Luke 5, note on v12 | ## Notes / | ## Notes / - **vv12–13 "full of leprosy… be made clean"** — *lepra* is the Greek Bible's word for *tsara'at*, the **blight** of Leviticus 13–14, not the disease called leprosy today. It made a man unclean, and whoever touched him. Jesus touches him, and it is the man who changes. / |
+| Luke 17, note on v19 | - **vv20–21 "not coming in a way that can be watched for… the kingdom of God is in your midst"** — *meta paratērēseōs*, **in a way that can be watched for**, with signs to be observed. *Entos hymōn* may be **in your midst** or **within you**. Jesus is speaking to the Pharisees. | - **v19 "your faith has made you well"** — *sesōken*, **has saved you**. All ten *were made clean* (v14), and this one was *healed* (v15); only to the one who came back does Jesus say this third word, which is also the word for being saved. / - **vv20–21 "not coming in a way that can be watched for… the kingdom of God is in your midst"** — *meta paratērēseōs*, **in a way that can be watched for**, with signs to be observed. *Entos hymōn* may be **in your midst** or **within you**. Jesus is speaking to the Pharisees. |
+
+**Choices for you:** none new.
+
 ## Spot-check loop, Luke 8 (Bible 2, 12:41 PM CST, 2026-12-25)
 
 **Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. Vv36–50 turn on one verb with two meanings, and v39 on two names; neither had a note.

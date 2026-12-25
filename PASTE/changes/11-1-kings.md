@@ -2,6 +2,18 @@
 
 Changes to chapters already rendered, newest at the top. Format: CLAUDE.md, section 5.
 
+## Spot-check loop, 1 Kings 2 (Bible 2, 12:48 PM CST, 2026-12-25)
+
+**Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. *He* and *him* ran together between Benaiah, Joab and the king.
+
+| Where | Before | After |
+|---|---|---|
+| 1 Kings 2, notes on vv22 and 42 | - **v27 "to fulfill the word of the LORD… concerning the house of Eli in Shiloh"** — *I will raise up for Myself a faithful priest… I will build him a sure house* (1 Samuel 2:35). Abiathar was the son of *Ahimelech son of Ahitub* (1 Samuel 22:9, 20), and an Ahitub was Eli's grandson (1 Samuel 14:3). | - **v22 "Ask for him the kingdom as well"** — Abishag had lain beside David to keep him warm (1:2–4). To take a king's woman was to claim his place, as Absalom did with David's secondary wives *in the sight of all Israel* (2 Samuel 16:22). / - **v27 "to fulfill the word of the LORD… concerning the house of Eli in Shiloh"** — *I will raise up for Myself a faithful priest… I will build him a sure house* (1 Samuel 2:35). Abiathar was the son of *Ahimelech son of Ahitub* (1 Samuel 22:9, 20), and an Ahitub was Eli's grandson (1 Samuel 14:3). / - **v42 "Did I not make you swear by the LORD"** — the Hebrew has told of no oath. The Greek has it at v37: *and the king made him swear that day*. |
+| 1 Kings 2:30 | Benaiah came to the tent of the LORD and said to him, "A message from the king: 'Come out.'" But he said, "No, I will die here." | Benaiah came to the tent of the LORD and said to Joab, "A message from the king: 'Come out.'" But Joab said, "No, I will die here." |
+| 1 Kings 2:31 | The king said to him, "Do as he has said. | The king said to Benaiah, "Do as he has said. |
+
+**Choices for you:** none new.
+
 ## Spot-check loop, 1 Kings 10 (Bible 2, 2:20 AM CST, 2026-12-25)
 
 **Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. *Tsinnah* and *magen* are *large* and *small shield* everywhere (2026-12-10). *The Arabs* (v15) departs from the vowels, with no note.

@@ -2,6 +2,19 @@
 
 Changes to chapters already rendered, newest at the top. Format: CLAUDE.md, section 5.
 
+## Spot-check loop, Ezekiel 8 and 39 (Bible 2, 12:48 PM CST, 2026-12-25)
+
+**Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. *Bury the travelers* could not be followed: the travelers are Gog's dead. The report on this chapter says a note explains the name, and the note was missing. (1 Meqabyan 16:1 is the town, *Karan* in Ge'ez, not the man.)
+
+| Where | Before | After |
+|---|---|---|
+| Ezekiel 8, note on v6 | - **v17 "They are putting the branch to their nose"** — *zemorah*, a vine branch. What the act was is not known; the Greek has *they are like people sneering*. It ends the list of what was done in the temple. | - **v6 "to drive Me far from My sanctuary"** — word for word **to be far from My sanctuary**; the Hebrew does not say who. It can be the people, who have put the place far from them. It can be God, driven out of His own house, and the next chapters show it: His glory rises and goes, step by step, to the mountain east of the city (9:3; 10:18–19; 11:23). / - **v17 "They are putting the branch to their nose"** — *zemorah*, a vine branch. What the act was is not known; the Greek has *they are like people sneering*. It ends the list of what was done in the temple. |
+| Ezekiel 39:14 | They will set apart men to go through the land continually and bury the travelers, those left lying on the face of the land, to cleanse it. | They will set apart men to travel through the land continually and bury the dead travelers left lying on the face of the land, to cleanse it. |
+| Ezekiel 39, note on vv11–16 | - **vv17–20 "a great sacrifice"** — Isaiah had used the picture of Edom: *the LORD has a sacrifice in Bozrah* (Isaiah 34:6). The guests are the birds and the beasts; the animals of the offering are warriors and princes; and the guests eat fat and drink blood, the two things Israel may never eat (Leviticus 3:17). Revelation takes up the scene (19:17–18). | - **vv11–16 "the Valley of the Travelers… the Valley of Hamon-gog… Hamonah"** — Gog comes to pass through the land, and the ones who passed through never leave it: *ha-ovrim*, **those who pass through**, is said of the invaders, of the road their graves block, and of the men who bury them. *Hamon-gog* is **Gog's horde**. / - **vv17–20 "a great sacrifice"** — Isaiah had used the picture of Edom: *the LORD has a sacrifice in Bozrah* (Isaiah 34:6). The guests are the birds and the beasts; the animals of the offering are warriors and princes; and the guests eat fat and drink blood, the two things Israel may never eat (Leviticus 3:17). Revelation takes up the scene (19:17–18). / - **v26 "They will bear their disgrace"** — with one dot moved, *ve-nasu*, **they will bear**, is *ve-nashu*, **they will forget**, and the shame is left behind in exile. The text follows the Hebrew as it is marked. |
+| 1 Meqabyan 16:1 | and Gilead and Haran, | and Gilead and Harran, |
+
+**Choices for you:** none new.
+
 ## Spot-check loop, Ezekiel 42 (Bible 2, 2:52 AM CST, 2026-12-25)
 
 **Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. V7 named the chambers twice and could not be followed.

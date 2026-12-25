@@ -2,6 +2,16 @@
 
 Changes to chapters already rendered, newest at the top. Format: CLAUDE.md, section 5.
 
+## Spot-check loop, Job 7 (Bible 2, 12:48 PM CST, 2026-12-25)
+
+**Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. The idiom was half carried over.
+
+| Where | Before | After |
+|---|---|---|
+| Job 7:19 | nor let me alone till I swallow my spit? | nor let me alone long enough to swallow my spit? |
+
+**Choices for you:** none new.
+
 ## Spot-check loop, Job 21 (Bible 2, 3:03 AM CST, 2026-12-25)
 
 **Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. V30 can be read two opposite ways, and *led away* did not show which. *My spirit… short* is a Hebrew idiom.

@@ -2,6 +2,17 @@
 
 Changes to chapters already rendered, newest at the top. Format: CLAUDE.md, section 5.
 
+## Spot-check loop, 1 Chronicles 6 (Bible 2, 12:48 PM CST, 2026-12-25)
+
+**Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. Vv54–55 broke off in the middle.
+
+| Where | Before | After |
+|---|---|---|
+| 1 Chronicles 6, note on vv33–38 | - **vv54–81 "the towns of the Levites"** — the list of Joshua 21, with many differences in names and some towns missing. Joshua names thirteen towns for Aaron's sons (Joshua 21:13–19); Chronicles counts *thirteen* (v60) but names eleven, without *Juttah* and *Gibeon*, and has *Ashan* for *Ain* and *Alemeth* for *Almon*. | - **vv33–38 "Heman the singer, son of Joel, son of Samuel… son of Korah"** — the leader of the temple's song is the prophet Samuel's grandson, and his line goes back to Korah, who rose against Moses and was swallowed by the earth. The Law adds one line to that story: *But the sons of Korah did not die* (Numbers 26:11). / - **vv54–81 "the towns of the Levites"** — the list of Joshua 21, with many differences in names and some towns missing. Joshua names thirteen towns for Aaron's sons (Joshua 21:13–19); Chronicles counts *thirteen* (v60) but names eleven, without *Juttah* and *Gibeon*, and has *Ashan* for *Ain* and *Alemeth* for *Almon*. |
+| 1 Chronicles 6:54–55 | To the sons of Aaron, of the clan of the Kohathites, for the lot fell to them, | To the sons of Aaron, of the clan of the Kohathites, to whom the lot fell, |
+
+**Choices for you:** none new.
+
 ## Spot-check loop, 1 Chronicles 25 (Bible 2, 3:09 AM CST, 2026-12-25)
 
 **Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. V3 said *six* and named five; the Greek has the sixth. Vv5 and 6 could not be followed.
