@@ -2,6 +2,25 @@
 
 Changes to chapters already rendered, filed under the book the request started in (a word decision can reach into other books; its table lists every verse). Newest at the top. Each entry: the request, the options, and a `Where | Before | After` table.
 
+## Spot-check loop, Joshua 15 (Bible 2, 1:36 AM CST, 2026-12-25)
+
+**Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. Who is who (readability item 5) and word order (item 2). Judges 1:11–14 tells the Achsah story in the same words and changes with it.
+
+| Where | Before | After |
+|---|---|---|
+| Joshua 15:13 | To Caleb son of Jephunneh Joshua gave a portion among the sons of Judah, at the command of the LORD to Joshua: | Joshua gave Caleb son of Jephunneh a portion among the sons of Judah, as the LORD had commanded Joshua: |
+| Joshua 15:15 | The name of Debir before was Kiriath-sepher. | Debir used to be called Kiriath-sepher. |
+| Joshua 15:16 | I will give him Achsah my daughter as a wife." | I will give him my daughter Achsah as his wife." |
+| Joshua 15:17 | gave him Achsah his daughter as a wife. | gave him his daughter Achsah as his wife. |
+| Joshua 15:18 | When she came to him, she urged him to ask her father | When Achsah came to Othniel, she urged him to ask her father |
+| Joshua 15:63 | But the Jebusites, the inhabitants of Jerusalem, the sons of Judah could not drive out, and the Jebusites live | But the sons of Judah could not drive out the Jebusites, the inhabitants of Jerusalem, and the Jebusites live |
+| Judges 1:11 | The name of Debir before was Kiriath-sepher. | Debir used to be called Kiriath-sepher. |
+| Judges 1:12 | I will give him Achsah my daughter as a wife." | I will give him my daughter Achsah as his wife." |
+| Judges 1:13 | gave him Achsah his daughter as a wife. | gave him his daughter Achsah as his wife. |
+| Judges 1:14 | When she came to him, she urged him to ask her father | When Achsah came to Othniel, she urged him to ask her father |
+
+**Choices for you:** none new.
+
 ## Leftover old phrases, Joshua (Bible Main, 2026-12-24)
 
 **Request:** part of Andrew's request of 2026-12-24, that the text be easier to read and lose nothing. The same Hebrew verb and preposition read *mix with* in 23:7 already.

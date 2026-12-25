@@ -2,6 +2,19 @@
 
 Changes to chapters already rendered, newest at the top. Format: CLAUDE.md, section 5.
 
+## Spot-check loop, Hebrews 10 (Bible 2, 1:36 AM CST, 2026-12-25)
+
+**Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. *Above* is a word for a page, not for someone speaking; *this one* left the reader asking which one.
+
+| Where | Before | After |
+|---|---|---|
+| Hebrews 10:8 | When He said above, "Sacrifices | First He says, "Sacrifices |
+| Hebrews 10:8 (end) | take pleasure in them" (these are offered according to law), | take pleasure in them" (these are offered according to the Law). |
+| Hebrews 10:9 | **9** then He said, "Here I have come | **9** Then He says, "Here I have come |
+| Hebrews 10:12 | But this one, having offered | But Christ, having offered |
+
+**Choices for you:** none new.
+
 ## Spot-check loop, Hebrews 7 (Bible 2, 1:31 AM CST, 2026-12-25)
 
 **Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. *Loins* is an old word for the body (v5 already says *descended from*); *By so much* made the reader hunt back two verses for what it measured.

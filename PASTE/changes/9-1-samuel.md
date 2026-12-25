@@ -2,6 +2,18 @@
 
 Changes to chapters already rendered, newest at the top. Format: CLAUDE.md, section 5.
 
+## Spot-check loop, 1 Samuel 7 (Bible 2, 1:36 AM CST, 2026-12-25)
+
+**Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. *Lamented after the LORD* is not something anyone says; the literal wording is in the note.
+
+| Where | Before | After |
+|---|---|---|
+| 1 Samuel 7:2 | lamented after the LORD. | mourned and turned to the LORD. |
+| 1 Samuel 7:10 | thundered with a great voice that day | thundered with a loud voice that day |
+| 1 Samuel 7, note on v2 | "twenty years… lamented after the LORD"** — *va-yinnahu*, from *nahah*, **to wail, to mourn**, found rarely. | "twenty years… mourned and turned to the LORD"** — *va-yinnahu acharei*, word for word **they wailed after** the LORD: *nahah* is **to wail, to mourn**, found rarely, and *acharei*, **after**, is the word for following. |
+
+**Choices for you:** none new.
+
 ## Notes: quotations brought up to date, 1 Samuel (Bible Main, 2026-12-24)
 
 **Request:** part of Andrew's request of 2026-12-24 on the notes. Every note in the canon that quotes another verse was compared with the verse as it reads now. Only notes were changed; no verse was changed.
