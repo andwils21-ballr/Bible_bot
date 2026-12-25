@@ -2,6 +2,19 @@
 
 Changes to chapters already rendered, newest at the top. Format: CLAUDE.md, section 5.
 
+## Spot-check loop, 2 Chronicles 23 (Bible 2, 1:20 AM CST, 2026-12-25)
+
+**Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. Plain English for *unclean in anything* and *the throne of the kingdom*; v16 can honestly be read two ways, so it gets a note.
+
+| Where | Before | After |
+|---|---|---|
+| 2 Chronicles 23:18 | whom David had organized over the house of the LORD | whom David had assigned by divisions to the house of the LORD |
+| 2 Chronicles 23:19 | so that no one unclean in anything should enter | so that no one unclean in any way should enter |
+| 2 Chronicles 23:20 | the throne of the kingdom | the royal throne |
+| 2 Chronicles 23, note on v16 | ## Notes | ## Notes / - **v16 "between himself and all the people and the king"** — *beino*, **between him**, is Jehoiada in the text. It can also be read **between Him**, the LORD, with the priest making the covenant for God. Kings says so outright: *between the LORD and the king and the people* (2 Kings 11:17). |
+
+**Choices for you:** none new.
+
 ## Notes added: double meanings and lost connections, 2 Chronicles (Bible Main, 2026-12-24)
 
 **Request:** “provide INTERESTING notes about how the books translations may have alternate meanings … or connections that may be lost after translation (like Able and Vapor...)” (Andrew, 2026-12-24)

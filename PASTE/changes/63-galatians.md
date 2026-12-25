@@ -2,6 +2,19 @@
 
 Changes to chapters already rendered, newest at the top. Format: CLAUDE.md, section 5.
 
+## Spot-check loop, Galatians 3 (Bible 2, 1:20 AM CST, 2026-12-25)
+
+**Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. *Works mighty works* was a doubled word; vv6–7 was a sentence broken over two verses; v15 put the object first.
+
+| Where | Before | After |
+|---|---|---|
+| Galatians 3:5 | works mighty works among you do it by | does mighty works among you do it by |
+| Galatians 3:6 | Just as Abraham "believed God, and it was reckoned to him as righteousness," | So it was with Abraham: he "believed God, and it was reckoned to him as righteousness." |
+| Galatians 3:7 | **7** know then that | **7** Know then that |
+| Galatians 3:15 | even a man's covenant, once it has been ratified, no one sets aside or adds to. | once a man's covenant has been ratified, no one sets it aside or adds to it. |
+
+**Choices for you:** none new.
+
 ## Notes added: double meanings and lost connections, Galatians (Bible Main, 2026-12-24)
 
 **Request:** “provide INTERESTING notes about how the books translations may have alternate meanings … or connections that may be lost after translation (like Able and Vapor...)” (Andrew, 2026-12-24)

@@ -2,6 +2,19 @@
 
 Changes to chapters already rendered, newest at the top. Format: CLAUDE.md, section 5.
 
+## Spot-check loop, Psalm 105 (Bible 2, 1:20 AM CST, 2026-12-25)
+
+**Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. *Hail for rain* could be read as rain that was wanted. The vv1–15 note told how the English was made; it now says only what differs. Vv25 and 28 can honestly be read two ways, so each gets a note.
+
+| Where | Before | After |
+|---|---|---|
+| Psalm 105:19 | until the time his word came to pass | until his word came true |
+| Psalm 105:32 | He gave them hail for rain | He gave them hail instead of rain |
+| Psalm 105, note on vv1–15 | - **vv1–15** — the first part of the song David appointed for the ark (1 Chronicles 16:8–22), and the English there is followed. Where the Hebrew differs, so does the English: v6 "seed of Abraham" for "seed of Israel"; v8 "He has remembered" for "Remember"; v12 "when they were" for "when you were." "O" is dropped from v6, as everywhere in the Psalms. | - **vv1–15** — the first part of the song David appointed for the ark (1 Chronicles 16:8–22). There v8 is a command to Israel, *Remember His covenant forever*; here it is what God has done. / - **v25 "He turned their hearts to hate His people"** — *hafakh libbam*. The verb can take an object, as here, and Egypt's hatred is God's doing, as when He hardens Pharaoh's heart. It can also stand alone: **their hearts turned to hate His people**, and the hatred is their own. |
+| Psalm 105, note on vv28–36 | - **vv28–36** — eight of the plagues, beginning with darkness, the ninth in Exodus 10:21–23, and in a different order; the plagues on livestock and the boils are left out. | - **v28 "they did not rebel against His word"** — the Hebrew does not say who *they* are: Moses and Aaron, who did as they were told, or the Egyptians, silenced for the moment by the dark. / - **vv28–36** — eight of the plagues, beginning with darkness, the ninth in Exodus 10:21–23, and in a different order; the plagues on livestock and the boils are left out. |
+
+**Choices for you:** none new.
+
 ## Leftover old phrases, Psalms (Bible Main, 2026-12-24)
 
 **Request:** part of Andrew's request of 2026-12-24, that the text be easier to read and lose nothing. *Went in to* a woman reads *slept with* (Andrew's ruling, 2 Samuel 12:24). The title sets one verb in two senses, which the note now gives.
