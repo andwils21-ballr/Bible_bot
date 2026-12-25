@@ -2,6 +2,16 @@
 
 Changes to chapters already rendered, newest at the top. Format: CLAUDE.md, section 5.
 
+## Spot-check loop, Job 29 (Bible 2, 12:55 PM CST, 2026-12-25)
+
+**Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. The report on this chapter says the other reading of v18 is in the note, and it was not.
+
+| Where | Before | After |
+|---|---|---|
+| Job 29, notes on vv14 and 18 | - **vv12–17** — Job's answer to Eliphaz's charges of 22:6–9: he did not send widows away empty, but made them sing for joy; he did not crush the fatherless, but helped them. | - **vv12–17** — Job's answer to Eliphaz's charges of 22:6–9: he did not send widows away empty, but made them sing for joy; he did not crush the fatherless, but helped them. / - **v14 "I put on righteousness, and it clothed me"** — one verb twice: *I put on righteousness, and it put me on*. So it is said that *the Spirit of the LORD clothed Gideon* (Judges 6:34). / - **v18 "as the sand"** — the Greek has *phoinix* here, the **palm tree** and also the **phoenix**, the bird said to die and live again (as in Didascalia 25:9). Beside *I will die in my nest*, some read the Hebrew *chol*, **sand**, as that bird. The text keeps the common word. |
+
+**Choices for you:** none new.
+
 ## Spot-check loop, Job 7 (Bible 2, 12:48 PM CST, 2026-12-25)
 
 **Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. The idiom was half carried over.

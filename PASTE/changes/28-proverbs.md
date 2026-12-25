@@ -2,6 +2,18 @@
 
 Changes to chapters already rendered, newest at the top. Format: CLAUDE.md, section 5.
 
+## Spot-check loop, Proverbs 13 (Bible 2, 12:55 PM CST, 2026-12-25)
+
+**Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. *Eats good* and *to the satisfying of his soul* are word for word.
+
+| Where | Before | After |
+|---|---|---|
+| Proverbs 13, note on v13 | - **v15 "the way of the treacherous is hard"** — *eitan*, enduring or hard; the Greek reads "is in ruin." | - **v13 "brings ruin on himself… will be rewarded"** — word for word it is the language of debt: *yechavel lo*, **will be held in pledge to it**, and *yeshullam*, **will be paid back**. Whoever shrugs off the word ends up owing it. / - **v15 "the way of the treacherous is hard"** — *eitan*, enduring or hard; the Greek reads "is in ruin." |
+| Proverbs 13:2 | From the fruit of his mouth a man eats good, | From the fruit of his mouth a man enjoys good things, |
+| Proverbs 13:25 | The righteous eats to the satisfying of his soul, | The righteous eats until his soul is satisfied, |
+
+**Choices for you:** none new.
+
 ## Spot-check loop, Proverbs 17 (Bible 2, 2:20 AM CST, 2026-12-25)
 
 **Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. V27 followed the written form; the rule is to follow the read form (2026-09-26).

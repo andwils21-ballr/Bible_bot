@@ -2,6 +2,20 @@
 
 Changes to chapters already rendered, filed under the book the request started in (a word decision can reach into other books; its table lists every verse). Newest at the top. Each entry: the request, the options, and a `Where | Before | After` table.
 
+## Spot-check loop, Joshua 17 (Bible 2, 12:55 PM CST, 2026-12-25)
+
+**Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. V4 did not say who gave, and 13:15, 24 and 29 did not say what. The daughters of Zelophehad had no note.
+
+| Where | Before | After |
+|---|---|---|
+| Joshua 13:15 | **15** Moses gave to the tribe of the sons of Reuben according to their clans. | **15** Moses gave an inheritance to the tribe of the sons of Reuben according to their clans. |
+| Joshua 13:24 | **24** Moses gave to the tribe of Gad, | **24** Moses gave an inheritance to the tribe of Gad, |
+| Joshua 13:29 | **29** Moses gave to the half-tribe of Manasseh; | **29** Moses gave an inheritance to the half-tribe of Manasseh; |
+| Joshua 17:4 | he gave them an inheritance among their father's brothers. | Joshua gave them an inheritance among their father's brothers. |
+| Joshua 17, note on vv3–6 | - **v11 "the three heights"** — *sheloshet ha-nafet*, obscure. It may refer to three of the towns on hills, perhaps Dor, *on the heights of Dor* (11:2). | - **vv3–6 "The LORD commanded Moses to give us an inheritance"** — five sisters who had asked for it in the wilderness, when daughters did not inherit, and the LORD told Moses that they *are right in what they say* (Numbers 27:7). Now they come to collect. They are named every time. / - **v11 "the three heights"** — *sheloshet ha-nafet*, obscure. It may refer to three of the towns on hills, perhaps Dor, *on the heights of Dor* (11:2). / - **v18 "though they are strong"** — *ki chazaq hu*, the words of the scouts who turned Israel back a generation before, *because they are stronger than we are* (Numbers 13:31). Joshua was a scout who would not say it then; now he says it and tells them to go up. *Ki* can be **though** or **because**. |
+
+**Choices for you:** none new.
+
 ## Spot-check loop, Joshua 15:59 (Bible 2, 1:54 AM CST, 2026-12-25)
 
 **Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. A correction to run 4: the Greek of Joshua is held, in `sources/swete-src/`. The text is unchanged; the note tells what the Greek has.

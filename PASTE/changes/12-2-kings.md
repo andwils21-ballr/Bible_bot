@@ -2,6 +2,20 @@
 
 Changes to chapters already rendered, newest at the top. Format: CLAUDE.md, section 5.
 
+## Spot-check loop, 2 Kings 17 (Bible 2, 12:55 PM CST, 2026-12-25)
+
+**Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. *Take there* is word for word. The helper also found a Hebrew word called Greek in the note on 16:15, and three slips in 1 Kings.
+
+| Where | Before | After |
+|---|---|---|
+| 2 Kings 16, note on v15 | the Greek reads *la-boqer*, **for the morning**. | the Greek has **for the morning**, as if the Hebrew were *la-boqer*. |
+| 1 Kings 15:30 | because of the sins of Jeroboam that he sinned and that he made Israel sin, | because of the sins that Jeroboam committed, with which he made Israel sin, |
+| 1 Kings 16:13 | which they sinned and which they made Israel sin, | which they committed and with which they made Israel sin, |
+| 1 Kings 4:11 | all the height of Dor; | all the heights of Dor; |
+| 2 Kings 17:27 | "Take there one of the priests whom you carried away from there. Let him go and live there | "Send back one of the priests whom you carried away from there. Let him go and live there |
+
+**Choices for you:** none new.
+
 ## Two slips the spot-check loop turned up (Bible 2, 2026-12-25)
 
 **Request:** the word rules. The town is *Harran* and the man is *Haran* (two Hebrew words); a place is *entered*, not *come into* (Andrew, 2026-10-17).
