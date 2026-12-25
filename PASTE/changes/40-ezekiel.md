@@ -2,6 +2,20 @@
 
 Changes to chapters already rendered, newest at the top. Format: CLAUDE.md, section 5.
 
+## Spot-check loop, Ezekiel 24 (Bible 2, 1:08 PM CST, 2026-12-25)
+
+**Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. V5 had *wood*, which no witness has: the Hebrew and the Greek both have *bones*. V14 had a *they* with no one to point to. No note said that the wife and the temple are named with the same words. 25:2 now follows Andrew's ruling: *the sons of Ammon* once, then *the Ammonites*.
+
+| Where | Before | After |
+|---|---|---|
+| Ezekiel 25:2 | set your face toward the Ammonites and | set your face toward the sons of Ammon and |
+| Ezekiel 24:5 | and pile the wood under it; | and pile the bones under it; |
+| Ezekiel 24:13 | In your uncleanness is lewdness. | There is lewdness in your uncleanness. |
+| Ezekiel 24:14 | they will judge you, declares | you will be judged, declares |
+| Ezekiel 24, notes on vv1–2 and 16–21 | - **vv16–18 "I am about to take from you the delight of your eyes… and in the evening my wife died"** — the only time the book speaks of Ezekiel's wife, and then only in her death. He is forbidden to mourn, as Jeremiah was told, *Do not enter the house of mourning* (Jeremiah 16:5). | - **vv1–2 "write down the name of the day"** — the same day stands in Kings: *in the ninth year of his reign, in the tenth month, on the tenth day of the month… Nebuchadnezzar king of Babylon came* (2 Kings 25:1). Ezekiel is in exile in Babylonia, far from the city, and is told of the siege the day it begins. / - **vv7–8 "she did not pour it on the ground to cover it with dust"** — the Law tells a hunter to pour out an animal's blood *and cover it with earth* (Leviticus 17:13), with the same Hebrew words. Jerusalem has not done for the people she killed what a hunter does for a bird, and the LORD leaves their blood uncovered where it can be seen. / - **vv16–21 "the delight of your eyes… and in the evening my wife died"** — the only time the book speaks of Ezekiel's wife, and then only in her death. He is forbidden to mourn, as Jeremiah was told, *Do not enter the house of mourning* (Jeremiah 16:5). *Machmad eynekha*, **the delight of your eyes**, is his wife in v16 and the temple in v21: what the LORD takes from Ezekiel, He is about to take from Israel. |
+
+**Choices for you:** none new.
+
 ## Spot-check loop, Ezekiel 28 (Bible 2, 1:01 PM CST, 2026-12-25)
 
 **Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. The lament of 26:17–18 had no quotation marks, though its twin in 27:32 does. (Acts 4:15 did not say who conferred.)

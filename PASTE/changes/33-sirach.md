@@ -2,6 +2,18 @@
 
 Changes to chapters already rendered, newest at the top. Format: CLAUDE.md, section 5.
 
+## Spot-check loop, Sirach 20 (Bible 2, 1:08 PM CST, 2026-12-25)
+
+**Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. *It will be always* is not how anyone says it. V29 quotes the Law.
+
+| Where | Before | After |
+|---|---|---|
+| Sirach 20:19 | it will be always on the lips of the undisciplined. / **20** | it will always be on the lips of the undisciplined. / **20** |
+| Sirach 20:24 | it will be always on the lips of the undisciplined. / **25** | it will always be on the lips of the undisciplined. / **25** |
+| Sirach 20, note on v29 | - **v28 "will win pardon for wrongdoing"** — *exilasetai adikian*, "will atone for wrong": the favor of the great covers a man's faults. | - **v28 "will win pardon for wrongdoing"** — *exilasetai adikian*, "will atone for wrong": the favor of the great covers a man's faults. / - **v29 "blind the eyes of the wise"** — the Law's words to judges: *a bribe blinds the eyes of the wise* (Deuteronomy 16:19). |
+
+**Choices for you:** none new.
+
 ## Spot-check loop, Sirach 5 (Bible 2, 2:45 AM CST, 2026-12-25)
 
 **Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. *Let your word be one* is word for word. V14 has a second honest reading with no note.

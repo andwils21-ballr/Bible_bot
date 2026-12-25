@@ -2,6 +2,19 @@
 
 Changes to chapters already rendered, newest at the top. Format: CLAUDE.md, section 5.
 
+## Spot-check loop, Proverbs 18 (Bible 2, 1:08 PM CST, 2026-12-25)
+
+**Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. V11 did not run as a sentence. The v19 note told how it was made, not what the verse says, and cut the Greek short; v24 has a second honest reading.
+
+| Where | Before | After |
+|---|---|---|
+| Proverbs 18:5 | to turn aside the righteous in judgment. | or to turn aside the righteous in judgment. |
+| Proverbs 18:11 | and like a high wall in his imagination. | like a high wall in his imagination. |
+| Proverbs 18, notes on vv10–11, 19 and 22 | - **v19 "quarrels"** — the read form *midyanim*, as in 6:14; the verse is hard, and the Greek reads "A brother helped by a brother is like a strong city." | - **vv10–11 "safe… a high wall in his imagination"** — *nisgav*, **safe**, is word for word *set high*, and *nisgavah*, **high**, is the same word. The righteous man is lifted up in his tower; the rich man only thinks he is. / - **v19 "harder to win than a strong city"** — *harder to win* is supplied; the Hebrew has only *a brother offended, than a strong city*. The Greek turns it around: *A brother helped by a brother is like a strong and high city*. / - **v22 "finds a wife… obtains favor from the LORD"** — Wisdom says the same of herself: *whoever finds me finds life and obtains favor from the LORD* (8:35). |
+| Proverbs 18, note on v24 | - **v24 "A man of many companions may come to ruin"** — *lehitro'ea*, to be broken, a play on *re'im*, "companions." | - **v24 "A man of many companions may come to ruin"** — *lehitro'ea*, **to be broken**, plays on *re'im*, **companions**. It can also be taken from that word itself, **to be friendly**: *a man who has friends must be a friend*. |
+
+**Choices for you:** none new.
+
 ## Spot-check loop, Proverbs 13 (Bible 2, 12:55 PM CST, 2026-12-25)
 
 **Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. *Eats good* and *to the satisfying of his soul* are word for word.

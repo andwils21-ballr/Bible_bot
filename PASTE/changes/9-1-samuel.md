@@ -2,6 +2,20 @@
 
 Changes to chapters already rendered, newest at the top. Format: CLAUDE.md, section 5.
 
+## Spot-check loop, 1 Samuel 13 (Bible 2, 1:08 PM CST, 2026-12-25)
+
+**Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. *For now* reads like *for the time being*; the Hebrew means what would have been. *Pim* had no explanation, and v12 has a second honest reading. *Stench* in 27:12 is the word of 13:4 and 2 Samuel 10:6. *See* in 14:33 is cut by the *hinneh* rule.
+
+| Where | Before | After |
+|---|---|---|
+| 1 Samuel 13:13 | For now the LORD would have established your kingdom over Israel forever. | If you had, the LORD would have established your kingdom over Israel forever. |
+| 1 Samuel 13, note on v21 | - **v15 "went from Gilgal on his way. The rest of the people went up after Saul… from Gilgal to Gibeah of Benjamin"** — these words are in the Greek. The Hebrew has *Samuel arose and went up from Gilgal to Gibeah of Benjamin*, sending Samuel to Saul's town; *from Gilgal* stands twice in the Greek, and the Hebrew has passed from the first to the second. The text follows the Greek. | - **v15 "went from Gilgal on his way. The rest of the people went up after Saul… from Gilgal to Gibeah of Benjamin"** — these words are in the Greek. The Hebrew has *Samuel arose and went up from Gilgal to Gibeah of Benjamin*, sending Samuel to Saul's town; *from Gilgal* stands twice in the Greek, and the Hebrew has passed from the first to the second. The text follows the Greek. / - **v21 "a pim"** — found only here. The sentence makes it a price, so a small weight of silver; the Greek has *three shekels*. The Philistines held the iron, and charged for its edge. |
+| 1 Samuel 13, note on v12 | - **v14 "a man after His own heart… leader over His people"** — *ish ki-levavo*, **a man according to His heart**. It can describe the man, one whose heart is like God's. It can also describe the choosing, a man of God's own will, and that is how the phrase is used around it: Jonathan's armor-bearer says *I am with you*, **according to your heart** (14:7), and David says to God, *according to Your own heart, You have done all this greatness* (2 Samuel 7:21). Paul uses the words of David and adds what follows from them: *a man after My heart, who will do all My will* (Acts 13:22). *Nagid*, **leader**, is the word the LORD used of Saul (9:16, 10:1); it is now given to another. | - **v12 "So I forced myself"** — *va-et'appaq*. Everywhere else the verb is to hold oneself back: Joseph *could not hold himself in* (Genesis 45:1), Haman *restrained himself* (Esther 5:10). So Saul may be saying, *I held back* as long as I could, *and then I offered it*. / - **v14 "a man after His own heart… leader over His people"** — *ish ki-levavo*, **a man according to His heart**. It can describe the man, one whose heart is like God's. It can also describe the choosing, a man of God's own will, and that is how the phrase is used around it: Jonathan's armor-bearer says *I am with you*, **according to your heart** (14:7), and David says to God, *according to Your own heart, You have done all this greatness* (2 Samuel 7:21). Paul uses the words of David and adds what follows from them: *a man after My heart, who will do all My will* (Acts 13:22). *Nagid*, **leader**, is the word the LORD used of Saul (9:16, 10:1); it is now given to another. |
+| 1 Samuel 14:33 | "See, the people are sinning | "The people are sinning |
+| 1 Samuel 27:12 | He has made himself utterly hateful to his people Israel | He has made himself an utter stench to his people Israel |
+
+**Choices for you:** none new.
+
 ## Spot-check loop, 1 Samuel 7 (Bible 2, 1:36 AM CST, 2026-12-25)
 
 **Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. *Lamented after the LORD* is not something anyone says; the literal wording is in the note.
