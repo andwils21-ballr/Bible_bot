@@ -2,6 +2,17 @@
 
 Changes to chapters already rendered, newest at the top. Format: CLAUDE.md, section 5.
 
+## Spot-check loop, Matthew 27 (Bible 2, 3:21 AM CST, 2026-12-25)
+
+**Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. The v51 note only described the verse. The hand-washing and *the Son of God* had none.
+
+| Where | Before | After |
+|---|---|---|
+| Matthew 27, note on v24 | - **v16 "Jesus Barabbas"** — the edition marks the name *Jesus* here and in v17 as a place where manuscripts differ. *Bar-abbas* is Aramaic, **son of the father**: Pilate offers the crowd two men named Jesus. | - **v16 "Jesus Barabbas"** — the edition marks the name *Jesus* here and in v17 as a place where manuscripts differ. *Bar-abbas* is Aramaic, **son of the father**: Pilate offers the crowd two men named Jesus. / - **vv24–25 "washed his hands… I am innocent of this man's blood"** — the Law's own rite for a killing no one will answer for: the elders wash their hands and say, *Our hands did not shed this blood… do not set innocent blood among Your people Israel* (Deuteronomy 21:6–8). Pilate says the elders' part, and the people take the blood on themselves. |
+| Matthew 27, note on v51 | - **v51 "the curtain of the sanctuary was torn in two"** — *katapetasma*, **the curtain** of the sanctuary, torn *from top to bottom*. The same verb, *eschisthēsan*, is used of the rocks that *were split*. | - **v51 "the curtain of the sanctuary was torn in two"** — *katapetasma*, the word the Greek Exodus has for the veil that *shall divide for you between the Holy Place and the Holy of Holies* (Exodus 26:33). It is torn *from top to bottom*, from God's side. Hebrews calls it the way in, *through the curtain, that is, through His flesh* (Hebrews 10:20). / - **v54 "Truly this was the Son of God!"** — the Greek has no *the*. A Roman could mean **a son of God**; the words are the ones Jesus was mocked with in vv40 and 43. |
+
+**Choices for you:** none new.
+
 ## Spot-check loop, Matthew 18 (Bible 2, 2:40 AM CST, 2026-12-25)
 
 **Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. V18 has the same second reading as 16:19, with no note. The two debts are the point of the parable, and the sums mean nothing to a reader today.

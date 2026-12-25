@@ -2,6 +2,18 @@
 
 Changes to chapters already rendered, newest at the top. Format: CLAUDE.md, section 5.
 
+## Spot-check loop, 1 Meqabyan 15 (Bible 2, 3:21 AM CST, 2026-12-25)
+
+**Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. V12 did not say who *he* was. The chapter had no notes.
+
+| Where | Before | After |
+|---|---|---|
+| 1 Meqabyan 15:3 | I will make you hewers of wood and drawers of water. | I will make you cutters of wood and drawers of water. |
+| 1 Meqabyan 15:12 | They arrived while he was at his midday meal. Mebkyos pierced the giant | They arrived while the king was at his midday meal. Mebkyos pierced the giant |
+| 1 Meqabyan 15, notes on vv3–5 and 8 | - **Source text** | - **vv3–5 "Was it not God who sent me… Did their gods save the other peoples"** — the king of Midian talks like the Assyrian before Jerusalem: *The LORD said to me, 'Go up against this land and destroy it'… Has any of the gods of the nations ever delivered his land?* (2 Kings 18:25, 33). / - **v8 "Mebkyos, Maccabeus and Judah"** — in the Greek books of Maccabees *Judas, who was called Maccabeus* is one man (1 Maccabees 2:4). Here Maccabeus and Judah are two brothers, and the enemy is Midian. / - **Source text** |
+
+**Choices for you:** none new.
+
 ## Leftover old phrases, 1 Meqabyan (Bible Main, 2026-12-24)
 
 **Request:** part of Andrew's request of 2026-12-24, that the text be easier to read and lose nothing. *Went in to* a woman reads *slept with* everywhere (Andrew's ruling; 2 Samuel 12:24); these places had been missed.
