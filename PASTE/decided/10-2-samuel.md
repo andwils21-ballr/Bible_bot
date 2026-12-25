@@ -2,6 +2,13 @@
 
 Choices Andrew has ruled on, moved here from `PASTE/renders/10-2-samuel.md` once marked ✅, under the heading of the run that raised them. Newest at the top. Format: CLAUDE.md, section 5.
 
+## Spot check, 2 Samuel 11 (Bible 2, 2026-12-25)
+
+- ✅ Decided 2026-12-25: (a), her monthly purification, as the text has it. **11:4, *ve-hi mitqaddeshet mi-tum'atah***
+  - (a) **she had been purifying herself from her uncleanness** (now): the background to the scene, the bath David saw. It is her monthly uncleanness (Leviticus 15:19), so she was not pregnant by Uriah, and the child is David's.
+  - (b) **and she purified herself from her uncleanness**: what she did afterward, the washing the Law asks for after lying with a man (Leviticus 15:18), before she went home.
+  - Recommend (a): the Hebrew breaks off its chain of actions here to say how things stood, and the story turns on whose child it is.
+
 ## 2 Samuel 7:14, *Father* and *He* (Bible 2, 2026-12-17)
 
 - ✅ Decided 2026-12-17: (a), as the text has it. **7:14, *ve-hu yihyeh li le-ven***

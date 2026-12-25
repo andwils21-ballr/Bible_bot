@@ -19,8 +19,9 @@ Changes to chapters already rendered, newest at the top. Format: CLAUDE.md, sect
 | 2 Samuel 11, note on v4 | - **v4 "she had been purifying | - **v4 "sent messengers and took her"** — *laqach*, **take**, is Samuel's warning about what a king will do: *He will take your daughters* (1 Samuel 8:13). Nathan gives the word back to David: the rich man *took the poor man's ewe lamb* (12:4), and *you have… taken the wife of Uriah the Hittite* (12:10). - **v4 "she had been purifying |
 | 2 Samuel 11, note on v4 | the purification after her monthly separation (Leviticus 15:19, 28). It places the conception after that separation, so the child of v5 is David's. | the Hebrew does not say which uncleanness. If it is her monthly one (Leviticus 15:19, 28), she was not pregnant when David sent for her, and the child of v5 is his. If it is the one that follows lying with a man (Leviticus 15:18), she washed before she went home. |
 | 1 Chronicles 20:1 | at the time when kings go out, that Joab | at the time when kings go out to war, that Joab |
+| 2 Samuel 11, note on v4, after Andrew's ruling (2026-12-25) | the Hebrew does not say which uncleanness. If it is her monthly one… If it is the one that follows lying with a man… | her monthly purification… the words can also be read of the washing after lying with a man… The text takes the first. |
 
-**Choices for you:** 11:4, in `PASTE/renders/10-2-samuel.md`.
+**Choices for you:** all decided; 11:4 is in `PASTE/decided/10-2-samuel.md`.
 
 ## Old words, 2 Samuel (Bible Main, 2026-12-24)
 
