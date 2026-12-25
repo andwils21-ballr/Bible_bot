@@ -2,6 +2,19 @@
 
 Changes to chapters already rendered, newest at the top. Format: CLAUDE.md, section 5.
 
+## Spot-check loop, 2 Kings 2 and 10 (Bible 2, 1:23 PM CST, 2026-12-25)
+
+**Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. 2:11 is why Malachi can promise Elijah, and no note said so. 2:23 can be read two ways about age. 10:6 is written so that Jehu can deny it. 10:25 left the Hebrew and the Greek without saying so.
+
+| Where | Before | After |
+|---|---|---|
+| 2 Kings 2, note on v11 | - **v9 "a double portion of your spirit"** — *pi shenayim*, the firstborn's share of an inheritance, *a double portion of all that he has* (Deuteronomy 21:17). Elisha asks to be Elijah's heir, not to be twice Elijah. | - **v9 "a double portion of your spirit"** — *pi shenayim*, the firstborn's share of an inheritance, *a double portion of all that he has* (Deuteronomy 21:17). Elisha asks to be Elijah's heir, not to be twice Elijah. / - **v11 "Elijah went up in a whirlwind to heaven"** — he does not die, and so the last prophet can promise that he will come back: *I am sending you Elijah the prophet before the great and fearful day of the LORD comes* (Malachi 4:5). |
+| 2 Kings 10, note on v6 | - **v1 "to the officials of Jezreel"** — the letters go to Samaria, and the Hebrew says *the officials of Jezreel*; the Greek has *the rulers of Samaria*. The text keeps the Hebrew. | - **v1 "to the officials of Jezreel"** — the letters go to Samaria, and the Hebrew says *the officials of Jezreel*; the Greek has *the rulers of Samaria*. The text keeps the Hebrew. / - **v6 "take the heads of the men"** — *rashei*, **heads**, can also mean **chief men**. The letter could be asking for the leading men to come to Jezreel, and Jehu never has to say which he meant. When the heads arrive he asks the crowd, *who struck down all these?* (v9). |
+| 2 Kings 2, note on v23 | - **v23 "some small boys… Go up, baldhead!"** — *ne'arim qetannim*; in v24 they are *yeladim*, **children** or **youths**. *Go up*, *aleh*, is the verb of Elijah's going *up* (vv1, 11). | - **v23 "some small boys… Go up, baldhead!"** — *ne'arim qetannim*; in v24 they are *yeladim*, **children** or **youths**. *Go up*, *aleh*, is the verb of Elijah's going *up* (vv1, 11). Solomon, already king, calls himself the same thing, *only a little child*, *na'ar qaton* (1 Kings 3:7), so the words do not settle their age. |
+| 2 Kings 10, note on v25 | - **v30 "your sons to the fourth generation shall sit on the throne of Israel"** — fulfilled in 15:12. Hosea names his son *Jezreel*, *for in a little while I will punish the house of Jehu for the blood of Jezreel* (Hosea 1:4): the bloodshed that won the throne is later counted against Jehu's house. | - **v25 "the inner room of the house of Baal"** — the Hebrew and the Greek have *the city of the house of Baal*; the word seems to mean its walled inner part. / - **v30 "your sons to the fourth generation shall sit on the throne of Israel"** — fulfilled in 15:12. Hosea names his son *Jezreel*, *for in a little while I will punish the house of Jehu for the blood of Jezreel* (Hosea 1:4): the bloodshed that won the throne is later counted against Jehu's house. |
+
+**Choices for you:** none new.
+
 ## Spot-check loop, the two Jehorams (Bible 2, 1:14 PM CST, 2026-12-25)
 
 **Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. Two kings, one of Israel and one of Judah, share the name Jehoram, and the text called each of them now *Jehoram*, now *Joram*. As with Joash and Jehoash, each now keeps one form. *Rebelled* and *revolted* (8:22) are one verb.

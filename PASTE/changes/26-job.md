@@ -2,6 +2,16 @@
 
 Changes to chapters already rendered, newest at the top. Format: CLAUDE.md, section 5.
 
+## Spot-check loop, Job 32 (Bible 2, 1:23 PM CST, 2026-12-25)
+
+**Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. Elihu says beforehand what God will say, and v12 has the word for the arbiter Job asked for. V8 can be read two ways.
+
+| Where | Before | After |
+|---|---|---|
+| Job 32, note on v2 | - **v3 "and yet had declared Job guilty"** — the scribes' tradition counts this among the places where they softened the text; it read **and so had declared God guilty**: by failing to answer Job, the friends had let God appear in the wrong. | - **v2 "he made himself out to be in the right rather than God"** — the LORD will put the same charge to Job Himself: *Will you condemn Me, so that you may be in the right?* (40:8). / - **v3 "and yet had declared Job guilty"** — the scribes' tradition counts this among the places where they softened the text; it read **and so had declared God guilty**: by failing to answer Job, the friends had let God appear in the wrong. / - **v8 "it is the spirit in man"** — the spirit in every person, or *the Spirit*, God's own, as Elihu says of himself: *The Spirit of God has made me, and the breath of the Almighty gives me life* (33:4). / - **v12 "no one among you to refute Job"** — *mokhiach*, one who argues a case and settles it, is the **arbiter** Job longed for: *There is no arbiter between us* (9:33). The line can also be read *Job had no arbiter*, and Elihu now steps in to be one. |
+
+**Choices for you:** none new.
+
 ## Spot-check loop, Job 41 (Bible 2, 1:01 PM CST, 2026-12-25)
 
 **Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. V15 had *His back*, which no witness we hold has: the Hebrew is *ga'avah*, **pride**. The v12 note explained the rendering and not the text.

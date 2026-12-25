@@ -2,6 +2,17 @@
 
 Changes to chapters already rendered, filed under the book the request started in (a word decision can reach into other books; its table lists every verse). Newest at the top. Each entry: the request, the options, and a `Where | Before | After` table.
 
+## Spot-check loop, Leviticus 27 (Bible 2, 1:23 PM CST, 2026-12-25)
+
+**Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. *He* was two men in one sentence, the man who vowed and the person he vowed.
+
+| Where | Before | After |
+|---|---|---|
+| Leviticus 27:8 | But if he is too poor to pay the valuation, he shall be made to stand before the priest, and the priest shall set a value on him. The priest shall value him according to what the one who made the vow can afford. | But if the one who made the vow is too poor to pay the valuation, he shall make the person stand before the priest, and the priest shall set a value on that person according to what the one who made the vow can afford. |
+| Leviticus 27, note on v32 | - **v30 "every tenth"** — *ma'aser*, the first law of the tithe. Abraham had given a tenth of everything to Melchizedek (Genesis 14:20), and Jacob had vowed a tenth at Bethel (Genesis 28:22). The book ends by making the patriarchs' voluntary tenth a standing law. | - **v30 "every tenth"** — *ma'aser*, the first law of the tithe. Abraham had given a tenth of everything to Melchizedek (Genesis 14:20), and Jacob had vowed a tenth at Bethel (Genesis 28:22). The book ends by making the patriarchs' voluntary tenth a standing law. / - **v32 "every tenth one that passes under the rod"** — the shepherd counts the flock as it goes by, and takes the tenth as it comes. In Ezekiel God counts His people the same way: *I will make you pass under the rod* (Ezekiel 20:37). |
+
+**Choices for you:** none new.
+
 ## Spot-check loop, Leviticus 8 (Bible 2, 2:28 AM CST, 2026-12-25)
 
 **Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. The note ended in filler.
