@@ -2,6 +2,16 @@
 
 Changes to chapters already rendered, newest at the top. Format: CLAUDE.md, section 5.
 
+## Spot-check loop, Reproof 4 (Bible 2, 4:41 AM CST, 2026-12-26)
+
+**Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. The Hebrew has *two ways* and *in one*, and no note said so.
+
+| Where | Before | After |
+|---|---|---|
+| Reproof 4, note on vv6 and 18 | - **vv4, 7, 9 "the law"** — *torah* without "my" or "your mother's": God's law, as in Psalm 119, so "law" rather than "teaching." | - **vv4, 7, 9 "the law"** — *torah* without "my" or "your mother's": God's law, as in Psalm 119, so "law" rather than "teaching." / - **vv6, 18 "crooked in his ways… will suddenly fall"** — *derakhayim* has the ending for a pair, **two ways**, and the last word of v18 is *be-echat*, **in one**. So it can be read: the man who keeps two crooked roads open *will fall in one of them*. |
+
+**Choices for you:** none new.
+
 ## Spot-check loop, Reproof 1 (Bible 2, 6:44 PM CST, 2026-12-25)
 
 **Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. Vv7–8 are divided as the Greek divides them, and no note said so.

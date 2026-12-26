@@ -2,6 +2,16 @@
 
 Changes to chapters already rendered, newest at the top. Format: CLAUDE.md, section 5.
 
+## Spot-check loop, Hebrews 11 (Bible 2, 4:41 AM CST, 2026-12-26)
+
+**Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. *The reproach of the Christ* is a psalm's phrase, and no note said so.
+
+| Where | Before | After |
+|---|---|---|
+| Hebrews 11, note on v26 | - **v21 "bowed in worship over the top of his staff"** — Genesis 47:31 in the Greek, *at the top of his staff*. The Hebrew reads *at the head of the bed*. The two words are written with the same letters, *mittah*, **bed**, and *matteh*, **staff**; the Greek read the second. | - **v21 "bowed in worship over the top of his staff"** — Genesis 47:31 in the Greek, *at the top of his staff*. The Hebrew reads *at the head of the bed*. The two words are written with the same letters, *mittah*, **bed**, and *matteh*, **staff**; the Greek read the second. / - **v26 "the reproach of the Christ"** — *ho christos* is **the Anointed**. The psalm has the two words together: *Remember, Lord, the reproach of Your servants… with which they have reproached the footsteps of Your anointed* (Psalm 89:50–51). Moses bears it long before Christ comes. |
+
+**Choices for you:** none new.
+
 ## Spot-check loop, Hebrews 10 (Bible 2, 1:36 AM CST, 2026-12-25)
 
 **Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. *Above* is a word for a page, not for someone speaking; *this one* left the reader asking which one.

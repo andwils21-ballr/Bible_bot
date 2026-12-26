@@ -2,6 +2,17 @@
 
 Changes to chapters already rendered, newest at the top. Format: CLAUDE.md, section 5.
 
+## Spot-check loop, Isaiah 63 (Bible 2, 4:41 AM CST, 2026-12-26)
+
+**Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. Revelation takes up the winepress, and no note said so. The people's prayer in v17 answers the prophet's commission.
+
+| Where | Before | After |
+|---|---|---|
+| Isaiah 63, note on vv1–6 | - **vv3–4 "I have stained all My clothing… the year of My redemption"** — *eg'alti*, "I have stained," and *ge'ulai*, "My redemption," are spelled with the same three letters, *g-'-l*: one root means "to defile," the other "to buy back," the root of the *Redeemer* of 59:20. The garments are stained in the work of redeeming. "The day of vengeance… the year" — the pair of 61:2, *the year of the LORD's favor, and the day of vengeance of our God*, in the reverse order. | - **vv3–4 "I have stained all My clothing… the year of My redemption"** — *eg'alti*, "I have stained," and *ge'ulai*, "My redemption," are spelled with the same three letters, *g-'-l*: one root means "to defile," the other "to buy back," the root of the *Redeemer* of 59:20. The garments are stained in the work of redeeming. "The day of vengeance… the year" — the pair of 61:2, *the year of the LORD's favor, and the day of vengeance of our God*, in the reverse order. John sees the same warrior at the end, *clothed in a robe dipped in blood*, who *treads the winepress of the wine of the fury of the wrath of God* (Revelation 19:13–15). |
+| Isaiah 63, note on v17 | - **v11 "Then His people remembered… the shepherds of His flock"** — the Hebrew is *he remembered the days of old, Moses, His people*: the one who remembers is not named, and the question that follows, *Where is He…?*, is the people's. The shepherds are Moses and Aaron: *You led Your people like a flock by the hand of Moses and Aaron* (Psalm 77:20). The Greek has the singular, *the shepherd of the sheep*, and Hebrews takes those words for Jesus: *the God of peace, who brought up from the dead… the great shepherd of the sheep* (Hebrews 13:20). | - **v11 "Then His people remembered… the shepherds of His flock"** — the Hebrew is *he remembered the days of old, Moses, His people*: the one who remembers is not named, and the question that follows, *Where is He…?*, is the people's. The shepherds are Moses and Aaron: *You led Your people like a flock by the hand of Moses and Aaron* (Psalm 77:20). The Greek has the singular, *the shepherd of the sheep*, and Hebrews takes those words for Jesus: *the God of peace, who brought up from the dead… the great shepherd of the sheep* (Hebrews 13:20). / - **v17 "Why, LORD, do You… harden our heart… Return"** — the people say of themselves what Isaiah was sent to do, *Make the heart of this people fat… otherwise they might… turn and be healed* (6:10). *Shuv*, **return**, is the verb of *turn* there: they ask the LORD to do the turning. |
+
+**Choices for you:** none new.
+
 ## Spot-check loop, Isaiah 9, 29 (Bible 2, 6:44 PM CST, 2026-12-25)
 
 **Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. In 9:11 *him* could be Rezin. The names in 9:6 have a second reading the note did not give. 29:9 had orders where the Hebrew has a report.

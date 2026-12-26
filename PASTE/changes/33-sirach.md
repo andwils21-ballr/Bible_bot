@@ -2,6 +2,17 @@
 
 Changes to chapters already rendered, newest at the top. Format: CLAUDE.md, section 5.
 
+## Spot-check loop, Sirach 40 (Bible 2, 4:41 AM CST, 2026-12-26)
+
+**Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. V27 said *they have covered him* with no one to be *they*. *The mother of all* had no note.
+
+| Where | Before | After |
+|---|---|---|
+| Sirach 40:27 | and above all glory they have covered him. | and it covers a man better than any glory. |
+| Sirach 40, notes on vv1 and 27 | ## Notes | ## Notes / - **v1 "the mother of all"** — the earth. Genesis gives nearly the same name to Eve, *the mother of all living* (Genesis 3:20), and Job runs the two mothers together: *Naked I came out of my mother's womb, and naked I will return there* (Job 1:21). *All that is from the earth returns to the earth* (v11) is the sentence on Adam (Genesis 3:19). / - **v27 "it covers a man better than any glory"** — the Greek is *above all glory they have covered him*, and does not say who *they* are. |
+
+**Choices for you:** none new.
+
 ## Spot-check loop, Sirach 37 (Bible 2, 4:40 AM CST, 2026-12-26)
 
 **Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. V16 is John 1:1 in small, and no note said so.
