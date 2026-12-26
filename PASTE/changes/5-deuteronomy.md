@@ -2,6 +2,19 @@
 
 Changes to chapters already rendered, filed under the book the request started in (a word decision can reach into other books; its table lists every verse). Newest at the top. Each entry: the request, the options, and a `Where | Before | After` table.
 
+## Spot-check loop, Deuteronomy 17 (Bible 2, 12:53 PM CST, 2026-12-26)
+
+**Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. *Any bad thing*, *between blood and blood* and *between mark and mark* are the Hebrew word for word, and a reader has to decode them.
+
+| Where | Before | After |
+|---|---|---|
+| Deuteronomy 17:1 | that has a blemish, any bad thing, for that | that has a blemish or anything wrong with it, for that |
+| Deuteronomy 17:8 | in judgment — between blood and blood, between claim and claim, between mark and mark — matters of dispute within your towns, then | in judgment — between one bloodshed and another, one claim and another, one mark and another — any matter of dispute within your towns, then |
+| Deuteronomy 17:11 | According to the instruction that they teach you, and according to the judgment that they tell you, you shall do. | You shall act on the instruction that they teach you and on the judgment that they tell you. |
+| Deuteronomy 17, note on v8 | - **v14 "like all the nations that are around me"** — the words the elders use in 1 Samuel 8:5: *appoint for us a king to judge us like all the nations*. | - **v8 "one mark and another"** — *nega*, a **mark** on the skin, which the priests must judge (24:8), or a **blow**, which would make it a case of assault. / - **v14 "like all the nations that are around me"** — the words the elders use in 1 Samuel 8:5: *appoint for us a king to judge us like all the nations*. |
+
+**Choices for you:** none new.
+
 ## Spot-check loop, Deuteronomy 30 (Bible 2, 12:47 PM CST, 2026-12-26)
 
 **Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. *In that I command you* is old English. V20 has a second honest reading.

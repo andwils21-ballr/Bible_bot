@@ -2,6 +2,18 @@
 
 Changes to chapters already rendered, newest at the top. Format: CLAUDE.md, section 5.
 
+## Spot-check loop, 2 Chronicles 25 (Bible 2, 12:53 PM CST, 2026-12-26)
+
+**Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. *Has counseled to destroy* is not English; *taken counsel* keeps the word the passage plays on. 19:10 has the phrase of Deuteronomy 17:8.
+
+| Where | Before | After |
+|---|---|---|
+| 2 Chronicles 19:10 | between blood and blood, between instruction and commandment, | between one bloodshed and another, between instruction and commandment, |
+| 2 Chronicles 25:16 | "I know that God has counseled to destroy you, | "I know that God has taken counsel to destroy you, |
+| 2 Chronicles 25, note on vv16–17 | - **v23 "son of Joash, son of Ahaziah"** — the Hebrew writes *Jehoahaz*, the other form of Ahaziah's name (21:17). Israel has a Jehoahaz too, the father of its king Jehoash. | - **vv16–17 "the king's counselor… God has taken counsel… my counsel… Amaziah… took counsel"** — one word, four times. The king scorns the prophet's counsel, is told that God has taken counsel too, and goes straight off to take counsel for the war that ruins him. / - **v23 "son of Joash, son of Ahaziah"** — the Hebrew writes *Jehoahaz*, the other form of Ahaziah's name (21:17). Israel has a Jehoahaz too, the father of its king Jehoash. |
+
+**Choices for you:** none new.
+
 ## Spot-check loop, 2 Chronicles 32 (Bible 2, 12:42 PM CST, 2026-12-26)
 
 **Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. Hezekiah's *with us* is the word of Immanuel.
