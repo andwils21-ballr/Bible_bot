@@ -2,6 +2,18 @@
 
 Changes to chapters already rendered, newest at the top. Format: CLAUDE.md, section 5.
 
+## Spot-check loop, 2 Chronicles 8 (Bible 2, 6:44 AM CST, 2026-12-26)
+
+**Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. Kings tells the gift of the cities the other way round, and no note said so. 1 Kings 9:10 opens a new time, *at the end of twenty years*, where the formula is kept, as here in 8:1. *Hiss* is the word the note there already explained.
+
+| Where | Before | After |
+|---|---|---|
+| 2 Chronicles 8, note on v2 | / ## Notes / | / ## Notes / - **v2 "the cities that Hiram had given him"** — in Kings the cities go the other way: *King Solomon gave Hiram twenty cities in the land of Galilee*, and *they did not please him* (1 Kings 9:11–12). Hiram may have handed them back, but neither book says so. |
+| 1 Kings 9:8 | will be appalled and will scoff, and | will be appalled and will hiss, and |
+| 1 Kings 9:10 | **10** At the end of twenty years, | **10** And it came to pass at the end of twenty years, |
+
+**Choices for you:** none new.
+
 ## Spot-check loop, 2 Chronicles 28 (Bible 2, 6:31 AM CST, 2026-12-26)
 
 **Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. A king of Judah is called king of Israel, and no note explained it. One Assyrian king had two names in English; he is *Tiglath-pileser* now, as in Kings.

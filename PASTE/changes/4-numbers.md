@@ -2,6 +2,24 @@
 
 Changes to chapters already rendered, newest at the top. Format: CLAUDE.md, section 5.
 
+## Spot-check loop, Numbers 33 (Bible 2, 6:44 AM CST, 2026-12-26)
+
+**Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. *Under the hand of* was the Hebrew idiom; *against their gods* is the wording of the promise in Exodus 12:12. The rest are fixed terms found out of step elsewhere: *closing assembly* for the eighth day of Booths, *guest*, *peace offerings*.
+
+| Where | Before | After |
+|---|---|---|
+| Numbers 33:1 | by their armies under the hand of Moses and Aaron. | by their armies, led by Moses and Aaron. |
+| Numbers 33:4 | On their gods, too, the LORD had carried out judgments. / **5** | Against their gods, too, the LORD had carried out judgments. / **5** |
+| Numbers 33, notes on v4 and v56 | - **v4 "On their gods, too, the LORD had carried out judgments"** — the promise of the Passover night: *Against all the gods of Egypt I will carry out judgments. I am the LORD* (Exodus 12:12). The Egyptians bury their firstborn while Israel walks out. | - **v4 "Against their gods, too, the LORD had carried out judgments"** — the promise of the Passover night: *Against all the gods of Egypt I will carry out judgments. I am the LORD* (Exodus 12:12). The Egyptians bury their firstborn while Israel walks out. / - **v56 "What I planned to do to them, I will do to you"** — Israel holds the land on the same terms as the peoples it drives out. Leviticus says it of the land itself: *it will vomit you out as it vomited out the nation that was before you* (Leviticus 18:28). |
+| Joshua 4, note on vv6–7, 21–22 | *Israel crossed this Jordan on dry land* | *Israel crossed this Jordan on dry ground* |
+| Nehemiah 8:18 | there was a solemn assembly, according | there was a closing assembly, according |
+| Leviticus 16, note on v29 | the native and the foreigner living among them, in the same clause | the native and the guest living among them, in the same clause |
+| Leviticus 22:21 | a sacrifice of peace offering to the LORD | a sacrifice of peace offerings to the LORD |
+| Numbers 6:17 | a sacrifice of peace offering to the LORD | a sacrifice of peace offerings to the LORD |
+| Jubilees 21:8 | the sacrifice of peace offering you shall | the sacrifice of peace offerings you shall |
+
+**Choices for you:** none new.
+
 ## Spot-check loop, Numbers 22 (Bible 2, 5:54 AM CST, 2026-12-26)
 
 **Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. God says go, and then is angry that he goes: every reader stops there, and no note helped. V33 follows the Greek, and no note said so. Balak repeats Pharaoh. *On the plains of Moab* was *in* in five places.

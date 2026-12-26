@@ -2,6 +2,16 @@
 
 Changes to chapters already rendered, newest at the top. Format: CLAUDE.md, section 5.
 
+## Spot-check loop, Luke 9 (Bible 2, 6:44 AM CST, 2026-12-26)
+
+**Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. *He* in v42 could be Jesus or the boy.
+
+| Where | Before | After |
+|---|---|---|
+| Luke 9:42 | While he was still coming, the demon | While the boy was still coming, the demon |
+
+**Choices for you:** none new.
+
 ## Spot-check loop, Luke 5 (Bible 2, 6:19 AM CST, 2026-12-26)
 
 **Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. *Catching* is *catching alive*, and the bridegroom is God's own name in the prophets; no note said either.
