@@ -2,6 +2,17 @@
 
 Changes to chapters already rendered, newest at the top. Format: CLAUDE.md, section 5.
 
+## Spot-check loop, Jeremiah 49 (Bible 2, 12:30 PM CST, 2026-12-26)
+
+**Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. The text has *Milcom* where the Hebrew vowels say *their king*, and no note said so. V9 has a second honest reading. *For themselves* (v29) is a Hebrew habit English does not need.
+
+| Where | Before | After |
+|---|---|---|
+| Jeremiah 49, notes on vv1, 3 and v9 | - **v4 "your valley flowing with plenty, faithless daughter"** — *zav*, "flowing," as the land *flowing with milk and honey*; the Hebrew has only *your valley flows*. *Ha-bat ha-shovevah*, "faithless daughter," is what the LORD called Israel (31:22). The Greek has *the plains of the Anakim*, as it did for the Philistines' valley (47:5). | - **vv1, 3 "Milcom"** — the god of the Ammonites (1 Kings 11:33). The Hebrew, as its vowels are written, has *malkam*, **their king**; the Greek has the god's name, *Melchol*, and the same letters can be read *Milkom*. He goes into exile with *his priests* (v3), as Chemosh does with his (48:7). / - **v4 "your valley flowing with plenty, faithless daughter"** — *zav*, "flowing," as the land *flowing with milk and honey*; the Hebrew has only *your valley flows*. *Ha-bat ha-shovevah*, "faithless daughter," is what the LORD called Israel (31:22). The Greek has *the plains of the Anakim*, as it did for the Philistines' valley (47:5). / - **v9 "they would leave no gleanings"** — or a question, **would they not leave gleanings?**, as Obadiah asks it of Edom (Obadiah 5). Then the point is the next line: harvesters and thieves leave something behind, but the LORD has stripped Esau bare. |
+| Jeremiah 49:29 | their camels will be carried off for themselves, | their camels will be carried off, |
+
+**Choices for you:** none new.
+
 ## Spot-check loop, Jeremiah 14 (Bible 2, 12:22 PM CST, 2026-12-26)
 
 **Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. The people quote Leviticus 26:44 back to God, and *loathe* hid it; the project has *abhor* there. *Among us* is the usual wording, and *emptinesses* is not a word a reader knows. The chapter had no notes, and vv17 and 18 each have a second honest reading.

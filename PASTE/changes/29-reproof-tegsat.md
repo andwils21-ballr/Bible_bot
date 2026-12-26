@@ -2,6 +2,16 @@
 
 Changes to chapters already rendered, newest at the top. Format: CLAUDE.md, section 5.
 
+## Spot-check loop, Reproof 7 (Bible 2, 12:30 PM CST, 2026-12-26)
+
+**Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. *Give her of the fruit* is old English. The poem's key word is already in v3.
+
+| Where | Before | After |
+|---|---|---|
+| Reproof 7:31, picture page (Lamentations) | Give her of the fruit of her hands, | Give her the fruit of her hands, |
+
+**Choices for you:** none new.
+
 ## Spot-check loop, Reproof 4 (Bible 2, 4:41 AM CST, 2026-12-26)
 
 **Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. The Hebrew has *two ways* and *in one*, and no note said so.

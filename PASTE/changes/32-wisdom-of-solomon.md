@@ -2,6 +2,16 @@
 
 Changes to chapters already rendered, newest at the top. Format: CLAUDE.md, section 5.
 
+## Spot-check loop, Wisdom of Solomon 9 (Bible 2, 12:30 PM CST, 2026-12-26)
+
+**Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. Paul uses the picture of v15, and no note said so.
+
+| Where | Before | After |
+|---|---|---|
+| Wisdom of Solomon 9, note on v15 | - **v17 "sent Your holy Spirit from on high"** — *to hagion sou pneuma*, "Your holy Spirit," capital S since it is God's (as in 1:7), and beside wisdom as God's gift (1:5 and its note). | - **v15 "this earthly tent burdens the mind"** — *skēnos*, **tent**, of the body. Paul has the same word and the same weight: *the earthly tent we live in*, where *we groan, weighed down* (2 Corinthians 5:1, 4). For him the weight ends in *what is mortal* being *swallowed up by life*. / - **v17 "sent Your holy Spirit from on high"** — *to hagion sou pneuma*, "Your holy Spirit," capital S since it is God's (as in 1:7), and beside wisdom as God's gift (1:5 and its note). |
+
+**Choices for you:** none new.
+
 ## Spot-check loop, Wisdom of Solomon 4 and 13 (Bible 2, 12:28 PM CST, 2026-12-26)
 
 **Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. *Beguile*, *laugh them to scorn* and *paying heed* are old English. In 13:5 the text did not follow the Greek used here, which has *of beauty and of created things*. Romans 1 argues as chapter 13 does, in some of the same words, and no note said so.
