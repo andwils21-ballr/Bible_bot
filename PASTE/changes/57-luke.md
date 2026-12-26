@@ -2,6 +2,18 @@
 
 Changes to chapters already rendered, newest at the top. Format: CLAUDE.md, section 5.
 
+## Spot-check loop, Luke 1 (Bible 2, 5:23 AM CST, 2026-12-26)
+
+**Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. Gabriel answers Mary with the LORD's own words about Sarah, and no note said so. The note on vv1–4 was a list of words. Luke 2:14 was explained twice.
+
+| Where | Before | After |
+|---|---|---|
+| Luke 1, note on vv1–4 | - **vv1–4 "an account… eyewitnesses and servants of the word… an orderly account… most excellent Theophilus"** — *diēgēsis*, **account**, a narrative. *Autoptai*, **eyewitnesses**. *Anōthen*, **for some time**, may also be **from the beginning** or **from above**. *Kratiste*, **most excellent**, a title for a man of rank. *Theophilos* means **friend of God**. *Katēchēthēs*, **you have been taught**, the word for instruction by word of mouth. | - **v3 "for some time"** — *anōthen* can also be **from the beginning**, or **from above**. |
+| Luke 1, notes on vv36–37 | - **vv39–45 "the baby leaped in her womb… Blessed are you among women… the mother of my Lord"** — *eskirtēsen*, **leaped**, as Jacob and Esau *crushed each other* inside Rebekah (Genesis 25:22), where the Greek has *eskirtōn*. *Blessed among women* was said of Jael, *Most blessed of women be Jael* (Judges 5:24). *My Lord*, *kyriou mou*, of the child not yet born. | - **vv36–37 "Elizabeth has also conceived a son in her old age… no word from God will be impossible"** — *ouk adynatēsei para tou theou pan rhēma*, the LORD's question about Sarah, turned into a promise. In the Greek of Genesis: *mē adynatei para tō theō rhēma*, **Is any word impossible with God?** (Genesis 18:14, where the Hebrew has *too wondrous*). Israel's story began with a barren woman and a son in old age, and Gabriel says it is beginning again. *Rhēma* is both **word** and **thing**, so it can also be *nothing will be impossible with God*; Mary answers with it, *let it be to me according to your word* (v38). / - **vv39–45 "the baby leaped in her womb… Blessed are you among women… the mother of my Lord"** — *eskirtēsen*, **leaped**, as Jacob and Esau *crushed each other* inside Rebekah (Genesis 25:22), where the Greek has *eskirtōn*. *Blessed among women* was said of Jael, *Most blessed of women be Jael* (Judges 5:24). *My Lord*, *kyriou mou*, of the child not yet born. |
+| Luke 2, note on vv8–14 | - **vv8–14 "shepherds… good news of great joy… a Savior… the Messiah, the Lord… Glory to God in the highest"** — David was a shepherd of Bethlehem. *Christos kyrios*, **the Messiah, the Lord**, two titles side by side. *Stratia ouraniou*, **the heavenly army**, the host of *the LORD of hosts*. *Anthrōpois eudokias*, **people with whom He is pleased**, word for word **people of good pleasure**: God's good pleasure, the word of the voice at the baptism (Mark 1:11). | - **vv8–14 "shepherds… good news of great joy… a Savior… the Messiah, the Lord… Glory to God in the highest"** — David was a shepherd of Bethlehem. *Christos kyrios*, **the Messiah, the Lord**, two titles side by side. *Stratia ouraniou*, **the heavenly army**, the host of *the LORD of hosts*. |
+
+**Choices for you:** none new.
+
 ## Spot-check loop, Luke 4 (Bible 2, 4:53 AM CST, 2026-12-26)
 
 **Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. *In their midst* is Bible English.

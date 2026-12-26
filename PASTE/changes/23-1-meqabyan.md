@@ -2,6 +2,17 @@
 
 Changes to chapters already rendered, newest at the top. Format: CLAUDE.md, section 5.
 
+## Spot-check loop, 1 Meqabyan 5 (Bible 2, 5:23 AM CST, 2026-12-26)
+
+**Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. The Ge'ez of v2 is *kabato*, "hid him," and of v8 *muq*, "hot"; neither *destroyed* nor *deep* is there.
+
+| Where | Before | After |
+|---|---|---|
+| 1 Meqabyan 5:2 | God destroyed him too. | God put him out of sight too. |
+| 1 Meqabyan 5:8 | into the great and deep pit, | into the great, hot pit, |
+
+**Choices for you:** none new.
+
 ## Spot-check loop, 1 Meqabyan 4 (Bible 2, 5:07 AM CST, 2026-12-26)
 
 **Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. In v18 God made the king *when he was spittle*; the text had cut that in two. V22 has a word the Ge'ez lacks, and no note said so.

@@ -2,6 +2,16 @@
 
 Changes to chapters already rendered, newest at the top. Format: CLAUDE.md, section 5.
 
+## Spot-check loop, 2 Samuel 16 (Bible 2, 5:23 AM CST, 2026-12-26)
+
+**Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. Hushai speaks with a double meaning, and no note said so.
+
+| Where | Before | After |
+|---|---|---|
+| 2 Samuel 16, note on vv16–18 | - **v22 "they pitched the tent for Absalom on the roof… in the sight of all Israel"** — David was walking on the roof of the king's house when he saw Bathsheba (11:2). Nathan had said, *he shall lie with your wives before the eyes of this sun… I will do this before all Israel* (12:11–12). | - **vv16–18 "Long live the king!… the one whom the LORD… chosen, I will be his"** — David has sent Hushai back to *defeat the counsel of Ahithophel* (15:34), and Hushai never says which king he means. Absalom hears his own name; but it was David who said, *the LORD, who chose me above your father* (6:21). / - **v22 "they pitched the tent for Absalom on the roof… in the sight of all Israel"** — David was walking on the roof of the king's house when he saw Bathsheba (11:2). Nathan had said, *he shall lie with your wives before the eyes of this sun… I will do this before all Israel* (12:11–12). |
+
+**Choices for you:** none new.
+
 ## Spot-check loop, 2 Samuel 12 (Bible 2, 4:40 AM CST, 2026-12-26)
 
 **Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. *Now therefore* is not on the spec's list for *ve-attah*.
