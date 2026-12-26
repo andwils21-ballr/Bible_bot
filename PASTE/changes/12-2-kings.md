@@ -2,6 +2,19 @@
 
 Changes to chapters already rendered, newest at the top. Format: CLAUDE.md, section 5.
 
+## Spot-check loop, 2 Kings 18 (Bible 2, 6:31 AM CST, 2026-12-26)
+
+**Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. The enemy's offer is made of the LORD's own promises, and no note said so. *Doomed* in v27 is not in the Hebrew, and the spec keeps that word for *cherem*.
+
+| Where | Before | After |
+|---|---|---|
+| 2 Kings 18, note on vv31–32 | - **v27 "to eat their own excrement and drink their own urine"** — the text follows the read forms, *tso'atam* and *mei ragleihem*, **the water of their feet**; the written forms are coarser words for the same things. The meaning is the same either way. | - **v27 "to eat their own excrement and drink their own urine"** — the text follows the read forms, *tso'atam* and *mei ragleihem*, **the water of their feet**; the written forms are coarser words for the same things. The meaning is the same either way. / - **vv31–32 "his own vine and his own fig tree… a land of olive oil and honey, so that you may live and not die"** — the Rabshakeh offers in Assyria's name what the LORD had already given. Under Solomon each man lived *under his vine and under his fig tree* (1 Kings 4:25), and *a land of olive oil and honey* is what Moses calls the promised land (Deuteronomy 8:8). *Live and not die* is Moses' own choice, *Choose life, so that you may live* (Deuteronomy 30:19). Here it means going into exile. |
+| 2 Kings 18, note on v4 | - **v4 "the bronze serpent that Moses had made… it was called Nehushtan"** — *nechash ha-nechoshet*, **the serpent of bronze**, from the wilderness: *Moses made a bronze serpent and set it on the pole* (Numbers 21:9). *Nechushtan* joins the two words, *nachash*, **serpent**, and *nechoshet*, **bronze**. What the LORD gave for healing had become something burned incense to. | - **v4 "the bronze serpent that Moses had made… it was called Nehushtan"** — *nechash ha-nechoshet*, **the serpent of bronze**, from the wilderness: *Moses made a bronze serpent and set it on the pole* (Numbers 21:9). *Nechushtan* joins the two words, *nachash*, **serpent**, and *nechoshet*, **bronze**. What the LORD gave for healing had become something burned incense to. *Va-yiqra lo* can also be **he called it**: Hezekiah, breaking it, names it for what it is, a piece of bronze. |
+| 2 Kings 18:27 | the men sitting on the wall, who are doomed with you to eat their own excrement and drink their own urine?" | the men sitting on the wall, who will have to eat their own excrement and drink their own urine along with you?" |
+| Isaiah 36:12 | the men sitting on the wall, who are doomed with you to eat their own excrement and drink their own urine?" | the men sitting on the wall, who will have to eat their own excrement and drink their own urine along with you?" |
+
+**Choices for you:** none new.
+
 ## Spot-check loop, 2 Kings 1 (Bible 2, 6:02 AM CST, 2026-12-26)
 
 **Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. *Belt girded* is doubled wording. *A hairy man* has two readings, and John the Baptist wears the second.

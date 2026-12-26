@@ -2,6 +2,19 @@
 
 Changes to chapters already rendered, newest at the top. Format: CLAUDE.md, section 5.
 
+## Spot-check loop, 2 Chronicles 28 (Bible 2, 6:31 AM CST, 2026-12-26)
+
+**Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. A king of Judah is called king of Israel, and no note explained it. One Assyrian king had two names in English; he is *Tiglath-pileser* now, as in Kings.
+
+| Where | Before | After |
+|---|---|---|
+| 2 Chronicles 28, note on v19 | - **vv12–15 "they clothed them… fed them… anointed them… carried all the feeble on donkeys… to Jericho"** — men of Samaria, who were not of Judah, take their enemies to Jericho with clothing, food, oil and donkeys. Jesus tells of a man going *down from Jerusalem to Jericho* who was stripped and left half dead, and of *a Samaritan* who *bandaged his wounds, pouring on oil and wine… put him on his own animal* (Luke 10:30–34). | - **vv12–15 "they clothed them… fed them… anointed them… carried all the feeble on donkeys… to Jericho"** — men of Samaria, who were not of Judah, take their enemies to Jericho with clothing, food, oil and donkeys. Jesus tells of a man going *down from Jerusalem to Jericho* who was stripped and left half dead, and of *a Samaritan* who *bandaged his wounds, pouring on oil and wine… put him on his own animal* (Luke 10:30–34). / - **v19 "Ahaz king of Israel"** — he was king of Judah, and the Greek says so. Chronicles can call the king in Jerusalem *king of Israel*, as it does Jehoshaphat (21:2); but Ahaz *walked in the ways of the kings of Israel* (v2), and in this chapter it is the men of Israel who listen to a prophet. |
+| 2 Chronicles 28:20 | Tilgath-pilneser king of Assyria | Tiglath-pileser king of Assyria |
+| 1 Chronicles 5:6 | whom Tilgath-pilneser king | whom Tiglath-pileser king |
+| 1 Chronicles 5:26 | the spirit of Tilgath-pilneser king | the spirit of Tiglath-pileser king |
+
+**Choices for you:** none new.
+
 ## Spot-check loop, 2 Chronicles 18 (Bible 2, 5:01 AM CST, 2026-12-26)
 
 **Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. Micaiah's last words are word for word Micah 1:2; now they read so in English.

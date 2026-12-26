@@ -2,6 +2,16 @@
 
 Changes to chapters already rendered, newest at the top. Format: CLAUDE.md, section 5.
 
+## Spot-check loop, Hebrews 9 (Bible 2, 6:31 AM CST, 2026-12-26)
+
+**Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. V14 has two honest readings.
+
+| Where | Before | After |
+|---|---|---|
+| Hebrews 9, note on v14 | - **vv16–17 "where there is a will"** — *diathēkē*, the word that is **covenant** in v15 and v18. In everyday Greek it was a person's **will**, which takes effect only when its maker dies. The writer moves from one sense to the other without a new word: the new covenant is also an inheritance (v15), and it came into force by a death. Read as *covenant* throughout, vv16–17 speak of the death of the victim by which a covenant was ratified, the blood of v18. | - **v14 "through the eternal Spirit"** — the Greek has no *the*. It can be the Holy Spirit, as here, or **His own eternal spirit**, since He is priest *by the power of an indestructible life* (7:16). / - **vv16–17 "where there is a will"** — *diathēkē*, the word that is **covenant** in v15 and v18. In everyday Greek it was a person's **will**, which takes effect only when its maker dies. The writer moves from one sense to the other without a new word: the new covenant is also an inheritance (v15), and it came into force by a death. Read as *covenant* throughout, vv16–17 speak of the death of the victim by which a covenant was ratified, the blood of v18. |
+
+**Choices for you:** none new.
+
 ## Spot-check loop, Hebrews 2 (Bible 2, 6:24 AM CST, 2026-12-26)
 
 **Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. Jesus is made to speak two lines of the Old Testament, and no note said which.

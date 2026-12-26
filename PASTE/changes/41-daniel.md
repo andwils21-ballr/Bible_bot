@@ -2,6 +2,16 @@
 
 Changes to chapters already rendered, newest at the top. Format: CLAUDE.md, section 5.
 
+## Spot-check loop, Daniel 7 (Bible 2, 6:31 AM CST, 2026-12-26)
+
+**Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. 6:10 *knelt on his knees* is a doubled word.
+
+| Where | Before | After |
+|---|---|---|
+| Daniel 6:10 | he knelt on his knees and prayed | he knelt down and prayed |
+
+**Choices for you:** none new.
+
 ## Spot-check loop, Daniel 4 (Bible 2, 6:07 AM CST, 2026-12-26)
 
 **Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. In v9 the king asked Daniel to tell him the dream he was about to tell; the Greek reads *hear*. A note in chapter 3 used a verse number from the Aramaic.
