@@ -2,6 +2,19 @@
 
 Changes to chapters already rendered, newest at the top. Format: CLAUDE.md, section 5.
 
+## Spot-check loop, Nahum 1 (Bible 2, 4:35 AM CST, 2026-12-26)
+
+**Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. *You* is three different people in vv11–14, and the English could not show it. In v3 *it* pointed to nothing.
+
+| Where | Before | After |
+|---|---|---|
+| Nahum 1:3 | and not leaving it unpunished. | and He will not leave guilt unpunished. |
+| Nahum 1:11 | From you has come out one who devises evil | From you, Nineveh, has come out one who devises evil |
+| Nahum 1:12 | Though I have afflicted you, | Though I have afflicted you, Judah, |
+| Nahum 1, notes on vv3 and 11–14 | - **vv9–11 "What do you devise against the LORD?… tangled thorns… a worthless counselor"** — *chashav*, **devise**, the verb of Micah 2:1, now said of Nineveh; *yo'ets beliyya'al*, **a worthless counselor**, as the law's *worthless men* (Deuteronomy 13:13). *Lo taqum pa'amayim tsarah*, **distress will not rise up twice**: the LORD will not need a second blow. v10 is obscure: *ad sirim sevukhim u-khe-sov'am sevu'im*, a run of like sounds, **tangled thorns** and **drunk… drunk**; its sense is uncertain, and the Greek has *for to its foundation it will be laid bare, and like twisted bindweed it will be devoured*. | - **v3 "slow to anger… He will not leave guilt unpunished"** — the words of the LORD's name on Sinai (Exodus 34:6–7). Jonah had thrown the first half of them at God because He spared this very city, *slow to anger and abundant in loyal love* (Jonah 4:2). Nahum gives Nineveh the other half. The verbs of v2, *takes vengeance* and *keeps His wrath*, are the two forbidden between neighbors in Leviticus 19:18: vengeance is God's alone. / - **v8 "He will pursue His enemies into darkness"** — the Hebrew has no word for *into*, and can also be read *darkness will pursue His enemies*. / - **vv9–11 "What do you devise against the LORD?… tangled thorns… a worthless counselor"** — *chashav*, **devise**, the verb of Micah 2:1, now said of Nineveh; *yo'ets beliyya'al*, **a worthless counselor**, as the law's *worthless men* (Deuteronomy 13:13). *Lo taqum pa'amayim tsarah*, **distress will not rise up twice**: the LORD will not need a second blow. v10 is obscure: *ad sirim sevukhim u-khe-sov'am sevu'im*, a run of like sounds, **tangled thorns** and **drunk… drunk**; its sense is uncertain, and the Greek has *for to its foundation it will be laid bare, and like twisted bindweed it will be devoured*. / - **vv11–14 "From you, Nineveh… afflicted you, Judah… concerning you"** — the Hebrew says only *you*, and changes the person spoken to by its endings: a woman, the city, in v11; a woman again, Judah, in vv12–13; and in v14 a man, the king of Assyria. *Nineveh* and *Judah* are supplied. |
+
+**Choices for you:** none new.
+
 ## Spot-check loop, Nahum 3 (Bible 2, 5:58 PM CST, 2026-12-25)
 
 **Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. V4 doubled its word where English needs it once. The note on vv8–10 listed parallels and never said which city No-amon is. *No* was the city's name in four other verses, where English reads it as the word *no* (*judgments on No*; *No will be broken open*); it is now **Thebes** in all of them, the name most English Bibles use. In 3:9 *your helpers* were the helpers of Thebes, not Nineveh.

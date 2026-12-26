@@ -2,6 +2,18 @@
 
 Changes to chapters already rendered, newest at the top. Format: CLAUDE.md, section 5.
 
+## Spot-check loop, Sirach 36, 47 (Bible 2, 4:35 AM CST, 2026-12-26)
+
+**Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. Solomon is judged by the king's law of Deuteronomy 17, and the wife is praised in the words of Genesis 2; no note said so. *Him* in 47:12 is David.
+
+| Where | Before | After |
+|---|---|---|
+| Sirach 47, note on vv18–19 | - **v13 "Solomon reigned in days of peace"** — his name is built on *shalom*: *Solomon shall be his name, and I will give peace and quiet to Israel in his days* (1 Chronicles 22:9). | - **v13 "Solomon reigned in days of peace"** — his name is built on *shalom*: *Solomon shall be his name, and I will give peace and quiet to Israel in his days* (1 Chronicles 22:9). / - **vv18–19 "you gathered gold… You laid your loins beside women"** — two of the things the Law forbids a king, in one breath: *He shall not multiply wives for himself… and silver and gold he shall not greatly multiply* (Deuteronomy 17:17). |
+| Sirach 36, note on v24 | - **vv1–26** — vv1–10 and the first words of v11 are Swete's 33:1–13, divided into verses differently; the rest of v11 is the end of his 36:16, and vv12–26 are his 36:17–31 (see the note on 30:25). | - **vv1–26** — vv1–10 and the first words of v11 are Swete's 33:1–13, divided into verses differently; the rest of v11 is the end of his 36:16, and vv12–26 are his 36:17–31 (see the note on 30:25). / - **v24 "a helper fit for him"** — *boēthon kat' auton*, the Greek words of Genesis 2:18, where God makes the woman. |
+| Sirach 47:12 | who lived in security because of him. | who lived in security because of David. |
+
+**Choices for you:** none new.
+
 ## Spot-check loop, Sirach 12 (Bible 2, 6:17 PM CST, 2026-12-25)
 
 **Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. V11 did not say what the Greek says.

@@ -2,6 +2,18 @@
 
 Changes to chapters already rendered, newest at the top. Format: CLAUDE.md, section 5.
 
+## Spot-check loop, Esther 1 (Bible 2, 4:35 AM CST, 2026-12-26)
+
+**Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. Memucan speaks in the words Samuel used to Saul, and no note said so. 4:11 was a broken sentence, and 5:1 had *house* four times.
+
+| Where | Before | After |
+|---|---|---|
+| Esther 1, note on v19 | - **The text of Esther** — rendered from the Hebrew, with Swete's Greek as witness. The Greek tells the story at greater length: it calls the king Artaxerxes, opens with a dream of Mordecai before this verse, and carries six passages that the Hebrew does not have. The English numbering gathers those at the end of the book, as chapters 11–16; the dream is 11:2–12:6. The Hebrew of Esther does not name God. | - **The text of Esther** — rendered from the Hebrew, with Swete's Greek as witness. The Greek tells the story at greater length: it calls the king Artaxerxes, opens with a dream of Mordecai before this verse, and carries six passages that the Hebrew does not have. The English numbering gathers those at the end of the book, as chapters 11–16; the dream is 11:2–12:6. The Hebrew of Esther does not name God. / - **v19 "another who is better than she"** — *re'utah ha-tovah mimmennah*, Samuel's words to Saul: the LORD has torn the kingdom from you *and has given it to a neighbor of yours who is better than you* (1 Samuel 15:28). Saul lost his crown over Agag. The crown Vashti loses goes to a daughter of Benjamin, Saul's tribe, and her enemy will be *the Agagite* (3:1). |
+| Esther 4:11 | know that any man or woman who goes in to the king in the inner court without being called, there is one law for him: to be put to death, unless the king holds out to him the golden scepter, so that he may live. | know that for any man or woman who goes in to the king in the inner court without being called, there is one law: to be put to death, unless the king holds out the golden scepter to him, so that he may live. |
+| Esther 5:1 | opposite the king's house. The king was sitting on his royal throne in the royal house, facing the entrance of the house. | opposite the king's hall. The king was sitting on his royal throne in the throne room, facing the entrance. |
+
+**Choices for you:** none new.
+
 ## Spot-check loop, Esther 3 (Bible 2, 6:28 PM CST, 2026-12-25)
 
 **Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. The date in v12 is the eve of Passover, and no note said so.
