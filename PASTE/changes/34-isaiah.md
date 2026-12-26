@@ -2,6 +2,18 @@
 
 Changes to chapters already rendered, newest at the top. Format: CLAUDE.md, section 5.
 
+## Spot-check loop, Isaiah 23 (Bible 2, 1:00 PM CST, 2026-12-26)
+
+**Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. *It* in v1 is Tyre. V13 has a second honest reading, and v18 turns the Law of Deuteronomy 23 around.
+
+| Where | Before | After |
+|---|---|---|
+| Isaiah 23:1 | for it is laid waste, without house or harbor! | for Tyre is laid waste, without house or harbor! |
+| Isaiah 23, note on v13 | its towers and palaces ruined. | its towers and palaces ruined. The words can also be divided *This is the people — it was not Assyria — that founded it for desert creatures*, and then the Chaldeans are the ones who ruin Tyre. |
+| Isaiah 23, note on v18 | The read form *bachunav*, "its siege towers," is followed. | The read form *bachunav*, "its siege towers," is followed. / - **v18 "her wages will be holy to the LORD"** — *etnan*, a prostitute's pay, which the Law shuts out of the temple: *You shall not bring the wages of a prostitute… into the house of the LORD* (Deuteronomy 23:18). Here the same pay is *holy to the LORD*. |
+
+**Choices for you:** none new.
+
 ## Spot-check loop, Isaiah 54 (Bible 2, 12:43 PM CST, 2026-12-26)
 
 **Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. Jesus quotes v13. The end of the note on v17 only repeated the Hebrew.
