@@ -2,6 +2,17 @@
 
 Changes to chapters already rendered, filed under the book the request started in (a word decision can reach into other books; its table lists every verse). Newest at the top. Each entry: the request, the options, and a `Where | Before | After` table.
 
+## Spot-check loop, Deuteronomy 30 (Bible 2, 12:47 PM CST, 2026-12-26)
+
+**Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. *In that I command you* is old English. V20 has a second honest reading.
+
+| Where | Before | After |
+|---|---|---|
+| Deuteronomy 30:16 | in that I command you today to love the LORD your God, | for I command you today to love the LORD your God, |
+| Deuteronomy 30, note on v20 | - **v15 "life and good, and death and evil"** — the pair of words from *the tree of the knowing of good and evil* (Genesis 2:9), now laid before Israel as a choice. | - **v15 "life and good, and death and evil"** — the pair of words from *the tree of the knowing of good and evil* (Genesis 2:9), now laid before Israel as a choice. / - **v20 "for He is your life"** — *ki hu chayyekha*, which can also be **for that is your life**: loving Him, listening and holding fast. The choice of v19, *Choose life*, is then a choice of Him. |
+
+**Choices for you:** none new.
+
 ## Spot-check loop, Deuteronomy 6 (Bible 2, 6:07 AM CST, 2026-12-26)
 
 **Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. The note on v4 ended by saying the wrong thing: God claims Israel, and not the other way.

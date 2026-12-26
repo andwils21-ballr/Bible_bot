@@ -2,6 +2,20 @@
 
 Changes to chapters already rendered, filed under the book the request started in (a word decision can reach into other books; its table lists every verse). Newest at the top. Each entry: the request, the options, and a `Where | Before | After` table.
 
+## Spot-check loop, Leviticus 3 (Bible 2, 12:47 PM CST, 2026-12-26)
+
+**Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. *Moshvot* is *settlements* in 3:17, 7:26 and Exodus 35:3; *dwelling* is kept for the place where God dwells.
+
+| Where | Before | After |
+|---|---|---|
+| Leviticus 23:3 | It is a sabbath to the LORD in all your dwellings. | It is a sabbath to the LORD in all your settlements. |
+| Leviticus 23:14 | It is a lasting statute throughout your generations in all your dwellings. / ## Fifty | It is a lasting statute throughout your generations in all your settlements. / ## Fifty |
+| Leviticus 23:17 | From your dwellings you shall bring | From your settlements you shall bring |
+| Leviticus 23:21 | It is a lasting statute in all your dwellings throughout | It is a lasting statute in all your settlements throughout |
+| Leviticus 23:31 | You shall do no work at all. It is a lasting statute throughout your generations in all your dwellings. | You shall do no work at all. It is a lasting statute throughout your generations in all your settlements. |
+
+**Choices for you:** none new.
+
 ## Spot-check loop, Leviticus 7 (Bible 2, 6:07 AM CST, 2026-12-26)
 
 **Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. The last sentence of the note claimed more than the word can prove.

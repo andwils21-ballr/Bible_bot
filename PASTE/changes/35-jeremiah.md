@@ -2,6 +2,18 @@
 
 Changes to chapters already rendered, newest at the top. Format: CLAUDE.md, section 5.
 
+## Spot-check loop, Jeremiah 6 (Bible 2, 12:47 PM CST, 2026-12-26)
+
+**Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. *My law, they have rejected it* follows the Hebrew order, not English. *Drawn up like a man for battle* makes a reader stop; the man is a fighting man, each one of them. 50:42 repeats the lines and changed with them.
+
+| Where | Before | After |
+|---|---|---|
+| Jeremiah 6:19 | and My law, they have rejected it. | and they have rejected My law. |
+| Jeremiah 6:23 | drawn up like a man for battle, | drawn up like soldiers for battle, |
+| Jeremiah 50:42 | drawn up like a man for battle, | drawn up like soldiers for battle, |
+
+**Choices for you:** none new.
+
 ## Spot-check loop, Jeremiah 49 (Bible 2, 12:30 PM CST, 2026-12-26)
 
 **Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. The text has *Milcom* where the Hebrew vowels say *their king*, and no note said so. V9 has a second honest reading. *For themselves* (v29) is a Hebrew habit English does not need.

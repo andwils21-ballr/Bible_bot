@@ -2,6 +2,17 @@
 
 Changes to chapters already rendered, newest at the top. Format: CLAUDE.md, section 5.
 
+## Spot-check loop, Mark 8 (Bible 2, 12:47 PM CST, 2026-12-26)
+
+**Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. *Life* and *soul* are one word here, as the note at Matthew 16 says. *Spoke the word openly* (v32) is the Greek word for word; He had just told them plainly.
+
+| Where | Before | After |
+|---|---|---|
+| Mark 8, note on vv35–37 | - **vv27–30 "Who do people say that I am?… You are the Messiah"** — *ho christos*, **the Messiah**, the Anointed; Matthew adds *the Son of the living God* (Matthew 16:16). The guesses are those of 6:14–15. | - **vv27–30 "Who do people say that I am?… You are the Messiah"** — *ho christos*, **the Messiah**, the Anointed; Matthew adds *the Son of the living God* (Matthew 16:16). The guesses are those of 6:14–15. / - **vv35–37 "his life"** — *psychē*, four times in three verses, is both **life** and **soul**. Many English Bibles change to *soul* in v36; the Greek keeps one word. |
+| Mark 8:32 | He spoke the word openly. | He said this plainly. |
+
+**Choices for you:** none new.
+
 ## Spot-check loop, Mark 2 (Bible 2, 6:37 AM CST, 2026-12-26)
 
 **Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. V15 does not say whose house, and no note said so.
