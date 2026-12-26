@@ -2,6 +2,17 @@
 
 Changes to chapters already rendered, newest at the top. Format: CLAUDE.md, section 5.
 
+## Spot-check loop, 2 Chronicles 17 (Bible 2, 6:44 PM CST, 2026-12-25)
+
+**Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. A lifted heart is pride in the other kings. 20:10 named one people two ways.
+
+| Where | Before | After |
+|---|---|---|
+| 2 Chronicles 17, note on v6 | ## Notes | ## Notes / - **v6 "His heart was lifted up in the ways of the LORD"** — *va-yigbah libbo*. Of other kings these words mean pride: Uzziah's heart was lifted up *to his destruction* (26:16), and Hezekiah's brought wrath (32:25). Here they are praise, because of where the heart was going. |
+| 2 Chronicles 20:10 | the Ammonites and Moab and Mount Seir, | the Ammonites, the Moabites and Mount Seir, |
+
+**Choices for you:** none new.
+
 ## Spot-check loop, 2 Chronicles 24 (Bible 2, 6:33 PM CST, 2026-12-25)
 
 **Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. *He* and *his* in vv3 and 22 could each be two men. Zechariah's name is part of the story. 7:22 broke in two after *Because*.

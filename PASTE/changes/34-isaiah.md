@@ -2,6 +2,19 @@
 
 Changes to chapters already rendered, newest at the top. Format: CLAUDE.md, section 5.
 
+## Spot-check loop, Isaiah 9, 29 (Bible 2, 6:44 PM CST, 2026-12-25)
+
+**Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. In 9:11 *him* could be Rezin. The names in 9:6 have a second reading the note did not give. 29:9 had orders where the Hebrew has a report.
+
+| Where | Before | After |
+|---|---|---|
+| Isaiah 9:11 | raised up the adversaries of Rezin against him, | raised up the adversaries of Rezin against Israel, |
+| Isaiah 29:9 | Be astonished and astounded; | Wait, and be astounded; |
+| Isaiah 29:9, second half | Be drunk, but not with wine; / stagger, but not with strong drink! | They are drunk, but not with wine; / they stagger, but not with strong drink. |
+| Isaiah 9, note on v6 | - **v6 "Wonderful Counselor, Mighty God, Everlasting Father, Prince of Peace"** — *pele yo'ets, el gibbor, avi-ad, sar-shalom*. *El gibbor*, "Mighty God," is used of the LORD Himself in the next chapter: *A remnant will return, the remnant of Jacob, to the Mighty God* (10:21). | - **v6 "Wonderful Counselor, Mighty God, Everlasting Father, Prince of Peace"** — *pele yo'ets, el gibbor, avi-ad, sar-shalom*. *El gibbor*, "Mighty God," is used of the LORD Himself in the next chapter: *A remnant will return, the remnant of Jacob, to the Mighty God* (10:21). The Hebrew verb is *va-yiqra shemo*, **and he has called his name**, and it does not say who calls. All four names can be the child's, as here. It can also be that the first three are God's, who does the calling: *the Wonderful Counselor, the Mighty God, the Everlasting Father has called his name Prince of Peace*. |
+
+**Choices for you:** none new.
+
 ## Spot-check loop, Isaiah 10 (Bible 2, 6:17 PM CST, 2026-12-25)
 
 **Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. After vv26–27 *He* looked like the LORD. The Assyrian carries out the name of Isaiah's own son.

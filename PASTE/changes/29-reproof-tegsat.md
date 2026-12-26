@@ -2,6 +2,17 @@
 
 Changes to chapters already rendered, newest at the top. Format: CLAUDE.md, section 5.
 
+## Spot-check loop, Reproof 1 (Bible 2, 6:44 PM CST, 2026-12-25)
+
+**Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. Vv7–8 are divided as the Greek divides them, and no note said so.
+
+| Where | Before | After |
+|---|---|---|
+| Reproof 1, note on vv7–8 | - **v10 "will bring shame upon you"** — *yechassedkha*, from *chesed* in its rare sense "reproach," as in Proverbs 14:34. | - **vv7–8 "What your eyes have seen do not bring hastily into court"** — the Hebrew can be divided so: *in the presence of a noble whom your eyes have seen. Do not go out hastily to court*. The text begins a new sentence at *what your eyes have seen*, as the Greek does. / - **v10 "will bring shame upon you"** — *yechassedkha*, from *chesed* in its rare sense "reproach," as in Proverbs 14:34. |
+| Reproof 7, note on v30 | *hevel*; the book ends where it began, with the fear of the LORD (Proverbs 1:7). | *hevel*; the proverbs of Solomon end where they began, with the fear of the LORD (Proverbs 1:7). |
+
+**Choices for you:** none new.
+
 ## Spot-check loop, Reproof 3 (Bible 2, 6:29 PM CST, 2026-12-25)
 
 **Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. The *face* that iron sharpens is a play on words the English loses.
