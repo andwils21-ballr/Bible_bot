@@ -2,6 +2,19 @@
 
 Changes to chapters already rendered, newest at the top. Format: CLAUDE.md, section 5.
 
+## Spot-check loop, Ruth 3 (Bible 2, 12:25 PM CST, 2026-12-26)
+
+**Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. *She* in vv5 and 18 did not say who. V16 is not word for word and no note said so; *empty* (v17) answers 1:21. The note on the unnamed measure (v15) was a detail and is gone.
+
+| Where | Before | After |
+|---|---|---|
+| Ruth 3, notes on vv15–17 | - **v15 "six measures of barley"** — the measure is not named. Six of anything would be a heavy load for one woman, and the Hebrew gives no unit. | - **v16 "How did it go, my daughter?"** — *mi at bitti*, word for word **Who are you, my daughter?**, the question Boaz asked in the dark (v9). Naomi knows her voice; she is asking what Ruth is now, his wife to be or not. / - **v17 "Do not go back empty to your mother-in-law"** — *reqam*, Naomi's own word when she came home: *I went out full, and the LORD has brought me back empty* (1:21). It is found in this book only in these two places. |
+| Ruth 3:5 | **5** She said to her, "All | **5** Ruth said to her, "All |
+| Ruth 3:11 | **11** And now, my daughter, | **11** So now, my daughter, |
+| Ruth 3:18 | **18** She said, "Wait, | **18** Naomi said, "Wait, |
+
+**Choices for you:** none new.
+
 ## Spot-check loop, Ruth 1 (Bible 2, 6:49 PM CST, 2026-12-25)
 
 **Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. The verb the chapter is built on had no note. *Vessels* to drink from are jars.

@@ -2,6 +2,19 @@
 
 Changes to chapters already rendered, newest at the top. Format: CLAUDE.md, section 5.
 
+## Spot-check loop, Isaiah 3 (Bible 2, 12:25 PM CST, 2026-12-26)
+
+**Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. V7 did not say who cries out; v12 was word for word; the jingling in v16 is the anklets of v18. V9 has a second honest reading.
+
+| Where | Before | After |
+|---|---|---|
+| Isaiah 3:7 | in that day he will cry out: | in that day his brother will cry out: |
+| Isaiah 3:12 | and have swallowed up the way of your paths. | and swallow up the road you walk on. |
+| Isaiah 3:16 | and jingling with their feet, | and jingling the anklets on their feet, |
+| Isaiah 3, note on v9 | - **v12 "their oppressors are children, and women rule over them"** — *me'olel… nashim*, as the Hebrew is pointed. The same letters can be read *me'olel*, "gleaning," and *noshim*, "creditors," and that is how the Greek takes them: *your exactors glean you, and the creditors rule over you* (*hoi apaitountes*). The pointing makes the line continue v4, the rule of boys. | - **v9 "The look on their faces testifies against them"** — *hakkarat peneihem*. The same two words, *hikkir panim*, are the law's phrase for a judge who plays favorites (Deuteronomy 1:17, *Do not show partiality in judgment*), and the line can be read **their partiality testifies against them**. / - **v12 "their oppressors are children, and women rule over them"** — *me'olel… nashim*, as the Hebrew is pointed. The same letters can be read *me'olel*, "gleaning," and *noshim*, "creditors," and that is how the Greek takes them: *your exactors glean you, and the creditors rule over you* (*hoi apaitountes*). The pointing makes the line continue v4, the rule of boys. |
+
+**Choices for you:** none new.
+
 ## Spot-check loop, Isaiah 14 (Bible 2, 6:02 AM CST, 2026-12-26)
 
 **Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. Readers know this verse by the name *Lucifer*, and no note said where it comes from.

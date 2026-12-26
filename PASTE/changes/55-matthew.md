@@ -2,6 +2,16 @@
 
 Changes to chapters already rendered, newest at the top. Format: CLAUDE.md, section 5.
 
+## Spot-check loop, Matthew 17 (Bible 2, 12:25 PM CST, 2026-12-26)
+
+**Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. A reader today does not know what the tax was, or why *the sons are free*.
+
+| Where | Before | After |
+|---|---|---|
+| Matthew 17, note on vv24–27 | - **v20 "faith like a mustard seed"** — the smallest of seeds (13:32). The next verse, v21, is not in the edition, so the numbering here skips from 20 to 22. | - **v20 "faith like a mustard seed"** — the smallest of seeds (13:32). The next verse, v21, is not in the edition, so the numbering here skips from 20 to 22. / - **vv24–27 "the two-drachma tax… Then the sons are free"** — the half shekel each man of Israel gave for the house of God (Exodus 30:13). Kings do not tax their own sons, and the house is His Father's; He is free of it, and pays. A *stater* was four drachmas, enough for two. |
+
+**Choices for you:** none new.
+
 ## Spot-check loop, Matthew 28 (Bible 2, 5:36 AM CST, 2026-12-26)
 
 **Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. *Greetings* means *rejoice* (28:9). Three notes talked about how the text was rendered, and one called Daniel's *loathsome thing* *detestable*.

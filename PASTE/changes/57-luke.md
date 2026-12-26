@@ -2,6 +2,18 @@
 
 Changes to chapters already rendered, newest at the top. Format: CLAUDE.md, section 5.
 
+## Spot-check loop, Luke 10 (Bible 2, 12:25 PM CST, 2026-12-26)
+
+**Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. 10:39: the Greek text used here reads *Jesus'* and not *the Lord's*.
+
+| Where | Before | After |
+|---|---|---|
+| Luke 10:39 | who sat at the Lord's feet and listened | who sat at Jesus' feet and listened |
+| Luke 10, note on vv38–42 | - **vv38–42 "Mary, who sat at the Lord's feet… Martha was distracted with much serving… few things are needed, or only one"** — *at the Lord's feet*, the place of a disciple (8:35). *Periespato*, **was distracted**, word for word **was pulled about**. *Oligōn de estin chreia ē henos*, **few things are needed, or only one**: the edition prints both and marks the words as a place where manuscripts differ. *Tēn agathēn merida*, **the good portion**, a share of a meal, or a share of an inheritance. | - **vv38–42 "Mary, who sat at Jesus' feet… Martha was distracted with much serving… few things are needed, or only one"** — *at Jesus' feet*, the place of a disciple (8:35). *Periespato*, **was distracted**, word for word **was pulled about**. *Oligōn de estin chreia ē henos*, **few things are needed, or only one**: the edition prints both and marks the words as a place where manuscripts differ. *Tēn agathēn merida*, **the good portion**, a share of a meal, or a share of an inheritance. |
+| Te'ezaz 52, note on v20 | word to the seventy: | word to the seventy-two: |
+
+**Choices for you:** none new.
+
 ## Spot-check loop, Luke 9 (Bible 2, 6:44 AM CST, 2026-12-26)
 
 **Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. *He* in v42 could be Jesus or the boy.
