@@ -2,6 +2,16 @@
 
 Changes to chapters already rendered, filed under the book the request started in (a word decision can reach into other books; its table lists every verse). Newest at the top. Each entry: the request, the options, and a `Where | Before | After` table.
 
+## Spot-check loop, Deuteronomy 11 (Bible 2, 6:03 PM CST, 2026-12-25)
+
+**Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. The speaker changes in v14 with no warning, and the threat of v17 is what Elijah carries out.
+
+| Where | Before | After |
+|---|---|---|
+| Deuteronomy 11, note on vv14–17 | - **vv13–21** — the second passage of the Shema in Jewish prayer, after 6:4–9, and written with it in the tefillin and the mezuzah. Verses 18–20 repeat 6:6–9, now spoken to *you* in the plural. | - **vv14–17 "I will give the rain… He will shut up the heavens"** — Moses speaks for the LORD, and in v14 the LORD speaks for Himself (the Greek has *He will give*). The warning comes true under Ahab, who serves Baal: *there shall be neither dew nor rain these years, except by my word* (1 Kings 17:1). / - **vv13–21** — the second passage of the Shema in Jewish prayer, after 6:4–9, and written with it in the tefillin and the mezuzah. Verses 18–20 repeat 6:6–9, now spoken to *you* in the plural. / - **v30 "beside the oaks of Moreh"** — where Abram first stopped in the land, and the LORD told him, *To your seed I will give this land* (Genesis 12:6–7). The blessing and the curse are to be read out where the promise was first made. |
+
+**Choices for you:** none new.
+
 ## Spot-check loop, Deuteronomy 12 (Bible 2, 1:42 AM CST, 2026-12-25)
 
 **Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. Word order (readability item 2): the object goes after the verb.

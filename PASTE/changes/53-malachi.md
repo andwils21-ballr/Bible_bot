@@ -2,6 +2,18 @@
 
 Changes to chapters already rendered, newest at the top. Format: CLAUDE.md, section 5.
 
+## Spot-check loop, Malachi 2 (Bible 2, 6:03 PM CST, 2026-12-25)
+
+**Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. The note on 2:10 says that the *one father* is God, so by Andrew's ruling he is *Father*. V7 has the prophet's own name.
+
+| Where | Before | After |
+|---|---|---|
+| Job 31, note on v15 | *Do we not all have one father? | *Do we not all have one Father? |
+| Malachi 2:10 | Do we not all have one father? | Do we not all have one Father? |
+| Malachi 2, note on v7 | - **vv10–12 "one father… one God… married the daughter of a foreign god… whoever he may be"** — *bagad*, **break faith**, five times in vv10–16. *One father* is God, *Is He not your Father, who acquired you, who made you* (Deuteronomy 32:6). *To'evah*, **a detestable thing**. *Qodesh YHWH*, **the holy place of the LORD**, may also be **the holiness of the LORD**, Judah itself set apart. *Bat el nekhar*, **the daughter of a foreign god**, a woman who worships another god, as in Ezra's time, *the holy seed has mixed itself with the peoples of the lands* (Ezra 9:2). *Er ve-oneh*, word for word **one who wakes and one who answers**, is obscure; it seems to mean anyone at all. | - **v7 "he is the messenger of the LORD of hosts"** — *mal'akh*, **messenger**, is the prophet's own name: *Mal'akhi*, **My messenger**. The priests have failed at it, and in the next chapter the LORD says He will send another: *I am sending My messenger* (3:1). / - **vv10–12 "one Father… one God… married the daughter of a foreign god… whoever he may be"** — *bagad*, **break faith**, five times in vv10–16. *One Father* is God, *Is He not your Father, who acquired you, who made you* (Deuteronomy 32:6). *To'evah*, **a detestable thing**. *Qodesh YHWH*, **the holy place of the LORD**, may also be **the holiness of the LORD**, Judah itself set apart. *Bat el nekhar*, **the daughter of a foreign god**, a woman who worships another god, as in Ezra's time, *the holy seed has mixed itself with the peoples of the lands* (Ezra 9:2). *Er ve-oneh*, word for word **one who wakes and one who answers**, is obscure; it seems to mean anyone at all. |
+
+**Choices for you:** none new.
+
 ## Notes added: double meanings and lost connections, Malachi (Bible Main, 2026-12-24)
 
 **Request:** “provide INTERESTING notes about how the books translations may have alternate meanings … or connections that may be lost after translation (like Able and Vapor...)” (Andrew, 2026-12-24)

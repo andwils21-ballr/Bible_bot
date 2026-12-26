@@ -2,6 +2,16 @@
 
 Changes to chapters already rendered, newest at the top. Format: CLAUDE.md, section 5.
 
+## Spot-check loop, 1 Kings 5 (Bible 2, 6:03 PM CST, 2026-12-25)
+
+**Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. The kingdom breaks in two over what begins here, and no note said so. The word *satan* in v4 and the read form in v3 had no note.
+
+| Where | Before | After |
+|---|---|---|
+| 1 Kings 5, note on vv13–14 | - **v16 "three thousand three hundred"** — Chronicles has *three thousand six hundred* (2 Chronicles 2:18), and the Greek agrees with Chronicles. But each book also gives a second group of officers: *five hundred and fifty* (9:23) and *two hundred and fifty* (2 Chronicles 8:10). The totals are the same: 3,300 + 550 = 3,850 = 3,600 + 250. The text keeps the Hebrew. | - **vv3–4 "under the soles of his feet… there is no adversary"** — the Hebrew is written *his feet*, David's, as the Greek has it, and read aloud *my feet*, Solomon's. *Satan* is the word for **adversary**. Solomon has none now; when he turns from the LORD, the LORD raises up more than one (11:14, 23). / - **vv13–14 "forced labor from all Israel… Adoniram"** — what Samuel had warned that a king would do (1 Samuel 8:11–17), and Egypt's word for what it did to Israel, *chiefs of forced labor* (Exodus 1:11). When Solomon dies, this is the *heavy yoke* the tribes ask to have lightened, and it is the man over the forced labor whom they stone (1 Kings 12:4, 18). / - **v16 "three thousand three hundred"** — Chronicles has *three thousand six hundred* (2 Chronicles 2:18), and the Greek agrees with Chronicles. But each book also gives a second group of officers: *five hundred and fifty* (9:23) and *two hundred and fifty* (2 Chronicles 8:10). The totals are the same: 3,300 + 550 = 3,850 = 3,600 + 250. The text keeps the Hebrew. |
+
+**Choices for you:** none new.
+
 ## Spot-check loop, 1 Kings 6 (Bible 2, 1:17 PM CST, 2026-12-25)
 
 **Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. V27 had a house inside a house. The cube of v20 is the shape of the city in Revelation 21.

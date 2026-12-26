@@ -2,6 +2,18 @@
 
 Changes to chapters already rendered, newest at the top. Format: CLAUDE.md, section 5.
 
+## Spot-check loop, Proverbs 11 (Bible 2, 6:03 PM CST, 2026-12-25)
+
+**Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. *Moznei mirmah* is *false scales* in 20:23, Hosea and Amos, and was *a false balance* here.
+
+| Where | Before | After |
+|---|---|---|
+| Proverbs 11:1 | A false balance is detestable to the LORD, | False scales are detestable to the LORD, |
+| Proverbs 11, note on v4 | - **v7 "the expectation of wealth"** — *onim*, "wealth" or "strength"; others read "the expectation of the wicked." | - **v4 "righteousness delivers from death"** — *tsedaqah* is **righteousness**, and also what a righteous man gives away. Tobit has the saying in that sense: *charity delivers from death* (Tobit 4:10). What he keeps is no use to him on that day, and what he gave is. / - **v7 "the expectation of wealth"** — *onim*, "wealth" or "strength"; others read "the expectation of the wicked." |
+| Proverbs 24, note on vv33–34 | - **vv33–34** — the same as 6:10–11, and the English there is followed. Here ends Proverbs in the Ethiopian order; chapters 25–31 of the Hebrew form the next book, Reproof (*Tegsat*). | - **vv33–34** — the same as 6:10–11. Here ends Proverbs in the Ethiopian order; chapters 25–31 of the Hebrew form the next book, Reproof (*Tegsat*). |
+
+**Choices for you:** none new.
+
 ## Spot-check loop, Proverbs 20 (Bible 2, 5:50 PM CST, 2026-12-25)
 
 **Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. *Break out* into what? V11 can say the opposite of what the text has, and no note said so.
