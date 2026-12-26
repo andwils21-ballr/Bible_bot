@@ -2,6 +2,19 @@
 
 Changes to chapters already rendered, newest at the top. Format: CLAUDE.md, section 5.
 
+## Spot-check loop, 1 Meqabyan 14 (Bible 2, 6:23 PM CST, 2026-12-25)
+
+**Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. V3 was one sentence with *He* and *they* changing places four times. In v1 *drowned* hid the word *baptized*.
+
+| Where | Before | After |
+|---|---|---|
+| 1 Meqabyan 14:3 | **3** Noah made a covenant with God, that He would not destroy the earth again with the waters of the flood; and the sons of Noah, that they would not eat what has died or what is torn by beasts, and would not worship foreign gods besides God their Creator; and He, that He would be their God and would not destroy them suddenly for nothing, and would not withhold from them the rain of spring and autumn, and would give food in its season to man and beast, fruits and grass and plants; and they, that they would make their conduct good in all that God loves. | **3** Noah made a covenant with God. God would not destroy the earth again with the waters of the flood; and the sons of Noah would not eat what has died or what is torn by beasts, and would not worship foreign gods besides God their Creator. God would be their God; He would not destroy them suddenly for nothing or withhold from them the rain of spring and autumn, and He would give food in its season to man and beast, fruits and grass and plants. And the sons of Noah would make their conduct good in all that God loves. |
+| 1 Meqabyan 14, note on v20 | - **vv7–9 "Love the Lord your God… and love your neighbor as yourself"** — Deuteronomy 6:5 and Leviticus 19:18, the two that Jesus calls the great commandments (Matthew 22:37–39), joined here to the ten words (Exodus 20:13–17). | - **vv7–9 "Love the Lord your God… and love your neighbor as yourself"** — Deuteronomy 6:5 and Leviticus 19:18, the two that Jesus calls the great commandments (Matthew 22:37–39), joined here to the ten words (Exodus 20:13–17). / - **v20 "which eye has not seen and ear has not heard"** — Paul gives this line as Scripture, *as it is written* (1 Corinthians 2:9). Here it describes the garden prepared for the righteous. |
+| 1 Meqabyan 14:1 | He drowned the earth with the waters of the flood and washed it | He baptized the earth with the waters of the flood and washed it |
+| 1 Meqabyan 14, note on v1 | - **v2 "none but four souls"** — the Ge'ez has the digit *4*. Peter counts *eight souls… brought safely through water* (1 Peter 3:20): Noah, his wife, his three sons and their wives (Genesis 7:13). Four are Noah and his three sons. | - **v1 "He baptized the earth"** — *ʾaṭmaqā*, **He dipped it, He baptized it**, the word the Ge'ez church uses for baptism. Peter sets the flood and baptism side by side: Noah's family *were brought safely through water. Baptism, which corresponds to this, now saves you also* (1 Peter 3:20–21). / - **v2 "none but four souls"** — the Ge'ez has the digit *4*. Peter counts *eight souls… brought safely through water* (1 Peter 3:20): Noah, his wife, his three sons and their wives (Genesis 7:13). Four are Noah and his three sons. |
+
+**Choices for you:** none new.
+
 ## Spot-check loop, 1 Meqabyan 8 (Bible 2, 6:10 PM CST, 2026-12-25)
 
 **Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. The chapter quotes a psalm and Paul, and no note said so. In vv25–27 the *ear* and the *crop* had traded places.
