@@ -2,6 +2,18 @@
 
 Changes to chapters already rendered, filed under the book the request started in (a word decision can reach into other books; its table lists every verse). Newest at the top. Each entry: the request, the options, and a `Where | Before | After` table.
 
+## Spot-check loop, Judges 15 (Bible 2, 4:40 AM CST, 2026-12-26)
+
+**Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. The Philistines seemed to answer their own question. Samson's wife dies the death she was threatened with, and no note said so.
+
+| Where | Before | After |
+|---|---|---|
+| Judges 15:6 | The Philistines said, "Who did this?" They said, "Samson, | The Philistines said, "Who did this?" They were told, "Samson, |
+| Judges 15, note on v6 | - **v8 "a great slaughter"** — the Hebrew is *shoq al yarekh*, **leg on thigh**, an expression found only here. It is thought to describe a thorough, merciless blow, but nothing else in the Bible fixes its sense. The Greek is literal, *leg upon thigh*. | - **v6 "burned her and her father with fire"** — the very death she had given up Samson's secret to escape: *we will burn you and your father's house with fire* (14:15). / - **v8 "a great slaughter"** — the Hebrew is *shoq al yarekh*, **leg on thigh**, an expression found only here. It is thought to describe a thorough, merciless blow, but nothing else in the Bible fixes its sense. The Greek is literal, *leg upon thigh*. |
+| Judges 16, note on v13 | *into the wall* is not in v14 and is left out. | *into the wall* is not in the Hebrew of v14 and is left out. |
+
+**Choices for you:** none new.
+
 ## Spot-check loop, Judges 21 (Bible 2, 6:40 PM CST, 2026-12-25)
 
 **Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. In 21:14 *they gave them* did not say who gave. The verbs of vv20–21 are an ambush, and no note said so.

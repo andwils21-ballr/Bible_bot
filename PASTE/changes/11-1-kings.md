@@ -2,6 +2,17 @@
 
 Changes to chapters already rendered, newest at the top. Format: CLAUDE.md, section 5.
 
+## Spot-check loop, 1 Kings 1 (Bible 2, 4:40 AM CST, 2026-12-26)
+
+**Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. Adonijah begins the way Absalom began, and David does what only the LORD had done; no note said so. *Now therefore* (2:9) is not on the spec's list for *ve-attah*.
+
+| Where | Before | After |
+|---|---|---|
+| 1 Kings 1, notes on vv5 and 35 | - **vv13, 17, 30 "Solomon your son will reign after me"** — David's oath to Bathsheba is not recorded before this chapter. The earlier text says only that *the LORD loved him* and named him Jedidiah (2 Samuel 12:24–25). | - **v5 "fifty men to run before him"** — the way Absalom began: *Absalom got himself a chariot and horses, and fifty men to run before him* (2 Samuel 15:1). Adonijah *was born next after Absalom* (v6), and he follows him. / - **vv13, 17, 30 "Solomon your son will reign after me"** — David's oath to Bathsheba is not recorded before this chapter. The earlier text says only that *the LORD loved him* and named him Jedidiah (2 Samuel 12:24–25). / - **v35 "I have appointed him to be leader"** — *nagid*. In Samuel it is always the LORD who appoints the *nagid*, with this same verb (1 Samuel 13:14; 25:30; 2 Samuel 6:21). Here for the first time a king does it. |
+| 1 Kings 2:9 | Now therefore do not hold him guiltless, | But now do not hold him guiltless, |
+
+**Choices for you:** none new.
+
 ## Spot-check loop, 1 Kings 9 (Bible 2, 6:33 PM CST, 2026-12-25)
 
 **Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. The sentence broke in two after *Because*.

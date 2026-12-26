@@ -2,6 +2,17 @@
 
 Changes to chapters already rendered, filed under the book the request started in (a word decision can reach into other books; its table lists every verse). Newest at the top. Each entry: the request, the options, and a `Where | Before | After` table.
 
+## Spot-check loop, Joshua 21 (Bible 2, 4:40 AM CST, 2026-12-26)
+
+**Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. Bezer lacked its title, and the Levites' *cities* (14:4) are *towns* everywhere else.
+
+| Where | Before | After |
+|---|---|---|
+| Joshua 21, note on v36 | - **vv43–45 "Not one word failed"** — *lo nafal davar*, **not a word fell** to the ground. The conquest summary ends in praise: *It all came to pass*. Joshua will say the same in 23:14, *not one word has failed*, and yet in 23:4–5 he speaks of *these nations that remain*: the promise is kept, and what remains is Israel's part. | - **v36 "Bezer"** — the sixth town of refuge (20:8). The Hebrew gives the other five that title here and leaves it off Bezer; the Greek has it. / - **vv43–45 "Not one word failed"** — *lo nafal davar*, **not a word fell** to the ground. The conquest summary ends in praise: *It all came to pass*. Joshua will say the same in 23:14, *not one word has failed*, and yet in 23:4–5 he speaks of *these nations that remain*: the promise is kept, and what remains is Israel's part. |
+| Joshua 14:4 | except cities to live in, | except towns to live in, |
+
+**Choices for you:** none new.
+
 ## Spot-check loop, Joshua 8 (Bible 2, 6:28 PM CST, 2026-12-25)
 
 **Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. V22 had *them*, *they* and *they* for two armies. Joshua's hand is Moses' hand.

@@ -2,6 +2,16 @@
 
 Changes to chapters already rendered, filed under the book the request started in (a word decision can reach into other books; its table lists every verse). Newest at the top. Each entry: the request, the options, and a `Where | Before | After` table.
 
+## Spot-check loop, Acts 10 (Bible 2, 4:40 AM CST, 2026-12-26)
+
+**Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. *Now therefore* for *nyn oun*.
+
+| Where | Before | After |
+|---|---|---|
+| Acts 10:33 | Now therefore we are all here | So now we are all here |
+
+**Choices for you:** none new.
+
 ## Spot-check loop, Acts 8 (Bible 2, 6:49 PM CST, 2026-12-25)
 
 **Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. The Greek is *into the name*, as at 19:5 and Matthew 28:19.

@@ -2,6 +2,16 @@
 
 Changes to chapters already rendered, newest at the top. Format: CLAUDE.md, section 5.
 
+## Spot-check loop, 2 Samuel 12 (Bible 2, 4:40 AM CST, 2026-12-26)
+
+**Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. *Now therefore* is not on the spec's list for *ve-attah*.
+
+| Where | Before | After |
+|---|---|---|
+| 2 Samuel 12:10 | Now therefore the sword shall never | So now the sword shall never |
+
+**Choices for you:** none new.
+
 ## Spot-check loop, 2 Samuel 14 (Bible 2, 4:31 AM CST, 2026-12-26)
 
 **Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. The woman's story is Cain and Abel. V1 has two honest readings, tied to 13:39.

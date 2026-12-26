@@ -2,6 +2,16 @@
 
 Changes to chapters already rendered, newest at the top. Format: CLAUDE.md, section 5.
 
+## Spot-check loop, 2 Kings 1 (Bible 2, 4:40 AM CST, 2026-12-26)
+
+**Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. *Now therefore* for *ve-lakhen*, **therefore**.
+
+| Where | Before | After |
+|---|---|---|
+| 2 Kings 1:4 | Now therefore this is what the LORD says: | Therefore this is what the LORD says: |
+
+**Choices for you:** none new.
+
 ## Spot-check loop, 2 Kings 16 (Bible 2, 6:46 PM CST, 2026-12-25)
 
 **Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. Ahaz gives the Assyrian the two names God gave to David's house, and builds from a new *pattern*; no note said so.

@@ -2,6 +2,15 @@
 
 Reports on newly rendered chapters, newest at the top. Format: CLAUDE.md, section 5.
 
+## Spot-check loop, Sirach 37 (Bible 2, 2026-12-26)
+
+**Choices for you:**
+
+- **37:16, *archē pantos ergou logos***
+  - (a) **Reason is the beginning of every work** (now): think before you act.
+  - (b) **The beginning of every work is a word**: the sentence sounds like John 1:1, *In the beginning was the Word*, and it leads to v18, where *the tongue* rules over life and death.
+  - Recommend (b): the English reader can hear John, as a Greek reader would, and the note can still say that *logos* is also *reason*.
+
 ## Sirach 49–51 — rendered 2026-10-09, 12:51 PM CDT (Sirach complete)
 
 **Source:** Greek (Swete). Verse numbers match the KJV in all three chapters. Headings in the Greek text: *Prayer of Jesus son of Sirach* (51:1), in italics where it stands.

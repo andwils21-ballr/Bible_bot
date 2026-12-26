@@ -2,6 +2,16 @@
 
 Changes to chapters already rendered, newest at the top. Format: CLAUDE.md, section 5.
 
+## Spot-check loop, Sirach 37 (Bible 2, 4:40 AM CST, 2026-12-26)
+
+**Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. V16 is John 1:1 in small, and no note said so.
+
+| Where | Before | After |
+|---|---|---|
+| Sirach 37, note on v16 | ## Notes | ## Notes / - **v16 "Reason is the beginning of every work"** — *archē pantos ergou logos*. The two words John sets side by side, *In the beginning was the Word* (John 1:1), stand here in a plain proverb: before anything is made there is a *logos*, a word, a thought, a reason. / - **v28 "not everything is good for everyone"** — *ou panta pasin sympherei*. Paul has nearly the same words, *not all things are good for me* (1 Corinthians 6:12), and there too the subject is food and the stomach. |
+
+**Choices for you:** in `PASTE/renders/33-sirach.md`.
+
 ## Spot-check loop, Sirach 36, 47 (Bible 2, 4:35 AM CST, 2026-12-26)
 
 **Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. Solomon is judged by the king's law of Deuteronomy 17, and the wife is praised in the words of Genesis 2; no note said so. *Him* in 47:12 is David.
