@@ -2,6 +2,16 @@
 
 Changes to chapters already rendered, newest at the top. Format: CLAUDE.md, section 5.
 
+## Spot-check loop, Daniel 14 (Bible 2, 12:36 PM CST, 2026-12-26)
+
+**Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. The king's two cries are the point of the story, and no note said so.
+
+| Where | Before | After |
+|---|---|---|
+| Daniel 14, notes on vv18, 41 and v36 | - **v1 "King Astyages… Cyrus the Persian"** — this chapter, like chapter 13, has no Hebrew or Aramaic; the text is Theodotion's Greek. The Old Greek opens differently: *From the prophecy of Habakkuk son of Joshua, of the tribe of Levi. There was a man, a priest, whose name was Daniel son of Abal, a companion of the king of Babylon*. The king there is not named. | - **v1 "King Astyages… Cyrus the Persian"** — this chapter, like chapter 13, has no Hebrew or Aramaic; the text is Theodotion's Greek. The Old Greek opens differently: *From the prophecy of Habakkuk son of Joshua, of the tribe of Levi. There was a man, a priest, whose name was Daniel son of Abal, a companion of the king of Babylon*. The king there is not named. / - **vv18, 41 "You are great, O Bel… You are great, O Lord"** — the king cries the same words twice, *megas ei*, first to the idol and at the end to God. Bel seemed *a living god* because he ate (v6); the living God is the One who feeds His servant among the lions. / - **v36 "by the hair of his head"** — so Ezekiel was carried from Babylonia to Jerusalem, *by a lock of my head* (Ezekiel 8:3); Habakkuk makes the journey the other way. *Pneuma*, **spirit**, is also **wind** and **breath**: *with the rushing of his wind*. |
+
+**Choices for you:** none new.
+
 ## Spot-check loop, Daniel 6 (Bible 2, 12:35 PM CST, 2026-12-26)
 
 **Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. V10 answers Solomon's prayer, and v28 has a second honest reading. In chapter 2 a quotation mark opened twice in one speech; in 3:96 *his house* did not fit *any people*.

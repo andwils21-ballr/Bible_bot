@@ -2,6 +2,17 @@
 
 Changes to chapters already rendered, newest at the top. Format: CLAUDE.md, section 5.
 
+## Spot-check loop, Sirach 42 (Bible 2, 12:36 PM CST, 2026-12-26)
+
+**Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. V8 hung in the air after v7 had broken off the list.
+
+| Where | Before | After |
+|---|---|---|
+| Sirach 42:8 | of correcting the senseless and the fool, / and the very old man who quarrels | Do not be ashamed to correct the senseless and the fool, / or the very old man who quarrels |
+| Sirach 42, note on v14 | - **v14 "Better is a man's wickedness than a woman's doing good"** — *kreissōn ponēria andros ē agathopoios gynē*, as the Greek has it. The same book praises the good wife (26:1–4, 13–18; 36:22–24). | - **v14 "Better is a man's wickedness than a woman's doing good"** — *kreissōn ponēria andros ē agathopoios gynē*, as the Greek has it. The same book praises the good wife (26:1–4, 13–18; 36:22–24). The second line can also narrow the first: **than a woman doing good, a woman who brings shame and disgrace**. |
+
+**Choices for you:** none new.
+
 ## Spot-check loop, Sirach 30 (Bible 2, 6:24 AM CST, 2026-12-26)
 
 **Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. V7 is obscure as printed, and the same letters have a plainer reading.

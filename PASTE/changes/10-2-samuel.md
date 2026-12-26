@@ -2,6 +2,17 @@
 
 Changes to chapters already rendered, newest at the top. Format: CLAUDE.md, section 5.
 
+## Spot-check loop, 2 Samuel 1 (Bible 2, 12:36 PM CST, 2026-12-26)
+
+**Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. 1:18 has a second honest reading. In 2:14 Joab answers Abner in Abner's own word.
+
+| Where | Before | After |
+|---|---|---|
+| 2 Samuel 1, note on v18 | - **v18 "The Bow… the Book of Jashar"** — *qeshet*, **bow**, standing alone; the song is known by the weapon of Jonathan (v22). | - **v18 "The Bow… the Book of Jashar"** — *qeshet*, **bow**, standing alone; the song is known by the weapon of Jonathan (v22). It can also be read **that the sons of Judah should be taught the bow**: Saul had fallen to archers (1 Samuel 31:3). |
+| 2 Samuel 2:14 | Joab said, "Let them arise." | Joab said, "Let them get up." |
+
+**Choices for you:** none new.
+
 ## Spot-check loop, 2 Samuel 19 (Bible 2, 12:35 PM CST, 2026-12-26)
 
 **Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. *Let not* is old English. The note on the ford was a detail; the word in v22 matters to the whole Bible.
