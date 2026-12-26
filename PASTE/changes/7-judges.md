@@ -2,6 +2,18 @@
 
 Changes to chapters already rendered, filed under the book the request started in (a word decision can reach into other books; its table lists every verse). Newest at the top. Each entry: the request, the options, and a `Where | Before | After` table.
 
+## Spot-check loop, Judges 14 (Bible 2, 6:17 PM CST, 2026-12-25)
+
+**Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. *He* in v4 can be Samson, and the note had not said so. His wife's trick is Delilah's.
+
+| Where | Before | After |
+|---|---|---|
+| Judges 14, note on v4 | and it is the LORD who is seeking it. The Greek has *vengeance*. | and the text takes it that the LORD is seeking it. The Hebrew has only *he*, which can also be Samson: then the marriage was his own pretext for a quarrel. The Greek has *vengeance*. |
+| Judges 14, note on vv15–17 | - **v18 "before the sun went down"** — *be-terem yavo ha-charsah*. *Charsah* is found only here; *cheres* is a rare word for the sun (Job 9:7), and the traditional reading is sunset. The Greek has *before the sun rose*. The sentence gives the answer just before the time is up. | - **vv15–17 "Coax your husband… because she pressed him hard"** — both lines come back with Delilah: the lords of the Philistines tell her to *coax him* (16:5), and he gives way *because she pressed him hard* (16:16). The riddle is a small rehearsal of the end. / - **v18 "before the sun went down"** — *be-terem yavo ha-charsah*. *Charsah* is found only here; *cheres* is a rare word for the sun (Job 9:7), and the traditional reading is sunset. The Greek has *before the sun rose*. The sentence gives the answer just before the time is up. |
+| Judges 15, note on v19 | *En-hakkore*, **spring of the caller**, is named for what he did in v18: *va-yiqra*, he called. | (cut) |
+
+**Choices for you:** none new.
+
 ## Spot-check loop, Judges 9 (Bible 2, 6:17 PM CST, 2026-12-25)
 
 **Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. In v29 Abimelech is not there to hear; Gaal is boasting. In v40 *he* and *him* were each two men. A people called by its ancestor is named as a people (spec, readability item 5).

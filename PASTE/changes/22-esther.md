@@ -2,6 +2,20 @@
 
 Changes to chapters already rendered, newest at the top. Format: CLAUDE.md, section 5.
 
+## Spot-check loop, Esther 2 (Bible 2, 6:17 PM CST, 2026-12-25)
+
+**Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. Vv12–13 were one sentence that lost its way. In v15 *who had taken her* could be Abihail. *Who* in v6 is a real question.
+
+| Where | Before | After |
+|---|---|---|
+| Esther 2:12 | **12** When each young woman's turn came to go in to King Ahasuerus, after twelve months under the rule for the women, for so the days of their beautifying were completed, six months with oil of myrrh and six months with spices and the cosmetics of the women, | **12** Each young woman's turn came to go in to King Ahasuerus after twelve months under the rule for the women, for that was how long their beautifying took: six months with oil of myrrh, and six months with spices and the cosmetics of the women. |
+| Esther 2:13 | this was how the young woman went in to the king: whatever | This was how the young woman went in to the king: whatever |
+| Esther 2:15 | for Esther daughter of Abihail, the uncle of Mordecai, who had taken her as his own daughter, to go in | for Esther, the daughter of Mordecai's uncle Abihail, whom Mordecai had taken as his own daughter, to go in |
+| Esther 2:4 | The young woman who pleases the king, let her be queen in place of Vashti." | Let the young woman who pleases the king be queen in place of Vashti." |
+| Esther 2, note on v5 | - **v5 "Mordecai son of Jair, son of Shimei, son of Kish, a Benjaminite"** — *ish yemini*. Kish is the name of Saul's father, *a Benjaminite* (1 Samuel 9:1), and Shimei the name of the man *of the clan of the house of Saul* who cursed David as he fled (2 Samuel 16:5). The next chapter names Mordecai's enemy *the Agagite* (3:1). | - **v5 "Mordecai son of Jair, son of Shimei, son of Kish, a Benjaminite"** — *ish yemini*. Kish is the name of Saul's father, *a Benjaminite* (1 Samuel 9:1), and Shimei the name of the man *of the clan of the house of Saul* who cursed David as he fled (2 Samuel 16:5). The next chapter names Mordecai's enemy *the Agagite* (3:1). *Who had been carried into exile* (v6) can be Mordecai or Kish. Jeconiah was taken long before the time of Ahasuerus, who reigned after Cyrus (Ezra 4:5–6), so if it is Mordecai he is a very old man. |
+
+**Choices for you:** none new.
+
 ## Notes: quotations brought up to date, Esther (Bible Main, 2026-12-24)
 
 **Request:** part of Andrew's request of 2026-12-24 on the notes. Every note in the canon that quotes another verse was compared with the verse as it reads now. Only notes were changed; no verse was changed.

@@ -2,6 +2,17 @@
 
 Changes to chapters already rendered, newest at the top. Format: CLAUDE.md, section 5.
 
+## Spot-check loop, Sirach 12 (Bible 2, 6:17 PM CST, 2026-12-25)
+
+**Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. V11 did not say what the Greek says.
+
+| Where | Before | After |
+|---|---|---|
+| Sirach 12:11 | and you will know that his rust has not been wiped away for good. | and you will know that it has not rusted through. |
+| Sirach 12, note on v8 | - **vv4–7 "do not give to the ungodly; hold back his bread"** — counsel of caution, and hard beside Reproof 1:21 (Proverbs 25:21), *If your enemy is hungry, give him bread to eat*, which Paul quotes (Romans 12:20), and Jesus' *love your enemies, and do good* (Luke 6:35). Sirach speaks of feeding a man who will use the gift against you; the Proverb, of answering hatred with bread. | - **vv4–7 "do not give to the ungodly; hold back his bread"** — counsel of caution, and hard beside Reproof 1:21 (Proverbs 25:21), *If your enemy is hungry, give him bread to eat*, which Paul quotes (Romans 12:20), and Jesus' *love your enemies, and do good* (Luke 6:35). Sirach speaks of feeding a man who will use the gift against you; the Proverb, of answering hatred with bread. / - **v8 "A friend is not proved in prosperity"** — *ouk ekdikēthēsetai*. The verb is **to do justice**, so it is **avenge**, **punish** or **vindicate**: a friend is not shown to be a true one while all goes well. |
+
+**Choices for you:** none new.
+
 ## Spot-check loop, Sirach 45 (Bible 2, 5:51 PM CST, 2026-12-25)
 
 **Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. The covenant with Phinehas rests on a story the chapter does not tell. *Tokens of truth* (v10) hides the Urim and Thummim, and v22 changes who is spoken to.

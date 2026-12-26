@@ -2,6 +2,22 @@
 
 Changes to chapters already rendered, filed under the book the request started in (a word decision can reach into other books; its table lists every verse). Newest at the top. Each entry: the request, the options, and a `Where | Before | After` table.
 
+## Spot-check loop, Deuteronomy 13 (Bible 2, 6:17 PM CST, 2026-12-25)
+
+**Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. Jesus and Paul both take up this chapter, and no note said so. *After other gods* is answered by *after the LORD*, so both now have *go*. *The wife of your embrace* was stiff.
+
+| Where | Before | After |
+|---|---|---|
+| Deuteronomy 13, note on vv1–3 | - **vv1–3 the sign that comes true** — a true sign does not make a true prophet. The test is not what he can do but where he leads: *after other gods*. A fulfilled wonder is itself called a test, from God. | - **vv1–3 the sign that comes true** — a true sign does not make a true prophet. The test is not what he can do but where he leads: *after other gods*. A fulfilled wonder is itself called a test, from God. Jesus gives the same warning: *false messiahs and false prophets will arise and perform great signs and wonders* (Matthew 24:24). |
+| Deuteronomy 13, note on v5 | - **v5 "So you shall purge the evil from among you"** — *u-vi'arta ha-ra mi-qirbekha*, **you shall burn out the evil**. *Bi'er* is the verb of fire consuming. The formula returns nine times in Deuteronomy's laws, from here to 24:7. | - **v5 "So you shall purge the evil from among you"** — *u-vi'arta ha-ra mi-qirbekha*, **you shall burn out the evil**. *Bi'er* is the verb of fire consuming. The formula returns nine times in Deuteronomy's laws, from here to 24:7. *Ha-ra* is **the evil** and also **the evil man**; the Greek has *the evil man*. Paul ends with these words when he tells Corinth to put a man out of the church (1 Corinthians 5:13). / - **v9 "You shall surely kill him"** — the Greek has *you shall surely report him*, which puts a hearing before the stoning, as in 17:4–7. |
+| Deuteronomy 13:4 | After the LORD your God you shall walk, and | After the LORD your God you shall go, and |
+| Deuteronomy 13:6 | or the wife of your embrace, | or the wife you hold in your arms, |
+| Deuteronomy 28:54 | the wife of his embrace | the wife he holds in his arms |
+| Deuteronomy 28:56 | the husband of her embrace | the husband she holds in her arms |
+| 1 Chronicles 27, note on v4 | is a Benjamite of | is a Benjaminite of |
+
+**Choices for you:** none new.
+
 ## Spot-check loop, Deuteronomy 20 (Bible 2, 6:10 PM CST, 2026-12-25)
 
 **Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. *Eat the spoil* sounds strange of clothes and silver. The four men sent home are the guests of Luke 14 and the frightened men of Judges 7.
