@@ -2,6 +2,18 @@
 
 Changes to chapters already rendered, newest at the top. Format: CLAUDE.md, section 5.
 
+## Spot-check loop, Judith 6 (Bible 2, 5:43 AM CST, 2026-12-26)
+
+**Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. The Greek of v4 is *horia*, *territory*, not *mountains*. *And to all the sons of Moab* was left out; the Greek here has it in v2, where it does not fit the sentence, so it stands in v1, where Holofernes is said to be speaking.
+
+| Where | Before | After |
+|---|---|---|
+| Judith 6:4 | We will burn them up in their own land. Their mountains will be drunk with their blood, | We will burn them up where they are. Their territory will be drunk with their blood, |
+| Judith 6:1 | said to Achior in front of the whole crowd of foreigners, | said to Achior and to all the sons of Moab, in front of the whole crowd of foreigners, |
+| Judith 6, note on v5 | - **v2 "Who is God except Nebuchadnezzar?"** — the book's question, asked outright. The words echo the psalm, *For who is God but the LORD?* (Psalm 18:31), with a king's name put in the LORD's place. | - **v2 "Who is God except Nebuchadnezzar?"** — the book's question, asked outright. The words echo the psalm, *For who is God but the LORD?* (Psalm 18:31), with a king's name put in the LORD's place. / - **v5 "you will not see my face again"** — until the vengeance, he says. The next time Achior sees that face it is in Bethulia: *the head of Holofernes in the hand of one of the men*, and he faints (14:6). |
+
+**Choices for you:** none new.
+
 ## Spot-check loop, Judith 13 (Bible 2, 2:45 AM CST, 2026-12-25)
 
 **Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. The answer to her prayer in 9:10, and the words Elizabeth says to Mary, had no note.

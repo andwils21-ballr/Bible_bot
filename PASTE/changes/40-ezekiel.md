@@ -2,6 +2,17 @@
 
 Changes to chapters already rendered, newest at the top. Format: CLAUDE.md, section 5.
 
+## Spot-check loop, Ezekiel 36 (Bible 2, 5:43 AM CST, 2026-12-26)
+
+**Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. God opens the door He had closed in 14:3 and 20:3, 31, with the same word, and no note said so. The note on v5 was a point of grammar.
+
+| Where | Before | After |
+|---|---|---|
+| Ezekiel 36, note on v5 | - **v5 "to take its pastureland as plunder"** — *le-ma'an migrashah la-vaz*, a phrase whose grammar is unclear; *migrash* is the open pasture around a town. The Greek reads it as a purpose, *to destroy in plunder*. / | (cut) |
+| Ezekiel 36, note on vv9 and 37 | - **vv26–27 "a new heart… My Spirit within you"** — twice before, the book has spoken of this. In 11:19 God promised *one heart* and *a new spirit*, *a heart of flesh* for *the heart of stone*; in 18:31 He commanded it: *make yourselves a new heart and a new spirit*. Here He gives it, and with it His own Spirit, so that the statutes are kept from the inside. *Heart of flesh* is *kardian sarkinēn* in the Greek, the phrase Paul uses for the tablets the Spirit writes on (2 Corinthians 3:3). | - **vv26–27 "a new heart… My Spirit within you"** — twice before, the book has spoken of this. In 11:19 God promised *one heart* and *a new spirit*, *a heart of flesh* for *the heart of stone*; in 18:31 He commanded it: *make yourselves a new heart and a new spirit*. Here He gives it, and with it His own Spirit, so that the statutes are kept from the inside. *Heart of flesh* is *kardian sarkinēn* in the Greek, the phrase Paul uses for the tablets the Spirit writes on (2 Corinthians 3:3). / - **vv9, 37 "I am for you… I will let the house of Israel ask of Me"** — two hard sayings turned round. *Hineni aleikhem*, **here I am toward you**, is what God said to the false prophets and, a chapter ago, to Mount Seir, where it means *I am against you* (13:8; 35:3); the same words now promise good. *Iddaresh*, **I will let Myself be asked**. Three times God had refused the elders with this very word, *I will not let Myself be consulted by you* (20:3, 31; also 14:3). Now the door is open again. |
+
+**Choices for you:** none new.
+
 ## Spot-check loop, Ezekiel 20 (Bible 2, 5:15 AM CST, 2026-12-26)
 
 **Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. *Gadaf* is *revile* elsewhere (Isaiah 37:6; Numbers 15:30).

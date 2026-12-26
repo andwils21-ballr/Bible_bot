@@ -2,6 +2,18 @@
 
 Changes to chapters already rendered, filed under the book the request started in (a word decision can reach into other books; its table lists every verse). Newest at the top. Each entry: the request, the options, and a `Where | Before | After` table.
 
+## Spot-check loop, Joshua 24 (Bible 2, 5:43 AM CST, 2026-12-26)
+
+**Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. *In its midst* is on the banned list. The note on v15 said only what the verse says. 23:1 opens Joshua's last days with *va-yehi*.
+
+| Where | Before | After |
+|---|---|---|
+| Joshua 24:5 | I struck Egypt with what I did in its midst, | I struck Egypt with what I did among them, |
+| Joshua 24, note on v15 | - **v15 "as for me and my house, we will serve the LORD"** — the choice is put to the people, but Joshua has already made his. / | (cut) |
+| Joshua 23:1 | **1** A long time afterward, | **1** And it came to pass a long time afterward, |
+
+**Choices for you:** none new.
+
 ## Spot-check loop, Joshua 6 (Bible 2, 5:36 AM CST, 2026-12-26)
 
 **Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. The horns have the name of the jubilee, and the note only counted sevens.
