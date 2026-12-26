@@ -2,6 +2,16 @@
 
 Changes to chapters already rendered, filed under the book the request started in (a word decision can reach into other books; its table lists every verse). Newest at the top. Each entry: the request, the options, and a `Where | Before | After` table.
 
+## Spot-check loop, Deuteronomy 18 (Bible 2, 12:55 PM CST, 2026-12-26)
+
+**Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. *A prophet* has two honest readings.
+
+| Where | Before | After |
+|---|---|---|
+| Deuteronomy 18, note on v15 | Israel will have a prophet. Peter | Israel will have a prophet. *A prophet* can be one in every generation, as vv20–22 suppose, or one who is to come. Peter |
+
+**Choices for you:** none new.
+
 ## Spot-check loop, Deuteronomy 17 (Bible 2, 12:53 PM CST, 2026-12-26)
 
 **Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. *Any bad thing*, *between blood and blood* and *between mark and mark* are the Hebrew word for word, and a reader has to decode them.

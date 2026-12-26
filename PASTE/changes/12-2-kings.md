@@ -2,6 +2,19 @@
 
 Changes to chapters already rendered, newest at the top. Format: CLAUDE.md, section 5.
 
+## Spot-check loop, 2 Kings 7 (Bible 2, 12:55 PM CST, 2026-12-26)
+
+**Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. *He* in v2 is Elisha. *Arubbot* is *lattices* in Genesis 7:11, 8:2 and Isaiah 24:18, and Malachi 3:10 had *windows*, which hid the link with the flood. The note at 6:32–33 left out what 7:17 says.
+
+| Where | Before | After |
+|---|---|---|
+| 2 Kings 7:2 | could this happen?" He said, "You shall see it with your own eyes, but you shall not eat of it." / ## Four | could this happen?" Elisha said, "You shall see it with your own eyes, but you shall not eat of it." / ## Four |
+| 2 Kings 7, notes on vv2 and 9 | - **v13 "which remain in the city — they are like all the multitude of Israel that have already perished"** — the Hebrew repeats *which remain in it, they are like all the multitude of Israel*, a clause written twice; the Greek has it once, and so does the text. | - **v2 "lattices in the heavens"** — *arubbot*, the openings that let down the flood (Genesis 7:11), and the ones the LORD promises to open to *pour out for you a blessing* (Malachi 3:10). / - **v9 "a day of good news"** — *besorah*, in the Greek *euangelias*, the word of the *good news* of the Gospels. The first to have it, and to see that it cannot be kept, are four men the Law put *outside the camp* (Leviticus 13:46). / - **v13 "which remain in the city — they are like all the multitude of Israel that have already perished"** — the Hebrew repeats *which remain in it, they are like all the multitude of Israel*, a clause written twice; the Greek has it once, and so does the text. |
+| 2 Kings 6, note on vv32–33 | The Hebrew and the Greek both have *messenger*, and the text keeps it. | At 7:17 the Hebrew has *when the king came down to him*, and the Greek *the messenger*. Here both have *messenger*, and the text keeps it. |
+| Malachi 3:10 | open for you the windows of the heavens and pour out | open for you the lattices of the heavens and pour out |
+
+**Choices for you:** none new.
+
 ## Spot-check loop, 2 Kings 18 (Bible 2, 6:31 AM CST, 2026-12-26)
 
 **Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. The enemy's offer is made of the LORD's own promises, and no note said so. *Doomed* in v27 is not in the Hebrew, and the spec keeps that word for *cherem*.

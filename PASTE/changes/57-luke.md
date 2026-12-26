@@ -2,6 +2,18 @@
 
 Changes to chapters already rendered, newest at the top. Format: CLAUDE.md, section 5.
 
+## Spot-check loop, Luke 3 (Bible 2, 12:55 PM CST, 2026-12-26)
+
+**Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. *When He began* did not say what. The list of name forms explained the translating. V23 has a second honest reading.
+
+| Where | Before | After |
+|---|---|---|
+| Luke 3:23 | was about thirty years old when He began. He was | was about thirty years old when He began His work. He was |
+| Luke 3, note on vv23–38 | The names are given in the forms already used where the same man is meant: *Arpachshad*, *Shelah*, *Peleg*, *Reu*, *Serug* (Genesis 11:10–24), *Kenan*, *Mahalalel*, *Jared*, *Methuselah* (Genesis 5:9–25), *Nahshon*, *Salmon*, *Boaz*, *Obed* (Ruth 4:20–22). | (cut) |
+| Luke 3, note on vv23–38, the other reading | Luke has told of the virgin birth (1:34–35). | Luke has told of the virgin birth (1:34–35). The Greek can also be read with *as was supposed, of Joseph* as an aside, which makes Heli Jesus' own forefather, through Mary. |
+
+**Choices for you:** none new.
+
 ## Spot-check loop, Luke 21 (Bible 2, 12:43 PM CST, 2026-12-26)
 
 **Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. V15 is God's promise to Moses, and vv16 and 18 seem to contradict each other.

@@ -2,6 +2,16 @@
 
 Changes to chapters already rendered, newest at the top. Format: CLAUDE.md, section 5.
 
+## Spot-check loop, Numbers 24 (Bible 2, 12:55 PM CST, 2026-12-26)
+
+**Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. A reader would not know that *Sheth* can be Seth.
+
+| Where | Before | After |
+|---|---|---|
+| Numbers 24, note on v17 | The Greek has *a man shall rise out of Israel*. | *Shet* is also the name **Seth**, the son of Adam from whom all people come. The Greek has *a man shall rise out of Israel*. |
+
+**Choices for you:** none new.
+
 ## Spot-check loop, Numbers 33 (Bible 2, 6:44 AM CST, 2026-12-26)
 
 **Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. *Under the hand of* was the Hebrew idiom; *against their gods* is the wording of the promise in Exodus 12:12. The rest are fixed terms found out of step elsewhere: *closing assembly* for the eighth day of Booths, *guest*, *peace offerings*.
