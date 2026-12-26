@@ -2,6 +2,16 @@
 
 Changes to chapters already rendered, newest at the top. Format: CLAUDE.md, section 5.
 
+## Spot-check loop, Luke 5 (Bible 2, 6:19 AM CST, 2026-12-26)
+
+**Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. *Catching* is *catching alive*, and the bridegroom is God's own name in the prophets; no note said either.
+
+| Where | Before | After |
+|---|---|---|
+| Luke 5, notes on vv10 and 34 | - **vv12–13 "full of leprosy… be made clean"** — *lepra* is the Greek Bible's word for *tsara'at*, the **blight** of Leviticus 13–14, not the disease called leprosy today. It made a man unclean, and whoever touched him. Jesus touches him, and it is the man who changes. | - **v10 "you will be catching people"** — *zōgrōn*, **catching alive**, from *zōos*, **alive**, and the root of *agra*, the *catch* of vv4 and 9. The fish were caught to die; people will be caught to live. / - **vv12–13 "full of leprosy… be made clean"** — *lepra* is the Greek Bible's word for *tsara'at*, the **blight** of Leviticus 13–14, not the disease called leprosy today. It made a man unclean, and whoever touched him. Jesus touches him, and it is the man who changes. / - **vv34–35 "while the bridegroom is with them"** — in the prophets the bridegroom of Israel is God: *as the bridegroom rejoices over the bride, so your God will rejoice over you* (Isaiah 62:5). Jesus takes the place for Himself, and says that He will be *taken away*. |
+
+**Choices for you:** none new.
+
 ## Spot-check loop, Luke 1 (Bible 2, 5:23 AM CST, 2026-12-26)
 
 **Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. Gabriel answers Mary with the LORD's own words about Sarah, and no note said so. The note on vv1–4 was a list of words. Luke 2:14 was explained twice.

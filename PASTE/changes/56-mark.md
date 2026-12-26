@@ -2,6 +2,17 @@
 
 Changes to chapters already rendered, newest at the top. Format: CLAUDE.md, section 5.
 
+## Spot-check loop, Mark 15 (Bible 2, 6:19 AM CST, 2026-12-26)
+
+**Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. The name *Barabbas* means something here, and no note said so. V27 answers the request of James and John.
+
+| Where | Before | After |
+|---|---|---|
+| Mark 15, note on v7 | - **vv21–27 "Simon of Cyrene, the father of Alexander and Rufus… wine mixed with myrrh… casting lots… the third hour"** — only Mark names Simon's sons. *Esmyrnismenon oinon*, **wine mixed with myrrh**; Matthew has *gall* (Matthew 27:34). The lots are the psalm's, *they divide my garments among them, and for my clothing they cast lots* (Psalm 22:18). v28 is not in the edition, so the numbering here skips from 27 to 29. | - **vv7, 15 "Barabbas"** — Aramaic, *bar abba*, **son of the father**. The night before, Jesus had prayed, *Abba, Father* (14:36). The crowd is given the one and hands over the other. / - **vv21–27 "Simon of Cyrene, the father of Alexander and Rufus… wine mixed with myrrh… casting lots… the third hour"** — only Mark names Simon's sons. *Esmyrnismenon oinon*, **wine mixed with myrrh**; Matthew has *gall* (Matthew 27:34). The lots are the psalm's, *they divide my garments among them, and for my clothing they cast lots* (Psalm 22:18). v28 is not in the edition, so the numbering here skips from 27 to 29. |
+| Mark 15, note on v27 | - **vv33–37 "darkness over all the land… Eloi, Eloi, lema sabachthani?… sour wine… breathed His last"** — the darkness of Amos, *I will make the sun go down at noon* (Amos 8:9). *Eloi* is the Aramaic form; Matthew has *Eli* (Matthew 27:46). The words are the first line of Psalm 22, *My God, my God, why have You forsaken me?* *Oxos*, **sour wine**, as *for my thirst they gave me vinegar to drink* (Psalm 69:21). *Exepneusen*, **breathed His last**, word for word **breathed out**. | - **v27 "one on His right and one on His left"** — James and John had asked to sit *one at Your right hand and one at Your left, in Your glory*, and He answered, *You do not know what you are asking* (10:37–38). These two are given the places. / - **vv33–37 "darkness over all the land… Eloi, Eloi, lema sabachthani?… sour wine… breathed His last"** — the darkness of Amos, *I will make the sun go down at noon* (Amos 8:9). *Eloi* is the Aramaic form; Matthew has *Eli* (Matthew 27:46). The words are the first line of Psalm 22, *My God, my God, why have You forsaken me?* *Oxos*, **sour wine**, as *for my thirst they gave me vinegar to drink* (Psalm 69:21). *Exepneusen*, **breathed His last**, word for word **breathed out**. |
+
+**Choices for you:** none new.
+
 ## Spot-check loop, Mark 1 (Bible 2, 5:07 AM CST, 2026-12-26)
 
 **Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. *Drove out* is Adam's verb, and no note said so. Three notes now say where this edition differs from the Bibles most readers know.

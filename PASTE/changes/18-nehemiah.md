@@ -2,6 +2,16 @@
 
 Changes to chapters already rendered, filed under the book the request started in (a word decision can reach into other books; its table lists every verse). Newest at the top. Each entry: the request, the options, and a `Where | Before | After` table.
 
+## Spot-check loop, Nehemiah 3 (Bible 2, 6:19 AM CST, 2026-12-26)
+
+**Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. *Their lord* (v5) and *restored* (v8) each have a second honest reading.
+
+| Where | Before | After |
+|---|---|---|
+| Nehemiah 3, note on v5 | - **vv4–32 "repaired"** — *hecheziq*, **made strong**, the verb of the chapter, said again and again of every family and every section. *Next to him… after him* carries the list around the wall as the work was done, side by side. | - **vv4–32 "repaired"** — *hecheziq*, **made strong**, the verb of the chapter, said again and again of every family and every section. *Next to him… after him* carries the list around the wall as the work was done, side by side. / - **v5 "the work of their lord"** — *adoneihem*, which can be Nehemiah, or the one in charge of the work, or God, **their Lord**. / - **v8 "they restored Jerusalem"** — *va-ya'azvu*, usually **they left**, and so the Greek: *they left Jerusalem as far as the Broad Wall*, a stretch passed by. *Restored* takes it as a builder's word. |
+
+**Choices for you:** none new.
+
 ## Spot-check loop, Nehemiah 13 (Bible 2, 5:30 AM CST, 2026-12-26)
 
 **Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. The chapter is the pledge of chapter 10 broken point by point; the note gave only one. *Erev* (v3) has two readings.
