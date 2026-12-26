@@ -2,6 +2,17 @@
 
 Changes to chapters already rendered, newest at the top. Format: CLAUDE.md, section 5.
 
+## Spot-check loop, Revelation 16 (Bible 2, 12:49 PM CST, 2026-12-26)
+
+**Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. *They gathered them* left both words open.
+
+| Where | Before | After |
+|---|---|---|
+| Revelation 16:16 | **16** They gathered them to the place | **16** The spirits gathered the kings to the place |
+| Revelation 16, note on v16 | - **v16 "Armageddon"** — read as Hebrew, | - **v16 "The spirits gathered the kings… Armageddon"** — the verb is singular, and can also be **He gathered them**, God bringing His enemies to the place. *Harmagedōn*, read as Hebrew, is |
+
+**Choices for you:** none new.
+
 ## Spot-check loop, Revelation 19 (Bible 2, 5:49 AM CST, 2026-12-26)
 
 **Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. V10 has two honest readings, and no note said so.

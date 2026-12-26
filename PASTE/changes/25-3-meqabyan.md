@@ -2,6 +2,17 @@
 
 Changes to chapters already rendered, newest at the top. Format: CLAUDE.md, section 5.
 
+## Spot-check loop, 3 Meqabyan 1 (Bible 2, 12:49 PM CST, 2026-12-26)
+
+**Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. The Ge'ez verb in v4 is *have power over*, not *spare*; the old wording said the opposite of the next line. V20 has a second honest reading.
+
+| Where | Before | After |
+|---|---|---|
+| 3 Meqabyan 1:4 | No one keeps them from my hand, for I do not spare those who live on the earth if they do the will of God. I devise pretexts against them, | No one keeps them from my hand; yet I have no power over those who live on the earth if they do the will of God. So I devise pretexts against them, |
+| 3 Meqabyan 1, note on v20 | - **v22 "those who do not want what is Mine"** — the Ge'ez has *la-mbārya*, a word not otherwise known; read with the sense of the verse. | - **v20 "give their crowns"** — the Ge'ez can also be read of the faithful in v19: **give them the crowns of all the powers who were driven out with me**, so that those who refused the deceiver sit where the fallen angels sat. / - **v22 "those who do not want what is Mine"** — the Ge'ez has *la-mbārya*, a word not otherwise known; read with the sense of the verse. |
+
+**Choices for you:** none new.
+
 ## Spot-check loop, 3 Meqabyan 9 (Bible 2, 1:17 PM CST, 2026-12-25)
 
 **Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. V3 had *the beast of the earth*, but the Ge'ez phrase is the one for **serpent** in Jubilees 3 and 1 Meqabyan 11:8, and the line is Proverbs 30:19. V35 did not make sense at its end. In v30 a word left out as not understood is one letter from *there*.

@@ -2,6 +2,23 @@
 
 Changes to chapters already rendered, filed under the book the request started in (a word decision can reach into other books; its table lists every verse). Newest at the top. Each entry: the request, the options, and a `Where | Before | After` table.
 
+## Spot-check loop, Acts 7 (Bible 2, 12:49 PM CST, 2026-12-26)
+
+**Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. *Paroikos* is *guest* in Ephesians 2:19 and 1 Peter 2:11, and in the Genesis 15:13 that v6 quotes. The Greek used here has no *your* in v43. The shape of Stephen's speech is its argument, and no note said so.
+
+| Where | Before | After |
+|---|---|---|
+| Acts 7:6 | that his seed would be strangers in a land belonging to others, | that his seed would live as guests in a land belonging to others, |
+| Acts 7:8 | **8** He gave him the covenant of circumcision. | **8** God gave Abraham the covenant of circumcision. |
+| Acts 7:29 | became a stranger in the land of Midian, | became a guest in the land of Midian, |
+| Acts 7:35 | as both ruler and redeemer by the hand of the angel who appeared | as both ruler and redeemer, through the angel who appeared |
+| Acts 7:43 | the star of your god Rephan, the images | the star of the god Rephan, the images |
+| Acts 7, note on vv39–43 | the star of your god Rephan… beyond Babylon" | the star of the god Rephan… beyond Babylon" |
+| Acts 7, note on vv9–53 | - **vv9–16 "jealous of Joseph… seventy-five persons… the tomb that Abraham had bought… from the sons of Hamor in Shechem"** — *His brothers were jealous of him* (Genesis 37:11). The Hebrew of Genesis has *seventy* (Genesis 46:27); the Greek of Genesis and Exodus has *seventy-five* (Exodus 1:5 in the Greek), as Stephen. Genesis has Abraham buy the cave at Machpelah *from Ephron the Hittite* (Genesis 50:13), and Jacob buy the field at Shechem *from the hand of the sons of Hamor* (Genesis 33:19), where Joseph was buried (Joshua 24:32); Stephen joins the two into one purchase by Abraham. The text is kept as it stands. | - **vv9–53 "sold him into Egypt… pushed him away… whom they denied… whom you have now betrayed"** — one story told over and over: the man God sends to save them is the man they reject, first Joseph, then Moses, then the prophets, and now *the Righteous One*. It is Stephen's answer to the charge of speaking against Moses and the temple (6:11–14). / - **vv9–16 "jealous of Joseph… seventy-five persons… the tomb that Abraham had bought… from the sons of Hamor in Shechem"** — *His brothers were jealous of him* (Genesis 37:11). The Hebrew of Genesis has *seventy* (Genesis 46:27); the Greek of Genesis and Exodus has *seventy-five* (Exodus 1:5 in the Greek), as Stephen. Genesis has Abraham buy the cave at Machpelah *from Ephron the Hittite* (Genesis 50:13), and Jacob buy the field at Shechem *from the hand of the sons of Hamor* (Genesis 33:19), where Joseph was buried (Joshua 24:32); Stephen joins the two into one purchase by Abraham. The text is kept as it stands. |
+| Amos 5, note on vv25–27 | the star of your god Raiphan*, the words Stephen quotes (Acts 7:42–43) | the star of your god Raiphan*, nearly the words Stephen quotes (Acts 7:42–43) |
+
+**Choices for you:** none new.
+
 ## Spot-check loop, Acts 8 (Bible 2, 12:28 PM CST, 2026-12-26)
 
 **Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. *His* in v1 and *he* in v38 did not say who. *Gall of bitterness* and *made great lamentation* are Bible English. From Jerusalem the apostles *went* down.

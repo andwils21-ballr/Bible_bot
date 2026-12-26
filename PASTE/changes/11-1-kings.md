@@ -2,6 +2,20 @@
 
 Changes to chapters already rendered, newest at the top. Format: CLAUDE.md, section 5.
 
+## Spot-check loop, 1 Kings 19 (Bible 2, 12:49 PM CST, 2026-12-26)
+
+**Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. *I, even I only* is old English; Paul's quotation has *I alone am left* (Romans 11:3). *Boiled with the oxen's gear* did not say that the gear was the firewood.
+
+| Where | Before | After |
+|---|---|---|
+| 1 Kings 19:10 | I, even I only, am left, and they are trying to take my life." / **11** | I alone am left, and they are trying to take my life." / **11** |
+| 1 Kings 19:14 | I, even I only, am left, and they are trying to take my life." / **15** | I alone am left, and they are trying to take my life." / **15** |
+| 1 Kings 18:22 | "I, even I only, am left a prophet of the LORD, | "I alone am left as a prophet of the LORD, |
+| 1 Kings 19:21 | and boiled their flesh with the oxen's gear and gave it | and boiled their flesh over a fire of the oxen's gear and gave it |
+| 1 Kings 19, note on v12 | The text keeps the three words as they stand. | (cut) |
+
+**Choices for you:** none new.
+
 ## Spot-check loop, 1 Kings 22 (Bible 2, 12:28 PM CST, 2026-12-26)
 
 **Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. *Is there not here*, *there is yet*, *concerning me*, *let not the king say so* and *fight with neither* are old English. The same story in 2 Chronicles 18 has the same Hebrew, so it changed with it. Slips a helper found elsewhere: *from the hand of* is the Hebrew idiom (Ruth 4:5, 9), and Matthew 18:31 has the Greek of 17:23 and 26:22, *deeply grieved*.
