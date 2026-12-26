@@ -2,6 +2,18 @@
 
 Changes to chapters already rendered, newest at the top. Format: CLAUDE.md, section 5.
 
+## Spot-check loop, Ecclesiastes 1 (Bible 2, 6:28 PM CST, 2026-12-25)
+
+**Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. Two notes on v2 said one thing between them. V8 has two honest readings, and the note on 2:25 had been lost.
+
+| Where | Before | After |
+|---|---|---|
+| Ecclesiastes 1, notes on v2 | - **v2 "Vanity"** — *hevel*, the word that was Abel's name (Genesis 4:2). There it names a man; here it is a word in the sentence. / - **v2 "Vanity of vanities"** — the Hebrew way of saying "the utmost vanity," like "holy of holies." *Hevel* is literally a breath or vapor, and it is "vanity" every time in this book. | - **v2 "Vanity of vanities"** — *havel havalim*, the Hebrew way of saying "the utmost vanity," like "holy of holies." *Hevel* is a breath or a vapor. It is also Abel's name (Genesis 4:2), the first man to die. |
+| Ecclesiastes 1, note on v8 | - **v14 "a chasing after wind"** — *re'ut ruach*, wind, not spirit; the phrase returns through chapter 6. In v17 it is *ra'yon ruach*, the same sense. | - **v8 "All things are full of weariness"** — *davar* is both **thing** and **word**. *All things are weary* sums up the sun, the wind and the streams, forever running and never arriving. *All words are weary; a man cannot speak* is as good Hebrew, and the Greek reads it so. / - **v14 "a chasing after wind"** — *re'ut ruach*, wind, not spirit; the phrase returns through chapter 6. In v17 it is *ra'yon ruach*, the same sense. |
+| Ecclesiastes 2, note on v25 | - **v26 "the man who is good in His sight… the sinner"** — "sinner" (*chote*) may mean one who misses the mark, the one God does not favor. | - **v25 "apart from me"** — *mimmenni*. The Preacher speaks: who has tried enjoyment more than he has? The Greek has *apart from Him*: no one eats or enjoys anything without God, which follows straight from *the hand of God* in v24. / - **v26 "the man who is good in His sight… the sinner"** — "sinner" (*chote*) may mean one who misses the mark, the one God does not favor. |
+
+**Choices for you:** none new.
+
 ## Spot-check loop, Ecclesiastes 3 (with 1:3; 2:22; 5:18) (Bible 2, 1:47 AM CST, 2026-12-25)
 
 **Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. *Miqreh*, **fate**, is the word the note on 2:14 follows to 3:19 and 9:2–3, but 3:19 had lost it. *Toil at which he toils* is a doubled word (readability item 1).

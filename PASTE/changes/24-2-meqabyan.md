@@ -2,6 +2,21 @@
 
 Changes to chapters already rendered, newest at the top. Format: CLAUDE.md, section 5.
 
+## Spot-check loop, 2 Meqabyan 6 (Bible 2, 6:28 PM CST, 2026-12-25)
+
+**Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. *Ganāwt* is the priests of the gods, as 1 Meqabyan 1:7 has it, and not *deceivers*. *Every morning* had dropped out of 6:4.
+
+| Where | Before | After |
+|---|---|---|
+| 2 Meqabyan 6:1 | made false priests, deceivers for his gods. | made false priests, priests for the gods. |
+| 2 Meqabyan 6:4 | He gave them cattle and sheep, fattened beasts and young goats, | Every morning he gave them cattle and sheep, rams and goats, |
+| 2 Meqabyan 6:6 | When those deceivers saw the sons of Meqabis, | When those priests of the gods saw the sons of Meqabis, |
+| 2 Meqabyan 6, note on v19 | - **Source text** — Ge'ez: Beta Masaheft, Universität Hamburg (text of the EOTC printed Bible), CC BY-SA 4.0. English translation by this project. | - **v19 "who kills and makes alive, who punishes and has mercy"** — the answer to the idol of the chapter before, which *does not kill or make alive* and *does not punish or have mercy* (5:14, 18). The Ge'ez has the same four verbs. / - **Source text** — Ge'ez: Beta Masaheft, Universität Hamburg (text of the EOTC printed Bible), CC BY-SA 4.0. English translation by this project. |
+| 2 Meqabyan 3:21 | in all that his gods, the deceivers, told him. | in all that the priests of his gods told him. |
+| 2 Meqabyan 7:3 | you and your deceiving gods and the demons you obey. | you and the priests of your gods and the demons you obey. |
+
+**Choices for you:** none new.
+
 ## Spot-check loop, 2 Meqabyan 4, 15 (Bible 2, 6:10 PM CST, 2026-12-25)
 
 **Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. Two notes sent the reader to a project file.

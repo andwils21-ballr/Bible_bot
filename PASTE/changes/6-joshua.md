@@ -2,6 +2,17 @@
 
 Changes to chapters already rendered, filed under the book the request started in (a word decision can reach into other books; its table lists every verse). Newest at the top. Each entry: the request, the options, and a `Where | Before | After` table.
 
+## Spot-check loop, Joshua 8 (Bible 2, 6:28 PM CST, 2026-12-25)
+
+**Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. V22 had *them*, *they* and *they* for two armies. Joshua's hand is Moses' hand.
+
+| Where | Before | After |
+|---|---|---|
+| Joshua 8:22 | so that they were in the middle of Israel, some on this side and some on that. They struck them down | so that the men of Ai were caught in the middle, with Israel on this side and on that. Israel struck them down |
+| Joshua 8, note on vv18, 26 | - **v28 "a heap forever"** — *tel olam*, the words of Deuteronomy 13:16 for a town burned whole to the LORD. *Ai*, *ha-Ai*, means **the ruin**. | - **vv18, 26 "Stretch out the javelin… did not draw back his hand"** — as Moses held up his hands on the hill while Joshua fought the Amalekites below, *until the sun went down* (Exodus 17:12). Now the raised hand is Joshua's. / - **v28 "a heap forever"** — *tel olam*, the words of Deuteronomy 13:16 for a town burned whole to the LORD. *Ai*, *ha-Ai*, means **the ruin**. |
+
+**Choices for you:** none new.
+
 ## Spot-check loop, Joshua 17 (Bible 2, 12:55 PM CST, 2026-12-25)
 
 **Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. V4 did not say who gave, and 13:15, 24 and 29 did not say what. The daughters of Zelophehad had no note.

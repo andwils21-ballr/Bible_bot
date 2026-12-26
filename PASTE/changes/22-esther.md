@@ -2,6 +2,17 @@
 
 Changes to chapters already rendered, newest at the top. Format: CLAUDE.md, section 5.
 
+## Spot-check loop, Esther 3 (Bible 2, 6:28 PM CST, 2026-12-25)
+
+**Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. The date in v12 is the eve of Passover, and no note said so.
+
+| Where | Before | After |
+|---|---|---|
+| Esther 3, note on v12 | - **v13 "to destroy, to kill and to annihilate"** — *le-hashmid la-harog u-le'abbed*. Esther says the same three words to the king (7:4), and the king's second letter gives the Jews the right to do them to those who attack them (8:11). Here the Greek gives the text of the king's letter, which the English numbering places at 13:1–7. | - **v12 "the thirteenth day of the first month"** — the Passover is the next day, *In the first month, on the fourteenth of the month* (Leviticus 23:5). The decree to destroy the Jews is written on the eve of the feast of their rescue from Egypt. / - **v13 "to destroy, to kill and to annihilate"** — *le-hashmid la-harog u-le'abbed*. Esther says the same three words to the king (7:4), and the king's second letter gives the Jews the right to do them to those who attack them (8:11). Here the Greek gives the text of the king's letter, which the English numbering places at 13:1–7. |
+| Esther 3, note on v11 | - **v7 "they cast pur, that is, the lot"** — *pur*, a word from outside Hebrew, explained by the Hebrew *goral*. The feast of Purim is named from it (9:24–26). | - **v7 "they cast pur, that is, the lot"** — *pur*, a word from outside Hebrew, explained by the Hebrew *goral*. The feast of Purim is named from it (9:24–26). / - **v11 "The silver is given to you"** — either the king turns the money down, as in the Greek, *keep the silver*, or it is a polite way of taking it. Mordecai speaks later of the exact sum Haman *had promised* (4:7). |
+
+**Choices for you:** none new.
+
 ## Spot-check loop, Esther 2 (Bible 2, 6:17 PM CST, 2026-12-25)
 
 **Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. Vv12–13 were one sentence that lost its way. In v15 *who had taken her* could be Abihail. *Who* in v6 is a real question.
