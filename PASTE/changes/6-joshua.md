@@ -2,6 +2,17 @@
 
 Changes to chapters already rendered, filed under the book the request started in (a word decision can reach into other books; its table lists every verse). Newest at the top. Each entry: the request, the options, and a `Where | Before | After` table.
 
+## Spot-check loop, Joshua 14 (Bible 2, 5:30 AM CST, 2026-12-26)
+
+**Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. V8 is *my brothers* in the Hebrew, as in Deuteronomy 1:28. The one note was only an old place name; Caleb the Kenizzite matters more.
+
+| Where | Before | After |
+|---|---|---|
+| Joshua 14:8 | The men who went up with me made | My brothers who went up with me made |
+| Joshua 14, note on vv6–14 | - **v15 "Kiriath-arba"** — **town of Arba**, the older name of Hebron, as in Genesis 23:2, *Kiriath-arba — that is Hebron*, where Sarah died. | - **vv6–14 "Caleb son of Jephunneh the Kenizzite… followed the LORD my God fully"** — the Kenizzites are one of the peoples whose land God promised to Abram (Genesis 15:19). If Caleb's family came from them, the man who *followed the LORD fully* when Israel would not was an outsider brought in, and he is given Hebron, where Abraham and Sarah are buried (Genesis 23:19; 25:9–10). |
+
+**Choices for you:** none new.
+
 ## Spot-check loop, Joshua 2 (Bible 2, 5:15 AM CST, 2026-12-26)
 
 **Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. Rahab's words echo the song at the sea, and no note said so. 6:21 is the verb the spec renders *destroy completely*.

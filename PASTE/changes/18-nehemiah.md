@@ -2,6 +2,16 @@
 
 Changes to chapters already rendered, filed under the book the request started in (a word decision can reach into other books; its table lists every verse). Newest at the top. Each entry: the request, the options, and a `Where | Before | After` table.
 
+## Spot-check loop, Nehemiah 13 (Bible 2, 5:30 AM CST, 2026-12-26)
+
+**Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. The chapter is the pledge of chapter 10 broken point by point; the note gave only one. *Erev* (v3) has two readings.
+
+| Where | Before | After |
+|---|---|---|
+| Nehemiah 13, note on v3 | - **vv10–11 "Why is the house of God neglected?"** — *ne'ezav*, the verb of the people's own pledge, *We will not neglect the house of our God* (10:39). The agreement broke at its last line first. | - **v3 "all who were of mixed descent"** — *erev*, the word for the *great mixed crowd* that went up out of Egypt with Israel (Exodus 12:38). It may mean people of mixed families, as here, or the foreigners living among them. / - **vv10–27 the broken pledge** — in chapter 10 the people swore not to give their daughters to *the peoples of the land* (10:30), not to buy on the sabbath (10:31), and *We will not neglect the house of our God* (10:39). Nehemiah comes back to find all three broken, the last one first: *Why is the house of God neglected?* is the same verb. |
+
+**Choices for you:** none new.
+
 ## Reading pass, Nehemiah 1–13 (Bible 2, 10:25 AM CST, 2026-12-10)
 
 **Request:** the reading pass (readability item 8, with Andrew's corrections). Nehemiah already reads plainly. Left standing on purpose: *which a person shall do and live by them* (9:29), the words of Leviticus 18:5; *each kept his weapon at the water* (4:23), a Hebrew reading whose sense is uncertain.

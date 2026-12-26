@@ -2,6 +2,16 @@
 
 Changes to chapters already rendered, newest at the top. Format: CLAUDE.md, section 5.
 
+## Spot-check loop, 1 Kings 21 (Bible 2, 5:30 AM CST, 2026-12-26)
+
+**Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. The sentence on Ahab falls in two parts, and no note followed it.
+
+| Where | Before | After |
+|---|---|---|
+| 1 Kings 21, note on vv19–29 | - **v23 "The dogs shall eat Jezebel by the rampart of Jezreel"** — *be-chel*, **the rampart**. When it happens, Jehu repeats the word as *be-cheleq*, **in the plot of ground** of Jezreel (2 Kings 9:36). Jehu also speaks of *the blood of Naboth and the blood of his sons* (2 Kings 9:26), which this chapter does not mention. | - **v23 "The dogs shall eat Jezebel by the rampart of Jezreel"** — *be-chel*, **the rampart**. When it happens, Jehu repeats the word as *be-cheleq*, **in the plot of ground** of Jezreel (2 Kings 9:36). Jehu also speaks of *the blood of Naboth and the blood of his sons* (2 Kings 9:26), which this chapter does not mention. / - **vv19, 29 "the dogs shall lick up your blood… in his son's days"** — it comes in two parts. Dogs lick up Ahab's own blood at the pool of Samaria (22:38). But because he humbled himself, the ruin of his house waits for his son Joram, whose body is thrown into Naboth's own plot of ground (2 Kings 9:25–26). |
+
+**Choices for you:** none new.
+
 ## Spot-check loop, 1 Kings 22 (Bible 2, 5:01 AM CST, 2026-12-26)
 
 **Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. Micaiah's last words are word for word Micah 1:2; now they read so in English.

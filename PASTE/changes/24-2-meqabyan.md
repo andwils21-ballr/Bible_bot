@@ -2,6 +2,17 @@
 
 Changes to chapters already rendered, newest at the top. Format: CLAUDE.md, section 5.
 
+## Spot-check loop, 2 Meqabyan 12 (Bible 2, 5:30 AM CST, 2026-12-26)
+
+**Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. V8 is Psalm 78. 13:7 doubled *they chose*.
+
+| Where | Before | After |
+|---|---|---|
+| 2 Meqabyan 12, note on v8 | - **vv12–13 "I will not die forever." He had not yet finished saying this** — *While the word was still in the king's mouth, a voice fell from heaven* (Daniel 4:31). Of Herod: *an angel of the Lord struck him down, because he did not give God the glory* (Acts 12:23). *Ṭəlməyākos*, the angel's name, is not otherwise known. | - **v8 "He turns back His wrath again and again… they are flesh and blood"** — the psalm of Israel in the wilderness: *many times He turned back His anger… He remembered that they were flesh, a wind that passes and does not return* (Psalm 78:38–39). The psalm stops there; this book goes on to say that God will bring them back (v10). / - **vv12–13 "I will not die forever." He had not yet finished saying this** — *While the word was still in the king's mouth, a voice fell from heaven* (Daniel 4:31). Of Herod: *an angel of the Lord struck him down, because he did not give God the glory* (Acts 12:23). *Ṭəlməyākos*, the angel's name, is not otherwise known. |
+| 2 Meqabyan 13:7 | they chose, they chose to trust in God, | they chose to trust in God, |
+
+**Choices for you:** none new.
+
 ## Spot-check loop, 2 Meqabyan 21 (Bible 2, 5:07 AM CST, 2026-12-26)
 
 **Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. Two words stand in Ge'ez, and the note that explained them was gone.
