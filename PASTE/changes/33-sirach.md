@@ -2,6 +2,19 @@
 
 Changes to chapters already rendered, newest at the top. Format: CLAUDE.md, section 5.
 
+## Spot-check loop, Sirach 48 (Bible 2, 4:47 AM CST, 2026-12-26)
+
+**Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. The reader could not know how a dead body prophesies. *Written down* (v10) did not say what was written; *his days* (v23) are Isaiah's.
+
+| Where | Before | After |
+|---|---|---|
+| Sirach 48, note on v13 | - **v17 "and brought Gog in among them"** — so Swete's Greek, *ton Gōg*. The rest of the verse is Hezekiah's waterworks, which 2 Chronicles 32:30 places at the Gihon spring, so *Gog* may be a copyist's slip for *Gihon*. | - **v13 "even in death his body prophesied"** — a dead man thrown into Elisha's grave touched his bones and *came to life and stood up on his feet* (2 Kings 13:21). / - **v17 "and brought Gog in among them"** — so Swete's Greek, *ton Gōg*. The rest of the verse is Hezekiah's waterworks, which 2 Chronicles 32:30 places at the Gihon spring, so *Gog* may be a copyist's slip for *Gihon*. |
+| Sirach 48:10 | You were written down, in reproofs for their times, / to calm anger | You are written of, in reproofs for the appointed times, / as the one to calm anger |
+| Sirach 48:23 | In his days the sun went back, | In Isaiah's days the sun went back, |
+| Sirach 48, note on v11 | - **v10 "to turn the heart of the father to the son"** — *epistrepsai kardian patros pros huion*, the promise that closes Malachi: Elijah *will restore the heart of the father to the son* (4:6, Swete's 4:5, *kardian patros pros huion*). The angel says the same of John the Baptist, who goes *in the spirit and power of Elijah, to turn the hearts of the fathers to the children* (Luke 1:17). "To restore the tribes of Jacob" — the work of the Servant in the Greek of Isaiah 49:6, *to raise up the tribes of Jacob* (*tou stēsai tas phylas Iakōb*). | - **v10 "to turn the heart of the father to the son"** — *epistrepsai kardian patros pros huion*, the promise that closes Malachi: Elijah *will restore the heart of the father to the son* (4:6, Swete's 4:5, *kardian patros pros huion*). The angel says the same of John the Baptist, who goes *in the spirit and power of Elijah, to turn the hearts of the fathers to the children* (Luke 1:17). "To restore the tribes of Jacob" — the work of the Servant in the Greek of Isaiah 49:6, *to raise up the tribes of Jacob* (*tou stēsai tas phylas Iakōb*). / - **v11 "those adorned with love; for we too will surely live"** — *kekosmēmenoi*, **adorned**. One letter away is *kekoimēmenoi*, **fallen asleep**, and the King James Version has it so, *slept in love*: then the line is a hope for the dead. |
+
+**Choices for you:** none new.
+
 ## Spot-check loop, Sirach 40 (Bible 2, 4:41 AM CST, 2026-12-26)
 
 **Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. V27 said *they have covered him* with no one to be *they*. *The mother of all* had no note.

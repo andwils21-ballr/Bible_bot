@@ -2,6 +2,16 @@
 
 Changes to chapters already rendered, newest at the top. Format: CLAUDE.md, section 5.
 
+## Spot-check loop, 1 Timothy 2 (Bible 2, 4:47 AM CST, 2026-12-26)
+
+**Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. The two nouns of v12 each have two meanings, and no note said so.
+
+| Where | Before | After |
+|---|---|---|
+| 1 Timothy 2, note on v12 | - **v12 "to have authority over a man"** — *authentein*, a verb found nowhere else in the Bible. Its range runs from **to have authority** to **to take charge on one's own, to domineer**, and the verse does not narrow it further. | - **v12 "to have authority over a man"** — *authentein*, a verb found nowhere else in the Bible. Its range runs from **to have authority** to **to take charge on one's own, to domineer**, and the verse does not narrow it further. *Gynē* is **woman** and also **wife**, and *anēr* is **man** and also **husband**, so the sentence can speak of all women and men or of a wife and her husband; the pair named next is Adam and Eve. |
+
+**Choices for you:** none new.
+
 ## Spot-check loop, 1 Timothy 3 (Bible 2, 6:04 PM CST, 2026-12-25)
 
 **Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. V15 was not a sentence.

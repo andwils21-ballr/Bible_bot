@@ -2,6 +2,19 @@
 
 Changes to chapters already rendered, filed under the book the request started in (a word decision can reach into other books; its table lists every verse). Newest at the top. Each entry: the request, the options, and a `Where | Before | After` table.
 
+## Spot-check loop, Deuteronomy 10 (Bible 2, 4:47 AM CST, 2026-12-26)
+
+**Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. Aaron dies in two places, and no note said so. *Among you* for *in your midst*, twice.
+
+| Where | Before | After |
+|---|---|---|
+| Deuteronomy 10, note on v6 | - **v12 "what does the LORD your God ask of you"** — *mah… sho'el me'immakh*. Micah 6:8 asks a like question, with *doresh*, **require**, and gives its own answer. | - **v6 "There Aaron died"** — Numbers has him die on Mount Hor (Numbers 20:27–28; 33:38), several camps away from Moserah in its list (33:30–38). The two accounts stand side by side. / - **v12 "what does the LORD your God ask of you"** — *mah… sho'el me'immakh*. Micah 6:8 asks a like question, with *doresh*, **require**, and gives its own answer. |
+| Deuteronomy 10, note on vv18–19 | - **vv18–19 "loves the guest… Love the guest, then"** — the command copies God: He loves the *ger*, so Israel must. Exodus 22:21 and 23:9 gave the same reason: *you were guests in the land of Egypt*. | - **vv18–19 "loves the guest… Love the guest, then"** — the command copies God: He loves the *ger*, so Israel must. Exodus 22:21 and 23:9 gave the same reason: *you were guests in the land of Egypt*. *Ahav*, **love**, comes four times: Israel is to love the LORD (v12), who loved the fathers (v15) and loves the guest (v18). To love Him is to love the ones He loves. |
+| Deuteronomy 6:15 | for the LORD your God in your midst is a jealous God | for the LORD your God, who is among you, is a jealous God |
+| Deuteronomy 7:21 | for the LORD your God is in your midst, a great | for the LORD your God is among you, a great |
+
+**Choices for you:** none new.
+
 ## Spot-check loop, Deuteronomy 32 (Bible 2, 6:46 PM CST, 2026-12-25)
 
 **Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. *I said… had I not dreaded* does not join in English. The reader could not know who Hoshea is.

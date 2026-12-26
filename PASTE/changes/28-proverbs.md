@@ -2,6 +2,16 @@
 
 Changes to chapters already rendered, newest at the top. Format: CLAUDE.md, section 5.
 
+## Spot-check loop, Proverbs 4 (Bible 2, 4:47 AM CST, 2026-12-26)
+
+**Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. 3:8 had *navel*, word for word; the Greek has *body*, which is what is meant.
+
+| Where | Before | After |
+|---|---|---|
+| Proverbs 3:8 | It will be healing to your navel | It will be healing to your body |
+
+**Choices for you:** none new.
+
 ## Spot-check loop, Proverbs 9 (Bible 2, 6:34 PM CST, 2026-12-25)
 
 **Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. Two notes cited Hebrew manuscripts the project does not hold.
