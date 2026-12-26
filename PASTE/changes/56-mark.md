@@ -2,6 +2,16 @@
 
 Changes to chapters already rendered, newest at the top. Format: CLAUDE.md, section 5.
 
+## Spot-check loop, Mark 6 (Bible 2, 4:54 AM CST, 2026-12-26)
+
+**Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. Herod speaks the Persian king's line, and no note said so.
+
+| Where | Before | After |
+|---|---|---|
+| Mark 6, note on vv22–23 | - **vv39–40 "in groups on the green grass… in companies"** — *symposia symposia* and *prasiai prasiai*. The first is **banquet by banquet**, and the second **garden bed by garden bed**. Mark has just said that they were *like sheep that have no shepherd* (v34). Now He has them lie back on green grass and spreads a table, as the shepherd does in Psalm 23:2 and 5. | - **v23 "up to half of my kingdom"** — King Ahasuerus says it to Esther at a banquet (Esther 5:3). Esther uses the promise to save her people; Herodias uses it to have a prophet killed. / - **vv39–40 "in groups on the green grass… in companies"** — *symposia symposia* and *prasiai prasiai*. The first is **banquet by banquet**, and the second **garden bed by garden bed**. Mark has just said that they were *like sheep that have no shepherd* (v34). Now He has them lie back on green grass and spreads a table, as the shepherd does in Psalm 23:2 and 5. |
+
+**Choices for you:** none new.
+
 ## Spot-check loop, Mark 7 (Bible 2, 6:38 PM CST, 2026-12-25)
 
 **Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. *First* and *fed* tie the woman's story to the two feedings, and no note said so.

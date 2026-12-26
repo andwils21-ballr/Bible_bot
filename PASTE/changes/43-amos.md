@@ -2,6 +2,16 @@
 
 Changes to chapters already rendered, newest at the top. Format: CLAUDE.md, section 5.
 
+## Spot-check loop, Amos 7 (Bible 2, 4:54 AM CST, 2026-12-26)
+
+**Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. *Stand* is the verb of 5:2 and 9:11, and no note said so.
+
+| Where | Before | After |
+|---|---|---|
+| Amos 7, note on vv2 and 5 | - **v4 "calling to contend by fire… devoured the great deep and was devouring the portion"** — *la-riv*, **to contend**, the word of a case at law (Hosea 4:1). *Tehom rabbah*, **the great deep**, is the deep of the flood, when *all the fountains of the great deep were split open* (Genesis 7:11): a fire that eats up the deep. *Ha-cheleq*, **the portion**, is the allotted land, each family's share. | - **vv2, 5 "How can Jacob stand?"** — *mi yaqum Ya'aqov*, also **How can Jacob rise?** It is the verb of the lament, *Fallen, no more to rise, is virgin Israel* (5:2), and of the promise at the end, *I will raise up the fallen booth of David* (9:11). / - **v4 "calling to contend by fire… devoured the great deep and was devouring the portion"** — *la-riv*, **to contend**, the word of a case at law (Hosea 4:1). *Tehom rabbah*, **the great deep**, is the deep of the flood, when *all the fountains of the great deep were split open* (Genesis 7:11): a fire that eats up the deep. *Ha-cheleq*, **the portion**, is the allotted land, each family's share. |
+
+**Choices for you:** none new.
+
 ## Spot-check loop, Amos 2 (Bible 2, 12:48 PM CST, 2026-12-25)
 
 **Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. *Turn aside the way* is word for word. V13 has a second honest reading with no note. Jeremiah 49:27 repeats Amos 1:4 word for word.

@@ -2,6 +2,18 @@
 
 Changes to chapters already rendered, newest at the top. Format: CLAUDE.md, section 5.
 
+## Spot-check loop, 1 Chronicles 4 (Bible 2, 4:54 AM CST, 2026-12-26)
+
+**Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. *Their tents* (4:41) did not say whose; 3:11 is Judah's Jehoram (spec, Part 2); 2:42 ended on a list that never came.
+
+| Where | Before | After |
+|---|---|---|
+| 1 Chronicles 4:41 | and struck down their tents and the Meunites | and struck down the tents of the people of Ham, and the Meunites |
+| 1 Chronicles 3:11 | **11** Joram his son, | **11** Jehoram his son, |
+| 1 Chronicles 2:42 | who was the father of Ziph. The sons of Mareshah the father of Hebron: | who was the father of Ziph, and the sons of Mareshah the father of Hebron. |
+
+**Choices for you:** none new.
+
 ## Spot-check loop, 1 Chronicles 14 (Bible 2, 6:17 PM CST, 2026-12-25)
 
 **Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. *A breakthrough of waters* is stiff; changed with 2 Samuel 5:20.

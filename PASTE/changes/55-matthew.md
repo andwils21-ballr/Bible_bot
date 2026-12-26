@@ -2,6 +2,16 @@
 
 Changes to chapters already rendered, newest at the top. Format: CLAUDE.md, section 5.
 
+## Spot-check loop, Matthew 14 (Bible 2, 4:54 AM CST, 2026-12-26)
+
+**Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. A note spoke of the project instead of the text.
+
+| Where | Before | After |
+|---|---|---|
+| Matthew 14, note on v27 | this project renders the Hebrew there *I AM THE ONE WHO WILL BE*. | the Hebrew there is *I AM THE ONE WHO WILL BE*. |
+
+**Choices for you:** none new.
+
 ## Spot-check loop, Matthew 3 (Bible 2, 4:31 AM CST, 2026-12-26)
 
 **Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. John wears Elijah's belt, and no note said so.
