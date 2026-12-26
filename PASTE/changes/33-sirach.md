@@ -2,6 +2,17 @@
 
 Changes to chapters already rendered, newest at the top. Format: CLAUDE.md, section 5.
 
+## Spot-check loop, Sirach 49 (Bible 2, 12:42 PM CST, 2026-12-26)
+
+**Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. *By the hand of Jeremiah* sounds as if Jeremiah had laid the streets waste.
+
+| Where | Before | After |
+|---|---|---|
+| Sirach 49:6 | and laid waste its streets, by the hand of Jeremiah; | and laid waste its streets, as was foretold through Jeremiah; |
+| Sirach 49, notes on vv10 and 11 | - **v10 "the twelve prophets"** — *tōn ib' prophētōn*: the twelve shorter prophets, Hosea to Malachi, already counted as one collection. The wish for their bones is the one made for the judges (46:12). | - **v10 "the twelve prophets"** — *tōn ib' prophētōn*: the twelve shorter prophets, Hosea to Malachi, already counted as one collection. The wish for their bones is the one made for the judges (46:12). *They comforted… and redeemed* is in the Greek one person's work, **He comforted Jacob, and redeemed them**, which can be God's. / - **v11 "like a signet ring on the right hand"** — Haggai's promise, *I will take you, Zerubbabel… and make you like a signet ring* (Haggai 2:23). It undoes the word against Zerubbabel's house in Jeremiah: *though Coniah… were the signet ring on My right hand, yet I would tear you off from there* (Jeremiah 22:24). |
+
+**Choices for you:** none new.
+
 ## Spot-check loop, Sirach 42 (Bible 2, 12:36 PM CST, 2026-12-26)
 
 **Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. V8 hung in the air after v7 had broken off the list.

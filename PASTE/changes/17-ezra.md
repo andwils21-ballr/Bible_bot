@@ -2,6 +2,17 @@
 
 Changes to chapters already rendered, newest at the top. Format: CLAUDE.md, section 5.
 
+## Spot-check loop, Ezra 10 (Bible 2, 12:42 PM CST, 2026-12-26)
+
+**Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. In v16 the Hebrew has Ezra and the men set apart together, with no one selecting. In v3 the text leaves the Hebrew vowels, and no note said so.
+
+| Where | Before | After |
+|---|---|---|
+| Ezra 10:16 | Ezra the priest selected men, heads of fathers' houses, according to their fathers' houses, each of them by name. They sat down on the first day of the tenth month to examine the matter, | Ezra the priest and men who were heads of fathers' houses, according to their fathers' houses, were set apart, each of them by name. They sat down on the first day of the tenth month to examine the matter, |
+| Ezra 10, note on v3 | - **v15 "Only Jonathan son of Asahel and Jahzeiah son of Tikvah opposed this"** — *amedu al zot*, **stood over this**, which can mean they opposed the plan or that they were put in charge of it. The Greek reads *were with me about this*. | - **v3 "according to the counsel of my lord"** — the letters can be read *adoni*, **my lord**, that is Ezra, or *Adonai*, **the Lord**, as the Hebrew vowels have it. The Greek takes it as spoken to Ezra: *as you wish*. The question is whether the plan is called Ezra's or God's. / - **v15 "Only Jonathan son of Asahel and Jahzeiah son of Tikvah opposed this"** — *amedu al zot*, **stood over this**, which can mean they opposed the plan or that they were put in charge of it. The Greek reads *were with me about this*. |
+
+**Choices for you:** none new.
+
 ## Reading pass, Ezra 1–10 (Bible 2, 10:25 AM CST, 2026-12-10)
 
 **Request:** the reading pass (readability item 8, with Andrew's corrections). Left standing on purpose: *we eat the salt of the palace* (4:14), the officials' own oath of loyalty; *a peg in His holy place* (9:8), the image of a tent peg driven in to stay.

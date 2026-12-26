@@ -2,6 +2,16 @@
 
 Changes to chapters already rendered, newest at the top. Format: CLAUDE.md, section 5.
 
+## Spot-check loop, 2 Chronicles 32 (Bible 2, 12:42 PM CST, 2026-12-26)
+
+**Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. Hezekiah's *with us* is the word of Immanuel.
+
+| Where | Before | After |
+|---|---|---|
+| 2 Chronicles 32, note on vv7–8 | - **vv24–26 "his heart was lifted up… Hezekiah humbled himself"** — *gavah libbo*, the pride of Uzziah (26:16), and *va-yikkana*, the humbling of 7:14. Kings tells the sickness and the sign of the shadow at length (2 Kings 20:1–11). | - **vv7–8 "with us is the LORD our God"** — *immanu*, **with us**, the first half of *Immanuel*, the sign given to Hezekiah's father Ahaz (Isaiah 7:14). Isaiah had answered the coming of Assyria with the same words: *it will not stand; for God is with us* (Isaiah 8:10). / - **vv24–26 "his heart was lifted up… Hezekiah humbled himself"** — *gavah libbo*, the pride of Uzziah (26:16), and *va-yikkana*, the humbling of 7:14. Kings tells the sickness and the sign of the shadow at length (2 Kings 20:1–11). |
+
+**Choices for you:** none new.
+
 ## Spot-check loop, 2 Chronicles 18 (Bible 2, 12:28 PM CST, 2026-12-26)
 
 **Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. The same words as 1 Kings 22, changed together.

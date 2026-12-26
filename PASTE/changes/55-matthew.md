@@ -2,6 +2,25 @@
 
 Changes to chapters already rendered, newest at the top. Format: CLAUDE.md, section 5.
 
+## Spot-check loop, Matthew 22 (Bible 2, 12:42 PM CST, 2026-12-26)
+
+**Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. *Called* in v14 is the *invited* of the parable, and no note said so. The *nomikos* of 22:35 is *an expert in the Law*; in Luke the same word was *lawyer*, which today means an attorney.
+
+| Where | Before | After |
+|---|---|---|
+| Matthew 22, note on v14 | - **v20 "Whose image is this?"** — *eikōn*, **image**. The coin bears Caesar's image; the human being bears God's: *God created the human in His image* (Genesis 1:27), where the Greek of Genesis has *kat' eikona*. | - **v14 "many are called"** — *klētoi*, **called**, is also **invited**, the word of the whole parable: *those who had been invited* (vv3, 4, 8). It can be read **many are invited, but few are chosen**. / - **v20 "Whose image is this?"** — *eikōn*, **image**. The coin bears Caesar's image; the human being bears God's: *God created the human in His image* (Genesis 1:27), where the Greek of Genesis has *kat' eikona*. |
+| Luke 7:30 | but the Pharisees and the lawyers rejected | but the Pharisees and the experts in the Law rejected |
+| Luke 10:25 | A lawyer stood up to test Him | An expert in the Law stood up to test Him |
+| Luke 10:27 | The lawyer answered, "'You shall | The man answered, "'You shall |
+| Luke 11, heading | ## Woes to Pharisees and Lawyers | ## Woes to Pharisees and Experts in the Law |
+| Luke 11:45 | One of the lawyers answered Him | One of the experts in the Law answered Him |
+| Luke 11:46 | "Woe to you lawyers also! | "Woe to you experts in the Law also! |
+| Luke 11:52 | Woe to you lawyers! For | Woe to you experts in the Law! For |
+| Luke 14:3 | Jesus said to the lawyers and Pharisees, "Is it lawful | Jesus said to the experts in the Law and the Pharisees, "Is it lawful |
+| Luke 10, note on vv30–37 | The lawyer asked *who is my neighbor?*; Jesus asks who *proved to be* one. The lawyer will not say *the Samaritan*. | The expert in the Law asked *who is my neighbor?*; Jesus asks who *proved to be* one. The man will not say *the Samaritan*. |
+
+**Choices for you:** none new.
+
 ## Spot-check loop, Matthew 17 (Bible 2, 12:25 PM CST, 2026-12-26)
 
 **Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. A reader today does not know what the tax was, or why *the sons are free*.
