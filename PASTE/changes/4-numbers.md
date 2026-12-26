@@ -2,6 +2,16 @@
 
 Changes to chapters already rendered, newest at the top. Format: CLAUDE.md, section 5.
 
+## Spot-check loop, Numbers 7 (Bible 2, 6:40 PM CST, 2026-12-25)
+
+**Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. Moses could not go in before; now he does.
+
+| Where | Before | After |
+|---|---|---|
+| Numbers 7, note on v89 | - **v89 "from above the cover… from between the two cherubim"** — the promise of Exodus 25:22, *I will meet with you there, and I will speak with you from above the cover, from between the two cherubim*, kept here for the first time in the words it was made in. The chapter of gifts ends with the voice. | - **v89 "from above the cover… from between the two cherubim"** — the promise of Exodus 25:22, *I will meet with you there, and I will speak with you from above the cover, from between the two cherubim*, kept here for the first time in the words it was made in. The chapter of gifts ends with the voice. When the dwelling was first set up, Moses could not go in (Exodus 40:35). |
+
+**Choices for you:** none new.
+
 ## Spot-check loop, Numbers 30 (Bible 2, 6:17 PM CST, 2026-12-25)
 
 **Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. V13 left *it* out twice. V15 is a man carrying another's guilt, and no note said so. Nor did one say that *break his word* is *profane* it.

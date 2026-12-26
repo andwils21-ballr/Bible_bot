@@ -2,6 +2,16 @@
 
 Changes to chapters already rendered, filed under the book the request started in (a word decision can reach into other books; its table lists every verse). Newest at the top. Each entry: the request, the options, and a `Where | Before | After` table.
 
+## Spot-check loop, Acts 6 (Bible 2, 6:40 PM CST, 2026-12-25)
+
+**Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. Stephen's trial is told as Jesus' was, and no note said so.
+
+| Where | Before | After |
+|---|---|---|
+| Acts 6, note on vv10–14 | - **vv1–4 "the Hellenists… the Hebrews… their widows were being overlooked… to serve tables… the ministry of the word"** — *Hellēnistai*, **Hellenists**, Jews whose speech was Greek; *Hebraioi*, **Hebrews**, Jews of the land. *Egeneto gongysmos*, **began to grumble**, the grumbling of Israel in the wilderness (Exodus 16:2). *Diakonia*, **distribution**, word for word **service**, the same word as *the ministry of the word* (v4): the serving of tables and the serving of the word. | - **vv1–4 "the Hellenists… the Hebrews… their widows were being overlooked… to serve tables… the ministry of the word"** — *Hellēnistai*, **Hellenists**, Jews whose speech was Greek; *Hebraioi*, **Hebrews**, Jews of the land. *Egeneto gongysmos*, **began to grumble**, the grumbling of Israel in the wilderness (Exodus 16:2). *Diakonia*, **distribution**, word for word **service**, the same word as *the ministry of the word* (v4): the serving of tables and the serving of the word. / - **vv10–14 "could not withstand the wisdom… false witnesses… will destroy this place"** — the trial of Jesus over again: false witnesses, the temple to be destroyed, and the charge of blasphemy (Mark 14:57–58, 64). And Jesus had promised His witnesses *a mouth and wisdom that none of your opponents will be able to withstand* (Luke 21:15; v10 here). Stephen will die asking pardon for the men who kill him (7:60). |
+
+**Choices for you:** none new.
+
 ## Spot-check loop, Acts 11 (Bible 2, 1:14 PM CST, 2026-12-25)
 
 **Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. The v18 note said nothing. *Hellenists* means Jews in 6:1 and cannot mean that here.

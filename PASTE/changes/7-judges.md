@@ -2,6 +2,18 @@
 
 Changes to chapters already rendered, filed under the book the request started in (a word decision can reach into other books; its table lists every verse). Newest at the top. Each entry: the request, the options, and a `Where | Before | After` table.
 
+## Spot-check loop, Judges 21 (Bible 2, 6:40 PM CST, 2026-12-25)
+
+**Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. In 21:14 *they gave them* did not say who gave. The verbs of vv20–21 are an ambush, and no note said so.
+
+| Where | Before | After |
+|---|---|---|
+| Judges 21:14 | and they gave them the women whom they had kept alive of the women | and Israel gave them the women whom they had kept alive of the women |
+| Judges 21, note on vv20–21 | - **v22 "Be gracious to us about them… otherwise you would now be guilty"** — the plan for answering the fathers is compressed in the Hebrew and hard to follow. The sense is that since the fathers did not give their daughters, they have not broken the oath; the Greek is no clearer. | - **vv20–21 "lie in wait… seize"** — *arav* is the verb for the ambush that destroyed Benjamin (20:29). With *chataf*, **seize**, it makes the psalm's picture of the wicked man: *he lies in wait to seize the poor* (Psalm 10:9). / - **v22 "Be gracious to us about them… otherwise you would now be guilty"** — the plan for answering the fathers is compressed in the Hebrew and hard to follow. The sense is that since the fathers did not give their daughters, they have not broken the oath; the Greek is no clearer. |
+| Judges 21, note on v25 | - **v25 "In those days there was no king in Israel"** — the line of 17:6, 18:1 and 19:1, and the full refrain of 17:6 ends the book. The last five chapters show what *everyone did what was right in his own eyes* looks like, and the book closes on the words without comment. | - **v25 "In those days there was no king in Israel"** — the line of 17:6, 18:1 and 19:1, and the full refrain of 17:6 ends the book. The last five chapters show what *everyone did what was right in his own eyes* looks like, and the book closes on the words without comment. At the sea Israel had been told to *do what is right in His eyes* (Exodus 15:26). |
+
+**Choices for you:** none new.
+
 ## Spot-check loop, Judges 14 (Bible 2, 6:17 PM CST, 2026-12-25)
 
 **Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. *He* in v4 can be Samson, and the note had not said so. His wife's trick is Delilah's.

@@ -2,6 +2,17 @@
 
 Changes to chapters already rendered, newest at the top. Format: CLAUDE.md, section 5.
 
+## Spot-check loop, Ecclesiastes 2 (Bible 2, 6:40 PM CST, 2026-12-25)
+
+**Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. The king's gardens are told in the words of Eden. V24 adds a word the Hebrew lacks, and no note said so.
+
+| Where | Before | After |
+|---|---|---|
+| Ecclesiastes 2, note on vv4–6 | - **v8 "many concubines"** — *shiddah veshiddot*, words found only here; the meaning is uncertain, and "chests" or "cupbearers" have been proposed. | - **vv4–6 "I planted… gardens and parks… all kinds of fruit trees… to water"** — the words of Eden, where God *planted a garden*, made *every tree* grow, and sent a river *to water* it (Genesis 2:8–10). The king makes a paradise of his own, *for myself*, and finds it vanity. / - **v8 "many concubines"** — *shiddah veshiddot*, words found only here; the meaning is uncertain, and "chests" or "cupbearers" have been proposed. |
+| Ecclesiastes 2, note on v24 | - **v24 "There is nothing better for a man than to eat and drink"** — the first of the book's refrains of simple joy (3:12–13, 22; 5:18; 8:15; 9:7), received as a gift "from the hand of God." | - **v24 "There is nothing better for a man than to eat and drink"** — the first of the book's refrains of simple joy (3:12–13, 22; 5:18; 8:15; 9:7), received as a gift "from the hand of God." The Hebrew has no word for *than*: as it stands, *there is no good in a man that he should eat and drink*, the power to enjoy is not in him but comes from God. *Than* is supplied from 3:22 and 8:15. |
+
+**Choices for you:** none new.
+
 ## Spot-check loop, Ecclesiastes 1 (Bible 2, 6:28 PM CST, 2026-12-25)
 
 **Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. Two notes on v2 said one thing between them. V8 has two honest readings, and the note on 2:25 had been lost.
