@@ -2,6 +2,18 @@
 
 Changes to chapters already rendered, newest at the top. Format: CLAUDE.md, section 5.
 
+## Spot-check loop, 1 Chronicles 7 (Bible 2, 6:02 AM CST, 2026-12-26)
+
+**Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. The name *Beriah* is a wordplay, and no note said so. *Pasture lands* is the spelling everywhere else.
+
+| Where | Before | After |
+|---|---|---|
+| 1 Chronicles 7, note on v23 | - **vv14–15 "Asriel, whom his Aramean secondary wife bore… Machir took a wife for Huppim and for Shuppim"** — the Hebrew of these two verses does not run smoothly: the subject of *bore* in v14 is unclear, and in v15 *his sister* and *the second* have nothing to refer back to. *Zelophehad had daughters*: the five daughters who asked Moses for their father's inheritance (Numbers 27:1). The text keeps the Hebrew. | - **vv14–15 "Asriel, whom his Aramean secondary wife bore… Machir took a wife for Huppim and for Shuppim"** — the Hebrew of these two verses does not run smoothly: the subject of *bore* in v14 is unclear, and in v15 *his sister* and *the second* have nothing to refer back to. *Zelophehad had daughters*: the five daughters who asked Moses for their father's inheritance (Numbers 27:1). The text keeps the Hebrew. / - **v23 "Beriah, because disaster had come on his house"** — *Beri'ah* sounds like *be-ra'ah*, **in disaster**. The line that begins in this grief ends, four verses on, with *Joshua his son* (v27). |
+| 1 Chronicles 5:16 | pasturelands | pasture lands |
+| 1 Chronicles 8, note on v38 | The text follows the vowels. Written *Peniel*, read *Penuel* (v25). | (cut) |
+
+**Choices for you:** none new.
+
 ## Spot-check loop, 1 Chronicles 4 (Bible 2, 4:54 AM CST, 2026-12-26)
 
 **Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. *Their tents* (4:41) did not say whose; 3:11 is Judah's Jehoram (spec, Part 2); 2:42 ended on a list that never came.

@@ -2,6 +2,18 @@
 
 Changes to chapters already rendered, newest at the top. Format: CLAUDE.md, section 5.
 
+## Spot-check loop, 2 Meqabyan 15 (Bible 2, 6:02 AM CST, 2026-12-26)
+
+**Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. *Dadak wa-marqi* is *cold and heat* in Jubilees 6:4, quoting Genesis 8:22, and *tay* is *sulfur* in 1 Enoch 67:6; neither had been matched.
+
+| Where | Before | After |
+|---|---|---|
+| 2 Meqabyan 15:5 | on the day of sleet and frost, on the day of ice, | on the day of cold and heat, on the day of ice, |
+| 2 Meqabyan 15:20 | fire and *tay*, a stormy wind, | fire and sulfur, a stormy wind, |
+| 2 Meqabyan 15, note on v4 | - **v15 "they will inherit *[words lost]*"** — the Ge'ez breaks off at *wa-yəwarrəsu*, **and they will inherit**. | - **v4 "the day of *ḍaʿāʿ*"** — a word whose meaning is not known; it stands beside *lightning*. / - **v15 "they will inherit *[words lost]*"** — the Ge'ez breaks off at *wa-yəwarrəsu*, **and they will inherit**. |
+
+**Choices for you:** none new.
+
 ## Spot-check loop, 2 Meqabyan 12 (Bible 2, 5:30 AM CST, 2026-12-26)
 
 **Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. V8 is Psalm 78. 13:7 doubled *they chose*.

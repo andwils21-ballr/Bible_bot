@@ -2,6 +2,18 @@
 
 Changes to chapters already rendered, newest at the top. Format: CLAUDE.md, section 5.
 
+## Spot-check loop, 2 Kings 1 (Bible 2, 6:02 AM CST, 2026-12-26)
+
+**Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. *Belt girded* is doubled wording. *A hairy man* has two readings, and John the Baptist wears the second.
+
+| Where | Before | After |
+|---|---|---|
+| 2 Kings 1:8 | with a leather belt girded around his waist." | with a leather belt around his waist." |
+| Matthew 3, note on v4 | with a leather belt girded around his waist* (2 Kings 1:8) | with a leather belt around his waist* (2 Kings 1:8) |
+| 2 Kings 1, note on v8 | - **vv10, 12 "If I am a man of God, let fire come down"** — *ish* and *esh*, **man** and **fire**, near in sound. When a Samaritan village would not receive Jesus, James and John asked, *Lord, do You want us to call fire to come down from heaven and consume them?* (Luke 9:54). | - **v8 "A hairy man"** — *ish ba'al se'ar*, **a man, an owner of hair**: the man himself, as the Greek has it, or a man in a garment of hair. John the Baptist comes dressed so, in *camel's hair*, with *a leather belt around his waist* (Matthew 3:4). / - **vv10, 12 "If I am a man of God, let fire come down"** — *ish* and *esh*, **man** and **fire**, near in sound. When a Samaritan village would not receive Jesus, James and John asked, *Lord, do You want us to call fire to come down from heaven and consume them?* (Luke 9:54). |
+
+**Choices for you:** none new.
+
 ## Spot-check loop, 2 Kings 1 (Bible 2, 4:40 AM CST, 2026-12-26)
 
 **Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. *Now therefore* for *ve-lakhen*, **therefore**.

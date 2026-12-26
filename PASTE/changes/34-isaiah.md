@@ -2,6 +2,17 @@
 
 Changes to chapters already rendered, newest at the top. Format: CLAUDE.md, section 5.
 
+## Spot-check loop, Isaiah 14 (Bible 2, 6:02 AM CST, 2026-12-26)
+
+**Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. Readers know this verse by the name *Lucifer*, and no note said where it comes from.
+
+| Where | Before | After |
+|---|---|---|
+| Isaiah 14, note on v12 | the Greek has *heōsphoros*, "dawn-bringer," the morning star. | the Greek has *heōsphoros*, "dawn-bringer," the morning star. *Lucifer*, in the King James, is the Latin word for the same star. |
+| Isaiah 14, note on v14 | - **v14 "I will make myself like the Most High"** — *eddammeh*, from *damah*, "to be like." The LORD answers it in the book's second half: *To whom then will you liken Me, that I should be equal?* (40:25). In v24 He swears by the same verb, *ka'asher dimmiti*, "as I have planned." | - **v14 "I will make myself like the Most High"** — *eddammeh*, from *damah*, "to be like." The LORD answers it in the book's second half: *To whom then will you liken Me, that I should be equal?* (40:25). In v24 He swears by the same verb, *ka'asher dimmiti*, "as I have planned." The king aims for *the far reaches of the north* (v13) and is brought down to *the far reaches of the pit* (v15), the same word, *yarketei*. |
+
+**Choices for you:** none new.
+
 ## Spot-check loop, Isaiah 63 (Bible 2, 4:41 AM CST, 2026-12-26)
 
 **Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. Revelation takes up the winepress, and no note said so. The people's prayer in v17 answers the prophet's commission.
