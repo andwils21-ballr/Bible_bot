@@ -2,6 +2,16 @@
 
 Changes to chapters already rendered, newest at the top. Format: CLAUDE.md, section 5.
 
+## Spot-check loop, Jeremiah 32 (Bible 2, 5:09 AM CST, 2026-12-26)
+
+**Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. The echo of the promise to Sarah had no note.
+
+| Where | Before | After |
+|---|---|---|
+| Jeremiah 32, note on vv17, 27 | - **v12 "Hanamel my uncle's son"** — so the Greek, as vv7–9 have it; the Hebrew here has *Chanam'el dodi*, "Hanamel my uncle." | - **v12 "Hanamel my uncle's son"** — so the Greek, as vv7–9 have it; the Hebrew here has *Chanam'el dodi*, "Hanamel my uncle." / - **vv17, 27 "too wondrous"** — the LORD's words about the son Sarah would have in her old age: *Is any word too wondrous for the LORD?* (Genesis 18:14). Jeremiah says it in prayer, and the LORD answers with it as a question. |
+
+**Choices for you:** none new.
+
 ## Spot-check loop, Jeremiah 2 (Bible 2, 4:46 AM CST, 2026-12-26)
 
 **Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. *Breaking in* means nothing without the law it points to. The exchanged Glory is Paul's verse in Romans 1. V2 does not say whose love it is.

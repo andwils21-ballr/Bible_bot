@@ -2,6 +2,18 @@
 
 Changes to chapters already rendered, newest at the top. Format: CLAUDE.md, section 5.
 
+## Spot-check loop, Ezekiel 20, 35 (Bible 2, 5:09 AM CST, 2026-12-26)
+
+**Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. *Zanah* of worshiping other gods is *give themselves to* (spec, word table). Three echoes and one second reading had no note.
+
+| Where | Before | After |
+|---|---|---|
+| Ezekiel 20:30 | and prostitute yourselves after their loathsome things? | and give yourselves to their loathsome things? |
+| Ezekiel 20, notes on vv32–33 and v39 | - **v29 "'What is this high place that you go to?'"** — *mah ha-bamah asher attem ha-ba'im sham*. God breaks the word *bamah*, **high place**, into *ba*, **go**, and *mah*, **what?**: a place whose own name asks what you are going there for. | - **v29 "'What is this high place that you go to?'"** — *mah ha-bamah asher attem ha-ba'im sham*. God breaks the word *bamah*, **high place**, into *ba*, **go**, and *mah*, **what?**: a place whose own name asks what you are going there for. / - **vv32–33 "Let us be like the nations… I will be king over you"** — what Israel said when it asked Samuel for a king, *so that we too may be like all the nations*, and the LORD answered, *they have rejected Me from being king over them* (1 Samuel 8:7, 20). / - **v39 "now and afterward, if you will not listen to Me"** — *ve-achar im einekhem shom'im elai*. *Im* with a negative can also open an oath, **surely**: *Go, each of you serve his idols; but afterward you will surely listen to Me*. That reading suits the next verse, where all the house of Israel serves Him in the land. |
+| Ezekiel 35, note on v10 | - **v9 "your cities will not be restored"** — the reading tradition has *tashovnah*, **will return**; the written text has *teshavnah*, **will be inhabited**, which the Greek also has. Either way Edom's cities stay empty. | - **v9 "your cities will not be restored"** — the reading tradition has *tashovnah*, **will return**; the written text has *teshavnah*, **will be inhabited**, which the Greek also has. Either way Edom's cities stay empty. / - **v10 "These two nations and these two lands will be mine"** — Israel and Judah; but Edom is Esau, and the LORD told his mother, *Two nations are in your belly… and the elder shall serve the younger* (Genesis 25:23). The elder now claims both. |
+
+**Choices for you:** none new.
+
 ## Spot-check loop, Ezekiel 44 (Bible 2, 5:01 AM CST, 2026-12-26)
 
 **Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. The chapter opened with *he* and no one named; it is the man of 43:6. In 43:27 the formula was kept for a count of days.
