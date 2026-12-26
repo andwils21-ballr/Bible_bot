@@ -2,6 +2,22 @@
 
 Changes to chapters already rendered, newest at the top. Format: CLAUDE.md, section 5.
 
+## Spot-check loop, Hosea 2 (Bible 2, 5:49 AM CST, 2026-12-26)
+
+**Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. The LORD is the husband speaking (v8, *it was I who gave her the grain*), so *My*. Prophecy has *in that day* (spec).
+
+| Where | Before | After |
+|---|---|---|
+| Hosea 2:2 | for she is not my wife, | for she is not My wife, |
+| Hosea 2:16 | **16** And it shall come to pass on that day, | **16** And it shall come to pass in that day, |
+| Hosea 2:18 | **18** On that day I will make | **18** In that day I will make |
+| Hosea 2:21 | **21** And it shall come to pass on that day | **21** And it shall come to pass in that day |
+| Hosea 1:5 | on that day | in that day |
+| Hosea 2, note on v14 | - **v14 "lead her into the wilderness, and speak to her heart"** — the wilderness of the exodus, where it began (v15). *Dibbarti al libbah*, **speak to her heart**, is what Shechem did to Dinah (*he spoke to the girl's heart*, Genesis 34:3) and Joseph to his brothers (*He comforted them and spoke to their heart*, Genesis 50:21); Isaiah uses it for the comfort of Jerusalem, *Speak to the heart of Jerusalem* (Isaiah 40:2). | - **v14 "lead her into the wilderness, and speak to her heart"** — the wilderness of the exodus, where it began (v15). *Dibbarti al libbah*, **speak to her heart**, is what Shechem did to Dinah (*he spoke to the girl's heart*, Genesis 34:3) and Joseph to his brothers (*He comforted them and spoke to their heart*, Genesis 50:21); Isaiah uses it for the comfort of Jerusalem, *Speak to the heart of Jerusalem* (Isaiah 40:2). *Therefore* has come twice already, with a wall of thorns (v6) and with the loss of everything (v9). The third time, where the sentence should fall, He courts her. |
+| Joshua 7, note on v25 | Hosea 2:17 (2:15 in English) turns | Hosea 2:15 turns |
+
+**Choices for you:** none new.
+
 ## Spot-check loop, Hosea 7 (Bible 2, 6:34 PM CST, 2026-12-25)
 
 **Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. The oven is a run of murdered kings, and the note did not say so. One note in chapter 6 went past its evidence.

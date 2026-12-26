@@ -2,6 +2,16 @@
 
 Changes to chapters already rendered, newest at the top. Format: CLAUDE.md, section 5.
 
+## Spot-check loop, Revelation 19 (Bible 2, 5:49 AM CST, 2026-12-26)
+
+**Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. V10 has two honest readings, and no note said so.
+
+| Where | Before | After |
+|---|---|---|
+| Revelation 19, note on v10 | - **vv11–13 "a white horse… Faithful and True… the Word of God"** — the rider is named, as the rider of 6:2 was not: *the faithful and true witness* of 3:14, and *the Word*, *ho Logos*, the name of John 1:1. His other name *no one knows but He Himself* (v12). | - **v10 "the testimony of Jesus is the spirit of prophecy"** — *hē martyria Iēsou* can be the testimony people give **about Jesus**, and then all prophecy is, at heart, about Him; or the testimony **Jesus Himself gives**, *the faithful and true witness* (3:14), and then it is He who speaks in the prophets. / - **vv11–13 "a white horse… Faithful and True… the Word of God"** — the rider is named, as the rider of 6:2 was not: *the faithful and true witness* of 3:14, and *the Word*, *ho Logos*, the name of John 1:1. His other name *no one knows but He Himself* (v12). |
+
+**Choices for you:** none new.
+
 ## Spot-check loop, Revelation 11 (Bible 2, 5:57 PM CST, 2026-12-25)
 
 **Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. The ark is seen in heaven, and no note said why that matters.

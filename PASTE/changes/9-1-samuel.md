@@ -2,6 +2,18 @@
 
 Changes to chapters already rendered, newest at the top. Format: CLAUDE.md, section 5.
 
+## Spot-check loop, 1 Samuel 30 (Bible 2, 5:49 AM CST, 2026-12-26)
+
+**Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. The chapter had no notes, and it is where David does what Saul would not. V8 *you will rescue* had no object; v18 answers it with the same verb. 27:11 was not a sentence.
+
+| Where | Before | After |
+|---|---|---|
+| 1 Samuel 30, notes | ## Notes / | ## Notes / - **vv1, 17 "the Amalekites"** — Saul lost the kingdom because he *did not carry out His fierce anger against the Amalekites* (28:18). In the same days that Saul goes out to die at Gilboa, David is striking the Amalekites in the south (2 Samuel 1:1). The LORD answers David at once (v8); Saul had asked and *the LORD did not answer him* (28:6). / - **v6 "David strengthened himself in the LORD his God"** — *va-yitchazzeq*, the verb of Jonathan's last visit, when he *helped him find strength in God* (23:16). There is no Jonathan now, and David's own men are ready to stone him. / - **vv24–25 "as is the share of the one who goes down into the battle, so shall be the share of the one who stays with the baggage"** — David makes law like a king before he is one. His reason is that the spoil is *what the LORD has given us* (v23): a gift, and not pay. |
+| 1 Samuel 30:8 | "Pursue, for you will overtake them and you will rescue." | "Pursue, for you will surely overtake them, and you will surely recover all." |
+| 1 Samuel 27:11 | thinking, "In case they tell about us, saying, | thinking, "Otherwise they will tell about us, saying, |
+
+**Choices for you:** none new.
+
 ## Spot-check loop, 1 Samuel 25 (Bible 2, 6:33 PM CST, 2026-12-25)
 
 **Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. *And now* came twice in one sentence.

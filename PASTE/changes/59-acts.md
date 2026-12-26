@@ -2,6 +2,17 @@
 
 Changes to chapters already rendered, filed under the book the request started in (a word decision can reach into other books; its table lists every verse). Newest at the top. Each entry: the request, the options, and a `Where | Before | After` table.
 
+## Spot-check loop, Acts 20 (Bible 2, 5:49 AM CST, 2026-12-26)
+
+**Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. The watchman of Ezekiel, and a saying of Jesus found nowhere else, had no note. *Boulē* is *plan* at 2:23 and 4:28.
+
+| Where | Before | After |
+|---|---|---|
+| Acts 20, note on vv26–27 | - **v28 "overseers, to shepherd the church of God, which He obtained with His own blood"** — *episkopous*, **overseers**, the same men called *elders* in v17. *Dia tou haimatos tou idiou*, word for word **through the blood, the own**. It can be *His own blood*, as Hebrews says of Christ, *by His own blood* (9:12), or **the blood of His own**, His own Son. The edition marks *of God* and *His own blood* as places where manuscripts differ. | - **vv26–27 "innocent of the blood of all, for I did not shrink from declaring to you the whole plan of God"** — Paul speaks as Ezekiel's watchman, who must sound the warning: if he keeps silent and the wicked man dies, *his blood I will require from your hand* (Ezekiel 33:8). / - **v28 "overseers, to shepherd the church of God, which He obtained with His own blood"** — *episkopous*, **overseers**, the same men called *elders* in v17. *Dia tou haimatos tou idiou*, word for word **through the blood, the own**. It can be *His own blood*, as Hebrews says of Christ, *by His own blood* (9:12), or **the blood of His own**, His own Son. The edition marks *of God* and *His own blood* as places where manuscripts differ. / - **v35 "It is more blessed to give than to receive"** — a saying of Jesus that none of the four Gospels has. Paul quotes it as one his hearers know. |
+| Acts 20:27 | declaring to you the whole purpose of God. | declaring to you the whole plan of God. |
+
+**Choices for you:** none new.
+
 ## Spot-check loop, Acts 25 (Bible 2, 5:15 AM CST, 2026-12-26)
 
 **Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. Vv18–19 were stiff, and the chapter had no notes.
