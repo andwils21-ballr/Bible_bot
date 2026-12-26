@@ -2,6 +2,16 @@
 
 Changes to chapters already rendered, newest at the top. Format: CLAUDE.md, section 5.
 
+## Spot-check loop, Mark 7 (Bible 2, 6:38 PM CST, 2026-12-25)
+
+**Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. *First* and *fed* tie the woman's story to the two feedings, and no note said so.
+
+| Where | Before | After |
+|---|---|---|
+| Mark 7, note on v27 | - **vv31–37 "deaf and could hardly speak… Ephphatha… He even makes the deaf hear and the mute speak"** — *mogilalon*, **who could hardly speak**, is the word of Isaiah's promise in Greek, *glōssa mogilalōn*, **the tongue of the mute** (Isaiah 35:6), and the crowd's words echo it: *the ears of the deaf unstopped… the tongue of the mute sing for joy* (Isaiah 35:5–6). *Ephphatha* is Aramaic, and Mark gives its meaning. | - **v27 "Let the children be fed first"** — *chortasthēnai*, **be fed until full**, the verb of the two crowds: Israel's five thousand *ate and were satisfied* (6:42), and then, after this woman's answer, so do the four thousand (8:8). *First* leaves room for a second. / - **vv31–37 "deaf and could hardly speak… Ephphatha… He even makes the deaf hear and the mute speak"** — *mogilalon*, **who could hardly speak**, is the word of Isaiah's promise in Greek, *glōssa mogilalōn*, **the tongue of the mute** (Isaiah 35:6), and the crowd's words echo it: *the ears of the deaf unstopped… the tongue of the mute sing for joy* (Isaiah 35:5–6). *Ephphatha* is Aramaic, and Mark gives its meaning. |
+
+**Choices for you:** none new.
+
 ## Spot-check loop, Mark 4 (Bible 2, 6:09 PM CST, 2026-12-25)
 
 **Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. The disciples ask who this is, and Psalm 107 had answered.

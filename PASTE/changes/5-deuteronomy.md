@@ -2,6 +2,18 @@
 
 Changes to chapters already rendered, filed under the book the request started in (a word decision can reach into other books; its table lists every verse). Newest at the top. Each entry: the request, the options, and a `Where | Before | After` table.
 
+## Spot-check loop, Deuteronomy 5 (Bible 2, 6:38 PM CST, 2026-12-25)
+
+**Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. In 5:24 *he may live* could be God. 9:11 had lost part of its formula. God's wish in 5:29 is answered later in the book.
+
+| Where | Before | After |
+|---|---|---|
+| Deuteronomy 5:24 | that God may speak with a human being and he may live. | that God can speak with a human being, who still lives. |
+| Deuteronomy 5, note on v29 | - **v22 "and He added no more"** — *ve-lo yasaf*, from *yasaf*, **to add**: the Ten Words are all that God spoke to the whole assembly, and the people ask that it stay so, *If we hear the voice of the LORD our God any more, we will die* (v25, the same verb). The Greek has *and He added no more*. With other vowels the letters are the verb *suf*, **to come to an end** (Esther 9:28, *nor the memory of them cease*), which would make it *a loud voice that did not cease*. The same two words are said of the seventy elders (Numbers 11:25). | - **v22 "and He added no more"** — *ve-lo yasaf*, from *yasaf*, **to add**: the Ten Words are all that God spoke to the whole assembly, and the people ask that it stay so, *If we hear the voice of the LORD our God any more, we will die* (v25, the same verb). The Greek has *and He added no more*. With other vowels the letters are the verb *suf*, **to come to an end** (Esther 9:28, *nor the memory of them cease*), which would make it *a loud voice that did not cease*. The same two words are said of the seventy elders (Numbers 11:25). / - **v29 "If only they had such a heart as this always"** — God is the one wishing. The book comes back to it: *the LORD has not given you a heart to know* (29:4), and then the promise that He will *circumcise* their heart to love Him (30:6). |
+| Deuteronomy 9:11 | It came to pass at the end of forty days and forty nights that the LORD gave me | At the end of forty days and forty nights the LORD gave me |
+
+**Choices for you:** none new.
+
 ## Spot-check loop, Deuteronomy 23 (Bible 2, 6:24 PM CST, 2026-12-25)
 
 **Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. *Consecrated woman* means nothing to a reader without a word of help, and Isaiah 56 answers vv1–8.

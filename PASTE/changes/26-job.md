@@ -2,6 +2,20 @@
 
 Changes to chapters already rendered, newest at the top. Format: CLAUDE.md, section 5.
 
+## Spot-check loop, Job 17 (Bible 2, 6:38 PM CST, 2026-12-25)
+
+**Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. *Come back… and come on* stumbled. V16 followed the Greek without saying so; the text now follows the Hebrew. One note in chapter 18 cited a source the project does not hold.
+
+| Where | Before | After |
+|---|---|---|
+| Job 17:10 | But you, come back, all of you, and come on; | But you, come back, all of you, come now; |
+| Job 17:16 | Shall we go down together into the dust? | when we rest together in the dust? |
+| Job 17:16, first half | Will it go down to the bars of Sheol? | Will it go down to the bars of Sheol, |
+| Job 17, notes on vv5 and 16 | - **v3 "Lay down a pledge for me with Yourself… strike hands"** — the gesture of standing surety for another's debt (Proverbs 6:1; 17:18). Job asks God to stand surety for him against God; no one else will. | - **v3 "Lay down a pledge for me with Yourself… strike hands"** — the gesture of standing surety for another's debt (Proverbs 6:1; 17:18). Job asks God to stand surety for him against God; no one else will. / - **v5 "One who informs against his friends"** — six words, *for a share he tells friends, and the eyes of his sons fail*. It can also be a man who calls friends to share his table while his own children go hungry. / - **v16 "when we rest together in the dust"** — *nachat*, **rest**: the Hebrew ends on a quiet word. With other vowels it is **shall we go down**, as in the Greek and many English Bibles. |
+| Job 18, note on v14 | death, the ruler of the dead; in the old Canaanite poems Death (*Mot*) is a king of the underworld. | death, the ruler of the dead. |
+
+**Choices for you:** none new.
+
 ## Spot-check loop, Job 38 (Bible 2, 6:04 PM CST, 2026-12-25)
 
 **Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. V14 did not say what *it* was. The v36 rendering differs from most English Bibles, and the note that said so had been lost. God answers chapter 3 word for word. *Onager* (39:5) is a word few readers know.
