@@ -2,6 +2,16 @@
 
 Changes to chapters already rendered, newest at the top. Format: CLAUDE.md, section 5.
 
+## Spot-check loop, 2 Meqabyan 21 (Bible 2, 5:07 AM CST, 2026-12-26)
+
+**Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. Two words stand in Ge'ez, and the note that explained them was gone.
+
+| Where | Before | After |
+|---|---|---|
+| 2 Meqabyan 21, note on vv10 and 22 | - **Source text** — Ge'ez: Beta Masaheft, Universität Hamburg (text of the EOTC printed Bible), CC BY-SA 4.0. English translation by this project. | - **vv10, 22 the *ḥatl*… *ʾagʿəwo*** — two Ge'ez words of uncertain meaning, left as they stand. The first is a place on the farm, named between the fields and the threshing floor. The second is a food the law forbids, named beside *what is torn and what has died*. / - **Source text** — Ge'ez: Beta Masaheft, Universität Hamburg (text of the EOTC printed Bible), CC BY-SA 4.0. English translation by this project. |
+
+**Choices for you:** none new.
+
 ## Spot-check loop, 2 Meqabyan 6 (Bible 2, 6:28 PM CST, 2026-12-25)
 
 **Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. *Ganāwt* is the priests of the gods, as 1 Meqabyan 1:7 has it, and not *deceivers*. *Every morning* had dropped out of 6:4.

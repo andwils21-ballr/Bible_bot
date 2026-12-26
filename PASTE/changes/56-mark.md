@@ -2,6 +2,19 @@
 
 Changes to chapters already rendered, newest at the top. Format: CLAUDE.md, section 5.
 
+## Spot-check loop, Mark 1 (Bible 2, 5:07 AM CST, 2026-12-26)
+
+**Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. *Drove out* is Adam's verb, and no note said so. Three notes now say where this edition differs from the Bibles most readers know.
+
+| Where | Before | After |
+|---|---|---|
+| Mark 1, note on vv12–13 | - **vv40–42 "A leper came to Him… Moved with anger, He stretched out His hand and touched him"** — *lepros*, **leper**: the law's *tsara'at* (Leviticus 13:45–46), the person who must live *outside the camp* and cry *Unclean!* Jesus touches him. *Orgistheis*, **moved with anger**, is the edition's reading, and it marks the word as a place where manuscripts differ; at what Jesus is angry, the verse does not say. | - **vv12–13 "the Spirit drove Him out into the wilderness… with the wild animals"** — *ekballei*, **drives out**, the word of the Greek Genesis when God *drove out* Adam from the garden (Genesis 3:24). Adam was tested among the animals in Eden and was driven out; Jesus is driven out to be tested, among the animals, and stands. / - **vv40–42 "A leper came to Him… Moved with anger, He stretched out His hand and touched him"** — *lepros*, **leper**: the law's *tsara'at* (Leviticus 13:45–46), the person who must live *outside the camp* and cry *Unclean!* Jesus touches him. *Orgistheis*, **moved with anger**, is the edition's reading, and it marks the word as a place where manuscripts differ; at what Jesus is angry, the verse does not say. |
+| Mark 1, note on v1 | The edition marks *Messiah* as a place where manuscripts differ. | Many English Bibles add *the Son of God*, which this edition does not print; it marks the place as one where manuscripts differ. |
+| Mark 1, note on vv10–11 | In Matthew the voice says | *Coming down on Him* is *eis auton*, which can also be **into Him**. In Matthew the voice says |
+| Mark 1, note on vv40–42 | is the edition's reading, and it marks the word as a place where manuscripts differ; | is the edition's reading, and it marks the word as a place where manuscripts differ; many English Bibles have *moved with compassion*; |
+
+**Choices for you:** none new.
+
 ## Spot-check loop, Mark 6 (Bible 2, 4:54 AM CST, 2026-12-26)
 
 **Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. Herod speaks the Persian king's line, and no note said so.

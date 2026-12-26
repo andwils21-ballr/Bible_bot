@@ -2,6 +2,17 @@
 
 Changes to chapters already rendered, newest at the top. Format: CLAUDE.md, section 5.
 
+## Spot-check loop, Colossians 1 (Bible 2, 5:07 AM CST, 2026-12-26)
+
+**Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. V19 has two honest readings, and no note said so. 2:19 had *grows with the growth*.
+
+| Where | Before | After |
+|---|---|---|
+| Colossians 1, note on v19 | - **v24 "filling up what is lacking in the afflictions of Christ"** — not a lack in the cross, which v20 has just called the peace made *by the blood of His cross*. The afflictions are suffered *for the sake of His body, which is the church*: what the church suffers, Christ suffers, as the risen Lord said to the man persecuting it, *why are you persecuting Me?* (Acts 9:4). | - **v19 "in Him all the fullness was pleased to dwell"** — the Greek does not name who was pleased. It can be *the fullness* itself, as here, or God: *God was pleased to have all the fullness dwell in Him*. 2:9 says whose fullness it is. / - **v24 "filling up what is lacking in the afflictions of Christ"** — not a lack in the cross, which v20 has just called the peace made *by the blood of His cross*. The afflictions are suffered *for the sake of His body, which is the church*: what the church suffers, Christ suffers, as the risen Lord said to the man persecuting it, *why are you persecuting Me?* (Acts 9:4). |
+| Colossians 2:19 | grows with the growth that is from God. | grows as God makes it grow. |
+
+**Choices for you:** none new.
+
 ## Notes added: double meanings and lost connections, Colossians (Bible Main, 2026-12-24)
 
 **Request:** “provide INTERESTING notes about how the books translations may have alternate meanings … or connections that may be lost after translation (like Able and Vapor...)” (Andrew, 2026-12-24)

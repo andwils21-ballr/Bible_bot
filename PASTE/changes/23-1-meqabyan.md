@@ -2,6 +2,17 @@
 
 Changes to chapters already rendered, newest at the top. Format: CLAUDE.md, section 5.
 
+## Spot-check loop, 1 Meqabyan 4 (Bible 2, 5:07 AM CST, 2026-12-26)
+
+**Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. In v18 God made the king *when he was spittle*; the text had cut that in two. V22 has a word the Ge'ez lacks, and no note said so.
+
+| Where | Before | After |
+|---|---|---|
+| 1 Meqabyan 4:18 | when you have stopped bowing down to God who created you! You are spittle, and do not know where you came from. | when you have stopped bowing down to God, who created you when you were spittle, and you do not know where He brought you from! |
+| 1 Meqabyan 4, note on v22 | - **v26 "the swords of the five martyrs were drawn. Because of this he bowed down to them"** — the EOTC Ge'ez breaks off at *ʾasyəftihomu la-*, **the swords of the…**; the rest of the verse is from Horovitz's Ge'ez excerpts (1905). | - **v22 "They do not kill"** — the Ge'ez as printed has *they kill*, after a damaged word. The *not* is supplied from the four pairs that follow, each with *not* on both sides. / - **v26 "the swords of the five martyrs were drawn. Because of this he bowed down to them"** — the EOTC Ge'ez breaks off at *ʾasyəftihomu la-*, **the swords of the…**; the rest of the verse is from Horovitz's Ge'ez excerpts (1905). |
+
+**Choices for you:** none new.
+
 ## Spot-check loop, 1 Meqabyan 14 (Bible 2, 6:23 PM CST, 2026-12-25)
 
 **Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. V3 was one sentence with *He* and *they* changing places four times. In v1 *drowned* hid the word *baptized*.
