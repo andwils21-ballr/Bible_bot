@@ -2,6 +2,16 @@
 
 Changes to chapters already rendered, newest at the top. Format: CLAUDE.md, section 5.
 
+## Spot-check loop, Matthew 16 (Bible 2, 5:14 AM CST, 2026-12-26)
+
+**Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. *Behind Me* and *after Me* are the same words, and English hides it. *Life* in v26 is often *soul* in English, and no note said so.
+
+| Where | Before | After |
+|---|---|---|
+| Matthew 16, note on vv23–24 | - **v19 "bind… loose"** — *dēsēs… lysēs*: to forbid and to permit, to hold bound and to set free. *Will be bound* is *estai dedemenon*, word for word **will be having been bound**. As rendered, heaven confirms what Peter decides. Read more exactly, heaven has decided first, *whatever you bind on earth will have been bound in heaven*, and Peter's part is to follow. The Greek allows both, here and in 18:18, where the same words are given to all the disciples. | - **v19 "bind… loose"** — *dēsēs… lysēs*: to forbid and to permit, to hold bound and to set free. *Will be bound* is *estai dedemenon*, word for word **will be having been bound**. As rendered, heaven confirms what Peter decides. Read more exactly, heaven has decided first, *whatever you bind on earth will have been bound in heaven*, and Peter's part is to follow. The Greek allows both, here and in 18:18, where the same words are given to all the disciples. / - **vv23–24 "Get behind Me… come after Me"** — the same words, *opisō mou*. Peter has stepped in front to turn Jesus from the cross, and is sent back to the place of a disciple, *behind* Him. The *rock* of v18 has become *a stumbling block*, as Isaiah has them in one line, *a stone to strike against and a rock to stumble over* (Isaiah 8:14). / - **vv25–26 "forfeits his life"** — *psychē*, four times in two verses, is both **life** and **soul**. Many English Bibles change from *life* in v25 to *soul* in v26; the Greek does not change its word. In 10:28 it is what men cannot kill. |
+
+**Choices for you:** none new.
+
 ## Spot-check loop, Matthew 14 (Bible 2, 4:54 AM CST, 2026-12-26)
 
 **Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. A note spoke of the project instead of the text.

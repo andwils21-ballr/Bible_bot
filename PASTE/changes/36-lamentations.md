@@ -2,6 +2,20 @@
 
 Changes to chapters already rendered, newest at the top. Format: CLAUDE.md, section 5.
 
+## Spot-check loop, Lamentations 5 (Bible 2, 5:14 AM CST, 2026-12-26)
+
+**Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. V5 had a *yoke* that neither the Hebrew nor the Greek has: *on our necks we are pursued*. 1:15 and 4:13 had *in my midst*, *in her midst*. *Eikhah* was explained twice in chapter 1.
+
+| Where | Before | After |
+|---|---|---|
+| Lamentations 5:5 | With a yoke on our necks we are driven; | Our pursuers are at our necks; |
+| Lamentations 5, note on v7 | - **v22 "unless You have utterly rejected us, and are very angry with us"** — *ki im*, which can mean *unless*, *but*, or *even though*, and the book ends on it without an answer. Read as *unless*, the last verse names the one fear that could undo the prayer of v21; read as *but*, it is a statement, *But You have utterly rejected us*; the Greek has *For You have utterly rejected us*. | - **vv7, 16 "Our fathers sinned… we have sinned"** — the complaint of those years: *The fathers have eaten sour grapes, and the children's teeth are set on edge* (Jeremiah 31:29). The poem says it, and then does not leave the guilt with the fathers. / - **v22 "unless You have utterly rejected us, and are very angry with us"** — *ki im*, which can mean *unless*, *but*, or *even though*, and the book ends on it without an answer. Read as *unless*, the last verse names the one fear that could undo the prayer of v21; read as *but*, it is a statement, *But You have utterly rejected us*; the Greek has *For You have utterly rejected us*. |
+| Lamentations 1, note on vv1–22 | *Eikhah*, "How," the first word, is the book's Hebrew name. The Greek | The Greek |
+| Lamentations 1:15 | all my mighty men in my midst; | all my mighty men within me; |
+| Lamentations 4:13 | who shed in her midst | who shed within her |
+
+**Choices for you:** none new.
+
 ## Notes added: double meanings and lost connections, Lamentations (Bible Main, 2026-12-24)
 
 **Request:** “provide INTERESTING notes about how the books translations may have alternate meanings … or connections that may be lost after translation (like Able and Vapor...)” (Andrew, 2026-12-24)

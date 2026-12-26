@@ -2,6 +2,16 @@
 
 Changes to chapters already rendered, newest at the top. Format: CLAUDE.md, section 5.
 
+## Spot-check loop, Ezekiel 43 (Bible 2, 5:14 AM CST, 2026-12-26)
+
+**Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. V3 differs from many English Bibles, and no note said so.
+
+| Where | Before | After |
+|---|---|---|
+| Ezekiel 43, note on v3 | - **v7 "by the corpses of their kings at their high places"** — *u-ve-figrei malkheihem bamotam*. As the Hebrew is pointed, *bamotam* is **their high places**, and the words are those of the curse: *I will destroy your high places… and throw your corpses on the corpses of your idols* (Leviticus 26:30). The same letters read *be-motam*, **at their death**, and then the charge is that kings were buried beside the house, their threshold by God's threshold (v8). The Greek has *the murders of the leaders*. | - **v3 "when I came to destroy the city"** — some English Bibles have *when He came*. The Hebrew has the prophet himself, and so has the Greek, *when I was going in to anoint the city*. He destroyed it by announcing it, as the LORD set Jeremiah *to pull down, to destroy and to overthrow* (Jeremiah 1:10). / - **v7 "by the corpses of their kings at their high places"** — *u-ve-figrei malkheihem bamotam*. As the Hebrew is pointed, *bamotam* is **their high places**, and the words are those of the curse: *I will destroy your high places… and throw your corpses on the corpses of your idols* (Leviticus 26:30). The same letters read *be-motam*, **at their death**, and then the charge is that kings were buried beside the house, their threshold by God's threshold (v8). The Greek has *the murders of the leaders*. |
+
+**Choices for you:** none new.
+
 ## Spot-check loop, Ezekiel 20, 35 (Bible 2, 5:09 AM CST, 2026-12-26)
 
 **Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. *Zanah* of worshiping other gods is *give themselves to* (spec, word table). Three echoes and one second reading had no note.

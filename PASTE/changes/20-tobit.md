@@ -2,6 +2,16 @@
 
 Changes to chapters already rendered, newest at the top. Format: CLAUDE.md, section 5.
 
+## Spot-check loop, Tobit 3 (Bible 2, 5:14 AM CST, 2026-12-26)
+
+**Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. Two echoes had no note.
+
+| Where | Before | After |
+|---|---|---|
+| Tobit 3, notes on vv2 and 10 | - **v6 "It is better for me to die than to live"** — the prayer of Elijah under the broom tree, *now, O LORD, take my life* (1 Kings 19:4), and of Jonah, *my death is better than my life* (Jonah 4:3). | - **v2 "all Your ways are mercy and truth"** — *eleēmosynai*, **mercy**, is the word for Tobit's own *acts of charity* (1:3). Anna had just asked him where they were now (2:14). / - **v6 "It is better for me to die than to live"** — the prayer of Elijah under the broom tree, *now, O LORD, take my life* (1 Kings 19:4), and of Jonah, *my death is better than my life* (Jonah 4:3). / - **v10 "I will bring his old age down in sorrow to Hades"** — Jacob's words over Benjamin, in the Greek of Genesis (Genesis 42:38; 44:31). |
+
+**Choices for you:** none new.
+
 ## Spot-check loop, Tobit 13 (Bible 2, 4:31 AM CST, 2026-12-26)
 
 **Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. V14 translated one Greek line twice, and v9 has *city of the Holy One* in the Greek. The jeweled city is Revelation's, and no note said so.
