@@ -2,6 +2,17 @@
 
 Changes to chapters already rendered, newest at the top. Format: CLAUDE.md, section 5.
 
+## Spot-check loop, Job 31 (Bible 2, 12:35 PM CST, 2026-12-26)
+
+**Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. *Her* in v18 is the widow of v16, two verses back. V15 has a second honest reading.
+
+| Where | Before | After |
+|---|---|---|
+| Job 31:18 | and from my mother's womb I guided her), | and from my mother's womb I guided the widow), |
+| Job 31, note on v15 | - **v15 "Did not One fashion us both in the womb?"** — master and slave are made alike by the one God; *Do we not all have one Father? Did not one God create us?* (Malachi 2:10; Proverbs 22:2). | - **v15 "Did not One fashion us both in the womb?"** — master and slave are made alike by the one God; *Do we not all have one Father? Did not one God create us?* (Malachi 2:10; Proverbs 22:2). The last words, *ba-rechem echad*, can also be read **in one womb**, as the Greek has it, *in the same womb*: servant and master born alike. |
+
+**Choices for you:** none new.
+
 ## Spot-check loop, Job 30 (Bible 2, 5:36 AM CST, 2026-12-26)
 
 **Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. V24 is one of the hardest lines in the book, and no note said so.

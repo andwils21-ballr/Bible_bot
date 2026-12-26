@@ -2,6 +2,17 @@
 
 Changes to chapters already rendered, newest at the top. Format: CLAUDE.md, section 5.
 
+## Spot-check loop, 2 Samuel 19 (Bible 2, 12:35 PM CST, 2026-12-26)
+
+**Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. *Let not* is old English. The note on the ford was a detail; the word in v22 matters to the whole Bible.
+
+| Where | Before | After |
+|---|---|---|
+| 2 Samuel 19:19 | "Let not my lord count me guilty, and do not remember how your servant did wrong on the day my lord the king went out of Jerusalem. Let not the king take it to heart. | "May my lord not count me guilty. Do not remember how your servant did wrong on the day my lord the king went out of Jerusalem. May the king not take it to heart. |
+| 2 Samuel 19, note on v18 replaced by one on v22 | - **v18 "They crossed the ford"** — *ve-averah ha-avarah*, **the crossing crossed**, noun and verb from *avar*, **to cross**. Whether the noun names a ford or a ferry here is uncertain; the Greek has *the crossing crossed* as well. | - **v22 "that you should be an adversary to me today"** — *satan*, **adversary**, here the common word, said to a friend who urges the king toward the wrong road. Jesus says it to Peter for the same reason: *Get behind Me, Satan!* (Matthew 16:23). |
+
+**Choices for you:** none new.
+
 ## Spot-check loop, 2 Samuel 16 (Bible 2, 5:23 AM CST, 2026-12-26)
 
 **Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. Hushai speaks with a double meaning, and no note said so.

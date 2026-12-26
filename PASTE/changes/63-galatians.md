@@ -2,6 +2,19 @@
 
 Changes to chapters already rendered, newest at the top. Format: CLAUDE.md, section 5.
 
+## Spot-check loop, Galatians 5 (Bible 2, 12:35 PM CST, 2026-12-26)
+
+**Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. *Desires against* is not English. Vv13 and 17 each hide something the reader should know. Romans 13:13 and 1 Peter 4:3 have the same Greek words as Galatians 5:19 and 21, and now the same English.
+
+| Where | Before | After |
+|---|---|---|
+| Galatians 5:17 | For the flesh desires against the Spirit, and the Spirit against the flesh; | For what the flesh desires is against the Spirit, and what the Spirit desires is against the flesh; |
+| Galatians 5, notes on vv13 and 17 | - **v12 "would go on and emasculate themselves"** — *apokopsontai*, **cut themselves off**, the knife of circumcision carried all the way. The Law shut such a man out: *No one… whose male organ is cut off shall enter the assembly of the LORD* (Deuteronomy 23:1), *apokekommenos… eis ekklēsian Kyriou* in the Greek, the word Paul uses for the church. | - **v12 "would go on and emasculate themselves"** — *apokopsontai*, **cut themselves off**, the knife of circumcision carried all the way. The Law shut such a man out: *No one… whose male organ is cut off shall enter the assembly of the LORD* (Deuteronomy 23:1), *apokekommenos… eis ekklēsian Kyriou* in the Greek, the word Paul uses for the church. / - **v13 "through love be slaves to one another"** — *douleuete*, usually softened to **serve**. It is the *yoke of slavery* of v1 again: Christ has set them free, and Paul tells them to spend that freedom belonging to each other. / - **v17 "to keep you from doing whatever you want"** — word for word, **so that you do not do what you want**, and Paul does not say which wants are stopped. It can be the Spirit holding back the flesh, or the flesh blocking the good, as in *I do not do what I want* (Romans 7:15). |
+| Romans 13:13 | not in sexual immorality and debauchery, | not in sexual immorality and sensuality, |
+| 1 Peter 4:3 | lusts, drunkenness, revels, drinking parties | lusts, drunkenness, carousing, drinking parties |
+
+**Choices for you:** none new.
+
 ## Spot-check loop, Galatians 4 (Bible 2, 3:14 AM CST, 2026-12-25)
 
 **Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. What Paul does with Hagar and Sinai is the heart of the passage and had no note.

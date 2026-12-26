@@ -2,6 +2,19 @@
 
 Changes to chapters already rendered, newest at the top. Format: CLAUDE.md, section 5.
 
+## Spot-check loop, Daniel 6 (Bible 2, 12:35 PM CST, 2026-12-26)
+
+**Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. V10 answers Solomon's prayer, and v28 has a second honest reading. In chapter 2 a quotation mark opened twice in one speech; in 3:96 *his house* did not fit *any people*.
+
+| Where | Before | After |
+|---|---|---|
+| Daniel 6, notes on vv10 and 28 | - **vv17–18 the stone and the night** — a stone on the mouth of the den, sealed so that *nothing might be changed*, as the tomb was made secure *sealing the stone* (Matthew 27:66). *Dachavan*, **diversions**, is found only in v18, and what it was is uncertain; the Greek has *food*. The Greek also adds to v18: *and God shut the mouths of the lions, and they did not harm Daniel*. | - **v10 "open toward Jerusalem"** — what Solomon asked for when the temple was finished, that a captive people might *pray to You toward their land… the city that You have chosen and the house that I have built for Your name* (1 Kings 8:48). / - **vv17–18 the stone and the night** — a stone on the mouth of the den, sealed so that *nothing might be changed*, as the tomb was made secure *sealing the stone* (Matthew 27:66). *Dachavan*, **diversions**, is found only in v18, and what it was is uncertain; the Greek has *food*. The Greek also adds to v18: *and God shut the mouths of the lions, and they did not harm Daniel*. / - **v28 "in the reign of Darius and in the reign of Cyrus"** — the Aramaic *and* can also mean **that is**: *the reign of Darius, that is, the reign of Cyrus the Persian*, one king with two names, as in *the spirit of Pul king of Assyria, the spirit of Tiglath-pileser king of Assyria* (1 Chronicles 5:26). |
+| Daniel 2:31 | **31** "You were watching, O king, | **31** You were watching, O king, |
+| Daniel 2:36 | **36** "This was the dream, | **36** This was the dream, |
+| Daniel 3:96 | shall be torn limb from limb, and his house made a dunghill, | shall be torn limb from limb, and their houses made a dunghill, |
+
+**Choices for you:** none new.
+
 ## Spot-check loop, Daniel 7 (Bible 2, 6:31 AM CST, 2026-12-26)
 
 **Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. 6:10 *knelt on his knees* is a doubled word.
