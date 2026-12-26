@@ -2,6 +2,19 @@
 
 Changes to chapters already rendered, filed under the book the request started in (a word decision can reach into other books; its table lists every verse). Newest at the top. Each entry: the request, the options, and a `Where | Before | After` table.
 
+## Spot-check loop, Joshua 3 (Bible 2, 6:37 AM CST, 2026-12-26)
+
+**Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. *Dry ground* is the wording of the sea crossing and of 3:17; 4:18 and 4:22 had *dry land* and lost the link. 3:11 has a second honest reading. A note at 2 Kings 2 quoted the wrong verse of Exodus.
+
+| Where | Before | After |
+|---|---|---|
+| Joshua 3, note on v11 | - **vv13, 16 "a single wall"** — *ned echad*, the word of the Song of the Sea, Exodus 15:8, *The flowing waters stood like a wall*. | - **v11 "the ark of the covenant of the Lord of all the earth"** — *aron ha-berit adon kol ha-arets* can also be heard as two things side by side: **the ark of the covenant, the Lord of all the earth, is crossing over before you**. Then it is God Himself who steps first into the river. / - **vv13, 16 "a single wall"** — *ned echad*, the word of the Song of the Sea, Exodus 15:8, *The flowing waters stood like a wall*. |
+| Joshua 4:18 | were lifted up onto dry land, | were lifted up onto dry ground, |
+| Joshua 4:22 | 'Israel crossed this Jordan on dry land.' | 'Israel crossed this Jordan on dry ground.' |
+| 2 Kings 2, note on vv8, 14 | the word of the crossing of the sea, *the sons of Israel went into the middle of the sea on dry ground* (Exodus 14:22) | the word of the crossing of the sea, when the LORD *made the sea into dry ground* (Exodus 14:21) |
+
+**Choices for you:** none new.
+
 ## Spot-check loop, Joshua 24 (Bible 2, 5:43 AM CST, 2026-12-26)
 
 **Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. *In its midst* is on the banned list. The note on v15 said only what the verse says. 23:1 opens Joshua's last days with *va-yehi*.

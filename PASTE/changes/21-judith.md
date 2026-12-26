@@ -2,6 +2,19 @@
 
 Changes to chapters already rendered, newest at the top. Format: CLAUDE.md, section 5.
 
+## Spot-check loop, Judith 8 (Bible 2, 6:37 AM CST, 2026-12-26)
+
+**Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. V33 is *visit* in the Greek, God's word for coming to help; *deliver* had hidden it. 2 Chronicles 6:13 *knelt on his knees* is a doubled word.
+
+| Where | Before | After |
+|---|---|---|
+| Judith 8:33 | the Lord will deliver Israel by my hand. | the Lord will visit Israel by my hand. |
+| Judith 8, note on v33 | - **v33 "the Lord will deliver Israel by my hand"** — the word Deborah spoke to Barak: *the LORD will sell Sisera into the hand of a woman* (Judges 4:9). | - **v33 "the Lord will visit Israel by my hand"** — *episkepsetai*, the word for God coming to His people's help, as He *visited His people* with bread in Ruth (1:6). *By my hand* is Deborah's word to Barak: *the LORD will sell Sisera into the hand of a woman* (Judges 4:9). |
+| 2 Chronicles 6:13 | knelt on his knees in the presence | knelt down in the presence |
+| Judith 8, note on v16 | - **vv12–13 "you have put God to the test"** — the law: *You shall not test the LORD your God, as you tested Him at Massah* (Deuteronomy 6:16), where the people tested Him over water. | - **vv12–13 "you have put God to the test"** — the law: *You shall not test the LORD your God, as you tested Him at Massah* (Deuteronomy 6:16), where the people tested Him over water. / - **v16 "God is not like a man, to be threatened"** — Balaam's words to Balak, *God is not a man, that He should lie* (Numbers 23:19), as the Greek there has them: *nor to be threatened as a son of man*. |
+
+**Choices for you:** none new.
+
 ## Spot-check loop, Judith 6 (Bible 2, 5:43 AM CST, 2026-12-26)
 
 **Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. The Greek of v4 is *horia*, *territory*, not *mountains*. *And to all the sons of Moab* was left out; the Greek here has it in v2, where it does not fit the sentence, so it stands in v1, where Holofernes is said to be speaking.

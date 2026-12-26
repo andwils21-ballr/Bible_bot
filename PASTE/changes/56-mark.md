@@ -2,6 +2,16 @@
 
 Changes to chapters already rendered, newest at the top. Format: CLAUDE.md, section 5.
 
+## Spot-check loop, Mark 2 (Bible 2, 6:37 AM CST, 2026-12-26)
+
+**Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. V15 does not say whose house, and no note said so.
+
+| Where | Before | After |
+|---|---|---|
+| Mark 2, note on v15 | - **vv23–26 "pick the heads of grain… in the time of Abiathar the high priest… the bread of the Presence"** — the law allowed picking by hand in a neighbor's field, *you may pick the heads with your hand* (Deuteronomy 23:25); the Pharisees object to doing it on the sabbath. In 1 Samuel the priest who gave David the bread is *Ahimelech the priest* (1 Samuel 21:1), Abiathar's father; *epi Abiathar* may mean **in the time of Abiathar**, or **at the passage about Abiathar**, as Mark names a passage of Exodus *epi tou batou*, **at the passage about the bush** (12:26). *Hoi artoi tēs protheseōs*, **the bread of the Presence**, *set on the table… before Me always* (Exodus 25:30), was given to David as *holy bread* (1 Samuel 21:6). | - **v15 "in his house"** — the Greek does not say whose. Luke makes it Levi's (Luke 5:29). In Mark it could be **His house**, Jesus' own, since He was *at home* in Capernaum in v1; then the tax collectors and sinners are His guests, and not He theirs. / - **vv23–26 "pick the heads of grain… in the time of Abiathar the high priest… the bread of the Presence"** — the law allowed picking by hand in a neighbor's field, *you may pick the heads with your hand* (Deuteronomy 23:25); the Pharisees object to doing it on the sabbath. In 1 Samuel the priest who gave David the bread is *Ahimelech the priest* (1 Samuel 21:1), Abiathar's father; *epi Abiathar* may mean **in the time of Abiathar**, or **at the passage about Abiathar**, as Mark names a passage of Exodus *epi tou batou*, **at the passage about the bush** (12:26). *Hoi artoi tēs protheseōs*, **the bread of the Presence**, *set on the table… before Me always* (Exodus 25:30), was given to David as *holy bread* (1 Samuel 21:6). |
+
+**Choices for you:** none new.
+
 ## Spot-check loop, Mark 15 (Bible 2, 6:19 AM CST, 2026-12-26)
 
 **Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. The name *Barabbas* means something here, and no note said so. V27 answers the request of James and John.
