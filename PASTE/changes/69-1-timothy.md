@@ -2,6 +2,16 @@
 
 Changes to chapters already rendered, newest at the top. Format: CLAUDE.md, section 5.
 
+## Spot-check loop, 1 Timothy 6 (Bible 2, 12:43 PM CST, 2026-12-26)
+
+**Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. The usual English is *the root of all evil*, and no note told the reader why this differs.
+
+| Where | Before | After |
+|---|---|---|
+| 1 Timothy 6, note on v10 | / ## Notes / | / ## Notes / - **v10 "the love of money is a root of all kinds of evil"** — *rhiza pantōn tōn kakōn*, word for word **root of all the evils**. The Greek has no *the* before *root*: it can be **a root**, one among others, or, as many English Bibles have it, **the root**. Either way it is the *love* of money, not money. |
+
+**Choices for you:** none new.
+
 ## Spot-check loop, 1 Timothy 2 (Bible 2, 4:47 AM CST, 2026-12-26)
 
 **Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. The two nouns of v12 each have two meanings, and no note said so.

@@ -2,6 +2,17 @@
 
 Changes to chapters already rendered, newest at the top. Format: CLAUDE.md, section 5.
 
+## Spot-check loop, Isaiah 54 (Bible 2, 12:43 PM CST, 2026-12-26)
+
+**Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. Jesus quotes v13. The end of the note on v17 only repeated the Hebrew.
+
+| Where | Before | After |
+|---|---|---|
+| Isaiah 54, note on v13 | - **v15 "If anyone stirs up strife"** — *gor yagur*, spelled as *gur*, "live as a guest" (52:4). The line goes on to *will fall because of you*, which fits the other verb *gur*, "stir up strife, attack," as in Psalm 59:3, *fierce men stir up strife against me* (*yaguru*). The Greek reads it as guests: *proselytes will come to you through Me and live beside you*. | - **v13 "All your sons will be disciples of the LORD"** — *limmudei YHWH*, **taught by the LORD**; the same word is the Servant's, who listens *as disciples do* (50:4). Jesus quotes the verse of those who come to Him: *They will all be taught by God* (John 6:45). / - **v15 "If anyone stirs up strife"** — *gor yagur*, spelled as *gur*, "live as a guest" (52:4). The line goes on to *will fall because of you*, which fits the other verb *gur*, "stir up strife, attack," as in Psalm 59:3, *fierce men stir up strife against me* (*yaguru*). The Greek reads it as guests: *proselytes will come to you through Me and live beside you*. |
+| Isaiah 54, note on v17 | "Their righteousness is from Me" — *tsidqatam me-itti*. | (cut) |
+
+**Choices for you:** none new.
+
 ## Spot-check loop, Isaiah 3 (Bible 2, 12:25 PM CST, 2026-12-26)
 
 **Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. V7 did not say who cries out; v12 was word for word; the jingling in v16 is the anklets of v18. V9 has a second honest reading.

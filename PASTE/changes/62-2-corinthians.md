@@ -2,6 +2,17 @@
 
 Changes to chapters already rendered, newest at the top. Format: CLAUDE.md, section 5.
 
+## Spot-check loop, 2 Corinthians 1 (Bible 2, 12:43 PM CST, 2026-12-26)
+
+**Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. *Christ* and *anointed* are one word in Greek, and *Amen* belongs with *faithful*; English hides both. The note at 3:7 quoted words the verse does not have.
+
+| Where | Before | After |
+|---|---|---|
+| 2 Corinthians 1, note on vv18–21 | - **v22 "as a pledge"** — *arrabōn* is a Hebrew word, *eravon*, that traders carried into Greek: the first payment, or the thing left in hand until the rest is paid. In Genesis it is Judah's seal, cord and staff, left with Tamar *until you send it* (Genesis 38:17–18). God leaves the Spirit the same way, and does not ask for the pledge back. The word returns in 5:5 and in Ephesians 1:14. | - **vv18–21 "As God is faithful… our 'Amen'… in Christ, and who has anointed us"** — *Amen* is Hebrew, from the root of *ne'eman*, **faithful**: to say it is to say *God is firm*. *Christos* is **the Anointed**, and *chrisas*, **anointed**, stands beside it: God makes us firm in the Anointed, and anoints us. / - **v22 "as a pledge"** — *arrabōn* is a Hebrew word, *eravon*, that traders carried into Greek: the first payment, or the thing left in hand until the rest is paid. In Genesis it is Judah's seal, cord and staff, left with Tamar *until you send it* (Genesis 38:17–18). God leaves the Spirit the same way, and does not ask for the pledge back. The word returns in 5:5 and in Ephesians 1:14. |
+| 2 Corinthians 3, note on vv7, 13 | "the glory of his face… a veil over his face" | "Moses' face because of its glory… a veil over his face" |
+
+**Choices for you:** none new.
+
 ## Spot-check loop, 2 Corinthians 5 (Bible 2, 4:46 AM CST, 2026-12-26)
 
 **Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. V19 has two honest readings, and no note said so.

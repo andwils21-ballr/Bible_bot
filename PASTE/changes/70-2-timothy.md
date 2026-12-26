@@ -2,6 +2,16 @@
 
 Changes to chapters already rendered, newest at the top. Format: CLAUDE.md, section 5.
 
+## Spot-check loop, 2 Timothy 1 (Bible 2, 12:43 PM CST, 2026-12-26)
+
+**Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. V12 has a second honest reading, the one in the King James Version.
+
+| Where | Before | After |
+|---|---|---|
+| 2 Timothy 1, note on v12 | / ## Notes / | / ## Notes / - **v12 "to guard what has been entrusted to me"** — *tēn parathēkēn mou*, **my deposit**, something left with another for safe keeping. It can be what God left with Paul, the gospel, as in v14, *the good deposit entrusted to you*; or what Paul has left with God, his own life and work: **to guard what I have entrusted to Him until that day**. |
+
+**Choices for you:** none new.
+
 ## Spot-check loop, 2 Timothy 2 (Bible 2, 5:23 AM CST, 2026-12-26)
 
 **Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. V26 has two honest readings, and no note said so.

@@ -2,6 +2,16 @@
 
 Changes to chapters already rendered, newest at the top. Format: CLAUDE.md, section 5.
 
+## Spot-check loop, Luke 21 (Bible 2, 12:43 PM CST, 2026-12-26)
+
+**Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. V15 is God's promise to Moses, and vv16 and 18 seem to contradict each other.
+
+| Where | Before | After |
+|---|---|---|
+| Luke 21, notes on vv15 and 16–19 | - **vv20–24 "Jerusalem surrounded by armies… days of vengeance… trampled by the Gentiles until the times of the Gentiles are fulfilled"** — Mark has *the abomination of desolation* (Mark 13:14); Luke names what it means for the city, as Jesus wept over it in 19:43–44. *Hēmerai ekdikēseōs*, **days of vengeance**, Hosea's *days of punishment* (Hosea 9:7), the Greek of which has *ekdikēseōs*. *Trampled* is Isaiah's lament, *our adversaries have trampled down Your sanctuary* (Isaiah 63:18). Only Luke has *the times of the Gentiles*. | - **v15 "I will give you a mouth and wisdom"** — what the LORD promised Moses, who could not speak well: *I Myself will be with your mouth, and I will teach you what to say* (Exodus 4:12). Here Jesus says the *I*. / - **vv16–19 "they will put some of you to death… not a hair of your head will perish"** — the two stand side by side on purpose. *Psychai*, **lives**, is also **souls**: what cannot be lost is not the life that can be killed. / - **vv20–24 "Jerusalem surrounded by armies… days of vengeance… trampled by the Gentiles until the times of the Gentiles are fulfilled"** — Mark has *the abomination of desolation* (Mark 13:14); Luke names what it means for the city, as Jesus wept over it in 19:43–44. *Hēmerai ekdikēseōs*, **days of vengeance**, Hosea's *days of punishment* (Hosea 9:7), the Greek of which has *ekdikēseōs*. *Trampled* is Isaiah's lament, *our adversaries have trampled down Your sanctuary* (Isaiah 63:18). Only Luke has *the times of the Gentiles*. |
+
+**Choices for you:** none new.
+
 ## Spot-check loop, Luke 10 (Bible 2, 12:25 PM CST, 2026-12-26)
 
 **Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. 10:39: the Greek text used here reads *Jesus'* and not *the Lord's*.
