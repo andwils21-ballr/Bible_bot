@@ -2,6 +2,20 @@
 
 Changes to chapters already rendered, newest at the top. Format: CLAUDE.md, section 5.
 
+## Spot-check loop, 2 Samuel 5 (Bible 2, 6:17 PM CST, 2026-12-25)
+
+**Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. *Seek David* sounds like a friendly visit. *A breakthrough of waters* was stiff.
+
+| Where | Before | After |
+|---|---|---|
+| 2 Samuel 5:17 | all the Philistines went up to seek David. | all the Philistines went up to look for David. |
+| 2 Samuel 5:20 | before me like a breakthrough of waters." So | before me, like waters breaking through." So |
+| 2 Samuel 5, note on v20 | "Baal-perazim… like a breakthrough of waters" | "Baal-perazim… like waters breaking through" |
+| 2 Samuel 5, note on v2 | *Leader*, *nagid*, | Matthew joins the line to Micah's promise of a ruler from Bethlehem *who will shepherd My people Israel* (Matthew 2:6). *Leader*, *nagid*, |
+| 2 Samuel 5, note on vv6–8 | need only the blind and the lame to defend them. | need only the blind and the lame to defend them. The same Hebrew can be a condition, *unless you remove the blind and the lame*. |
+
+**Choices for you:** none new.
+
 ## Spot-check loop, 2 Samuel 8 (Bible 2, 1:28 PM CST, 2026-12-25)
 
 **Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. The last thing the reader heard of Moab was that its king had sheltered David's parents.

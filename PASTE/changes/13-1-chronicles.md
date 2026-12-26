@@ -2,6 +2,16 @@
 
 Changes to chapters already rendered, newest at the top. Format: CLAUDE.md, section 5.
 
+## Spot-check loop, 1 Chronicles 14 (Bible 2, 6:17 PM CST, 2026-12-25)
+
+**Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. *A breakthrough of waters* is stiff; changed with 2 Samuel 5:20.
+
+| Where | Before | After |
+|---|---|---|
+| 1 Chronicles 14:11 | by my hand like a breakthrough of waters." | by my hand, like waters breaking through." |
+
+**Choices for you:** none new.
+
 ## Spot-check loop, 1 Chronicles 23 (Bible 2, 1:37 PM CST, 2026-12-25)
 
 **Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. V4 opened a speech with no speaker. The two ages looked like a contradiction. (28:6 had God's *father* small, against 22:10 and 2 Samuel 7:14; 9:32 had *Sabbath*.)

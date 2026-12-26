@@ -2,6 +2,19 @@
 
 Changes to chapters already rendered, newest at the top. Format: CLAUDE.md, section 5.
 
+## Spot-check loop, Numbers 30 (Bible 2, 6:17 PM CST, 2026-12-25)
+
+**Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. V13 left *it* out twice. V15 is a man carrying another's guilt, and no note said so. Nor did one say that *break his word* is *profane* it.
+
+| Where | Before | After |
+|---|---|---|
+| Numbers 30:13 | her husband may let stand, and her husband may annul. | her husband may let it stand, or her husband may annul it. |
+| Numbers 30, note on v15 | - **The whole chapter** — in the Hebrew and the Greek these verses are 30:2–17. The Hebrew's 30:1 is English 29:40. | - **v15 "he shall carry her guilt"** — *ve-nasa et avonah*. The vow was hers, and he let it stand and then broke it, so he answers for it in her place. The verb is the one used of the goat sent into the wilderness, which *shall carry on itself all their guilt* (Leviticus 16:22), and of the LORD's servant, who *carried the sin of many* (Isaiah 53:12). The Greek has *his sin*. / - **The whole chapter** — in the Hebrew and the Greek these verses are 30:2–17. The Hebrew's 30:1 is English 29:40. |
+| Numbers 30, note on v2 | ## Notes / | ## Notes / - **v2 "he shall not break his word"** — *lo yachel devaro*, **he shall not profane his word**: once spoken to God, a word is holy, and to go back on it treats it as common. God holds Himself to the same rule, in the same words: *I will not profane My covenant or change what has gone out from My lips* (Psalm 89:34). / |
+| Numbers 31:4 | A thousand from each tribe, from all the tribes of Israel, you shall send to the army." | Send to the army a thousand from each tribe, from all the tribes of Israel." |
+
+**Choices for you:** none new.
+
 ## Spot-check loop, Numbers 35 (Bible 2, 6:04 PM CST, 2026-12-25)
 
 **Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. *He struck him, so that he died, he is a murderer*: three men called *he*. *Avenger* is the word for *redeemer*, and no note said so. (18:17 now has *dash*, as in Leviticus.)

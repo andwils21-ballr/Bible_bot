@@ -2,6 +2,17 @@
 
 Changes to chapters already rendered, newest at the top. Format: CLAUDE.md, section 5.
 
+## Spot-check loop, Isaiah 10 (Bible 2, 6:17 PM CST, 2026-12-25)
+
+**Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. After vv26–27 *He* looked like the LORD. The Assyrian carries out the name of Isaiah's own son.
+
+| Where | Before | After |
+|---|---|---|
+| Isaiah 10:28 | He has come to Aiath; | The Assyrian has come to Aiath; |
+| Isaiah 10, note on v6 | - **v13 "like a mighty one"** — *ka-abbir*. The consonants are those of God's title in 1:24, *the Mighty One of Israel* (*avir*); the reading tradition voices them one way for God and another for a strong man or a bull. Spelled out, the king's boast and God's title are the same word. | - **v6 "to take spoil and seize plunder"** — *lishlol shalal ve-lavoz baz*, the words in the name of Isaiah's son *Maher-shalal-hash-baz*, "Swift is the spoil, speedy the plunder." The name spoke of Damascus and Samaria (8:3–4); now it reaches Jerusalem. / - **v13 "like a mighty one"** — *ka-abbir*. The consonants are those of God's title in 1:24, *the Mighty One of Israel* (*avir*); the reading tradition voices them one way for God and another for a strong man or a bull. Spelled out, the king's boast and God's title are the same word. |
+
+**Choices for you:** none new.
+
 ## Spot-check loop, Isaiah 22 (Bible 2, 6:10 PM CST, 2026-12-25)
 
 **Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. In v16 the LORD spoke to Shebna and about him in one sentence; in v19 *He* pulled him down right after *I* thrust him out.

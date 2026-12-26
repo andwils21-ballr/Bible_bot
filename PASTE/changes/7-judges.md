@@ -2,6 +2,25 @@
 
 Changes to chapters already rendered, filed under the book the request started in (a word decision can reach into other books; its table lists every verse). Newest at the top. Each entry: the request, the options, and a `Where | Before | After` table.
 
+## Spot-check loop, Judges 9 (Bible 2, 6:17 PM CST, 2026-12-25)
+
+**Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. In v29 Abimelech is not there to hear; Gaal is boasting. In v40 *he* and *him* were each two men. A people called by its ancestor is named as a people (spec, readability item 5).
+
+| Where | Before | After |
+|---|---|---|
+| Judges 9:29 | Then he said to Abimelech, "Increase | Then he said, as if to Abimelech, "Increase |
+| Judges 9:40 | Abimelech chased him, and he fled before him, | Abimelech chased him, and Gaal fled before him, |
+| Judges 9:24 | of Jerubbaal might come, and their blood | of Jerubbaal might come back, and their blood |
+| Judges 9, note on vv8–15 | - **vv8–15 Jotham's fable** — | - **vv8–15 Jotham's fable** — *Elohim va-anashim* (vv9, 13) is **gods and men**, as the people of Baal-berith would say it, and also **God and men**. |
+| Judges 8, note on vv7 and 16 | **he made them know**. The text follows the Hebrew. | **he made them know**. |
+| Judges 3:13 | the sons of Ammon and Amalek, went | the sons of Ammon and the Amalekites, went |
+| Judges 6:3 | Midian and Amalek and the sons of the east would | the Midianites, the Amalekites and the sons of the east would |
+| Judges 6:33 | All Midian and Amalek and the sons of the east gathered | All the Midianites, the Amalekites and the sons of the east gathered |
+| Judges 7:12 | Midian and Amalek and all the sons of the east lay | The Midianites, the Amalekites and all the sons of the east lay |
+| Judges 10:12 | the Sidonians, Amalek and Midian oppressed | the Sidonians, the Amalekites and the Midianites oppressed |
+
+**Choices for you:** none new.
+
 ## Spot-check loop, Judges 20 (Bible 2, 2:20 AM CST, 2026-12-25)
 
 **Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. *The sons of Benjamin my brother* stopped the reader; Israel speaks as one man, and English says *our brothers*. V10 followed the Greek with no note.
