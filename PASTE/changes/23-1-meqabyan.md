@@ -2,6 +2,20 @@
 
 Changes to chapters already rendered, newest at the top. Format: CLAUDE.md, section 5.
 
+## Spot-check loop, 1 Meqabyan 30 (Bible 2, 1:13 PM CST, 2026-12-26)
+
+**Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. 30:4 was hard to follow. Two of the creatures can be named: *qwarnanʿāt* are the frogs of the plague in Jubilees 48:5. 7:30 has the verb that is *punishes* in 21:24 and 21:26. Chapter 25 left gaps and unknown words with no note.
+
+| Where | Before | After |
+|---|---|---|
+| 1 Meqabyan 30:4 | I regret it, so as not to make them great again, but only to destroy them; for when | I regret it, and I will not make them great again; I will only destroy them. For when |
+| 1 Meqabyan 30:14 | the *ḥargaṣāt*, the *ʾəngwatāt*, Behemoth and the *qwarnanʿāt*, | the crocodiles, the *ʾəngwatāt*, Behemoth and the frogs, |
+| 1 Meqabyan 30, notes on vv1–7 and 14 | - **v5 "when I taught them, they would not learn from Me"** — *maharkəwwomu*, **I taught them**. Written with the other *h*, the verb is *have mercy*; the verse is read with the spelling as it stands. | - **vv1–7 "I hated the house of Saul… I regret it… Whoever honors Me I will honor"** — two of God's words from the days of Samuel, joined: to Samuel about the king, *I am sorry that I made Saul king* (1 Samuel 15:11), and to Eli about his house, *Those who honor Me I will honor* (1 Samuel 2:30). / - **v5 "when I taught them, they would not learn from Me"** — *maharkəwwomu*, **I taught them**. Written with the other *h*, the verb is *have mercy*; the verse is read with the spelling as it stands. / - **v14 "the *ʾəngwatāt*"** — the name of a creature; which one is not known. |
+| 1 Meqabyan 7:30 | **30** I strike and I have mercy; | **30** I punish and I have mercy; |
+| 1 Meqabyan 25, note on vv5, 13 and 18 | - **vv16, 18 "like yesterday, a day that is gone… the wage of the hired man overnight"** — the psalm's *like yesterday when it is past* (Psalm 90:4), and the Law's *The wages of a hired man shall not stay with you overnight* (Leviticus 19:13). | - **vv16, 18 "like yesterday, a day that is gone… the wage of the hired man overnight"** — the psalm's *like yesterday when it is past* (Psalm 90:4), and the Law's *The wages of a hired man shall not stay with you overnight* (Leviticus 19:13). / - **vv5, 13, 18 words not known** — *ḥalastəyo*, *qāḥm* and *ʾanākwəʿ* are names of creatures; which ones is not known. At the end of v18 words have been lost in the printed Ge'ez. |
+
+**Choices for you:** none new.
+
 ## Spot-check loop, 1 Meqabyan 5 (Bible 2, 5:23 AM CST, 2026-12-26)
 
 **Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. The Ge'ez of v2 is *kabato*, "hid him," and of v8 *muq*, "hot"; neither *destroyed* nor *deep* is there.

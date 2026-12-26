@@ -2,6 +2,16 @@
 
 Changes to chapters already rendered, newest at the top. Format: CLAUDE.md, section 5.
 
+## Spot-check loop, Isaiah 48 (Bible 2, 1:13 PM CST, 2026-12-26)
+
+**Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. A reader cannot tell who *him* is in v14.
+
+| Where | Before | After |
+|---|---|---|
+| Isaiah 48, note on v14 | - **v16 "And now the Lord GOD has sent me, and His Spirit"** — a new voice speaks, *me*, sent by the Lord GOD; it is not said whose. The Hebrew order allows two readings: the Lord GOD and His Spirit have sent me, or the Lord GOD has sent me and His Spirit with me. The English keeps the Hebrew order and both readings. | - **v14 "The LORD loves him"** — Cyrus, king of Persia, of whom the LORD said, *he shall carry out all My purpose* (44:28). *His arm* can be the LORD's, as here, or Cyrus's. / - **v16 "And now the Lord GOD has sent me, and His Spirit"** — a new voice speaks, *me*, sent by the Lord GOD; it is not said whose. The Hebrew order allows two readings: the Lord GOD and His Spirit have sent me, or the Lord GOD has sent me and His Spirit with me. The English keeps the Hebrew order and both readings. |
+
+**Choices for you:** none new.
+
 ## Spot-check loop, Isaiah 23 (Bible 2, 1:00 PM CST, 2026-12-26)
 
 **Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. *It* in v1 is Tyre. V13 has a second honest reading, and v18 turns the Law of Deuteronomy 23 around.

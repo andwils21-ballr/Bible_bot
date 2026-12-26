@@ -2,6 +2,16 @@
 
 Changes to chapters already rendered, newest at the top. Format: CLAUDE.md, section 5.
 
+## Spot-check loop, Job 8 (Bible 2, 1:13 PM CST, 2026-12-26)
+
+**Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. The chapter has a second honest reading, and Bildad says more than he knows.
+
+| Where | Before | After |
+|---|---|---|
+| Job 8, notes on vv16–19 and 20 | - **v7 "your end will grow very great"** — the friend speaks better than he knows: *the LORD blessed the latter days of Job more than his beginning* (42:12). | - **v7 "your end will grow very great"** — the friend speaks better than he knows: *the LORD blessed the latter days of Job more than his beginning* (42:12). / - **vv16–19 "He is green before the sun"** — the Hebrew does not say who *he* is. It can be the godless man still, a thriving plant torn out and forgotten by the ground it grew in; or the blameless man of v20, who is torn up and sprouts again *out of the dust*. / - **v20 "God will not reject a blameless man"** — *tam*, what the LORD Himself has called Job (1:8; 2:3). Bildad does not know that his rule describes the man in front of him. Job answers with the same word: *He destroys the blameless and the wicked* (9:22). |
+
+**Choices for you:** none new.
+
 ## Spot-check loop, Job 15 (Bible 2, 1:07 PM CST, 2026-12-26)
 
 **Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. V18 said the wise kept secrets from their fathers. *Bosses* is a word no one uses, and v29 was the Hebrew word for word.
