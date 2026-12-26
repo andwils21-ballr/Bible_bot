@@ -2,6 +2,18 @@
 
 Changes to chapters already rendered, newest at the top. Format: CLAUDE.md, section 5.
 
+## Spot-check loop, Daniel 4 (Bible 2, 6:07 AM CST, 2026-12-26)
+
+**Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. In v9 the king asked Daniel to tell him the dream he was about to tell; the Greek reads *hear*. A note in chapter 3 used a verse number from the Aramaic.
+
+| Where | Before | After |
+|---|---|---|
+| Daniel 4:9 | Tell me the visions of my dream that I saw, and its interpretation. | Hear the visions of my dream that I saw, and tell me its interpretation. |
+| Daniel 4, note on v9 | - **vv13, 17, 23 "a watcher, a holy one"** — *ir*, from the root for being awake, found only in this chapter. The Greek does not translate it; it writes *eir*. 1 Enoch's name for the angels who came down to earth is *the Watchers* (1 Enoch 1:5). | - **v9 "Hear the visions of my dream"** — so the Greek, *akouson*. The Aramaic has only *the visions of my dream that I saw, and its interpretation, tell*, though the king goes on to tell the dream himself. / - **vv13, 17, 23 "a watcher, a holy one"** — *ir*, from the root for being awake, found only in this chapter. The Greek does not translate it; it writes *eir*. 1 Enoch's name for the angels who came down to earth is *the Watchers* (1 Enoch 1:5). |
+| Daniel 3, note on v21 | found only here and in v27, | found only here and in v94, |
+
+**Choices for you:** none new.
+
 ## Spot-check loop, Daniel 1 (Bible 2, 5:51 PM CST, 2026-12-25)
 
 **Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. Shinar is Babel, and the reader is not told.

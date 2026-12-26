@@ -2,6 +2,16 @@
 
 Changes to chapters already rendered, filed under the book the request started in (a word decision can reach into other books; its table lists every verse). Newest at the top. Each entry: the request, the options, and a `Where | Before | After` table.
 
+## Spot-check loop, Deuteronomy 6 (Bible 2, 6:07 AM CST, 2026-12-26)
+
+**Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. The note on v4 ended by saying the wrong thing: God claims Israel, and not the other way.
+
+| Where | Before | After |
+|---|---|---|
+| Deuteronomy 6, note on v4 | Both claim Him for Israel alone. | Either way there is no other. Jesus gives this verse as the first commandment of all (Mark 12:29). |
+
+**Choices for you:** none new.
+
 ## Spot-check loop, Deuteronomy 19 (Bible 2, 5:54 AM CST, 2026-12-26)
 
 **Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. V15 is quoted by Jesus and by Paul, and no note said so. *Gevul* of moving a boundary is *marker* in the Law; the proverbs that repeat the law now match it.

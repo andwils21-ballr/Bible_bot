@@ -2,6 +2,16 @@
 
 Changes to chapters already rendered, filed under the book the request started in (a word decision can reach into other books; its table lists every verse). Newest at the top. Each entry: the request, the options, and a `Where | Before | After` table.
 
+## Spot-check loop, Leviticus 7 (Bible 2, 6:07 AM CST, 2026-12-26)
+
+**Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. The last sentence of the note claimed more than the word can prove.
+
+| Where | Before | After |
+|---|---|---|
+| Leviticus 7, note on v12 | Owning the good and owning the wrong are not separate motions in this language. | (cut) |
+
+**Choices for you:** none new.
+
 ## Spot-check loop, Leviticus 13 (Bible 2, 5:15 AM CST, 2026-12-26)
 
 **Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. V59 had lost its closing quotation mark, and v45 needed single marks inside a speech. The notes were long and said one point twice.
