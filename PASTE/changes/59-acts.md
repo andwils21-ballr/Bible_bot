@@ -2,6 +2,22 @@
 
 Changes to chapters already rendered, filed under the book the request started in (a word decision can reach into other books; its table lists every verse). Newest at the top. Each entry: the request, the options, and a `Where | Before | After` table.
 
+## Spot-check loop, Acts 8 (Bible 2, 12:28 PM CST, 2026-12-26)
+
+**Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. *His* in v1 and *he* in v38 did not say who. *Gall of bitterness* and *made great lamentation* are Bible English. From Jerusalem the apostles *went* down.
+
+| Where | Before | After |
+|---|---|---|
+| Acts 8:1 | Saul approved of his killing. | Saul approved of the killing of Stephen. |
+| Acts 8:2 | and made great lamentation over him. | and mourned loudly over him. |
+| Acts 8:13 | seeing signs and great mighty works being done | seeing signs and great works of power being done |
+| Acts 8:15 | who came down and prayed for them | who went down and prayed for them |
+| Acts 8:23 | you are in the gall of bitterness and in the bond of wrongdoing." | you are full of bitter poison and held in the bonds of wrongdoing." |
+| Acts 8:38 | Philip and the eunuch, and he baptized him. | Philip and the eunuch, and Philip baptized him. |
+| Acts 2:22 | that God did through Him in your midst, as | that God did through Him among you, as |
+
+**Choices for you:** none new.
+
 ## Spot-check loop, Acts 20 (Bible 2, 5:49 AM CST, 2026-12-26)
 
 **Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. The watchman of Ezekiel, and a saying of Jesus found nowhere else, had no note. *Boulē* is *plan* at 2:23 and 4:28.

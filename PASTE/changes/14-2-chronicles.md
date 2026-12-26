@@ -2,6 +2,19 @@
 
 Changes to chapters already rendered, newest at the top. Format: CLAUDE.md, section 5.
 
+## Spot-check loop, 2 Chronicles 18 (Bible 2, 12:28 PM CST, 2026-12-26)
+
+**Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. The same words as 1 Kings 22, changed together.
+
+| Where | Before | After |
+|---|---|---|
+| 2 Chronicles 18:6 | "Is there not here another prophet of the LORD, of whom we may inquire?" | "Is there no other prophet of the LORD here, of whom we may inquire?" |
+| 2 Chronicles 18:7 | "There is yet one man by whom we may inquire of the LORD, but I hate him, for he never prophesies good concerning me, but always evil. He is Micaiah son of Imla." Jehoshaphat said, "Let not the king say so." | "There is still one man by whom we may inquire of the LORD, but I hate him, for he never prophesies good about me, but always evil. He is Micaiah son of Imla." Jehoshaphat said, "The king should not say so." |
+| 2 Chronicles 18:17 | that he would not prophesy good concerning me, but evil?" | that he would not prophesy good about me, but evil?" |
+| 2 Chronicles 18:30 | "Fight with neither small nor great, but only with the king of Israel." | "Do not fight with anyone, small or great, but only with the king of Israel." |
+
+**Choices for you:** none new.
+
 ## Spot-check loop, 2 Chronicles 8 (Bible 2, 6:44 AM CST, 2026-12-26)
 
 **Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. Kings tells the gift of the cities the other way round, and no note said so. 1 Kings 9:10 opens a new time, *at the end of twenty years*, where the formula is kept, as here in 8:1. *Hiss* is the word the note there already explained.

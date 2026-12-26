@@ -2,6 +2,22 @@
 
 Changes to chapters already rendered, newest at the top. Format: CLAUDE.md, section 5.
 
+## Spot-check loop, Wisdom of Solomon 4 and 13 (Bible 2, 12:28 PM CST, 2026-12-26)
+
+**Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. *Beguile*, *laugh them to scorn* and *paying heed* are old English. In 13:5 the text did not follow the Greek used here, which has *of beauty and of created things*. Romans 1 argues as chapter 13 does, in some of the same words, and no note said so.
+
+| Where | Before | After |
+|---|---|---|
+| Wisdom of Solomon 4:11 | or deceit beguile his soul. | or deceit lead his soul astray. |
+| Wisdom of Solomon 4:18 | but the Lord will laugh them to scorn. | but the Lord will laugh at them. |
+| Wisdom of Solomon 13:1 | nor by paying heed to His works did they | nor by paying attention to His works did they |
+| Wisdom of Solomon 4, note on v14 | - **v10 "Having pleased God… he was taken up"** — the words of Enoch in the Greek of Genesis 5:24: *Enoch pleased God… because God took him up* (*euarestein*, *metatithenai*). The book does not name him; it makes his story the pattern for every righteous person who dies young. Hebrews 11:5 uses the same two verbs of Enoch. | - **v10 "Having pleased God… he was taken up"** — the words of Enoch in the Greek of Genesis 5:24: *Enoch pleased God… because God took him up* (*euarestein*, *metatithenai*). The book does not name him; it makes his story the pattern for every righteous person who dies young. Hebrews 11:5 uses the same two verbs of Enoch. / - **v14 "therefore He took him quickly"** — the Greek has one verb, *espeusen*, **hurried**, and does not say who. It can be the Lord, as here, or the righteous man's own soul: **therefore it hurried away from the wickedness around it**. |
+| Wisdom of Solomon 13:1 | were futile by nature; | were empty by nature; |
+| Wisdom of Solomon 13:5 | For from the greatness and beauty of created things / their Creator is seen by analogy. | For from the greatness of beauty and of created things / their Creator is seen by comparison. |
+| Wisdom of Solomon 13, notes on vv1–9 and 10–19 | - **v1 "Him who is"** — *ton onta*, the name God gives Himself in the Greek of Exodus 3:14, *I am He who is* (*ho ōn*). "The craftsman" — *technitēs*, the word used of wisdom as "fashioner" in 7:22. | - **v1 "Him who is"** — *ton onta*, the name God gives Himself in the Greek of Exodus 3:14, *I am He who is* (*ho ōn*). "The craftsman" — *technitēs*, the word used of wisdom as "fashioner" in 7:22. / - **vv1–9 "empty by nature… not even they are to be excused"** — Paul makes the same case in Romans: God is *clearly seen, understood through what He has made. So they are without excuse*, and *their thinking became empty* (Romans 1:20–21), where *became empty* is from the same root as *mataioi*, **empty**, here. / - **vv10–19 the woodcutter** — Isaiah's picture: a man burns half his wood to cook his meal and prays to the rest, *Deliver me, for you are my god!* (Isaiah 44:16–17). |
+
+**Choices for you:** none new.
+
 ## Spot-check loop, Wisdom 7 (Bible 2, 4:46 AM CST, 2026-12-26)
 
 **Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. *Apaugasma* is *radiance* in Hebrews 1:3, which takes the word from here; the two now match.
