@@ -2,6 +2,17 @@
 
 Changes to chapters already rendered, newest at the top. Format: CLAUDE.md, section 5.
 
+## Spot-check loop, Jeremiah 16 (Bible 2, 5:54 AM CST, 2026-12-26)
+
+**Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. The voices silenced here come back in 33:11, and no note said so. The fishers and hunters (v16) have two readings.
+
+| Where | Before | After |
+|---|---|---|
+| Jeremiah 16, note on v9 | - **vv14–15 "no longer… out of the land of Egypt, but… out of the land of the north"** — the oath by the LORD who brought Israel out of Egypt will give way to an oath by the LORD who brought them back from exile, a second exodus greater than the first. The two verses come again in 23:7–8. | - **v9 "the voice of the bridegroom and the voice of the bride"** — silenced also in 7:34 and 25:10. Jeremiah, told not to marry (v2), lives the silence himself. In the promise the same voices are heard again (33:10–11). / - **vv14–15 "no longer… out of the land of Egypt, but… out of the land of the north"** — the oath by the LORD who brought Israel out of Egypt will give way to an oath by the LORD who brought them back from exile, a second exodus greater than the first. The two verses come again in 23:7–8. |
+| Jeremiah 16, note on v16 | Here the fishers and hunters gather people for judgment, and none can hide (v17). | Read with v17 they are enemies, and none can hide from them; read with v15 they could be sent to find the scattered and bring them home. |
+
+**Choices for you:** none new.
+
 ## Spot-check loop, Jeremiah 32 (Bible 2, 5:09 AM CST, 2026-12-26)
 
 **Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. The echo of the promise to Sarah had no note.

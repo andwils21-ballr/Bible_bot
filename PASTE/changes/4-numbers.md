@@ -2,6 +2,23 @@
 
 Changes to chapters already rendered, newest at the top. Format: CLAUDE.md, section 5.
 
+## Spot-check loop, Numbers 22 (Bible 2, 5:54 AM CST, 2026-12-26)
+
+**Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. God says go, and then is angry that he goes: every reader stops there, and no note helped. V33 follows the Greek, and no note said so. Balak repeats Pharaoh. *On the plains of Moab* was *in* in five places.
+
+| Where | Before | After |
+|---|---|---|
+| Numbers 22, note on vv20–22 | - **v22 "as an adversary against him"** — *le-satan lo*. *Satan* is the common noun for an opponent or accuser (see Genesis 26:21), and here it is the messenger of the LORD who is Balaam's *satan*. The Greek has *endiaballein*, **to oppose**, from which comes *diabolos*, the devil. | - **vv20–22 "rise, go with them… But God's anger burned because he was going"** — *ki holekh hu*. God has just said *go*, and the verse does not explain the anger. The Greek has *because he went*. *Ki* can also be **as**: *God's anger burned as he was going*, for something in how he went. What the messenger says later is that his *way is reckless* (v32), and the one condition is said again, *speak only the word that I speak to you* (v35). / - **v22 "as an adversary against him"** — *le-satan lo*. *Satan* is the common noun for an opponent or accuser (see Genesis 26:21), and here it is the messenger of the LORD who is Balaam's *satan*. The Greek has *endiaballein*, **to oppose**, from which comes *diabolos*, the devil. |
+| Numbers 22, note on vv3–12 | - **v5 "they have covered the face of the land"** — *kissah et ein ha-arets*, word for word **the eye of the land**, the phrase of the locusts in Exodus 10:5. Balak sees Israel as a swarm, and v4 says it plainly: they will *lick up everything around us*. | - **vv3–12 "dreaded the sons of Israel… whoever you bless is blessed"** — Balak stands where Pharaoh stood. The Egyptians *dreaded the sons of Israel* (Exodus 1:12), the same words, because they were *more numerous and stronger than we are* (1:9). Pharaoh tried labor and drowning; Balak tries a curse. He says of Balaam what the LORD had said to Abram, *I will bless those who bless you* (Genesis 12:3), and God answers that this people is *blessed* already. |
+| Numbers 22, note on v33 | - **v32 "your way is reckless"** — *yarat*, a rare verb. In its one other clear use, Job says God *throws me into the hands of the wicked* (Job 16:11). The meaning here is uncertain; *reckless*, *perverse* and *headlong* all fit the context. The Greek has *your way is not seemly before me*. | - **v32 "your way is reckless"** — *yarat*, a rare verb. In its one other clear use, Job says God *throws me into the hands of the wicked* (Job 16:11). The meaning here is uncertain; *reckless*, *perverse* and *headlong* all fit the context. The Greek has *your way is not seemly before me*. / - **v33 "If she had not turned aside from me"** — so the Greek. The Hebrew has *ulai*, **perhaps**: *Perhaps she turned aside from me*, which does not lead into the words after it. |
+| Numbers 22:1 | camped in the plains of Moab | camped on the plains of Moab |
+| Numbers 26:3 | spoke with them in the plains of Moab | spoke with them on the plains of Moab |
+| Numbers 26:63 | counted the sons of Israel in the plains of Moab | counted the sons of Israel on the plains of Moab |
+| Deuteronomy 34:8 | wept for Moses in the plains of Moab | wept for Moses on the plains of Moab |
+| Joshua 13:32 | distributed in the plains of Moab | distributed on the plains of Moab |
+
+**Choices for you:** none new.
+
 ## Spot-check loop, Numbers 15 (Bible 2, 5:15 AM CST, 2026-12-26)
 
 **Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. *A tenth of fine flour* left out what it is a tenth of (Numbers 28:5 says an ephah; also fixed at Leviticus 14:10 and 23:13). Two links had no note.

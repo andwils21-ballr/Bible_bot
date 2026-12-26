@@ -2,6 +2,20 @@
 
 Changes to chapters already rendered, filed under the book the request started in (a word decision can reach into other books; its table lists every verse). Newest at the top. Each entry: the request, the options, and a `Where | Before | After` table.
 
+## Spot-check loop, Deuteronomy 19 (Bible 2, 5:54 AM CST, 2026-12-26)
+
+**Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. V15 is quoted by Jesus and by Paul, and no note said so. *Gevul* of moving a boundary is *marker* in the Law; the proverbs that repeat the law now match it.
+
+| Where | Before | After |
+|---|---|---|
+| Deuteronomy 19, note on v15 | - **vv19, 21 "as he planned to do to his brother… eye for eye"** — the false witness receives what his lie would have done. The list here matches Exodus 21:23–24; Jesus quotes *Eye for eye, and tooth for tooth* in Matthew 5:38. | - **v15 "On the word of two witnesses or on the word of three witnesses a matter shall stand"** — the rule Jesus gives for a brother who sins (Matthew 18:16), and the one Paul quotes to Corinth (2 Corinthians 13:1). / - **vv19, 21 "as he planned to do to his brother… eye for eye"** — the false witness receives what his lie would have done. The list here matches Exodus 21:23–24; Jesus quotes *Eye for eye, and tooth for tooth* in Matthew 5:38. |
+| Deuteronomy 34:8 | wept for Moses in the plains of Moab | wept for Moses on the plains of Moab |
+| Proverbs 22:28 | the ancient boundary stone | the ancient boundary marker |
+| Proverbs 23:10 | the ancient boundary stone | the ancient boundary marker |
+| Job 24:2 | Some move boundary stones; | Some move boundary markers; |
+
+**Choices for you:** none new.
+
 ## Spot-check loop, Deuteronomy 9 (Bible 2, 5:36 AM CST, 2026-12-26)
 
 **Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. 8:11–17 ran as one sentence and said the wrong thing at v14: *your heart is not lifted up and you forget*. In chapter 9 Moses hands *your people* back to God, and no note said so.
