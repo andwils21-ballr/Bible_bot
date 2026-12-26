@@ -2,6 +2,16 @@
 
 Changes to chapters already rendered, newest at the top. Format: CLAUDE.md, section 5.
 
+## Spot-check loop, Ezekiel 20 (Bible 2, 5:15 AM CST, 2026-12-26)
+
+**Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. *Gadaf* is *revile* elsewhere (Isaiah 37:6; Numbers 15:30).
+
+| Where | Before | After |
+|---|---|---|
+| Ezekiel 20:27 | your fathers blasphemed Me, | your fathers reviled Me, |
+
+**Choices for you:** none new.
+
 ## Spot-check loop, Ezekiel 43 (Bible 2, 5:14 AM CST, 2026-12-26)
 
 **Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. V3 differs from many English Bibles, and no note said so.

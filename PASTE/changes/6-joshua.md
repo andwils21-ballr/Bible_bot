@@ -2,6 +2,17 @@
 
 Changes to chapters already rendered, filed under the book the request started in (a word decision can reach into other books; its table lists every verse). Newest at the top. Each entry: the request, the options, and a `Where | Before | After` table.
 
+## Spot-check loop, Joshua 2 (Bible 2, 5:15 AM CST, 2026-12-26)
+
+**Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. Rahab's words echo the song at the sea, and no note said so. 6:21 is the verb the spec renders *destroy completely*.
+
+| Where | Before | After |
+|---|---|---|
+| Joshua 2, note on vv9–11 | - **vv12, 14 "loyal love"** — *chesed*, the covenant word. She asks for it, and the men promise *chesed ve-emet*, **loyal love and truth**, the pair of God's own name in Exodus 34:6, *abundant in loyal love and truth*. | - **vv9–11 "terror has fallen on us… all the inhabitants of the land melt before you"** — Rahab says in Israel's own words what Israel sang at the sea forty years before: *All who live in Canaan melted in fear. Terror and dread fell on them* (Exodus 15:15–16), the same two words, *namogu* and *eimah*. / - **vv12, 14 "loyal love"** — *chesed*, the covenant word. She asks for it, and the men promise *chesed ve-emet*, **loyal love and truth**, the pair of God's own name in Exodus 34:6, *abundant in loyal love and truth*. |
+| Joshua 6:21 | They destroyed everything in the city, man and woman, young and old, ox and sheep and donkey, with the sword. | They completely destroyed everything in the city with the sword, man and woman, young and old, ox and sheep and donkey. |
+
+**Choices for you:** none new.
+
 ## Spot-check loop, Joshua 21 (Bible 2, 4:40 AM CST, 2026-12-26)
 
 **Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. Bezer lacked its title, and the Levites' *cities* (14:4) are *towns* everywhere else.

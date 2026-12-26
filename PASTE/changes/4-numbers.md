@@ -2,6 +2,17 @@
 
 Changes to chapters already rendered, newest at the top. Format: CLAUDE.md, section 5.
 
+## Spot-check loop, Numbers 15 (Bible 2, 5:15 AM CST, 2026-12-26)
+
+**Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. *A tenth of fine flour* left out what it is a tenth of (Numbers 28:5 says an ephah; also fixed at Leviticus 14:10 and 23:13). Two links had no note.
+
+| Where | Before | After |
+|---|---|---|
+| Numbers 15:4 | a grain offering of a tenth of fine flour | a grain offering of a tenth of an ephah of fine flour |
+| Numbers 15, note on v30 | - **v38 "tassels… a cord of blue"** — *tsitsit*, and *tekhelet*, the blue of the dwelling's curtains and the high priest's robe (Exodus 28:31). The Greek word for the tassel is *kraspedon*, and it is what the woman with the flow of blood touched on Jesus' garment (Matthew 9:20). Jesus also criticizes those who *make their tassels long* to be seen (Matthew 23:5). | - **v30 "in open defiance"** — *be-yad ramah*, **with a high hand**, the phrase for how Israel marched out of Egypt (Exodus 14:8). For what is done *by mistake* there is an offering, and *he shall be forgiven* (v28); for the hand raised against God, none is named. / - **v38 "tassels… a cord of blue"** — *tsitsit*, and *tekhelet*, the blue of the dwelling's curtains and the high priest's robe (Exodus 28:31). The Greek word for the tassel is *kraspedon*, and it is what the woman with the flow of blood touched on Jesus' garment (Matthew 9:20). Jesus also criticizes those who *make their tassels long* to be seen (Matthew 23:5). / - **v39 "you will not follow your own heart and your own eyes"** — *taturu*, **scout after**, the verb used twelve times in chapters 13–14 for the men who *scouted out the land*. They went by what they saw, and Israel lost forty years; the tassel is there to be looked at instead. |
+
+**Choices for you:** none new.
+
 ## Spot-check loop, Numbers 9 (Bible 2, 4:31 AM CST, 2026-12-26)
 
 **Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. Two men are named in v6, and v7 says *him*. The cloud is called the LORD's mouth, and no note said so.

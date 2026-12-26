@@ -2,6 +2,18 @@
 
 Changes to chapters already rendered, filed under the book the request started in (a word decision can reach into other books; its table lists every verse). Newest at the top. Each entry: the request, the options, and a `Where | Before | After` table.
 
+## Spot-check loop, Acts 25 (Bible 2, 5:15 AM CST, 2026-12-26)
+
+**Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. Vv18–19 were stiff, and the chapter had no notes.
+
+| Where | Before | After |
+|---|---|---|
+| Acts 25:18 | they brought no charge against him of the evil things I had supposed. | they did not charge him with any of the evils I had expected. |
+| Acts 25:19 | Instead they had certain questions against him about | Instead they had certain disputes with him about |
+| Acts 25, notes | ## Notes / | ## Notes / - **vv3, 9, 11, 16 "a favor"** — *charis*, the New Testament's word for **grace**, and its verb *charizesthai*, run through the chapter as a deal: the accusers ask for Paul as a favor, Festus wants to do them one, as Felix did (24:27), and Paul answers that no one can hand him over as one. The crowd in Jerusalem once *asked for a murderer to be granted* to them, the same verb, and Jesus was killed (3:14). / - **v26 "my lord"** — *tō kyriō*, **the lord**, is the emperor. It is this book's word for God and for Jesus, *He is Lord of all* (10:36). In the same speech the governor has Caesar for a lord, and *a certain Jesus, who had died* (v19). |
+
+**Choices for you:** none new.
+
 ## Spot-check loop, Acts 10 (Bible 2, 4:40 AM CST, 2026-12-26)
 
 **Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. *Now therefore* for *nyn oun*.
