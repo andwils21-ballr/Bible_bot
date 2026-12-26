@@ -2,6 +2,19 @@
 
 Changes to chapters already rendered, newest at the top. Format: CLAUDE.md, section 5.
 
+## Spot-check loop, Jeremiah 14 (Bible 2, 12:22 PM CST, 2026-12-26)
+
+**Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. The people quote Leviticus 26:44 back to God, and *loathe* hid it; the project has *abhor* there. *Among us* is the usual wording, and *emptinesses* is not a word a reader knows. The chapter had no notes, and vv17 and 18 each have a second honest reading.
+
+| Where | Before | After |
+|---|---|---|
+| Jeremiah 14:9 | Yet You, LORD, are in our midst, | Yet You, LORD, are among us, |
+| Jeremiah 14:19 | Does Your soul loathe Zion? | Does Your soul abhor Zion? |
+| Jeremiah 14:22 | Are there any among the emptinesses of the nations who bring rain? | Are there any among the empty idols of the nations who bring rain? |
+| Jeremiah 14, notes on vv8, 17, 18 and 19–21 | / ## Notes / | / ## Notes / - **v8 "Hope of Israel"** — *miqveh*, **hope**, is also a **gathering of water**, a pool (Genesis 1:10). With every cistern dry, that is the name the people call God by. / - **v17 "Let my eyes run down with tears"** — Jeremiah's tears, as in 13:17. But the LORD gives the words, and they can also be His own grief: **Let My eyes run down with tears… for the virgin daughter of My people**. / - **v18 "go about in a land they do not know"** — exile, as the Greek also takes it. The verb is also a trader's word, and the line can be read **go about their trade in the land, and know nothing**: prophet and priest carry on as usual while the people die. / - **vv19–21 "utterly rejected… abhor… do not break Your covenant with us"** — the three verbs of God's own promise about Israel in exile: *I will not reject them and I will not abhor them so as to destroy them and break My covenant with them* (Leviticus 26:44). The people hold Him to His word. |
+
+**Choices for you:** none new.
+
 ## Spot-check loop, Jeremiah 7 (Bible 2, 6:07 AM CST, 2026-12-26)
 
 **Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. V4 ended in *is this*, which no one says. V3 has a second honest reading, and no note said so. V29 *cut off your crown* is hair, and the verb is *shear*.

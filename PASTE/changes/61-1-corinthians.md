@@ -2,6 +2,17 @@
 
 Changes to chapters already rendered, newest at the top. Format: CLAUDE.md, section 5.
 
+## Spot-check loop, 1 Corinthians 16 (Bible 2, 12:22 PM CST, 2026-12-26)
+
+**Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. The sentence in vv15–16 broke off in the middle. V12 does not say whose will it was.
+
+| Where | Before | After |
+|---|---|---|
+| 1 Corinthians 16:15 | I urge you, brothers — you know that the household of Stephanas were the firstfruits of Achaia, and that they have devoted themselves to serving the saints — | Brothers, you know that the household of Stephanas were the firstfruits of Achaia, and that they have devoted themselves to serving the saints. I urge you |
+| 1 Corinthians 16, note on v12 | - **v22 "Marana tha!"** — Aramaic, kept in Greek letters in a letter to Greeks, as *Abba* was (Romans 8:15). Divided as the edition has it, *marana tha*, it is a prayer, **Our Lord, come!**, the cry that ends the Bible, *Come, Lord Jesus!* (Revelation 22:20). Divided *maran atha*, it is a confession, **Our Lord has come**. | - **v12 "it was not at all his will to come now"** — the Greek says only *ouk ēn thelēma*, **it was not the will**, and not whose. It can be Apollos' own, or God's: **it was not at all God's will for him to come now**. Paul has just said of his own plans, *if the Lord permits* (v7). / - **v22 "Marana tha!"** — Aramaic, kept in Greek letters in a letter to Greeks, as *Abba* was (Romans 8:15). Divided as the edition has it, *marana tha*, it is a prayer, **Our Lord, come!**, the cry that ends the Bible, *Come, Lord Jesus!* (Revelation 22:20). Divided *maran atha*, it is a confession, **Our Lord has come**. |
+
+**Choices for you:** none new.
+
 ## Spot-check loop, 1 Corinthians 11 (Bible 2, 6:24 AM CST, 2026-12-26)
 
 **Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. *Handed on* and *handed over* are one word, and no note said so.

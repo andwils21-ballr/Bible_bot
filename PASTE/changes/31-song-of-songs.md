@@ -2,6 +2,18 @@
 
 Changes to chapters already rendered, newest at the top. Format: CLAUDE.md, section 5.
 
+## Spot-check loop, Song of Songs 5 (Bible 2, 12:22 PM CST, 2026-12-26)
+
+**Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. V4 has the same words God uses of Ephraim, now in the same English. The question in v9 was hard to follow. The count of *my* in the note was right for the Hebrew, not the English.
+
+| Where | Before | After |
+|---|---|---|
+| Song of Songs 5:4 | and my heart was stirred for him. | and my heart yearned for him. |
+| Song of Songs 5:9 | What is your beloved more than another beloved, / most beautiful among women? / What is your beloved more than another beloved, / that you so charge us? | How is your beloved better than any other, / most beautiful among women? / How is your beloved better than any other, / that you charge us like this? |
+| Song of Songs 5, notes on vv1 and 4 | "my garden," "my myrrh," "my honey," eight times "my." | "my garden," "my myrrh," "my honey"; the Hebrew says "my" eight times. / - **v4 "my heart yearned for him"** — *me'ai hamu alav*. God says the same of His lost son Ephraim: *My heart yearns for him* (Jeremiah 31:20). |
+
+**Choices for you:** none new.
+
 ## Spot-check loop, Song of Songs 4 (Bible 2, 5:50 PM CST, 2026-12-25)
 
 **Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. V9 has a second reading with no note.
