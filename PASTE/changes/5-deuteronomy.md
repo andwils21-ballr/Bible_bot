@@ -2,6 +2,16 @@
 
 Changes to chapters already rendered, filed under the book the request started in (a word decision can reach into other books; its table lists every verse). Newest at the top. Each entry: the request, the options, and a `Where | Before | After` table.
 
+## Spot-check loop, Deuteronomy 23 (Bible 2, 6:24 PM CST, 2026-12-25)
+
+**Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. *Consecrated woman* means nothing to a reader without a word of help, and Isaiah 56 answers vv1–8.
+
+| Where | Before | After |
+|---|---|---|
+| Deuteronomy 23, notes on vv1–8 and 15–18 | - **vv3–5 Ammonite and Moabite** — the reason is history, Numbers 22–24: Moab *hired… Balaam*. Nehemiah 13:1–2 reads this passage aloud to the returned exiles. Ruth, a Moabite woman, becomes David's great-grandmother (Ruth 4:17). | - **vv1–8 "shall not enter the assembly of the LORD"** — Isaiah opens the door to the two shut out here: the eunuch who keeps God's covenant is given *a monument and a name better than sons and daughters*, and the foreigner is brought *to My holy mountain* (Isaiah 56:3–7). Ammon and Moab are shut out for what they did in Numbers 22–24, and Nehemiah 13:1–2 has this law read aloud. Yet Ruth, a Moabite woman, becomes David's great-grandmother (Ruth 4:17). / - **vv15–16 "in the place that he chooses in one of your towns"** — *ba-maqom asher yivchar*, the words this book keeps for the LORD: *in the place that the LORD will choose in one of your tribes* (12:14). Here the one who chooses is a runaway slave. / - **vv17–18 "consecrated woman… consecrated man… the price of a dog"** — *qedeshah* and *qadesh*, from *qadosh*, **holy**: a woman or a man set apart for the service of a god. English Bibles have *cult prostitute*. *Prostitute* in v18 is another word, *zonah*; *dog* beside it may be a name for a man who sells himself, or may be only a dog. |
+
+**Choices for you:** none new.
+
 ## Spot-check loop, Deuteronomy 13 (Bible 2, 6:17 PM CST, 2026-12-25)
 
 **Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. Jesus and Paul both take up this chapter, and no note said so. *After other gods* is answered by *after the LORD*, so both now have *go*. *The wife of your embrace* was stiff.

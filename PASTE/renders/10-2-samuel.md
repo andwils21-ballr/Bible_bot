@@ -2,6 +2,15 @@
 
 Reports on newly rendered chapters, newest at the top. Format: CLAUDE.md, section 5.
 
+## Spot-check loop, 2 Samuel 13 (Bible 2, 2026-12-25)
+
+**Choices for you:**
+
+- **13:39, *va-tekhal… latset***
+  - (a) **King David's heart longed to go out to Absalom** (now): David misses his son, and Joab sees it in 14:1. The Hebrew has no word for *heart*.
+  - (b) **King David was finished with going out against Absalom**: his anger was spent, but he does not send for him. The Greek reads it so, and v36 uses the same verb for *finished speaking*.
+  - Recommend (b): the verb means *to be finished*, nothing has to be supplied, and it fits David, who brings Absalom home in chapter 14 and then will not see his face (14:24).
+
 ## Spot check, 2 Samuel 11 (Bible 2, 2026-12-25)
 
 **Choices for you:**

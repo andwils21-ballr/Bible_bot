@@ -2,6 +2,18 @@
 
 Changes to chapters already rendered, newest at the top. Format: CLAUDE.md, section 5.
 
+## Spot-check loop, 2 Samuel 13 (Bible 2, 6:24 PM CST, 2026-12-25)
+
+**Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. Tamar speaks in the words of Dinah's story, and no note said so; nor did one say how much of Joseph's story is in hers. The note on v39 claimed more than the Hebrew does.
+
+| Where | Before | After |
+|---|---|---|
+| 2 Samuel 13, note on vv12–13 | - **v16 "this wrong in sending me away is greater than the other"** — the Hebrew begins with *al odot*, whose construction is uncertain; the Greek has *this great wrong is greater than the other*. The sense in both is that to send her away now is worse than what he has done. | - **vv12–13 "such a thing is not done in Israel… this outrage… one of the fools"** — the words of Genesis 34:7, when Dinah was taken: *he had done an outrage in Israel… and so it is not done*. Dinah's father said nothing, and her brothers killed the man; so it goes here. *Nevalah*, **outrage**, is what a *naval*, a **fool**, does. / - **v16 "this wrong in sending me away is greater than the other"** — the Hebrew begins with *al odot*, whose construction is uncertain; the Greek has *this great wrong is greater than the other*. The sense in both is that to send her away now is worse than what he has done. |
+| 2 Samuel 13, note on vv18–19 | - **vv18–19 "a long coat"** — *ketonet passim*, the coat Israel made for Joseph (Genesis 37:3), and nowhere else in the Hebrew Bible. Joseph's brothers stripped it from him; Tamar tears hers. | - **vv9–19 "Send everyone out… lie with me… a long coat"** — three lines from the Joseph story, in the same Hebrew: *Send everyone out!* (Genesis 45:1); *Lie with me* (39:7); and the *ketonet passim* Israel made for Joseph (37:3), the only other one in the Hebrew Bible. Joseph ran from the one who said *lie with me*; Tamar could not. His brothers stripped his coat from him; she tears hers. |
+| 2 Samuel 13, note on v39 | - **v39 "King David's heart longed to go out to Absalom"** — the verb *va-tekhal* is feminine and has no subject: *heart* (or *soul*) is understood, as in *my soul longs, yes, faints* (Psalm 84:2). The Greek reads *King David ceased to go out against Absalom*. The Hebrew as it stands says longing, and chapter 14 opens with Joab knowing that *the king's heart was on Absalom* (14:1). | - **v39 "King David's heart longed to go out to Absalom"** — *va-tekhal*. The verb is **to be finished, to be used up**. Most English Bibles take it as longing, as in *my soul longs, yes, faints* (Psalm 84:2), and supply *heart* or *spirit*. It can also be **King David was finished with going out against Absalom**: his anger was spent. The Greek reads it so, *ceased to go out against Absalom*. |
+
+**Choices for you:** in `PASTE/renders/10-2-samuel.md`.
+
 ## Spot-check loop, 2 Samuel 5 (Bible 2, 6:17 PM CST, 2026-12-25)
 
 **Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. *Seek David* sounds like a friendly visit. *A breakthrough of waters* was stiff.

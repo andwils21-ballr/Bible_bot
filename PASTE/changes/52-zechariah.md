@@ -2,6 +2,19 @@
 
 Changes to chapters already rendered, newest at the top. Format: CLAUDE.md, section 5.
 
+## Spot-check loop, Zechariah 9 (Bible 2, 6:24 PM CST, 2026-12-25)
+
+**Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. V7 did not say whose mouth. V1 and v17 have two honest readings. A bow is not *filled* with an arrow in English.
+
+| Where | Before | After |
+|---|---|---|
+| Zechariah 9:7 | I will take away his blood from his mouth, and his loathsome things | I will take the blood out of the Philistine's mouth, and his loathsome things |
+| Zechariah 9, note on v1 | - **vv9–10 "Your king comes to you; he is righteous and saved, humble and riding on a donkey… from sea to sea"** — Matthew quotes it of Jesus entering Jerusalem, *Your king is coming to you, gentle, and mounted on a donkey* (Matthew 21:5). *Nosha*, **saved**, is passive; the Greek has *saving*. *Ani*, **humble**, is also **poor, afflicted**; the Greek has *gentle*, *praus*. *Ayir ben atonot*, **a colt, the foal of a donkey**, is Judah's blessing, *to the choice vine his donkey's colt* (Genesis 49:11). Chariot and horse are cut off from the king's own cities, as Isaiah warned against those *who rely on horses* (Isaiah 31:1). *From sea to sea, and from the River to the ends of the earth* is the line of Psalm 72:8. | - **v1 "the eye of mankind… is on the LORD"** — *la-YHWH ein adam*, word for word **to the LORD the eye of man**. It can also be **the LORD has His eye on mankind**, as He says in v8, *now I have seen with My eyes*. / - **vv9–10 "Your king comes to you; he is righteous and saved, humble and riding on a donkey… from sea to sea"** — Matthew quotes it of Jesus entering Jerusalem, *Your king is coming to you, gentle, and mounted on a donkey* (Matthew 21:5). *Nosha*, **saved**, is passive; the Greek has *saving*. *Ani*, **humble**, is also **poor, afflicted**; the Greek has *gentle*, *praus*. *Ayir ben atonot*, **a colt, the foal of a donkey**, is Judah's blessing, *to the choice vine his donkey's colt* (Genesis 49:11). Chariot and horse are cut off from the king's own cities, as Isaiah warned against those *who rely on horses* (Isaiah 31:1). *From sea to sea, and from the River to the ends of the earth* is the line of Psalm 72:8. |
+| Zechariah 9:13 | I have filled it with Ephraim. | I have made Ephraim its arrow. |
+| Zechariah 9, note on v17 | - **vv13–15 "your sons, Greece… the ram's horn… the storms of the south… trample the sling stones"** — *Yavan*, **Greece**, as in *the king of Greece* (Daniel 8:21). *Teman*, **the south**, also a place, as in *God came from Teman* (Habakkuk 3:3). *Ve-khavshu avnei qela*, **trample the sling stones**, is obscure: they tread down the enemy's stones, or the sling stones are the enemy; the Greek has *they will bury them with sling stones*. *Mizraq*, **a basin**, is one of the altar's bowls. | - **vv13–15 "your sons, Greece… the ram's horn… the storms of the south… trample the sling stones"** — *Yavan*, **Greece**, as in *the king of Greece* (Daniel 8:21). *Teman*, **the south**, also a place, as in *God came from Teman* (Habakkuk 3:3). *Ve-khavshu avnei qela*, **trample the sling stones**, is obscure: they tread down the enemy's stones, or the sling stones are the enemy; the Greek has *they will bury them with sling stones*. *Mizraq*, **a basin**, is one of the altar's bowls. / - **v17 "His goodness… His beauty"** — the Hebrew ending is **his** or **its**. It can be the LORD's goodness and beauty, or that of the people He has saved, *the stones of a crown*. |
+
+**Choices for you:** none new.
+
 ## Spot-check loop, Zechariah 8 (Bible 2, 3:21 AM CST, 2026-12-25)
 
 **Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. V6 has a second honest reading; the four fasts of v19 mean nothing to a reader who is not told what they mourn.

@@ -2,6 +2,20 @@
 
 Changes to chapters already rendered, newest at the top. Format: CLAUDE.md, section 5.
 
+## Spot-check loop, Ezekiel 17 (Bible 2, 6:24 PM CST, 2026-12-25)
+
+**Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. V15 had *he* and *him* for two kings, and no note said who the eagles are. (Two doubled verbs in chapter 18, and a note in Exodus 15 that misquoted 17:13, are fixed here too.)
+
+| Where | Before | After |
+|---|---|---|
+| Ezekiel 17:15 | But he rebelled against him by sending his envoys | But the man rebelled against the king of Babylon by sending his envoys |
+| Ezekiel 17, note on vv3–15 | - **vv22–23 "I Myself will take from the top of the lofty cedar… On the high mountain of Israel I will plant it"** — the riddle turned: what the eagle did, God now does, *I Myself*, and the shoot He plants becomes a cedar where *every bird of every wing* lives. | - **vv3–15 the two eagles** — the first is Nebuchadnezzar, who carried off King Jehoiachin, the *top of the cedar*, and made Zedekiah king in his place (2 Kings 24:12–17). Zedekiah is the vine. The second eagle is Pharaoh, whom he asked for help. Zedekiah's oath was to a foreign conqueror, but it was sworn by God (2 Chronicles 36:13), and God calls it *My oath* (v19). / - **vv22–23 "I Myself will take from the top of the lofty cedar… On the high mountain of Israel I will plant it"** — the riddle turned: what the eagle did, God now does, *I Myself*, and the shoot He plants becomes a cedar where *every bird of every wing* lives. Jesus says of the mustard seed that *the birds of the sky can nest in its shade* (Mark 4:32). |
+| Ezekiel 18:14 | who sees all the sins his father has done, and sees, and does not do the like, | who sees all the sins his father has done, and considers them, and does not do the like, |
+| Ezekiel 18:24 | for the treachery he has committed and the sin he has sinned, for them he shall die. | for the treachery and the sin he has committed, for them he shall die. |
+| Exodus 15, note on v15 | *the mighty of the land* | *the leading men of the land* |
+
+**Choices for you:** none new.
+
 ## Spot-check loop, Ezekiel 40 (Bible 2, 5:58 PM CST, 2026-12-25)
 
 **Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. *No will be broken open* (30:16) and *judgments on No* (30:14) name a city, Thebes. In 40:44 the Greek differs in a second word, and the note gave only the first.
