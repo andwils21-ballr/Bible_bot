@@ -2,6 +2,18 @@
 
 Changes to chapters already rendered, newest at the top. Format: CLAUDE.md, section 5.
 
+## Spot-check loop, Tobit 13 (Bible 2, 4:31 AM CST, 2026-12-26)
+
+**Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. V14 translated one Greek line twice, and v9 has *city of the Holy One* in the Greek. The jeweled city is Revelation's, and no note said so.
+
+| Where | Before | After |
+|---|---|---|
+| Tobit 13:14 | when they see all your glory, / and they will be glad forever. / My soul rejoices forever. | when they see all your glory. / My soul will be glad forever. |
+| Tobit 13, note on vv16–17 | - **v2 "He scourges and He shows mercy; He brings down to Hades and brings up again"** — the song of Hannah: *The LORD puts to death and makes alive; He brings down to Sheol and brings up* (1 Samuel 2:6). *Hades* is the Greek for Sheol. Tobit has lived it: *You have scourged me, and You have had mercy on me* (11:15). | - **v2 "He scourges and He shows mercy; He brings down to Hades and brings up again"** — the song of Hannah: *The LORD puts to death and makes alive; He brings down to Sheol and brings up* (1 Samuel 2:6). *Hades* is the Greek for Sheol. Tobit has lived it: *You have scourged me, and You have had mercy on me* (11:15). / - **vv16–17 "sapphire and emerald… pure gold… beryl"** — Isaiah's promise to the city (Isaiah 54:11–12). John sees the same city at the end: *the city was pure gold*, its foundations *sapphire* and *emerald* and *beryl*, and its street *pure gold* (Revelation 21:18–21). |
+| Tobit 13:9 | Jerusalem, holy city, | Jerusalem, city of the Holy One, |
+
+**Choices for you:** none new.
+
 ## Spot-check loop, Tobit 12 (Bible 2, 6:33 PM CST, 2026-12-25)
 
 **Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. In v6 the reader could take *he* for Tobit. 3:3 had *sins which they sinned*.

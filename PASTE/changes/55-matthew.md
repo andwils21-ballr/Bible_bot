@@ -2,6 +2,16 @@
 
 Changes to chapters already rendered, newest at the top. Format: CLAUDE.md, section 5.
 
+## Spot-check loop, Matthew 3 (Bible 2, 4:31 AM CST, 2026-12-26)
+
+**Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. John wears Elijah's belt, and no note said so.
+
+| Where | Before | After |
+|---|---|---|
+| Matthew 3, notes on vv4 and 11–12 | - **v9 "from these stones to raise up children for Abraham"** — in Hebrew **children** are *banim* and **stones** are *avanim*. The saying comes down to us in Greek, where the likeness is gone. Jesus sets the same pair side by side, *ben* and *even*, when He tells of a son who was killed and goes straight on to *the stone that the builders rejected* (21:38–42). | - **v4 "a leather belt around his waist"** — Elijah's dress, by which a king once knew him: *A hairy man, with a leather belt girded around his waist* (2 Kings 1:8). Jesus says outright that John is *Elijah who is to come* (11:14). / - **v9 "from these stones to raise up children for Abraham"** — in Hebrew **children** are *banim* and **stones** are *avanim*. The saying comes down to us in Greek, where the likeness is gone. Jesus sets the same pair side by side, *ben* and *even*, when He tells of a son who was killed and goes straight on to *the stone that the builders rejected* (21:38–42). / - **vv11–12 "with the Holy Spirit and fire"** — *pneuma* is **spirit** and also **wind** (John 3:8). The next picture is a threshing floor, where grain is tossed so that the wind carries off the chaff, and the chaff is burned: wind and fire. |
+
+**Choices for you:** none new.
+
 ## Spot-check loop, Matthew 25 (Bible 2, 1:36 PM CST, 2026-12-25)
 
 **Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. A reader today hears *talents* as abilities. V40 rests on a proverb.

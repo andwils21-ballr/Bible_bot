@@ -2,6 +2,17 @@
 
 Changes to chapters already rendered, newest at the top. Format: CLAUDE.md, section 5.
 
+## Spot-check loop, 2 Samuel 14 (Bible 2, 4:31 AM CST, 2026-12-26)
+
+**Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. The woman's story is Cain and Abel. V1 has two honest readings, tied to 13:39.
+
+| Where | Before | After |
+|---|---|---|
+| 2 Samuel 14, notes on vv1 and 6 | - **v14 "We must all die… like water spilled on the ground… God does not take away a life"** — *ve-lo yissa Elohim nefesh*. The Greek has no negative: *God will take a life*. The text keeps the Hebrew. | - **v1 "the king's heart was on Absalom"** — *al* is **on**, and it can also be **against**. Joab may see a father's longing or a father's anger; the same question hangs over the verse before it (13:39). / - **vv6–7 "the two of them quarreled in the field… killed him"** — Cain and Abel: two brothers, *in the field*, and one *killed him* (Genesis 4:8). The woman tells David the oldest story of its kind so that he will hear his own, Absalom and Amnon, inside it. Cain too was banished and kept alive (Genesis 4:14–15). / - **v14 "We must all die… like water spilled on the ground… God does not take away a life"** — *ve-lo yissa Elohim nefesh*. The Greek has no negative: *God will take a life*. The text keeps the Hebrew. |
+| 2 Samuel 14, note on v14 | The text keeps the Hebrew. / - **v30 | The text keeps the Hebrew. *Devises* is the verb of v13, *Why then have you planned such a thing*: the king plans against the people of God, and God plans to bring the banished home. / - **v30 |
+
+**Choices for you:** none new.
+
 ## Spot-check loop, 2 Samuel 13 (Bible 2, 6:24 PM CST, 2026-12-25)
 
 **Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. Tamar speaks in the words of Dinah's story, and no note said so; nor did one say how much of Joseph's story is in hers. The note on v39 claimed more than the Hebrew does.

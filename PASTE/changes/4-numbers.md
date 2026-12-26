@@ -2,6 +2,17 @@
 
 Changes to chapters already rendered, newest at the top. Format: CLAUDE.md, section 5.
 
+## Spot-check loop, Numbers 9 (Bible 2, 4:31 AM CST, 2026-12-26)
+
+**Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. Two men are named in v6, and v7 says *him*. The cloud is called the LORD's mouth, and no note said so.
+
+| Where | Before | After |
+|---|---|---|
+| Numbers 9:7 | and those men said to him, "We are unclean | and those men said to Moses, "We are unclean |
+| Numbers 9, note on vv18–23 | - **v12 "they shall not break a bone of it"** — the rule of the first Passover (Exodus 12:46), repeated for the second. John quotes it at the cross, when the soldiers do not break Jesus' legs: *Not one of His bones will be broken* (John 19:36). | - **v12 "they shall not break a bone of it"** — the rule of the first Passover (Exodus 12:46), repeated for the second. John quotes it at the cross, when the soldiers do not break Jesus' legs: *Not one of His bones will be broken* (John 19:36). / - **vv18–23 "At the command of the LORD"** — *al pi YHWH*, **at the mouth of the LORD**, seven times. Yet in these verses the LORD does not speak. The cloud lifts or settles, and the text calls that His mouth. |
+
+**Choices for you:** none new.
+
 ## Spot-check loop, Numbers 7 (Bible 2, 6:40 PM CST, 2026-12-25)
 
 **Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. Moses could not go in before; now he does.
