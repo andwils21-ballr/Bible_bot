@@ -2,6 +2,17 @@
 
 Changes to chapters already rendered, newest at the top. Format: CLAUDE.md, section 5.
 
+## Spot-check loop, 2 Kings 16 (Bible 2, 6:46 PM CST, 2026-12-25)
+
+**Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. Ahaz gives the Assyrian the two names God gave to David's house, and builds from a new *pattern*; no note said so.
+
+| Where | Before | After |
+|---|---|---|
+| 2 Kings 16, note on vv5–7 | - **vv5–7 "Rezin… and Pekah… I am your servant and your son"** — the war of Isaiah 7, when the prophet met Ahaz and told him, *Take care and be calm; do not fear* (Isaiah 7:4). Here Ahaz turns to Assyria instead, calling himself the Assyrian king's *servant* and *son*. | - **vv5–7 "Rezin… and Pekah… I am your servant and your son"** — the war of Isaiah 7, when the prophet met Ahaz and told him, *Take care and be calm; do not fear* (Isaiah 7:4). Here Ahaz turns to Assyria instead, calling himself the Assyrian king's *servant* and *son*. They are the two names the LORD gave to David's house: *My servant David* (2 Samuel 7:5), and of his heir, *he shall be My son* (7:14). |
+| 2 Kings 16, note on v10 | - **v15 "The bronze altar will be for me to inquire by"** — *yihyeh li le-vaqqer*. *Baqqer* is **to inquire**, **to examine**, as of reading omens from an offering; the Greek has **for the morning**, as if the Hebrew were *la-boqer*. The text keeps the Hebrew; what Ahaz meant to do at the old altar is not said. | - **v10 "the likeness of the altar and its pattern"** — *tavnit*, **pattern**, the word for what God showed Moses on the mountain (Exodus 25:9, 40). Here the pattern for the LORD's house comes from Damascus. / - **v15 "The bronze altar will be for me to inquire by"** — *yihyeh li le-vaqqer*. *Baqqer* is **to inquire**, **to examine**, as of reading omens from an offering; the Greek has **for the morning**, as if the Hebrew were *la-boqer*. The text keeps the Hebrew; what Ahaz meant to do at the old altar is not said. |
+
+**Choices for you:** none new.
+
 ## Spot-check loop, 2 Kings 2 and 10 (Bible 2, 1:23 PM CST, 2026-12-25)
 
 **Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. 2:11 is why Malachi can promise Elijah, and no note said so. 2:23 can be read two ways about age. 10:6 is written so that Jehu can deny it. 10:25 left the Hebrew and the Greek without saying so.

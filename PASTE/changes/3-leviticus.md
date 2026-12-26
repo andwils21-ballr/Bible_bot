@@ -2,6 +2,17 @@
 
 Changes to chapters already rendered, filed under the book the request started in (a word decision can reach into other books; its table lists every verse). Newest at the top. Each entry: the request, the options, and a `Where | Before | After` table.
 
+## Spot-check loop, Leviticus 10 (Bible 2, 6:46 PM CST, 2026-12-25)
+
+**Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. *Carry the guilt* is the chapter's last question, and it had no note.
+
+| Where | Before | After |
+|---|---|---|
+| Leviticus 10, note on v17 | - **v10 "separate the holy from the ordinary"** — *le-havdil*, the verb of Genesis 1: God *separated* light from darkness, the waters from the waters, day from night. It is the work of the first, second and fourth days, and it is handed here to the priesthood as its job description — holy from ordinary, unclean from clean. What God did to the world, the priest is to keep doing inside the camp. | - **v10 "separate the holy from the ordinary"** — *le-havdil*, the verb of Genesis 1: God *separated* light from darkness, the waters from the waters, day from night. It is the work of the first, second and fourth days, and it is handed here to the priesthood as its job description — holy from ordinary, unclean from clean. What God did to the world, the priest is to keep doing inside the camp. / - **v17 "to carry the guilt of the congregation"** — *laset et avon*, said also of the goat sent into the wilderness (16:22) and of God Himself, *carrying guilt and rebellion and sin* (Exodus 34:7). By eating the sin offering the priest takes the people's guilt on himself. Aaron asks whether he could do that on this day. |
+| Leviticus 9, note on v24 | The same four words open 10:2 | The same five words open 10:2 |
+
+**Choices for you:** none new.
+
 ## Spot-check loop, Leviticus 20 (Bible 2, 1:37 PM CST, 2026-12-25)
 
 **Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. The v17 note made much of the word and ended with nothing decided; v21 is why John the Baptist was killed, and no note said so.

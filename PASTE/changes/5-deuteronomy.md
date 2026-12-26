@@ -2,6 +2,17 @@
 
 Changes to chapters already rendered, filed under the book the request started in (a word decision can reach into other books; its table lists every verse). Newest at the top. Each entry: the request, the options, and a `Where | Before | After` table.
 
+## Spot-check loop, Deuteronomy 32 (Bible 2, 6:46 PM CST, 2026-12-25)
+
+**Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. *I said… had I not dreaded* does not join in English. The reader could not know who Hoshea is.
+
+| Where | Before | After |
+|---|---|---|
+| Deuteronomy 32:26 | **26** I said, "I will cut them to pieces; | **26** I would have said, "I will cut them to pieces; |
+| Deuteronomy 32, note on v44 | - **v43** — the Greek is much longer: *Rejoice, heavens, with Him, and let all the sons of God worship Him*. Hebrews 1:6 quotes it, *Let all God's angels worship Him*, and Romans 15:10 quotes the line kept in both, *Rejoice, Gentiles, with His people*. | - **v43** — the Greek is much longer: *Rejoice, heavens, with Him, and let all the sons of God worship Him*. Hebrews 1:6 quotes it, *Let all God's angels worship Him*, and Romans 15:10 quotes the line kept in both, *Rejoice, Gentiles, with His people*. The Hebrew has no word for *with*; it can also be read *Nations, make His people shout for joy*. / - **v44 "Hoshea son of Nun"** — Joshua, by the name he had before Moses changed it (Numbers 13:16). |
+
+**Choices for you:** none new.
+
 ## Spot-check loop, Deuteronomy 5 (Bible 2, 6:38 PM CST, 2026-12-25)
 
 **Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. In 5:24 *he may live* could be God. 9:11 had lost part of its formula. God's wish in 5:29 is answered later in the book.
