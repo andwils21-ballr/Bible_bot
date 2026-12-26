@@ -2,6 +2,16 @@
 
 Changes to chapters already rendered, newest at the top. Format: CLAUDE.md, section 5.
 
+## Spot-check loop, 2 Corinthians 5 (Bible 2, 4:46 AM CST, 2026-12-26)
+
+**Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. V19 has two honest readings, and no note said so.
+
+| Where | Before | After |
+|---|---|---|
+| 2 Corinthians 5, note on v19 | - **v21 "He made Him who knew no sin to be sin for us"** — *hamartian*, **sin**. In Hebrew one word, *chatat*, is both **sin** and **sin offering**: the anointed priest brings *for the sin he has committed… a young bull… as a sin offering*, *chatato… le-chatat*, the same word twice (Leviticus 4:3). So *to be sin* can mean to bear sin itself, or **to be a sin offering**, as Romans 8:3 has *as an offering for sin*. Christ takes the place of sin, and those in Him receive the place of *the righteousness of God*. | - **v19 "in Christ God was reconciling the world to Himself"** — *theos ēn en Christō kosmon katallassōn*. The words can also be divided **God was in Christ, reconciling the world**: where God was, and not only what He did there. / - **v21 "He made Him who knew no sin to be sin for us"** — *hamartian*, **sin**. In Hebrew one word, *chatat*, is both **sin** and **sin offering**: the anointed priest brings *for the sin he has committed… a young bull… as a sin offering*, *chatato… le-chatat*, the same word twice (Leviticus 4:3). So *to be sin* can mean to bear sin itself, or **to be a sin offering**, as Romans 8:3 has *as an offering for sin*. Christ takes the place of sin, and those in Him receive the place of *the righteousness of God*. |
+
+**Choices for you:** none new.
+
 ## Spot-check loop, 2 Corinthians 8 (Bible 2, 1:36 PM CST, 2026-12-25)
 
 **Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. Paul's quotation in v15 had no note saying where it is from.

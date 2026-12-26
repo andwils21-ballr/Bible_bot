@@ -2,6 +2,20 @@
 
 Changes to chapters already rendered, newest at the top. Format: CLAUDE.md, section 5.
 
+## Spot-check loop, 1 Kings 13 (Bible 2, 4:46 AM CST, 2026-12-26)
+
+**Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. In vv23 and 33 *he* was two men in one sentence. The chapter turns on one verb, and no note said so. 14:16 and 22 had *sins which he sinned*.
+
+| Where | Before | After |
+|---|---|---|
+| 1 Kings 13:23 | **23** After he had eaten bread and after he had drunk, the old prophet saddled the donkey for him, the prophet he had brought back. | **23** After the man of God had eaten bread and had drunk, the old prophet saddled the donkey for him, for the prophet he had brought back. |
+| 1 Kings 13:33 | Whoever wished, he ordained, and he became one of the priests | Whoever wished, Jeroboam ordained him, and he became one of the priests |
+| 1 Kings 13, notes on vv2 and 9–33 | - **v2 "A son shall be born to the house of David, Josiah by name"** — fulfilled when Josiah burned bones on this altar *according to the word of the LORD that the man of God proclaimed* (2 Kings 23:16). | - **v2 "A son shall be born to the house of David, Josiah by name"** — fulfilled when Josiah burned bones on this altar *according to the word of the LORD that the man of God proclaimed* (2 Kings 23:16). Josiah then finds this grave and says, *Let him be; let no one disturb his bones* (2 Kings 23:18), and the old prophet's bones, laid beside them (v31), are spared too. / - **vv9–33 "return… bring him back… did not turn"** — one verb, *shuv*. The man of God may not *return* by the way he came; the old prophet *brings him back*, and he dies for it; and after all this Jeroboam *did not turn* from his evil way. |
+| 1 Kings 14:16 | the sins of Jeroboam, which he sinned and which he made Israel sin." | the sins of Jeroboam, which he committed and with which he made Israel sin." |
+| 1 Kings 14:22 | to jealousy with their sins that they committed, more than | to jealousy with the sins they committed, more than |
+
+**Choices for you:** none new.
+
 ## Spot-check loop, 1 Kings 1 (Bible 2, 4:40 AM CST, 2026-12-26)
 
 **Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. Adonijah begins the way Absalom began, and David does what only the LORD had done; no note said so. *Now therefore* (2:9) is not on the spec's list for *ve-attah*.

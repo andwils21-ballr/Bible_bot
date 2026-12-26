@@ -2,6 +2,16 @@
 
 Changes to chapters already rendered, newest at the top. Format: CLAUDE.md, section 5.
 
+## Spot-check loop, Wisdom 7 (Bible 2, 4:46 AM CST, 2026-12-26)
+
+**Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. *Apaugasma* is *radiance* in Hebrews 1:3, which takes the word from here; the two now match.
+
+| Where | Before | After |
+|---|---|---|
+| Hebrews 1, note on v3 | *she is a reflection of eternal light* | *she is the radiance of eternal light* |
+
+**Choices for you:** none new.
+
 ## Spot-check loop, Wisdom 15 (Bible 2, 1:03 PM CST, 2026-12-25)
 
 **Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. Romans 9 and Luke 12 stand close to these lines. V18 was tangled.
