@@ -2,6 +2,16 @@
 
 Changes to chapters already rendered, newest at the top. Format: CLAUDE.md, section 5.
 
+## Spot-check loop, John 7 (Bible 2, 1:12 PM CST, 2026-12-26)
+
+**Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. Jesus says He is not going and then goes, and readers of the King James Version know *not yet*.
+
+| Where | Before | After |
+|---|---|---|
+| John 7, note on vv8–10 | - **vv37–39 "On the last day, the great day of the feast… rivers of living water… the Spirit was not yet given"** — the law adds an *eighth day… a holy assembly* to the seven (Leviticus 23:36). No verse says these words as they stand; the nearest are Isaiah, *With joy you will draw water from the springs of deliverance* (Isaiah 12:3), and *a spring of water whose waters do not fail* (Isaiah 58:11), and the water *flowing out from under the threshold of the house* (Ezekiel 47:1) and *from Jerusalem* (Zechariah 14:8). *Ek tēs koilias autou*, **out of his belly**: *his* may be the believer's or Christ's. *Oupō ēn pneuma*, word for word **the Spirit was not yet**; *given* is added in English. | - **vv8–10 "I am not going up to this feast… then He also went up"** — the edition marks *not* as a place where manuscripts differ, and the King James Version has *not yet*. His brothers want Him to go and *show Yourself to the world* (v4). He goes, but not in that way and not at their word. / - **vv37–39 "On the last day, the great day of the feast… rivers of living water… the Spirit was not yet given"** — the law adds an *eighth day… a holy assembly* to the seven (Leviticus 23:36). No verse says these words as they stand; the nearest are Isaiah, *With joy you will draw water from the springs of deliverance* (Isaiah 12:3), and *a spring of water whose waters do not fail* (Isaiah 58:11), and the water *flowing out from under the threshold of the house* (Ezekiel 47:1) and *from Jerusalem* (Zechariah 14:8). *Ek tēs koilias autou*, **out of his belly**: *his* may be the believer's or Christ's. *Oupō ēn pneuma*, word for word **the Spirit was not yet**; *given* is added in English. |
+
+**Choices for you:** none new.
+
 ## Spot-check loop, John 21 (Bible 2, 1:01 PM CST, 2026-12-26)
 
 **Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. *He* in 21:19 could be Jesus. In 19:24 the Gospel hears Jesus speak the psalm, so *My* is capital (spec, "Pronouns for God and for Jesus").

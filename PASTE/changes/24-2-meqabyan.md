@@ -2,6 +2,16 @@
 
 Changes to chapters already rendered, newest at the top. Format: CLAUDE.md, section 5.
 
+## Spot-check loop, 2 Meqabyan 16 (Bible 2, 1:12 PM CST, 2026-12-26)
+
+**Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. Paul's seed is behind the chapter, used to a different point.
+
+| Where | Before | After |
+|---|---|---|
+| 2 Meqabyan 16, note on vv4–8 | - **vv9–10 "to the resurrection of life… to the resurrection of judgment"** — *those who have done good to the resurrection of life, and those who have done evil to the resurrection of judgment* (John 5:29). | - **vv4–8 "What you sowed does not refuse to sprout"** — Paul uses the same picture of the resurrection, *God gives it a body as He has chosen, and to each kind of seed its own body* (1 Corinthians 15:38). Paul's point is how different the plant is from the seed; here it is that wheat comes up as wheat. / - **vv9–10 "to the resurrection of life… to the resurrection of judgment"** — *those who have done good to the resurrection of life, and those who have done evil to the resurrection of judgment* (John 5:29). |
+
+**Choices for you:** none new.
+
 ## Spot-check loop, 2 Meqabyan 15 (Bible 2, 6:02 AM CST, 2026-12-26)
 
 **Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. *Dadak wa-marqi* is *cold and heat* in Jubilees 6:4, quoting Genesis 8:22, and *tay* is *sulfur* in 1 Enoch 67:6; neither had been matched.

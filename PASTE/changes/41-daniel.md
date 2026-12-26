@@ -2,6 +2,24 @@
 
 Changes to chapters already rendered, newest at the top. Format: CLAUDE.md, section 5.
 
+## Spot-check loop, Daniel 3 (Bible 2, 1:12 PM CST, 2026-12-26)
+
+**Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. *Burning fiery furnace* is the King James phrase and says *fire* twice in a way no one speaks; the Aramaic is *a furnace of burning fire*, and *the furnace of fire* is Jesus' phrase in Matthew 13:42.
+
+| Where | Before | After |
+|---|---|---|
+| Daniel 3:6 | **6** Whoever does not fall down and worship will at that very moment be thrown into the burning fiery furnace." | **6** Whoever does not fall down and worship will at that very moment be thrown into the furnace of burning fire." |
+| Daniel 3:11 | **11** and whoever does not fall down and worship shall be thrown into the burning fiery furnace. | **11** and whoever does not fall down and worship shall be thrown into the furnace of burning fire. |
+| Daniel 3:15 | **15** Now if you are ready, when you hear the sound of the horn, the flute, the zither, the lyre, the harp, the pipes and every kind of music, to fall down and worship the statue I have made — but if you do not worship, at that very moment you will be thrown into the burning fiery furnace. Who is the god who will rescue you from my hands?" | **15** Now if you are ready, when you hear the sound of the horn, the flute, the zither, the lyre, the harp, the pipes and every kind of music, to fall down and worship the statue I have made — but if you do not worship, at that very moment you will be thrown into the furnace of burning fire. Who is the god who will rescue you from my hands?" |
+| Daniel 3:17 | **17** If our God whom we serve is able to rescue us from the burning fiery furnace, then from your hand, O king, He will rescue us. | **17** If our God whom we serve is able to rescue us from the furnace of burning fire, then from your hand, O king, He will rescue us. |
+| Daniel 3:20 | **20** He ordered some of the strongest men in his army to bind Shadrach, Meshach and Abednego and throw them into the burning fiery furnace. | **20** He ordered some of the strongest men in his army to bind Shadrach, Meshach and Abednego and throw them into the furnace of burning fire. |
+| Daniel 3:21 | **21** Then these men were bound in their cloaks, their tunics, their hats and their other clothes, and they were thrown into the burning fiery furnace. | **21** Then these men were bound in their cloaks, their tunics, their hats and their other clothes, and they were thrown into the furnace of burning fire. |
+| Daniel 3:23 | **23** These three men, Shadrach, Meshach and Abednego, fell bound into the burning fiery furnace. | **23** These three men, Shadrach, Meshach and Abednego, fell bound into the furnace of burning fire. |
+| Daniel 3:93 | **93** Then Nebuchadnezzar came near the door of the burning fiery furnace and said, "Shadrach, Meshach and Abednego, servants of the Most High God, come out, and come here!" Then Shadrach, Meshach and Abednego came out from the middle of the fire. | **93** Then Nebuchadnezzar came near the door of the furnace of burning fire and said, "Shadrach, Meshach and Abednego, servants of the Most High God, come out, and come here!" Then Shadrach, Meshach and Abednego came out from the middle of the fire. |
+| Judith 3, note on v8 | Daniel's Nebuchadnezzar sets up an image for all | Daniel's Nebuchadnezzar sets up a statue for all |
+
+**Choices for you:** none new.
+
 ## Spot-check loop, Daniel 14 (Bible 2, 12:36 PM CST, 2026-12-26)
 
 **Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. The king's two cries are the point of the story, and no note said so.
