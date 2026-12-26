@@ -2,6 +2,16 @@
 
 Changes to chapters already rendered, filed under the book the request started in (a word decision can reach into other books; its table lists every verse). Newest at the top. Each entry: the request, the options, and a `Where | Before | After` table.
 
+## Spot-check loop, Joshua 6 (Bible 2, 5:36 AM CST, 2026-12-26)
+
+**Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. The horns have the name of the jubilee, and the note only counted sevens.
+
+| Where | Before | After |
+|---|---|---|
+| Joshua 6, note on vv4–16 | - **vv4–16 sevens** — seven priests, seven horns, seven days, seven circuits on the seventh day. The conquest begins as a liturgy. | - **vv4–16 "seven rams' horns"** — *shoferot ha-yovelim*, and *yovel*, **ram's horn**, is also the name of the **jubilee**. Seven priests carry seven of them for seven days, seven times around on the seventh. After seven times seven years the *shofar* was to sound through the land, and *each of you shall return to his holding* (Leviticus 25:8–10). Israel comes into its land to the sound of the jubilee. The long blast is also the signal of Sinai: *When the ram's horn sounds long, they may come up the mountain* (Exodus 19:13); here it lets them go up into the city (v5). |
+
+**Choices for you:** none new.
+
 ## Spot-check loop, Joshua 14 (Bible 2, 5:30 AM CST, 2026-12-26)
 
 **Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. V8 is *my brothers* in the Hebrew, as in Deuteronomy 1:28. The one note was only an old place name; Caleb the Kenizzite matters more.

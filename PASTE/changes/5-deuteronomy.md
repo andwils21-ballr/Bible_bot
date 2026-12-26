@@ -2,6 +2,20 @@
 
 Changes to chapters already rendered, filed under the book the request started in (a word decision can reach into other books; its table lists every verse). Newest at the top. Each entry: the request, the options, and a `Where | Before | After` table.
 
+## Spot-check loop, Deuteronomy 9 (Bible 2, 5:36 AM CST, 2026-12-26)
+
+**Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. 8:11–17 ran as one sentence and said the wrong thing at v14: *your heart is not lifted up and you forget*. In chapter 9 Moses hands *your people* back to God, and no note said so.
+
+| Where | Before | After |
+|---|---|---|
+| Deuteronomy 9, notes on vv12–29 | - **vv4–6 "Not because of your righteousness"** — three times. Chapter 7 said the choice was not for Israel's size (7:7); this chapter says the land is not for Israel's goodness. What remains is the wickedness of the nations and the oath to the fathers. | - **vv4–6 "Not because of your righteousness"** — three times. Chapter 7 said the choice was not for Israel's size (7:7); this chapter says the land is not for Israel's goodness. What remains is the wickedness of the nations and the oath to the fathers. / - **vv12, 26, 29 "your people whom you brought out of Egypt… Your people… whom You brought out"** — after the calf, God calls Israel Moses' people. In his prayer Moses hands them back, in the same words: they are Yours, and it was You who brought them out. The same exchange is in Exodus 32:7, 11. / - **v14 "Leave Me alone"** — *heref mimmenni*, from the verb **let go**: *I hold fast my righteousness and will not let it go* (Job 27:6). It can be heard as **let go of Me**, as if Moses' prayer were holding God back; and Moses does not let go. |
+| Deuteronomy 8:11 | that I command you today — / | that I command you today. / |
+| Deuteronomy 8:12 | **12** so that, when you have eaten | **12** Otherwise, when you have eaten |
+| Deuteronomy 8:14 | **14** your heart is not lifted up and you forget the LORD | **14** your heart will be lifted up and you will forget the LORD |
+| Deuteronomy 8:17 | **17** and you say in your heart, | **17** and you will say in your heart, |
+
+**Choices for you:** none new.
+
 ## Spot-check loop, Deuteronomy 10 (Bible 2, 4:47 AM CST, 2026-12-26)
 
 **Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. Aaron dies in two places, and no note said so. *Among you* for *in your midst*, twice.

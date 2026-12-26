@@ -2,6 +2,16 @@
 
 Changes to chapters already rendered, newest at the top. Format: CLAUDE.md, section 5.
 
+## Spot-check loop, Job 30 (Bible 2, 5:36 AM CST, 2026-12-26)
+
+**Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. V24 is one of the hardest lines in the book, and no note said so.
+
+| Where | Before | After |
+|---|---|---|
+| Job 30, note on v24 | - **v22 "the roar of the storm"** — the written form *teshuwwah*, **crash**, followed here; the read form is *tushiyyah*, **success**, a different word. | - **v22 "the roar of the storm"** — the written form *teshuwwah*, **crash**, followed here; the read form is *tushiyyah*, **success**, a different word. / - **v24 "does not one in ruins stretch out his hand"** — the Hebrew of this verse is hard, word for word *surely not on a heap does one stretch out a hand, if in his disaster for them a cry*. It can be Job's defense, as here: anyone who is falling reaches out for help. It can also be about God, who *does not stretch out His hand* against a man already in ruins. The Greek has a different verse: Job wishes he could end his own life. |
+
+**Choices for you:** none new.
+
 ## Spot-check loop, Job 19 (Bible 2, 5:01 AM CST, 2026-12-26)
 
 **Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. The Greek of v26 speaks of resurrection, and no note said so. The note on v28 named manuscripts the project does not hold. *The children of my own womb* (v17) are not Job's children, who are dead. Satan's words come back in his mouth.

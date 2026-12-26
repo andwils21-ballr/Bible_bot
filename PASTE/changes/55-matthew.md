@@ -2,6 +2,20 @@
 
 Changes to chapters already rendered, newest at the top. Format: CLAUDE.md, section 5.
 
+## Spot-check loop, Matthew 28 (Bible 2, 5:36 AM CST, 2026-12-26)
+
+**Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. *Greetings* means *rejoice* (28:9). Three notes talked about how the text was rendered, and one called Daniel's *loathsome thing* *detestable*.
+
+| Where | Before | After |
+|---|---|---|
+| Matthew 28, note on v9 | - **v17 "but some doubted"** — *hoi de edistasan*. *Hoi de* can mark off a part of the group, **but some**, as at the trial, *and some slapped Him* (26:67). It can also carry on with the same people, **but they doubted**: the eleven worshiped and wavered at once. *Edistasan* is the verb said to Peter when he began to sink, *why did you doubt?* (14:31), and he was the one who had stepped out of the boat. | - **v9 "Greetings!"** — *chairete*, the everyday greeting, word for word **rejoice**. In this book it was last said by Judas with his kiss (26:49) and by the soldiers with the crown of thorns (27:29). Now Jesus says it, to women running from the tomb with *great joy*, *chara*, the same root. / - **v17 "but some doubted"** — *hoi de edistasan*. *Hoi de* can mark off a part of the group, **but some**, as at the trial, *and some slapped Him* (26:67). It can also carry on with the same people, **but they doubted**: the eleven worshiped and wavered at once. *Edistasan* is the verb said to Peter when he began to sink, *why did you doubt?* (14:31), and he was the one who had stepped out of the boat. |
+| Matthew 24, note on v15 | **the detestable thing that makes desolate** | **the loathsome thing that desolates** |
+| Matthew 24, note on v36 | It is rendered as the edition prints it. | (cut) |
+| Matthew 21, note on v44 | It is rendered as the edition prints it. | (cut) |
+| Matthew 16, note on vv2–3 | They are rendered as the edition prints them. | (cut) |
+
+**Choices for you:** none new.
+
 ## Spot-check loop, Matthew 16 (Bible 2, 5:14 AM CST, 2026-12-26)
 
 **Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. *Behind Me* and *after Me* are the same words, and English hides it. *Life* in v26 is often *soul* in English, and no note said so.

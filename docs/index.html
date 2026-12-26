@@ -152,7 +152,7 @@ function drawRail(slug){
     `<span class="ct">${VIS.length}</span></a>`;
 }
 async function load(slug){
-  if(!cache[slug]) cache[slug]=await (await fetch(`data/${slug}.json?v=6f2fbf43866e`)).json();
+  if(!cache[slug]) cache[slug]=await (await fetch(`data/${slug}.json?v=01b57ade96ac`)).json();
   return cache[slug];
 }
 function pager(d,cur){
@@ -462,7 +462,7 @@ function restoreScroll(){
 
 addEventListener('hashchange',route);
 (async()=>{
-  const m=await (await fetch('data/manifest.json?v=6f2fbf43866e')).json();
+  const m=await (await fetch('data/manifest.json?v=01b57ade96ac')).json();
   BOOKS=m.books; VIS=m.visuals||[];
   // a fresh open goes to the bookmarked chapter, unless the link names a chapter
   const back=(location.hash||'').split('/').length<3 && location.hash!=='#/visuals'
