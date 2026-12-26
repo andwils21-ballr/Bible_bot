@@ -2,6 +2,18 @@
 
 Changes to chapters already rendered, newest at the top. Format: CLAUDE.md, section 5.
 
+## Spot-check loop, Colossians 2 (Bible 2, 1:07 PM CST, 2026-12-26)
+
+**Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. *In it* had nothing to point to. V23 has a second honest reading.
+
+| Where | Before | After |
+|---|---|---|
+| Colossians 2:15 | leading them in His triumphal procession in it. | leading them in His triumphal procession through the cross. |
+| Colossians 2, notes on vv15 and 23 | - **vv16–17 "a shadow of the things to come, but the body is Christ's"** — *skia… sōma*, the shadow a body casts and the body that casts it. The feasts, new moons and sabbaths of the Law are the shadow; the thing itself belongs to Christ, and *the body* is also the word of v19 and 1:18, the church that is His body. | - **v15 "through the cross"** — *en autō*, which can be **in it**, the cross of v14, or **in Him**, Christ. A Roman general led his prisoners through the city behind him; here the one who was crucified leads the powers. / - **vv16–17 "a shadow of the things to come, but the body is Christ's"** — *skia… sōma*, the shadow a body casts and the body that casts it. The feasts, new moons and sabbaths of the Law are the shadow; the thing itself belongs to Christ, and *the body* is also the word of v19 and 1:18, the church that is His body. |
+| Colossians 2, note on v23 | - **v18 "the worship of angels"** — *thrēskeia tōn angelōn*. It can be worship **offered to** angels, or the worship that **angels offer**, which someone claims to have joined in his visions, *dwelling on what he has seen*. The Greek, like the English *of*, allows both. | - **v18 "the worship of angels"** — *thrēskeia tōn angelōn*. It can be worship **offered to** angels, or the worship that **angels offer**, which someone claims to have joined in his visions, *dwelling on what he has seen*. The Greek, like the English *of*, allows both. / - **v23 "against the indulgence of the flesh"** — *pros* is **against** or **toward**. The rules look wise and do nothing to stop the flesh; or they are of no value and only **feed the flesh**. |
+
+**Choices for you:** none new.
+
 ## Spot-check loop, Colossians 1 (Bible 2, 5:07 AM CST, 2026-12-26)
 
 **Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. V19 has two honest readings, and no note said so. 2:19 had *grows with the growth*.

@@ -2,6 +2,19 @@
 
 Changes to chapters already rendered, newest at the top. Format: CLAUDE.md, section 5.
 
+## Spot-check loop, 1 Corinthians 10 (Bible 2, 1:07 PM CST, 2026-12-26)
+
+**Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. *For our instruction, on whom* did not hold together. V18 had dropped *according to the flesh*, and 7:2 had added *the temptation to*. V13 differs from the usual *temptation*, and no note said so.
+
+| Where | Before | After |
+|---|---|---|
+| 1 Corinthians 10:11 | and they were written down for our instruction, on whom | and they were written down to instruct us, on whom |
+| 1 Corinthians 10:18 | **18** Look at the people of Israel: are | **18** Look at Israel according to the flesh: are |
+| 1 Corinthians 10, notes on vv13 and 20 | - **vv6–11 "patterns for us… twenty-three thousand fell in a single day… destroyed by the destroyer"** — *typoi*, **patterns**, the word of Adam as *a pattern of the one who was to come* (Romans 5:14). V7 is the golden calf (Exodus 32:6); v8 is Baal of Peor, where Numbers 25:9, in the Hebrew and the Greek, counts *twenty-four thousand* who died in the plague. *The destroyer* is the one the LORD would not let *enter your houses to strike* on the night of Passover (Exodus 12:23). | - **vv6–11 "patterns for us… twenty-three thousand fell in a single day… destroyed by the destroyer"** — *typoi*, **patterns**, the word of Adam as *a pattern of the one who was to come* (Romans 5:14). V7 is the golden calf (Exodus 32:6); v8 is Baal of Peor, where Numbers 25:9, in the Hebrew and the Greek, counts *twenty-four thousand* who died in the plague. *The destroyer* is the one the LORD would not let *enter your houses to strike* on the night of Passover (Exodus 12:23). / - **v13 "No testing has overtaken you"** — *peirasmos* is both **testing** and **temptation**, the word most English Bibles have here. It is the verb of v9, where Israel put Christ *to the test*: God allows the testing, and sets its limit. / - **v20 "they sacrifice to demons and not to God"** — Moses' words about Israel itself, *They sacrificed to demons, not God* (Deuteronomy 32:17). |
+| 1 Corinthians 7:2 | But because of the temptation to sexual immorality, each | But because of sexual immorality, each |
+
+**Choices for you:** none new.
+
 ## Spot-check loop, 1 Corinthians 16 (Bible 2, 12:22 PM CST, 2026-12-26)
 
 **Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. The sentence in vv15–16 broke off in the middle. V12 does not say whose will it was.

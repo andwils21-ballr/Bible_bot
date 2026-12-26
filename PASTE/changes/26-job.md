@@ -2,6 +2,20 @@
 
 Changes to chapters already rendered, newest at the top. Format: CLAUDE.md, section 5.
 
+## Spot-check loop, Job 15 (Bible 2, 1:07 PM CST, 2026-12-26)
+
+**Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. V18 said the wise kept secrets from their fathers. *Bosses* is a word no one uses, and v29 was the Hebrew word for word.
+
+| Where | Before | After |
+|---|---|---|
+| Job 15:18 | what wise men have told, / and did not hide from their fathers, | what wise men have told, / hiding nothing they had from their fathers, |
+| Job 15:23 | He knows that a day of darkness is ready at his hand. | He knows that a day of darkness is close at hand. |
+| Job 15:26 | behind the thick bosses of his shields. | behind his thick, studded shields. |
+| Job 15:29 | and his gains will not bend down to the earth. | and his possessions will not spread over the land. |
+| Job 15, note on vv25–26 | - **v30 "by the breath of His mouth"** — *be-ruach piv*, **by the breath of his mouth**: God's, as *By the breath of God they perish* (4:9), or the wicked man's own. The Hebrew does not say which. | - **vv25–26 "plays the mighty man… running at Him"** — Job answers in the next chapter with the same words turned around: *He runs at me like a warrior* (16:14). Eliphaz says the wicked man attacks God; Job says it is God who attacks him. / - **v30 "by the breath of His mouth"** — *be-ruach piv*, **by the breath of his mouth**: God's, as *By the breath of God they perish* (4:9), or the wicked man's own. The Hebrew does not say which. |
+
+**Choices for you:** none new.
+
 ## Spot-check loop, Job 31 (Bible 2, 12:35 PM CST, 2026-12-26)
 
 **Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. *Her* in v18 is the widow of v16, two verses back. V15 has a second honest reading.

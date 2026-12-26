@@ -2,6 +2,20 @@
 
 Changes to chapters already rendered, filed under the book the request started in (a word decision can reach into other books; its table lists every verse). Newest at the top. Each entry: the request, the options, and a `Where | Before | After` table.
 
+## Spot-check loop, Leviticus 4 (Bible 2, 1:07 PM CST, 2026-12-26)
+
+**Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. God's speeches run on from chapter to chapter, and their closing marks were missing or in the wrong place. Hebrews 13 stands on 4:12.
+
+| Where | Before | After |
+|---|---|---|
+| Leviticus 4, note on v12 | - **v2 "by mistake"** — *bi-shgagah*, from *shagag*, to stray or wander off. The chapter is about accidents from the first sentence to the last, and there is no provision anywhere in it for a sin committed on purpose. Someone who knew and did it anyway is not addressed here at all — Numbers 15:30 will call that acting in open defiance (literally *with a high hand*) and give it a different outcome. What this chapter legislates for is the person who finds out afterward. | - **v2 "by mistake"** — *bi-shgagah*, from *shagag*, to stray or wander off. The chapter is about accidents from the first sentence to the last, and there is no provision anywhere in it for a sin committed on purpose. Someone who knew and did it anyway is not addressed here at all — Numbers 15:30 will call that acting in open defiance (literally *with a high hand*) and give it a different outcome. What this chapter legislates for is the person who finds out afterward. / - **v12 "carry outside the camp"** — when the blood goes into the tent, the body is burned outside. Hebrews reads it of the cross: *Jesus also suffered outside the gate, in order to make the people holy through His own blood* (Hebrews 13:11–12). |
+| Leviticus 3:17 | you shall eat no fat and no blood. / | you shall eat no fat and no blood." / |
+| Leviticus 4:35 | for the sin he has committed, and he shall be forgiven." | for the sin he has committed, and he shall be forgiven. |
+| Leviticus 5:13 | The rest shall be the priest's, like the grain offering. | The rest shall be the priest's, like the grain offering." |
+| Leviticus 6:30 | It shall be burned in the fire." | It shall be burned in the fire. |
+
+**Choices for you:** none new.
+
 ## Spot-check loop, Leviticus 3 (Bible 2, 12:47 PM CST, 2026-12-26)
 
 **Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. *Moshvot* is *settlements* in 3:17, 7:26 and Exodus 35:3; *dwelling* is kept for the place where God dwells.
