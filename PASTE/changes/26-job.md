@@ -2,6 +2,19 @@
 
 Changes to chapters already rendered, newest at the top. Format: CLAUDE.md, section 5.
 
+## Spot-check loop, Job 38 (Bible 2, 6:04 PM CST, 2026-12-25)
+
+**Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. V14 did not say what *it* was. The v36 rendering differs from most English Bibles, and the note that said so had been lost. God answers chapter 3 word for word. *Onager* (39:5) is a word few readers know.
+
+| Where | Before | After |
+|---|---|---|
+| Job 39:5 | Who has loosed the bonds of the onager, | Who has loosed the bonds of the desert donkey, |
+| Job 38, note on vv7–17 | - **vv4–7** — the earth as a building: measured, its line stretched, its bases sunk and its cornerstone laid, while the stars sang. *The morning stars* and *the sons of God* are the heavenly beings of 1:6. | - **vv4–7** — the earth as a building: measured, its line stretched, its bases sunk and its cornerstone laid, while the stars sang. *The morning stars* and *the sons of God* are the heavenly beings of 1:6. / - **vv7–17 "the morning stars… shut in the sea with doors… from the womb… the gates of deep shadow"** — God answers Job's first speech in its own words. Job had wished the stars of his birth-night dark, called for *deep shadow*, and blamed the night that did not *shut the doors* of the womb (3:5–10). God shows him stars that sang, and a womb from which the sea was born. |
+| Job 38:14 | It is changed like clay under the seal, | The earth is changed like clay under the seal, |
+| Job 38, note on v36 | - **v31 "loosen the cords of Orion"** — *Kesil*, the Hebrew name of this constellation, is the ordinary word for a **fool**, the one the Proverbs warn against. The sky holds a giant fool in cords, and God asks whether Job could let him loose. | - **v31 "loosen the cords of Orion"** — *Kesil*, the Hebrew name of this constellation, is the ordinary word for a **fool**, the one the Proverbs warn against. The sky holds a giant fool in cords, and God asks whether Job could let him loose. / - **v36 "the ibis… the rooster"** — *tuchot* and *sekhvi*, two rare words of uncertain meaning, taken here as birds, like the raven of v41. *Tuchot* is **the inward parts** in Psalm 51:6, so older English Bibles have *Who hath put wisdom in the inward parts? or who hath given understanding to the heart?* |
+
+**Choices for you:** none new.
+
 ## Spot-check loop, Job 27 (Bible 2, 5:51 PM CST, 2026-12-25)
 
 **Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. V19 follows the Greek, and no note said so. V8 has a second reading.

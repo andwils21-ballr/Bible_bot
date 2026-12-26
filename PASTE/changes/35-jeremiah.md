@@ -2,6 +2,17 @@
 
 Changes to chapters already rendered, newest at the top. Format: CLAUDE.md, section 5.
 
+## Spot-check loop, Jeremiah 19 (Bible 2, 6:04 PM CST, 2026-12-25)
+
+**Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. Matthew says Jeremiah where he quotes Zechariah, and this chapter is part of the reason. The flask answers the wet clay of chapter 18. 18:11 changed from *his* to *your* in one sentence.
+
+| Where | Before | After |
+|---|---|---|
+| Jeremiah 18:11 | Return, each of you, from his evil way, | Turn back, each of you, from your evil way, |
+| Jeremiah 19, notes on vv1–13 | - **vv1, 7, 10 "a potter's earthenware flask… I will make void the plans… break the flask"** — *baqbuq*, "flask," and *u-vaqqoti*, "I will make void," from *baqaq*, the verb of *The LORD is about to empty the earth* (Isaiah 24:1): the same letters. Where the flask is broken, the LORD empties out Judah's plans. | - **vv1, 7, 10 "a potter's earthenware flask… I will make void the plans… break the flask"** — *baqbuq*, "flask," and *u-vaqqoti*, "I will make void," from *baqaq*, the verb of *The LORD is about to empty the earth* (Isaiah 24:1): the same letters. Where the flask is broken, the LORD empties out Judah's plans. / - **vv10–11 "break the flask… so that it can never be mended"** — in the chapter before, the clay was wet, and the potter could make it again (18:4); a nation that turned could still be spared (18:8). This one has been fired. / - **vv4, 11 "the blood of the innocent… They will bury in Topheth"** — a potter, a burial ground, innocent blood, and a place given a new name for killing (v6). The four come together again when the silver paid for Jesus buys *the potter's field as a burial place*, called *the Field of Blood*, and Matthew says the words were spoken *through Jeremiah the prophet* (Matthew 27:4–9). |
+
+**Choices for you:** none new.
+
 ## Spot-check loop, Jeremiah 23 (Bible 2, 1:29 PM CST, 2026-12-25)
 
 **Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. One verb ties 23:2–4 together, and English cannot show it. 48:45 had *from the midst of*.

@@ -2,6 +2,22 @@
 
 Changes to chapters already rendered, newest at the top. Format: CLAUDE.md, section 5.
 
+## Spot-check loop, Numbers 35 (Bible 2, 6:04 PM CST, 2026-12-25)
+
+**Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. *He struck him, so that he died, he is a murderer*: three men called *he*. *Avenger* is the word for *redeemer*, and no note said so. (18:17 now has *dash*, as in Leviticus.)
+
+| Where | Before | After |
+|---|---|---|
+| Numbers 35:16 | But if he struck him with an iron object, so that he died, he is a murderer. | But if he struck someone with an iron object and the person died, he is a murderer. |
+| Numbers 35:17 | If he struck him with a stone in the hand that could kill, and he died, he is a murderer. | If he struck someone with a stone in the hand that could kill, and the person died, he is a murderer. |
+| Numbers 35:18 | Or if he struck him with a wooden object in the hand that could kill, and he died, he is a murderer. | Or if he struck someone with a wooden object in the hand that could kill, and the person died, he is a murderer. |
+| Numbers 35:20 | If out of hatred he pushed him, or threw something at him while lying in wait, so that he died, | If out of hatred he pushed someone, or threw something at him while lying in wait, so that the person died, |
+| Numbers 35:22 | But if he pushed him suddenly, without enmity, | But if he pushed someone suddenly, without enmity, |
+| Numbers 35, note on vv12 and 19 | - **v11 "the one who kills a person by mistake"** — *rotseach*, the verb of the commandment *You shall not murder* (*lo tirtsach*), here used even of someone who kills without intent. *Bi-shgagah*, **by mistake**, is the word of the unintended sins of Leviticus 4. | - **v11 "the one who kills a person by mistake"** — *rotseach*, the verb of the commandment *You shall not murder* (*lo tirtsach*), here used even of someone who kills without intent. *Bi-shgagah*, **by mistake**, is the word of the unintended sins of Leviticus 4. / - **vv12, 19 "the avenger… the avenger of blood"** — *go'el*, the word that is elsewhere **redeemer**: the nearest relative, who buys back what his family has lost (Leviticus 25:25). Here what was lost is a life. It is Job's word too: *I know that my Redeemer lives* (Job 19:25). |
+| Numbers 18:17 | You shall throw their blood against the altar | You shall dash their blood against the altar |
+
+**Choices for you:** none new.
+
 ## Spot-check loop, Numbers 14 (Bible 2, 1:17 PM CST, 2026-12-25)
 
 **Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. *Said to stone them* was awkward. Psalm 95 and Hebrews 3 both rest on this chapter. (Numbers 13:2 is an order for one task; Deuteronomy 1:22 had *came near to me*.)

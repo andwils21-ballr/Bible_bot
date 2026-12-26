@@ -2,6 +2,16 @@
 
 Changes to chapters already rendered, newest at the top. Format: CLAUDE.md, section 5.
 
+## Spot-check loop, 1 Timothy 3 (Bible 2, 6:04 PM CST, 2026-12-25)
+
+**Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. V15 was not a sentence.
+
+| Where | Before | After |
+|---|---|---|
+| 1 Timothy 3:15 | but if I am delayed, so that you may know how one ought to behave | but also so that, if I am delayed, you may know how one ought to behave |
+
+**Choices for you:** none new.
+
 ## Notes added: double meanings and lost connections, 1 Timothy (Bible Main, 2026-12-24)
 
 **Request:** “provide INTERESTING notes about how the books translations may have alternate meanings … or connections that may be lost after translation (like Able and Vapor...)” (Andrew, 2026-12-24)
