@@ -2,6 +2,17 @@
 
 Changes to chapters already rendered, newest at the top. Format: CLAUDE.md, section 5.
 
+## Spot-check loop, Proverbs 9 (Bible 2, 6:34 PM CST, 2026-12-25)
+
+**Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. Two notes cited Hebrew manuscripts the project does not hold.
+
+| Where | Before | After |
+|---|---|---|
+| Proverbs 8, note on v16 | - **v16 "all who judge rightly"** — many Hebrew manuscripts read "all the judges of the earth," and the Greek also has *earth*: "by me rulers hold the earth." | - **v16 "all who judge rightly"** — the Greek has *by me rulers hold the earth*. |
+| Proverbs 21, note on v6 | - **v6 "for those who seek death"** — the Hebrew is followed; the Greek and some Hebrew manuscripts read "snares of death." | - **v6 "for those who seek death"** — the Greek has *snares of death*. |
+
+**Choices for you:** none new.
+
 ## Spot-check loop, Proverbs 11 (Bible 2, 6:03 PM CST, 2026-12-25)
 
 **Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. *Moznei mirmah* is *false scales* in 20:23, Hosea and Amos, and was *a false balance* here.

@@ -2,6 +2,18 @@
 
 Changes to chapters already rendered, newest at the top. Format: CLAUDE.md, section 5.
 
+## Spot-check loop, Hosea 7 (Bible 2, 6:34 PM CST, 2026-12-25)
+
+**Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. The oven is a run of murdered kings, and the note did not say so. One note in chapter 6 went past its evidence.
+
+| Where | Before | After |
+|---|---|---|
+| Hosea 7, note on vv4–8 | as the princes' plots smoulder and then burst out at the king. | as the princes' plots smoulder and then burst out at the king. In the northern kingdom's last years four kings were killed by the men who took their thrones (2 Kings 15:10, 14, 25, 30). |
+| Hosea 7, note on v13 | - **v14 "for grain and new wine they gash themselves"** — this follows the Greek, *katetemnonto*, **they cut themselves**, which reads *yitgodadu*. The Hebrew has *yitgoraru*, one letter different, **they gather themselves** or **they stir themselves up**. Gashing is the rite of the prophets of Baal, who *gashed themselves… until the blood gushed out* (1 Kings 18:28), and the law forbids it, *You shall not gash yourselves* (Deuteronomy 14:1). | - **v13 "I would redeem them"** — *efdem* can also be **I redeemed them**, out of Egypt, and the Greek has it so. / - **v14 "for grain and new wine they gash themselves"** — this follows the Greek, *katetemnonto*, **they cut themselves**, which reads *yitgodadu*. The Hebrew has *yitgoraru*, one letter different, **they gather themselves** or **they stir themselves up**. Gashing is the rite of the prophets of Baal, who *gashed themselves… until the blood gushed out* (1 Kings 18:28), and the law forbids it, *You shall not gash yourselves* (Deuteronomy 14:1). |
+| Hosea 6, note on v8 | The town leaves the footprints of Jacob, and they are red. | (cut) |
+
+**Choices for you:** none new.
+
 ## Notes added: double meanings and lost connections, Hosea (Bible Main, 2026-12-24)
 
 **Request:** “provide INTERESTING notes about how the books translations may have alternate meanings … or connections that may be lost after translation (like Able and Vapor...)” (Andrew, 2026-12-24)

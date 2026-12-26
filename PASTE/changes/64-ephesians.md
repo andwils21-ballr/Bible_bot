@@ -2,6 +2,18 @@
 
 Changes to chapters already rendered, newest at the top. Format: CLAUDE.md, section 5.
 
+## Spot-check loop, Ephesians 1 (Bible 2, 6:34 PM CST, 2026-12-25)
+
+**Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. V17 hung in the air after v16. *In love* can go with either sentence. V11 reads differently from most English Bibles, and no note said why.
+
+| Where | Before | After |
+|---|---|---|
+| Ephesians 1:17 | **17** that the God of our Lord Jesus Christ, | **17** asking that the God of our Lord Jesus Christ, |
+| Ephesians 1, note on vv4–5 | - **v10 "to sum up all things in Christ"** — *anakephalaiōsasthai*, from *kephalaion*, the **sum** or main point, the word of Romans 13:9, where every commandment *is summed up* in *love your neighbor*. *Kephalaion* itself comes from *kephalē*, **head**, and twelve verses on God gives Christ *as head over all things* (v22): all things summed up in Him, or brought together under Him as head. | - **vv4–5 "before Him in love"** — *en agapē* stands between two sentences and can belong to either: *holy and without defect before Him in love*, our love, or *in love He appointed us beforehand*, God's. / - **v10 "to sum up all things in Christ"** — *anakephalaiōsasthai*, from *kephalaion*, the **sum** or main point, the word of Romans 13:9, where every commandment *is summed up* in *love your neighbor*. *Kephalaion* itself comes from *kephalē*, **head**, and twelve verses on God gives Christ *as head over all things* (v22): all things summed up in Him, or brought together under Him as head. |
+| Ephesians 1, note on v11 | - **v1 "who are in Ephesus"** — the edition prints *en Ephesō* in square brackets, its mark for words it is not sure belong to the text. The letter itself names no one in the city and sends no greetings. | - **v1 "who are in Ephesus"** — the edition prints *en Ephesō* in square brackets, its mark for words it is not sure belong to the text. The letter itself names no one in the city and sends no greetings. / - **v11 "we too were made His portion"** — *eklērōthēmen*, **we were allotted**. Many English Bibles have *we have obtained an inheritance*, the share being ours. The verb is passive, and *we* are the share, as Moses said: *the LORD's portion is His people* (Deuteronomy 32:9). |
+
+**Choices for you:** none new.
+
 ## Spot-check loop, Ephesians 2 (Bible 2, 1:21 PM CST, 2026-12-25)
 
 **Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. Paul builds vv13–17 on Isaiah 57:19, and no note said so. In v14 *the hostility, in His flesh* read as if the hostility were in His flesh.
