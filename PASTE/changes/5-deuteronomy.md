@@ -2,6 +2,17 @@
 
 Changes to chapters already rendered, filed under the book the request started in (a word decision can reach into other books; its table lists every verse). Newest at the top. Each entry: the request, the options, and a `Where | Before | After` table.
 
+## Spot-check loop, Deuteronomy 20 (Bible 2, 6:10 PM CST, 2026-12-25)
+
+**Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. *Eat the spoil* sounds strange of clothes and silver. The four men sent home are the guests of Luke 14 and the frightened men of Judges 7.
+
+| Where | Before | After |
+|---|---|---|
+| Deuteronomy 20:14 | and you shall eat the spoil of your enemies | and you may enjoy the spoil of your enemies |
+| Deuteronomy 20, notes on vv5–8 and 19 | - **v19 "Is the tree of the field a man"** — *ki ha-adam ets ha-sadeh*. The fruit tree cannot run from the army and is not the enemy. The same words can be read as a statement, *for the tree of the field is man's life*, and older translations divided on it. | - **vv5–8 "a new house… a vineyard… engaged to a woman… afraid"** — the Law lets a man go home from battle for these. Losing the first three is one of the curses for breaking the covenant (28:30). In Jesus' story of the great dinner the guests give nearly the same reasons, *I have bought a field… I have married a wife*, and it is only a dinner they are staying away from (Luke 14:18–20). Gideon calls out the last one, and two thirds of his army leave (Judges 7:3). / - **v19 "Is the tree of the field a man"** — *ki ha-adam ets ha-sadeh*, word for word **for the man tree of the field**, with no verb. As a question it spares the tree because the tree is not the enemy; the Greek reads it so. As a statement, **for man is the tree of the field**, it says that man's life hangs on the tree he would cut down. |
+
+**Choices for you:** none new.
+
 ## Spot-check loop, Deuteronomy 11 (Bible 2, 6:03 PM CST, 2026-12-25)
 
 **Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. The speaker changes in v14 with no warning, and the threat of v17 is what Elijah carries out.

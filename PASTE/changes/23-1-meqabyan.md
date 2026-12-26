@@ -2,6 +2,19 @@
 
 Changes to chapters already rendered, newest at the top. Format: CLAUDE.md, section 5.
 
+## Spot-check loop, 1 Meqabyan 8 (Bible 2, 6:10 PM CST, 2026-12-25)
+
+**Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. The chapter quotes a psalm and Paul, and no note said so. In vv25–27 the *ear* and the *crop* had traded places.
+
+| Where | Before | After |
+|---|---|---|
+| 1 Meqabyan 8, note on vv20–23 | - **v24 "as much as *[words lost]*"** — the Ge'ez breaks off at *maṭana*, **as much as**. | - **vv20–23 "In the sun He has set His tent… in the twinkling of an eye… if it does not die, nothing comes to life"** — the first is Psalm 19:4 as the Greek has it (the Hebrew has *He has set a tent for the sun*). The others are Paul's, on the same subject: *What you sow does not come to life unless it dies*, and *in the twinkling of an eye* (1 Corinthians 15:36, 52). / - **v24 "as much as *[words lost]*"** — the Ge'ez breaks off at *maṭana*, **as much as**. *Qərnəb* (v27) is the word for **eyelids**; here it is a part of the plant, taken as the bristles on the ear. |
+| 1 Meqabyan 8:25 | it puts out a great crop. | it puts out many ears. |
+| 1 Meqabyan 8:26 | fruit is given to that crop that has grown, | fruit is given to the ear that has grown, |
+| 1 Meqabyan 8:27 | The leaves, the straw, the chaff and the ears are not counted for you; | The leaves, the straw, the chaff and the bristles are not counted for you; |
+
+**Choices for you:** none new.
+
 ## Spot-check loop, 1 Meqabyan 25 (Bible 2, 5:57 PM CST, 2026-12-25)
 
 **Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. V16 had *a dream*, but *təmāləm* is **yesterday**, and the line is Psalm 90:4. In v18 *yābitu* is **keep overnight**, the Law's own rule.

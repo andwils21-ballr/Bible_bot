@@ -2,6 +2,16 @@
 
 Changes to chapters already rendered, newest at the top. Format: CLAUDE.md, section 5.
 
+## Spot-check loop, 2 Chronicles 31 (Bible 2, 6:10 PM CST, 2026-12-25)
+
+**Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. V2 said *divisions* and *the priests and the Levites* twice over.
+
+| Where | Before | After |
+|---|---|---|
+| 2 Chronicles 31:2 | Hezekiah appointed the divisions of the priests and the Levites by their divisions, each according to his service, the priests and the Levites, for burnt offerings | Hezekiah appointed the divisions of the priests and the Levites, each according to his service, for burnt offerings |
+
+**Choices for you:** none new.
+
 ## Spot-check loop, 2 Chronicles 30 (Bible 2, 1:37 PM CST, 2026-12-25)
 
 **Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. *Pardon* (v18) hid the word for **atonement**. *Laughed them to scorn* is Bible English, and *they* was two groups in one sentence. V22 can be read two ways.

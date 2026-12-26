@@ -2,6 +2,17 @@
 
 Changes to chapters already rendered, newest at the top. Format: CLAUDE.md, section 5.
 
+## Spot-check loop, 2 Meqabyan 4, 15 (Bible 2, 6:10 PM CST, 2026-12-25)
+
+**Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. Two notes sent the reader to a project file.
+
+| Where | Before | After |
+|---|---|---|
+| 2 Meqabyan 4, note on v26 | `SOURCES.md` records that the Church's Amharic has a number here, *five hundred* horses; the words after it are lost with it. | The Church's Amharic has a number here, *five hundred* horses. |
+| 2 Meqabyan 15, note on v15 | **and they will inherit**; `SOURCES.md` lists the verse among those cut short. | **and they will inherit**. |
+
+**Choices for you:** none new.
+
 ## Spot-check loop, two words in 2 Meqabyan (Bible 2, 1:36 PM CST, 2026-12-25)
 
 **Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. The same two words, *ṣug* (**wickedness**) and *təʿəglət* (**robbery**), were swapped here too; 15:6 and 21:3 show which is which.

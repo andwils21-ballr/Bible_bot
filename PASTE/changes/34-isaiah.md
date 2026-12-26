@@ -2,6 +2,17 @@
 
 Changes to chapters already rendered, newest at the top. Format: CLAUDE.md, section 5.
 
+## Spot-check loop, Isaiah 22 (Bible 2, 6:10 PM CST, 2026-12-25)
+
+**Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. In v16 the LORD spoke to Shebna and about him in one sentence; in v19 *He* pulled him down right after *I* thrust him out.
+
+| Where | Before | After |
+|---|---|---|
+| Isaiah 22:16 | that you have cut out a tomb for yourself here — cutting out his tomb on the height, carving a dwelling for himself in the rock? | that you have cut out a tomb for yourself here, cutting out your tomb on the height, carving a dwelling for yourself in the rock? |
+| Isaiah 22:19 | and from your post he will pull you down. | and you will be pulled down from your post. |
+
+**Choices for you:** none new.
+
 ## Spot-check loop, Isaiah 30 (Bible 2, 1:29 PM CST, 2026-12-25)
 
 **Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. V22 threw out many idols and spoke to one, and *an unclean thing* hid the Hebrew word, *davah*, the Law's word for a woman in her period (Leviticus 15:33); *battles of brandishing* (v32) says nothing in English. 32:16 had the banned word *abide*.
