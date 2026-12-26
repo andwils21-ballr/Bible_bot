@@ -2,6 +2,19 @@
 
 Changes to chapters already rendered, filed under the book the request started in (a word decision can reach into other books; its table lists every verse). Newest at the top. Each entry: the request, the options, and a `Where | Before | After` table.
 
+## Spot-check loop, Nehemiah 12 (Bible 2, 1:05 PM CST, 2026-12-26)
+
+**Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. *Watch answering watch* and *at the king's hand* are the Hebrew word for word; 11:3 said *towns* twice. Chapter 12 had no notes.
+
+| Where | Before | After |
+|---|---|---|
+| Nehemiah 12:24 | watch answering watch. | one group answering another. |
+| Nehemiah 12, notes on vv31 and 43 | / ## Notes / | / ## Notes / - **v31 "two great choirs of thanksgiving"** — *todot*, **thanksgivings**; the Hebrew has no word for *choir*. The people who walk on the wall are themselves called the thanksgiving, the name also of the thank offering brought to the altar (Leviticus 7:12). / - **v43 "the joy of Jerusalem was heard far away"** — so too when the foundation of the temple was laid, but then no one could tell the shouts of joy from the weeping (Ezra 3:13). Now there is only joy. |
+| Nehemiah 11:3 | each lived on his own property in their towns: Israel, | each lived on his own property: Israel, |
+| Nehemiah 11:24 | was at the king's hand in every matter concerning the people. | served the king in every matter concerning the people. |
+
+**Choices for you:** none new.
+
 ## Spot-check loop, Nehemiah 3 (Bible 2, 6:19 AM CST, 2026-12-26)
 
 **Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. *Their lord* (v5) and *restored* (v8) each have a second honest reading.

@@ -2,6 +2,16 @@
 
 Changes to chapters already rendered, newest at the top. Format: CLAUDE.md, section 5.
 
+## Spot-check loop, Ephesians 4 (Bible 2, 1:05 PM CST, 2026-12-26)
+
+**Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. V12 is read two ways, and the difference is who does the ministry. English hides *man* in vv22–24.
+
+| Where | Before | After |
+|---|---|---|
+| Ephesians 4, notes on vv12 and 22–24 | - **v26 "Be angry, and do not sin"** — Psalm 4:4 in the Greek, *orgizesthe kai mē hamartanete*. The Hebrew *rigzu* is wider, **tremble**, with fear or with anger: *Tremble, and do not sin*. | - **v12 "to equip the saints for the work of ministry"** — read this way, the leaders equip and all the saints do the ministry, as in v16 *each part does its work*. With a comma after *saints*, as in the King James Version, the ministry is the leaders' own: **to equip the saints, for the work of ministry, for building up the body**. / - **vv22–24 "your old self… the new self"** — *anthrōpos*, **the old man… the new man**. *One new man* is what Christ makes of Jew and Gentile in 2:15, so to put on the new self is also to take one's place in that one body. / - **v26 "Be angry, and do not sin"** — Psalm 4:4 in the Greek, *orgizesthe kai mē hamartanete*. The Hebrew *rigzu* is wider, **tremble**, with fear or with anger: *Tremble, and do not sin*. |
+
+**Choices for you:** none new.
+
 ## Spot-check loop, Ephesians 6 (Bible 2, 4:53 AM CST, 2026-12-26)
 
 **Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. *Master* and *Lord* are one word, and no note said so.

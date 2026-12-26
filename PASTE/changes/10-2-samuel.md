@@ -2,6 +2,16 @@
 
 Changes to chapters already rendered, newest at the top. Format: CLAUDE.md, section 5.
 
+## Spot-check loop, 2 Samuel 22 (Bible 2, 1:05 PM CST, 2026-12-26)
+
+**Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. A note on an uncertain word made way for one that ties the song to the story before it.
+
+| Where | Before | After |
+|---|---|---|
+| 2 Samuel 22, notes on vv12 and 29 | - **v12 "a gathering of waters"** — *chashrat mayim*, a word found only here; Psalm 18:11 has *cheshkhat mayim*, **darkness of waters**, and the Greek agrees with the Psalm. The sense of *chashrat* is uncertain. | - **v29 "You are my lamp, O LORD"** — David's men had just called him *the lamp of Israel* and sworn to keep him out of battle (21:17). David says who the lamp is. |
+
+**Choices for you:** none new.
+
 ## Spot-check loop, 2 Samuel 1 (Bible 2, 12:36 PM CST, 2026-12-26)
 
 **Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. 1:18 has a second honest reading. In 2:14 Joab answers Abner in Abner's own word.

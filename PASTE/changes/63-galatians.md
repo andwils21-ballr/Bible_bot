@@ -2,6 +2,16 @@
 
 Changes to chapters already rendered, newest at the top. Format: CLAUDE.md, section 5.
 
+## Spot-check loop, Galatians 1 (Bible 2, 1:05 PM CST, 2026-12-26)
+
+**Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. V16 has three honest readings, and no note said so.
+
+| Where | Before | After |
+|---|---|---|
+| Galatians 1, note on v16 | - **vv15–16 "He who set me apart from my mother's womb and called me… so that I might preach Him among the Gentiles"** — the call of the prophets. *The LORD called me from the womb; from my mother's body He named my name*, *ek koilias mētros mou ekalese* in the Greek, Paul's words, is the servant whom the LORD gives *as a light for the nations* (Isaiah 49:1, 6). Jeremiah too was set apart *before you came out of the womb… a prophet to the nations* (Jeremiah 1:5). *Ethnē*, **nations**, is the word Paul uses for the Gentiles. | - **vv15–16 "He who set me apart from my mother's womb and called me… so that I might preach Him among the Gentiles"** — the call of the prophets. *The LORD called me from the womb; from my mother's body He named my name*, *ek koilias mētros mou ekalese* in the Greek, Paul's words, is the servant whom the LORD gives *as a light for the nations* (Isaiah 49:1, 6). Jeremiah too was set apart *before you came out of the womb… a prophet to the nations* (Jeremiah 1:5). *Ethnē*, **nations**, is the word Paul uses for the Gentiles. / - **v16 "to reveal His Son in me"** — *en emoi*, which can be **in me**, as *Christ who lives in me* (2:20); **to me**, the *revelation* of v12; or **through me**, since the purpose is that Paul should preach Him. |
+
+**Choices for you:** none new.
+
 ## Spot-check loop, Galatians 5 (Bible 2, 12:35 PM CST, 2026-12-26)
 
 **Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. *Desires against* is not English. Vv13 and 17 each hide something the reader should know. Romans 13:13 and 1 Peter 4:3 have the same Greek words as Galatians 5:19 and 21, and now the same English.
