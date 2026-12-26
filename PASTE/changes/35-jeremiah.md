@@ -2,6 +2,18 @@
 
 Changes to chapters already rendered, newest at the top. Format: CLAUDE.md, section 5.
 
+## Spot-check loop, Jeremiah 22 (Bible 2, 6:09 PM CST, 2026-12-25)
+
+**Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. Vv20–23 speak to someone, and the English cannot show whom. V27 tripped over its own word order.
+
+| Where | Before | After |
+|---|---|---|
+| Jeremiah 22, note on vv20–23 | - **v24 "Coniah… the signet ring on My right hand"** — Coniah is Jehoiachin (2 Kings 24:8), called Jeconiah in 24:1. Even the ring on the LORD's own hand would be torn off. Haggai turns the word around for Zerubbabel son of Shealtiel: *I will take you… and make you like a signet ring; for I have chosen you* (Haggai 2:23). | - **vv20–23 "Go up to Lebanon… You who dwell in Lebanon"** — *you* is a woman in the Hebrew, the city of Jerusalem, whose palaces are built of Lebanon's cedar (v14). *Nechant*, **you will be pitied**, is found only here; the Greek has *you will groan*. / - **v24 "Coniah… the signet ring on My right hand"** — Coniah is Jehoiachin (2 Kings 24:8), called Jeconiah in 24:1. Even the ring on the LORD's own hand would be torn off. Haggai turns the word around for Zerubbabel son of Shealtiel: *I will take you… and make you like a signet ring; for I have chosen you* (Haggai 2:23). |
+| Jeremiah 22:27 | But to the land they long to return to, there they shall not return. | They shall not return to the land to which they long to return. |
+| Jeremiah 22, note on vv10–12 | *and he came to Egypt and died there* | *Jehoahaz went to Egypt and died there* |
+
+**Choices for you:** none new.
+
 ## Spot-check loop, Jeremiah 19 (Bible 2, 6:04 PM CST, 2026-12-25)
 
 **Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. Matthew says Jeremiah where he quotes Zechariah, and this chapter is part of the reason. The flask answers the wet clay of chapter 18. 18:11 changed from *his* to *your* in one sentence.

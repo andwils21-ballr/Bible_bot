@@ -2,6 +2,17 @@
 
 Changes to chapters already rendered, newest at the top. Format: CLAUDE.md, section 5.
 
+## Spot-check loop, Mark 4 (Bible 2, 6:09 PM CST, 2026-12-25)
+
+**Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. The disciples ask who this is, and Psalm 107 had answered.
+
+| Where | Before | After |
+|---|---|---|
+| Mark 4, notes on vv37–41 | - **v39 "Be still!"** — *pephimōso*, **be muzzled**, the command He gave the unclean spirit in 1:25, *phimōthēti*. He speaks to the storm as He spoke to the demon, and it obeys as fast. | - **v39 "Be still!"** — *pephimōso*, **be muzzled**, the command He gave the unclean spirit in 1:25, *phimōthēti*. He speaks to the storm as He spoke to the demon, and it obeys as fast. The psalm says who does this: *He made the storm a whisper, and their waves were hushed* (Psalm 107:29). That is the answer to the question in v41. / - **vv37–41 "asleep… we are perishing… great fear"** — Jonah's storm, told again. There too a man sleeps through it and is woken by people who fear they will *perish* (Jonah 1:5–6), and the Greek of both says the sailors *feared a great fear*. Jonah tells them the sea will be quiet if they hurl him into it; Jesus quiets it with a word. |
+| Mark 4, note on v21 | - **vv26–29 "he does not know how… the earth bears fruit by itself… at once he puts in the sickle, because the harvest has come"** — only Mark has this parable. *Automatē*, **by itself**, the Greek word behind *automatic*. The last words are Joel's, *Put in the sickle, for the harvest is ripe* (Joel 3:13). | - **v21 "Is a lamp brought in"** — *erchetai ho lychnos*, **does the lamp come**. In Luke someone lights the lamp (Luke 8:16); in Mark *the* lamp comes. It can be a plain way to say that a lamp is brought in. It is also what Jesus says of Himself, *I did not come to call the righteous, but sinners* (2:17), and then the lamp is Jesus, hidden for now and meant to be seen. / - **vv26–29 "he does not know how… the earth bears fruit by itself… at once he puts in the sickle, because the harvest has come"** — only Mark has this parable. *Automatē*, **by itself**, the Greek word behind *automatic*. The last words are Joel's, *Put in the sickle, for the harvest is ripe* (Joel 3:13). |
+
+**Choices for you:** none new.
+
 ## Spot-check loop, Mark 9 (Bible 2, 12:56 PM CST, 2026-12-25)
 
 **Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. Sinai stands behind the whole scene, and many readers know v29 with *and fasting*.
