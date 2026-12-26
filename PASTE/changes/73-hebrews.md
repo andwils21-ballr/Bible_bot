@@ -2,6 +2,16 @@
 
 Changes to chapters already rendered, newest at the top. Format: CLAUDE.md, section 5.
 
+## Spot-check loop, Hebrews 2 (Bible 2, 6:24 AM CST, 2026-12-26)
+
+**Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. Jesus is made to speak two lines of the Old Testament, and no note said which.
+
+| Where | Before | After |
+|---|---|---|
+| Hebrews 2, note on vv12–13 | - **v10 "the founder of their salvation"** — *archēgos*, the one who goes **first** and leads the way. In the Greek of Numbers it is the word for each *chief* sent ahead to scout the land (Numbers 13:2), and for the man the people wanted when they lost heart: *Let us appoint a leader and go back to Egypt* (Numbers 14:4). That is the rebellion the next two chapters are about. Jesus is the *archēgos* who goes in and does not turn back (again in 12:2). | - **v10 "the founder of their salvation"** — *archēgos*, the one who goes **first** and leads the way. In the Greek of Numbers it is the word for each *chief* sent ahead to scout the land (Numbers 13:2), and for the man the people wanted when they lost heart: *Let us appoint a leader and go back to Egypt* (Numbers 14:4). That is the rebellion the next two chapters are about. Jesus is the *archēgos* who goes in and does not turn back (again in 12:2). / - **vv12–13 "I will tell of Your name to My brothers… Here am I and the children God has given Me"** — Psalm 22:22 and Isaiah 8:17–18, heard as Jesus speaking. Psalm 22 begins with His words on the cross, *My God, my God, why have You forsaken me?*, and this is the verse where it turns to praise. In Isaiah the prophet waits with his children for a God *who is hiding His face*. |
+
+**Choices for you:** none new.
+
 ## Spot-check loop, Hebrews 11 (Bible 2, 4:41 AM CST, 2026-12-26)
 
 **Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. *The reproach of the Christ* is a psalm's phrase, and no note said so.

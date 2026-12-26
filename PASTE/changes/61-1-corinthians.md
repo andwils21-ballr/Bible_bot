@@ -2,6 +2,17 @@
 
 Changes to chapters already rendered, newest at the top. Format: CLAUDE.md, section 5.
 
+## Spot-check loop, 1 Corinthians 11 (Bible 2, 6:24 AM CST, 2026-12-26)
+
+**Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. *Handed on* and *handed over* are one word, and no note said so.
+
+| Where | Before | After |
+|---|---|---|
+| 1 Corinthians 11, note on v23 | - **v29 "without discerning the body"** — *the body* can be the Lord's body given in the bread, or the church, which Paul has just called one body (10:17): the rich who eat first and leave the poor hungry (vv21–22) fail to see the body they are part of. | - **v23 "what I also handed on to you… when He was handed over"** — one verb, *paradidōmi*, both times. It is the word for passing on a teaching and for giving a man up to his enemies, and the Greek of Isaiah says it of the servant: *his soul was handed over to death* (Isaiah 53:12). *Betrayed*, in most English Bibles, points only to Judas. / - **v29 "without discerning the body"** — *the body* can be the Lord's body given in the bread, or the church, which Paul has just called one body (10:17): the rich who eat first and leave the poor hungry (vv21–22) fail to see the body they are part of. |
+| 1 Corinthians 11, note on vv3–7, 15 | - **vv3–7, 15 "the head of every man is Christ… dishonors his head… her hair is given to her as a covering"** — *kephalē*, **head**, is both the head on the body and the one to whom a person is joined, and Paul uses both at once: a man who covers his own head dishonors his head, Christ. Whether *head* here means **authority over** or **source of** is debated; vv8 and 12, *woman from man… man through woman*, speak of source. The *covering* may be a veil or the hair itself, as v15 says. *The image and glory of God* is Genesis 1:27, and *woman from man* is the woman built from the man's side (Genesis 2:22). | - **vv3–7, 15 "the head of every man is Christ… dishonors his head… her hair is given to her as a covering"** — *kephalē*, **head**, is both the head on the body and the one to whom a person is joined, and Paul uses both at once: a man who covers his own head dishonors his head, Christ. Whether *head* here means **authority over** or **source of** is debated; vv8 and 12, *woman from man… man through woman*, speak of source. The *covering* may be a veil or the hair itself, as v15 says. *The image and glory of God* is Genesis 1:27, and *woman from man* is the woman built from the man's side (Genesis 2:22). *Man* and *woman* are also the Greek words for **husband** and **wife**. |
+
+**Choices for you:** none new.
+
 ## Spot-check loop, 1 Corinthians 14 (Bible 2, 6:13 AM CST, 2026-12-26)
 
 **Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. V22 cannot be followed without knowing what Isaiah was saying, and no note said it. V25 is a line of the prophets. *Women* or *wives* (v34) is a real question, and no note raised it.

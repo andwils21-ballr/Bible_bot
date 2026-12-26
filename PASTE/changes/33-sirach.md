@@ -2,6 +2,16 @@
 
 Changes to chapters already rendered, newest at the top. Format: CLAUDE.md, section 5.
 
+## Spot-check loop, Sirach 30 (Bible 2, 6:24 AM CST, 2026-12-26)
+
+**Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. V7 is obscure as printed, and the same letters have a plainer reading.
+
+| Where | Before | After |
+|---|---|---|
+| Sirach 30, note on v7 | - **v25** — Swete prints this line at the end of v24. From here to chapter 36 the Greek text Swete prints has two blocks of chapters in exchanged order, and Swete numbers them as they stand: his 30:25–40 is English 33:16–31, his 31–33 are English 34:1–36:11, his 34–35 are English 31–32, and his 36 is English 33:1–16 with 36:11–26. The English numbering is followed. | - **v7 "For his sons' lives he will bind up his wounds"** — *peri psychōn huiōn*, as Swete prints it. Written as one word, *peripsychōn*, the same letters mean one who **pampers**, and most English Bibles read it so: whoever spoils his son will be binding up his wounds. That fits vv8–12. / - **v25** — Swete prints this line at the end of v24. From here to chapter 36 the Greek text Swete prints has two blocks of chapters in exchanged order, and Swete numbers them as they stand: his 30:25–40 is English 33:16–31, his 31–33 are English 34:1–36:11, his 34–35 are English 31–32, and his 36 is English 33:1–16 with 36:11–26. The English numbering is followed. |
+
+**Choices for you:** none new.
+
 ## Spot-check loop, Sirach 39, 33 (Bible 2, 6:13 AM CST, 2026-12-26)
 
 **Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. Chapter 39 had no notes, and its poem answers Genesis 1. 38:28 *withers* is *pēxei*, *stiffen, harden*.
