@@ -2,6 +2,16 @@
 
 Changes to chapters already rendered, newest at the top. Format: CLAUDE.md, section 5.
 
+## Spot-check loop, Sirach 7 (Bible 2, 1:01 PM CST, 2026-12-26)
+
+**Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. *Plow a lie* hides a Hebrew play on words.
+
+| Where | Before | After |
+|---|---|---|
+| Sirach 7, note on v12 | - **vv27–31 "with all your heart… with all your soul… with all your strength"** — the words of Deuteronomy 6:5 spread across father and mother, the Lord, and His priests. "The gift of the shoulders" — the priests' due from the sacrifices (Deuteronomy 18:3; Leviticus 7:32–34). | - **v12 "Do not devise a lie"** — *arotria*, **plow**: *do not plow a lie*. The book was first written in Hebrew, where one verb, *charash*, is both **to plow** (Proverbs 20:4) and **to plot** (*Do not plot harm against your neighbor*, Proverbs 3:29). / - **vv27–31 "with all your heart… with all your soul… with all your strength"** — the words of Deuteronomy 6:5 spread across father and mother, the Lord, and His priests. "The gift of the shoulders" — the priests' due from the sacrifices (Deuteronomy 18:3; Leviticus 7:32–34). |
+
+**Choices for you:** none new.
+
 ## Spot-check loop, Sirach 49 (Bible 2, 12:42 PM CST, 2026-12-26)
 
 **Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. *By the hand of Jeremiah* sounds as if Jeremiah had laid the streets waste.

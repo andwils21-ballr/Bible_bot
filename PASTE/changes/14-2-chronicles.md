@@ -2,6 +2,17 @@
 
 Changes to chapters already rendered, newest at the top. Format: CLAUDE.md, section 5.
 
+## Spot-check loop, 2 Chronicles 29 (Bible 2, 1:01 PM CST, 2026-12-26)
+
+**Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. *An object of horror, of astonishment and of hissing* is Bible English; Jeremiah 19:8 and 25:18 already have *a thing to be hissed at*. *All Israel* is the point of the chapter, which had no notes.
+
+| Where | Before | After |
+|---|---|---|
+| 2 Chronicles 29:8 | He made them an object of horror, of astonishment and of hissing, as | He made them a horror, an astonishment and a thing to be hissed at, as |
+| 2 Chronicles 29, note on v24 | / ## Notes / | / ## Notes / - **v24 "for all Israel"** — the offering was brought *for Judah* (v21), and Hezekiah makes it wider. The northern tribes had left David's house after Solomon; the next chapter sends them a letter, *Sons of Israel, return to the LORD* (30:6). |
+
+**Choices for you:** none new.
+
 ## Spot-check loop, 2 Chronicles 25 (Bible 2, 12:53 PM CST, 2026-12-26)
 
 **Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. *Has counseled to destroy* is not English; *taken counsel* keeps the word the passage plays on. 19:10 has the phrase of Deuteronomy 17:8.

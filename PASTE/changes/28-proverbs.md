@@ -2,6 +2,19 @@
 
 Changes to chapters already rendered, newest at the top. Format: CLAUDE.md, section 5.
 
+## Spot-check loop, Proverbs 1 (Bible 2, 1:01 PM CST, 2026-12-26)
+
+**Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. *Would have none of* is old English. Malachi 3:10 names the openings of the flood, and a short note now says so.
+
+| Where | Before | After |
+|---|---|---|
+| Proverbs 1:25 | and would have none of my reproof, | and would not accept my reproof, |
+| Proverbs 1:30 | would have none of my counsel, | would not accept my counsel, |
+| Malachi 3, note on v10 | - **v8 "Will a man rob God?"** — *ha-yiqba*, a rare verb whose letters are those of Jacob's name in another order: *q-b-ʿ* and *ʿ-q-b*, **heel**, **cheat**. God has just called them *sons of Jacob* (v6). The Greek reads the pun outright, *Will a man trip up God by the heel?*, with the verb of Esau's complaint, *he has heeled me* (Genesis 27:36). | - **v8 "Will a man rob God?"** — *ha-yiqba*, a rare verb whose letters are those of Jacob's name in another order: *q-b-ʿ* and *ʿ-q-b*, **heel**, **cheat**. God has just called them *sons of Jacob* (v6). The Greek reads the pun outright, *Will a man trip up God by the heel?*, with the verb of Esau's complaint, *he has heeled me* (Genesis 27:36). / - **v10 "the lattices of the heavens"** — the openings that let down the flood (Genesis 7:11), here opened to pour out a blessing. |
+| Proverbs 1, note on v17 | - **vv20–33** — Wisdom speaks as a woman in the public square, like a prophet calling the city to turn (Jeremiah 7:13; Isaiah 65:12). | - **v17 "in vain is a net spread in the sight of any bird"** — *chinnam*, **in vain**, is also **without cause**, the word of v11. The bird can see the net and stay away, wiser than these men, who walk into their own trap (v18). Or it can see the net and think nothing of it, and be caught, as they are. / - **vv20–33** — Wisdom speaks as a woman in the public square, like a prophet calling the city to turn (Jeremiah 7:13; Isaiah 65:12). |
+
+**Choices for you:** none new.
+
 ## Spot-check loop, Proverbs 19 (Bible 2, 1:00 PM CST, 2026-12-26)
 
 **Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. *Latter end* is old English. Two notes on spelling made way for two that open the sayings.

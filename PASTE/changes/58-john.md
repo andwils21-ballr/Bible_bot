@@ -2,6 +2,19 @@
 
 Changes to chapters already rendered, newest at the top. Format: CLAUDE.md, section 5.
 
+## Spot-check loop, John 21 (Bible 2, 1:01 PM CST, 2026-12-26)
+
+**Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. *He* in 21:19 could be Jesus. In 19:24 the Gospel hears Jesus speak the psalm, so *My* is capital (spec, "Pronouns for God and for Jesus").
+
+| Where | Before | After |
+|---|---|---|
+| John 21:19 | by what kind of death he would glorify God. | by what kind of death Peter would glorify God. |
+| John 21, note on vv15–17 | Peter answers each time with *phileō*. | Peter answers each time with *phileō*, the love of a friend. Some hear Peter offering less than he is asked, but this book uses both verbs of the Father's love for the Son (3:35; 5:20). |
+| John 19:24 | "They divided my garments among them, and for my clothing they cast lots." So the | "They divided My garments among them, and for My clothing they cast lots." So the |
+| John 19, note on vv23–24 | They divided my garments among them, and for my clothing they cast lots"** | They divided My garments among them, and for My clothing they cast lots"** |
+
+**Choices for you:** none new.
+
 ## Spot-check loop, John 20 (Bible 2, 4:53 AM CST, 2026-12-26)
 
 **Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. *In their midst* is Bible English for *among them*. V17 has two readings, and v28 answers 1:1.
