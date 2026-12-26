@@ -2,6 +2,16 @@
 
 Changes to chapters already rendered, newest at the top. Format: CLAUDE.md, section 5.
 
+## Spot-check loop, Reproof 3 (Bible 2, 6:29 PM CST, 2026-12-25)
+
+**Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. The *face* that iron sharpens is a play on words the English loses.
+
+| Where | Before | After |
+|---|---|---|
+| Reproof 3, note on v17 | - **v6 "Faithful are the wounds of a friend"** — the honest friend's rebuke heals; the enemy's many kisses betray (Matthew 26:48–49). | - **v6 "Faithful are the wounds of a friend"** — the honest friend's rebuke heals; the enemy's many kisses betray (Matthew 26:48–49). / - **v17 "one man sharpens another"** — the Hebrew is *a man sharpens the face of his friend*, and *panim*, **face**, is also the **edge** of a blade (Ecclesiastes 10:10). |
+
+**Choices for you:** none new.
+
 ## Spot-check loop, Reproof 2 (Bible 2, 1:21 PM CST, 2026-12-25)
 
 **Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. The v10 note said the verse was hard and the Greek different, and did not say how. Two other notes (1:27, 5:10) hedged.

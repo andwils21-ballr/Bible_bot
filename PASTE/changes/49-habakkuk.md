@@ -2,6 +2,18 @@
 
 Changes to chapters already rendered, newest at the top. Format: CLAUDE.md, section 5.
 
+## Spot-check loop, Habakkuk 2 (Bible 2, 6:29 PM CST, 2026-12-25)
+
+**Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. V1 had Habakkuk answering his own complaint. Vv2 and 4 have second readings.
+
+| Where | Before | After |
+|---|---|---|
+| Habakkuk 2, note on v2 | - **v3 "it testifies of the end, and it will not lie… it will surely come"** — *yafeach… ve-lo yekhazzev*, the words of the proverb, *A faithful witness does not lie, but a false witness breathes out lies* (Proverbs 14:5): *yafeach* is **breathe out**, and of a witness, **testify**. The vision is a witness who will not lie. *Bo yavo*, **it will surely come**. The Greek has *wait for him, for the one who comes will come*, and Hebrews gives the verse in that form (Hebrews 10:37). | - **v2 "so that the one who reads it may run"** — two pictures fit the Hebrew: letters so plain that a man can read them as he runs past, or a messenger who reads the vision and runs to tell it. / - **v3 "it testifies of the end, and it will not lie… it will surely come"** — *yafeach… ve-lo yekhazzev*, the words of the proverb, *A faithful witness does not lie, but a false witness breathes out lies* (Proverbs 14:5): *yafeach* is **breathe out**, and of a witness, **testify**. The vision is a witness who will not lie. *Bo yavo*, **it will surely come**. The Greek has *wait for him, for the one who comes will come*, and Hebrews gives the verse in that form (Hebrews 10:37). |
+| Habakkuk 2:1 | and what I will answer to my complaint. | and what I will answer about my complaint. |
+| Habakkuk 2, note on v4 | - **v4 "The presumptuous one — his soul is not upright in him; but the righteous will live by his faithfulness"** — *uppelah*, **presumptuous**, is the verb of Israel at Hormah, *they presumed to go up* (Numbers 14:44). *Emunah*, **faithfulness**, is steadiness that holds: Moses' hands *stayed steady* (Exodus 17:12), and *great is Your faithfulness* (Lamentations 3:23). The Greek has *the righteous will live by My faith*, God's faithfulness, and has *if he shrinks back, My soul has no pleasure in him* for the first half. Paul gives the line with neither *his* nor *My* (Romans 1:17; Galatians 3:11), and Hebrews with *My* joined to *the righteous* (Hebrews 10:38). | - **v4 "The presumptuous one — his soul is not upright in him; but the righteous will live by his faithfulness"** — *uppelah*, **presumptuous**, is the verb of Israel at Hormah, *they presumed to go up* (Numbers 14:44). *Emunah*, **faithfulness**, is steadiness that holds: Moses' hands *stayed steady* (Exodus 17:12), and *great is Your faithfulness* (Lamentations 3:23). The Hebrew *his* can also be *its*, the faithfulness of the vision that *will not lie* (v3). The Greek has *the righteous will live by My faith*, God's faithfulness, and has *if he shrinks back, My soul has no pleasure in him* for the first half. Paul gives the line with neither *his* nor *My* (Romans 1:17; Galatians 3:11), and Hebrews with *My* joined to *the righteous* (Hebrews 10:38). |
+
+**Choices for you:** none new.
+
 ## Spot-check loop, Habakkuk 3 (Bible 2, 3:09 AM CST, 2026-12-25)
 
 **Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. Three places with a second honest reading had no note; the v1 note was mostly small points.

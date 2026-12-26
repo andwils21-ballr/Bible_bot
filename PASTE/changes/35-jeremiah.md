@@ -2,6 +2,16 @@
 
 Changes to chapters already rendered, newest at the top. Format: CLAUDE.md, section 5.
 
+## Spot-check loop, Jeremiah 28 (Bible 2, 6:29 PM CST, 2026-12-25)
+
+**Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. The play on *send*, and the two months, were not noted.
+
+| Where | Before | After |
+|---|---|---|
+| Jeremiah 28, note on vv15–17 | - **v1 "Hananiah son of Azzur, the prophet from Gibeon"** — the Hebrew calls him *the prophet*, as it calls Jeremiah, six times in this chapter; the Greek calls him *the false prophet*. The Hebrew sets the two prophets side by side in the temple, with the same title, and lets the event decide (v9, v17). | - **v1 "Hananiah son of Azzur, the prophet from Gibeon"** — the Hebrew calls him *the prophet*, as it calls Jeremiah, six times in this chapter; the Greek calls him *the false prophet*. The Hebrew sets the two prophets side by side in the temple, with the same title, and lets the event decide (v9, v17). / - **vv15–17 "The LORD has not sent you… I am about to send you off the face of the earth"** — one verb, *shalach*, **send**. The man God did not send is sent away. He had promised the yoke would be broken *within two years* (v3) in the fifth month (v1); he is dead in the seventh, two months later. *Rebellion against the LORD* is the charge for which a false prophet dies in Deuteronomy 13:5. |
+
+**Choices for you:** none new.
+
 ## Spot-check loop, Jeremiah 22 (Bible 2, 6:09 PM CST, 2026-12-25)
 
 **Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. Vv20–23 speak to someone, and the English cannot show whom. V27 tripped over its own word order.
