@@ -2,6 +2,15 @@
 
 Reports on newly rendered chapters, newest at the top. Format: CLAUDE.md, section 5.
 
+## Spot-check loop, Ruth 4 (Bible 2, 2026-12-25)
+
+**Choices for you:**
+
+- **4:1, *peloni almoni***
+  - (a) **"Turn aside, friend, sit down here."** (now): a friendly call, with the meaning in the note.
+  - (b) **"Turn aside, So-and-so, sit down here."**: what the words mean. Boaz knew the man's name; the book will not tell us.
+  - Recommend (b): the chapter is about keeping a dead man's name alive, and the man who refuses to do it loses his own. *Friend* hides that. The same words are *such and such a place* in 1 Samuel 21:2.
+
 ## Ruth 4 (loop, cycle 3, 8:32 AM Central, 2026-09-30)
 
 **Landed:** Ruth 4. **Ruth is finished.** The same cycle began 1 Samuel; see `PASTE/renders/9-1-samuel.md`.

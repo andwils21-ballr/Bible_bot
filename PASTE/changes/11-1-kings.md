@@ -2,6 +2,16 @@
 
 Changes to chapters already rendered, newest at the top. Format: CLAUDE.md, section 5.
 
+## Spot-check loop, 1 Kings 9 (Bible 2, 6:33 PM CST, 2026-12-25)
+
+**Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. The sentence broke in two after *Because*.
+
+| Where | Before | After |
+|---|---|---|
+| 1 Kings 9:9 | bowed down to them and served them. That is why the LORD has brought all this evil on them. | bowed down to them and served them, the LORD has brought all this evil on them. |
+
+**Choices for you:** none new.
+
 ## Spot-check loop, 1 Kings 5 (Bible 2, 6:03 PM CST, 2026-12-25)
 
 **Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. The kingdom breaks in two over what begins here, and no note said so. The word *satan* in v4 and the read form in v3 had no note.

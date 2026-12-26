@@ -2,6 +2,16 @@
 
 Changes to chapters already rendered, newest at the top. Format: CLAUDE.md, section 5.
 
+## Spot-check loop, Ruth 4 (Bible 2, 6:33 PM CST, 2026-12-25)
+
+**Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. *Blessed be he by the LORD* is stiff; 3:10 already has *May you be blessed*. (4:1 is a choice, below.)
+
+| Where | Before | After |
+|---|---|---|
+| Ruth 2:20 | "Blessed be he by the LORD, whose loyal love | "May he be blessed by the LORD, whose loyal love |
+
+**Choices for you:** in `PASTE/renders/8-ruth.md`.
+
 ## Leftover old phrases, Ruth (Bible Main, 2026-12-24)
 
 **Request:** part of Andrew's request of 2026-12-24, that the text be easier to read and lose nothing. *Went in to* a woman reads *slept with* everywhere (Andrew's ruling; 2 Samuel 12:24); these places had been missed.

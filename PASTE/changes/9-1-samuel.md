@@ -2,6 +2,16 @@
 
 Changes to chapters already rendered, newest at the top. Format: CLAUDE.md, section 5.
 
+## Spot-check loop, 1 Samuel 25 (Bible 2, 6:33 PM CST, 2026-12-25)
+
+**Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. *And now* came twice in one sentence.
+
+| Where | Before | After |
+|---|---|---|
+| 1 Samuel 25:26 | with your own hand, and now let your enemies | with your own hand, let your enemies |
+
+**Choices for you:** none new.
+
 ## Spot-check loop, 1 Samuel 4, 14 (Bible 2, 6:23 PM CST, 2026-12-25)
 
 **Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. *Heavy* and *glory* are one root, and the story turns on both. In 14:20 the reader could not tell whose swords. Saul's inquiry is Achan's trial over again.

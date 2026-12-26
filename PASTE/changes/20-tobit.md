@@ -2,6 +2,18 @@
 
 Changes to chapters already rendered, newest at the top. Format: CLAUDE.md, section 5.
 
+## Spot-check loop, Tobit 12 (Bible 2, 6:33 PM CST, 2026-12-25)
+
+**Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. In v6 the reader could take *he* for Tobit. 3:3 had *sins which they sinned*.
+
+| Where | Before | After |
+|---|---|---|
+| Tobit 12:6 | Then he called the two of them aside privately | Then the angel called the two of them aside privately |
+| Tobit 12:22 | works, and that the angel of the Lord had appeared to them. | works, and because the angel of the Lord had appeared to them. |
+| Tobit 3:3 | for my sins and for my unknowing errors, and those of my fathers, which they sinned before You. | for my sins and for my unknowing errors, or for those my fathers committed before You. |
+
+**Choices for you:** none new.
+
 ## Notes added: double meanings and lost connections, Tobit (Bible Main, 2026-12-24)
 
 **Request:** “provide INTERESTING notes about how the books translations may have alternate meanings … or connections that may be lost after translation (like Able and Vapor...)” (Andrew, 2026-12-24)

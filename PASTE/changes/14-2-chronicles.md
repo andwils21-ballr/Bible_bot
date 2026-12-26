@@ -2,6 +2,20 @@
 
 Changes to chapters already rendered, newest at the top. Format: CLAUDE.md, section 5.
 
+## Spot-check loop, 2 Chronicles 24 (Bible 2, 6:33 PM CST, 2026-12-25)
+
+**Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. *He* and *his* in vv3 and 22 could each be two men. Zechariah's name is part of the story. 7:22 broke in two after *Because*.
+
+| Where | Before | After |
+|---|---|---|
+| 2 Chronicles 24:3 | for him, and he fathered sons and daughters. | for him, and Joash fathered sons and daughters. |
+| 2 Chronicles 24:22 | but killed his son. As he was dying, he said, | but killed Jehoiada's son. As Zechariah was dying, he said, |
+| 2 Chronicles 24:23 | the army of Aram came up against him. | the army of Aram came up against Joash. |
+| 2 Chronicles 24, note on vv16, 25 | - **v25 "because of the blood of the sons of Jehoiada"** — *benei*, **sons**, plural; only Zechariah's death is told. The Greek has *son*. | - **v22 "did not remember… May the LORD see and require it"** — *Zekharyah*, **Zechariah**, means **the LORD has remembered**. The king *did not remember*, *lo zakhar*; the dying man asks the LORD to. / - **vv16, 25 "among the kings… they did not bury him in the tombs of the kings"** — the priest who was not a king is buried with the kings, *because he had done good in Israel*; the king he raised, who killed his son, is not. / - **v25 "because of the blood of the sons of Jehoiada"** — *benei*, **sons**, plural; only Zechariah's death is told. The Greek has *son*. |
+| 2 Chronicles 7:22 | bowed down to them and served them. That is why He has brought all this evil on them. | bowed down to them and served them, He has brought all this evil on them. |
+
+**Choices for you:** none new.
+
 ## Spot-check loop, 2 Chronicles 31 (Bible 2, 6:10 PM CST, 2026-12-25)
 
 **Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. V2 said *divisions* and *the priests and the Levites* twice over.
