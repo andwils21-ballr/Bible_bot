@@ -2,6 +2,16 @@
 
 Changes to chapters already rendered, newest at the top. Format: CLAUDE.md, section 5.
 
+## Spot-check loop, Ephesians 6 (Bible 2, 4:53 AM CST, 2026-12-26)
+
+**Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. *Master* and *Lord* are one word, and no note said so.
+
+| Where | Before | After |
+|---|---|---|
+| Ephesians 6, note on vv5–9 | - **vv14–17 "truth fastened around your waist… the breastplate of righteousness… the gospel of peace… the helmet of salvation"** — the armor is God's own in Isaiah. The LORD *put on righteousness as a breastplate, and a helmet of deliverance on His head* (Isaiah 59:17), *perikephalaian sōtēriou* in the Greek, *a helmet of salvation*. The shoot of Jesse is *girded with righteousness… and with truth*, *alētheia*, in the Greek of Isaiah 11:5. The feet are those *of him who brings good news, who proclaims peace* (Isaiah 52:7). What the LORD and His anointed wear, the believers are told to put on. | - **vv5–9 "earthly masters… the Lord… their Master and yours"** — one Greek word, *kyrios*, is **master** and **Lord**. The men called *kyrioi* are told that they have a *Kyrios* too, the same one as their slaves. / - **vv14–17 "truth fastened around your waist… the breastplate of righteousness… the gospel of peace… the helmet of salvation"** — the armor is God's own in Isaiah. The LORD *put on righteousness as a breastplate, and a helmet of deliverance on His head* (Isaiah 59:17), *perikephalaian sōtēriou* in the Greek, *a helmet of salvation*. The shoot of Jesse is *girded with righteousness… and with truth*, *alētheia*, in the Greek of Isaiah 11:5. The feet are those *of him who brings good news, who proclaims peace* (Isaiah 52:7). What the LORD and His anointed wear, the believers are told to put on. / - **v24 "with a love that does not die"** — *en aphtharsia*, **in what does not decay**, the last words of the letter. They can go with *love*, as here, or with *grace*: grace in a life that does not end. |
+
+**Choices for you:** none new.
+
 ## Spot-check loop, Ephesians 1 (Bible 2, 6:34 PM CST, 2026-12-25)
 
 **Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. V17 hung in the air after v16. *In love* can go with either sentence. V11 reads differently from most English Bibles, and no note said why.

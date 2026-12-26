@@ -2,6 +2,19 @@
 
 Changes to chapters already rendered, newest at the top. Format: CLAUDE.md, section 5.
 
+## Spot-check loop, John 20 (Bible 2, 4:53 AM CST, 2026-12-26)
+
+**Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. *In their midst* is Bible English for *among them*. V17 has two readings, and v28 answers 1:1.
+
+| Where | Before | After |
+|---|---|---|
+| John 20:19 | Jesus came and stood in their midst and said to them, | Jesus came and stood among them and said to them, |
+| John 20:26 | Jesus came and stood in their midst and said, "Peace | Jesus came and stood among them and said, "Peace |
+| John 20, note on v17 | - **vv19–23 "the doors were locked… Peace be with you… He breathed on them… Receive the Holy Spirit… If you forgive the sins of any"** — *Eirēnē hymin*, **Peace be with you**, the greeting *shalom*, and His gift of 14:27. *Enephysēsen*, **He breathed on**, the verb of the Greek of Genesis, *enephysēsen eis to prosōpon autou*, **breathed into his face** (Genesis 2:7), and of Ezekiel's breath that comes *from the four winds… and blow into these slain, so that they may live* (Ezekiel 37:9). *Kratēte*, **hold fast**, the counterpart of *forgive*, *release*; as *whatever you bind on earth will be bound in heaven* (Matthew 16:19; 18:18). | - **v17 "Do not hold on to Me"** — *mē mou haptou*. The verb is **to touch** and also **to take hold of**: *Do not touch Me* keeps her back; *Do not hold on to Me* tells her to let go. / - **vv19–23 "the doors were locked… Peace be with you… He breathed on them… Receive the Holy Spirit… If you forgive the sins of any"** — *Eirēnē hymin*, **Peace be with you**, the greeting *shalom*, and His gift of 14:27. *Enephysēsen*, **He breathed on**, the verb of the Greek of Genesis, *enephysēsen eis to prosōpon autou*, **breathed into his face** (Genesis 2:7), and of Ezekiel's breath that comes *from the four winds… and blow into these slain, so that they may live* (Ezekiel 37:9). *Kratēte*, **hold fast**, the counterpart of *forgive*, *release*; as *whatever you bind on earth will be bound in heaven* (Matthew 16:19; 18:18). |
+| John 20, note on vv24–29 | - **vv24–29 "Unless I see in His hands the mark of the nails… My Lord and my God!… Blessed are those who have not seen"** — *ton typon tōn hēlōn*, **the mark of the nails**. *Ho kyrios mou kai ho theos mou*, **My Lord and my God**, the words of the Psalm turned around, *my God and my Lord* (Psalm 35:23). | - **vv24–29 "Unless I see in His hands the mark of the nails… My Lord and my God!… Blessed are those who have not seen"** — *ton typon tōn hēlōn*, **the mark of the nails**. *Ho kyrios mou kai ho theos mou*, **My Lord and my God**, the words of the Psalm turned around, *my God and my Lord* (Psalm 35:23). The book opened with *the Word was God* (1:1); at its close a man says so to His face. |
+
+**Choices for you:** none new.
+
 ## Spot-check loop, John 9 (Bible 2, 1:37 PM CST, 2026-12-25)
 
 **Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. V3 has a second honest reading that changes what Jesus says about suffering, and no note gave it. *Give glory to God* is a formula English readers do not know.

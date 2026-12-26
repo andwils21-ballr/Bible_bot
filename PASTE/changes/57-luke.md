@@ -2,6 +2,16 @@
 
 Changes to chapters already rendered, newest at the top. Format: CLAUDE.md, section 5.
 
+## Spot-check loop, Luke 4 (Bible 2, 4:53 AM CST, 2026-12-26)
+
+**Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. *In their midst* is Bible English.
+
+| Where | Before | After |
+|---|---|---|
+| Luke 4:35 | thrown him down in their midst | thrown him down before them all |
+
+**Choices for you:** none new.
+
 ## Spot-check loop, Luke 11 (Bible 2, 1:03 PM CST, 2026-12-25)
 
 **Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. V8 has a second honest reading with no note. The chapter opened without saying who was praying. 7:34 now matches Matthew 11:19, the same saying.
