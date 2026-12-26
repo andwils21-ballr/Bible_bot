@@ -2,6 +2,16 @@
 
 Changes to chapters already rendered, filed under the book the request started in (a word decision can reach into other books; its table lists every verse). Newest at the top. Each entry: the request, the options, and a `Where | Before | After` table.
 
+## Spot-check loop, Judges 16 (Bible 2, 5:00 AM CST, 2026-12-26)
+
+**Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. V28 follows the Greek, and no note said so.
+
+| Where | Before | After |
+|---|---|---|
+| Judges 16, note on v28 | - **v21 "gouged out his eyes"** — the man who *saw* a woman in Timnah (14:1) and one in Gaza (16:1), and for whom Timnah was *right in my eyes* (14:3, 7), loses his eyes in Gaza, the town where he slept with a prostitute. | - **v21 "gouged out his eyes"** — the man who *saw* a woman in Timnah (14:1) and one in Gaza (16:1), and for whom Timnah was *right in my eyes* (14:3, 7), loses his eyes in Gaza, the town where he slept with a prostitute. / - **v28 "with one blow for my two eyes"** — so the Greek, *one vengeance for my two eyes*. The Hebrew is *neqam achat mi-shetei einai*, and *one* goes with *eye*: **vengeance for one of my two eyes**, as if the whole house of Dagon would pay for only half of what they took. |
+
+**Choices for you:** in `PASTE/renders/7-judges.md`.
+
 ## Spot-check loop, Judges 15 (Bible 2, 4:40 AM CST, 2026-12-26)
 
 **Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. The Philistines seemed to answer their own question. Samson's wife dies the death she was threatened with, and no note said so.

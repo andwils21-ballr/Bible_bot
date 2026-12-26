@@ -2,6 +2,17 @@
 
 Changes to chapters already rendered, newest at the top. Format: CLAUDE.md, section 5.
 
+## Spot-check loop, Ecclesiastes 4 (Bible 2, 5:00 AM CST, 2026-12-26)
+
+**Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. *That second youth* puzzles every reader, and no note helped. V4 has two readings.
+
+| Where | Before | After |
+|---|---|---|
+| Ecclesiastes 4, note on vv13–16 | - **v16 and Hebrew 4:17** — the Hebrew counts one more verse in this chapter; the English numbering, which begins chapter 5 with it, is followed, so it is rendered as 5:1. | - **vv13–16 "that second youth who would stand in his place"** — the Hebrew does not say who is who. The *second* may be the poor and wise youth of v13, who takes the old king's place, or one more youth who will come after him. The point holds either way: every king is replaced, and the crowd forgets. / - **v16 and Hebrew 4:17** — the Hebrew counts one more verse in this chapter; the English numbering, which begins chapter 5 with it, is followed, so it is rendered as 5:1. |
+| Ecclesiastes 4, note on v4 | - **v8 "his eyes"** — the read form, singular *eino*; the written form plural. The Hebrew moves into the man's own question without "he says." | - **v4 "from a man's envy of his neighbor"** — *qin'at ish me-re'ehu*. It can be what drives the work, as here, or what the work earns: a man does well, and his neighbor envies him. / - **v8 "his eyes"** — the read form, singular *eino*; the written form plural. The Hebrew moves into the man's own question without "he says." |
+
+**Choices for you:** none new.
+
 ## Spot-check loop, Ecclesiastes 2 (Bible 2, 6:40 PM CST, 2026-12-25)
 
 **Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. The king's gardens are told in the words of Eden. V24 adds a word the Hebrew lacks, and no note said so.

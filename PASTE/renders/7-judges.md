@@ -2,6 +2,15 @@
 
 Reports on newly rendered chapters, newest at the top. Format: CLAUDE.md, section 5.
 
+## Spot-check loop, Judges 16 (Bible 2, 2026-12-26)
+
+**Choices for you:**
+
+- **16:28, *neqam achat mi-shetei einai***
+  - (a) **that I may take revenge on the Philistines with one blow for my two eyes** (now): one last act to pay for both eyes. The Greek reads it so.
+  - (b) **that I may take revenge on the Philistines for one of my two eyes**: the whole temple is only half of what they owe him.
+  - Recommend (b): in the Hebrew *one* agrees with *eye* and not with *vengeance*, and the bitter joke sounds like Samson, who has made riddles and puns all along (14:14; 15:16).
+
 ## Judges 21 (loop, cycle 2, 8:26 AM Central, 2026-09-30)
 
 **Landed:** Judges 21. **Judges is finished.** The same cycle began Ruth; see `PASTE/renders/8-ruth.md`.
