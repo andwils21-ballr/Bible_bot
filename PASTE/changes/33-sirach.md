@@ -2,6 +2,18 @@
 
 Changes to chapters already rendered, newest at the top. Format: CLAUDE.md, section 5.
 
+## Spot-check loop, Sirach 39, 33 (Bible 2, 6:13 AM CST, 2026-12-26)
+
+**Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. Chapter 39 had no notes, and its poem answers Genesis 1. 38:28 *withers* is *pēxei*, *stiffen, harden*.
+
+| Where | Before | After |
+|---|---|---|
+| Sirach 39, notes | ## Notes / | ## Notes / - **vv16–34 "All the works of the Lord are very good, and every command of His will be done in its time"** — the poem joins two older lines: *God saw everything that He had made, and it was very good* (Genesis 1:31) and *He has made everything beautiful in its time* (Ecclesiastes 3:11). Its answer to *What is this? Why is that?* is that the same water, fire and salt are good to the godly and turn to evil for sinners (vv26–27). |
+| Sirach 33, note on vv10–13 | - **vv30–31 "let him be as yourself… treat him as yourself"** — *hōs sy… hōs seauton*, the words of Leviticus 19:34 for the guest: *you shall love him as yourself*. "With blood" — *en haimati ektēsō auton*: what he cost you, paid as dearly as blood. | - **v13 "Like clay in the potter's hand"** — the LORD's word to Israel, *Like the clay in the potter's hand, so are you in My hand* (Jeremiah 18:6). Paul asks the same question with the same picture: *Has the potter no right over the clay* (Romans 9:21). / - **vv30–31 "let him be as yourself… treat him as yourself"** — *hōs sy… hōs seauton*, the words of Leviticus 19:34 for the guest: *you shall love him as yourself*. "With blood" — *en haimati ektēsō auton*: what he cost you, paid as dearly as blood. |
+| Sirach 38:28 | the breath of the fire withers his flesh, | the breath of the fire hardens his flesh, |
+
+**Choices for you:** none new.
+
 ## Spot-check loop, Sirach 48 (Bible 2, 4:47 AM CST, 2026-12-26)
 
 **Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. The reader could not know how a dead body prophesies. *Written down* (v10) did not say what was written; *his days* (v23) are Isaiah's.

@@ -2,6 +2,17 @@
 
 Changes to chapters already rendered, filed under the book the request started in (a word decision can reach into other books; its table lists every verse). Newest at the top. Each entry: the request, the options, and a `Where | Before | After` table.
 
+## Spot-check loop, Judges 12 (Bible 2, 6:13 AM CST, 2026-12-26)
+
+**Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. The insult in v4 was hard to follow, and the next verse turns its words around.
+
+| Where | Before | After |
+|---|---|---|
+| Judges 12:4 | "You are fugitives of Ephraim, you Gileadites, in the middle of Ephraim and in the middle of Manasseh." | "You Gileadites are fugitives of Ephraim, living among Ephraim and Manasseh." |
+| Judges 12, note on v4 | - **v4 "You are fugitives of Ephraim, you Gileadites"** — the insult is hard to read. Most take it as Ephraim's jeer that Gilead is made of runaways from Ephraim and Manasseh; the Hebrew gives only the words, and the Greek gives the same. | - **vv4–5 "You Gileadites are fugitives of Ephraim… a fugitive of Ephraim"** — *pelitei Efrayim*, the same two words twice. In v4 they are Ephraim's jeer, that Gilead is made of runaways with no land of their own. In v5 they are Ephraim's own men, running for the river. |
+
+**Choices for you:** none new.
+
 ## Spot-check loop, Judges 16 (Bible 2, 5:00 AM CST, 2026-12-26)
 
 **Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. V28 follows the Greek, and no note said so.
