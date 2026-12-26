@@ -2,6 +2,16 @@
 
 Changes to chapters already rendered, newest at the top. Format: CLAUDE.md, section 5.
 
+## Spot-check loop, 2 Chronicles 18 (Bible 2, 5:01 AM CST, 2026-12-26)
+
+**Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. Micaiah's last words are word for word Micah 1:2; now they read so in English.
+
+| Where | Before | After |
+|---|---|---|
+| 2 Chronicles 18:27 | Then he said, "Hear, all you peoples!" | Then he said, "Hear, you peoples, all of you!" |
+
+**Choices for you:** none new.
+
 ## Spot-check loop, 2 Chronicles 17 (Bible 2, 6:44 PM CST, 2026-12-25)
 
 **Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. A lifted heart is pride in the other kings. 20:10 named one people two ways.

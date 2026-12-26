@@ -2,6 +2,20 @@
 
 Changes to chapters already rendered, newest at the top. Format: CLAUDE.md, section 5.
 
+## Spot-check loop, Job 19 (Bible 2, 5:01 AM CST, 2026-12-26)
+
+**Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. The Greek of v26 speaks of resurrection, and no note said so. The note on v28 named manuscripts the project does not hold. *The children of my own womb* (v17) are not Job's children, who are dead. Satan's words come back in his mouth.
+
+| Where | Before | After |
+|---|---|---|
+| Job 19, note on v26 | - **v26 "from my flesh I will see God"** — *mi-besari*, which can mean **in my flesh**, from within his body, or **apart from my flesh**, after it is gone. The Hebrew of vv26–27 is very hard, and every translation is partly a guess. | - **v26 "from my flesh I will see God"** — *mi-besari*, which can mean **in my flesh**, from within his body, or **apart from my flesh**, after it is gone. The Hebrew of vv26–27 is very hard, and every translation is partly a guess. The Greek has *to raise up my skin, which endures these things*, *anastēsai*, the verb of resurrection. |
+| Job 19, note on v28 | some Hebrew manuscripts and the Greek have *bo*, **in him**, followed here, | the Greek has **in him**, followed here, |
+| Job 19:17 | and I am repulsive to the children of my own womb. | and I am repulsive to the sons of my mother's womb. |
+| Job 19:26 | After my skin has been thus torn away, | After my skin has been torn away like this, |
+| Job 19, notes on vv17 and 20–21 | - **v25 "my Redeemer lives"** — *go'ali chai*. The *go'el* is the next of kin who buys back his kinsman's land, avenges his blood and takes up his cause (Leviticus 25:25; Numbers 35:19; Ruth 4:4–6); *their Redeemer is strong; He will plead their cause* (Proverbs 23:11). Job looks for the witness in heaven of 16:19. The Hebrew does not say who the *go'el* is; the Church has heard in it the risen Christ, and the capital letter follows that reading. | - **v17 "the sons of my mother's womb"** — *li-vnei vitni*, **to the sons of my womb**: his brothers, as *my womb* is his mother's in 3:10. The words can also mean his own children, but they are dead (1:19). / - **vv20–21 "My bones cling to my skin and to my flesh… the hand of God has touched me"** — Satan's own words to God, *stretch out Your hand now and touch his bone and his flesh* (2:5). Job never heard them. / - **v25 "my Redeemer lives"** — *go'ali chai*. The *go'el* is the next of kin who buys back his kinsman's land, avenges his blood and takes up his cause (Leviticus 25:25; Numbers 35:19; Ruth 4:4–6); *their Redeemer is strong; He will plead their cause* (Proverbs 23:11). Job looks for the witness in heaven of 16:19. The Hebrew does not say who the *go'el* is; the Church has heard in it the risen Christ, and the capital letter follows that reading. |
+
+**Choices for you:** none new.
+
 ## Spot-check loop, Job 17 (Bible 2, 6:38 PM CST, 2026-12-25)
 
 **Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. *Come back… and come on* stumbled. V16 followed the Greek without saying so; the text now follows the Hebrew. One note in chapter 18 cited a source the project does not hold.

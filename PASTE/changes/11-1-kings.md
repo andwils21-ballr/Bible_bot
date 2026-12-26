@@ -2,6 +2,17 @@
 
 Changes to chapters already rendered, newest at the top. Format: CLAUDE.md, section 5.
 
+## Spot-check loop, 1 Kings 22 (Bible 2, 5:01 AM CST, 2026-12-26)
+
+**Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. Micaiah's last words are word for word Micah 1:2; now they read so in English.
+
+| Where | Before | After |
+|---|---|---|
+| 1 Kings 22:28 | Then he said, "Hear, all you peoples!" | Then he said, "Hear, you peoples, all of you!" |
+| 1 Kings 22, note on v28 | - **v28 "Hear, all you peoples!"** | - **v28 "Hear, you peoples, all of you!"** |
+
+**Choices for you:** none new.
+
 ## Spot-check loop, 1 Kings 13 (Bible 2, 4:46 AM CST, 2026-12-26)
 
 **Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. In vv23 and 33 *he* was two men in one sentence. The chapter turns on one verb, and no note said so. 14:16 and 22 had *sins which he sinned*.

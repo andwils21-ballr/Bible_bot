@@ -2,6 +2,18 @@
 
 Changes to chapters already rendered, newest at the top. Format: CLAUDE.md, section 5.
 
+## Spot-check loop, Ezekiel 44 (Bible 2, 5:01 AM CST, 2026-12-26)
+
+**Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. The chapter opened with *he* and no one named; it is the man of 43:6. In 43:27 the formula was kept for a count of days.
+
+| Where | Before | After |
+|---|---|---|
+| Ezekiel 44:1 | Then he brought me back by the outer gate | Then the man brought me back by the outer gate |
+| Ezekiel 44, note on vv7 and 9 | - **vv1–3 "This gate shall stay shut"** — the gate by which the glory came back into the house (43:4) is closed after it: no one else walks where the LORD has walked. Only *the prince*, *nasi*, may sit in its porch to eat before the LORD: the title chapter 34 gave the coming David, *My servant David a prince among them* (34:24). | - **vv1–3 "This gate shall stay shut"** — the gate by which the glory came back into the house (43:4) is closed after it: no one else walks where the LORD has walked. Only *the prince*, *nasi*, may sit in its porch to eat before the LORD: the title chapter 34 gave the coming David, *My servant David a prince among them* (34:24). / - **vv7, 9 "No foreigner… shall enter My sanctuary"** — Isaiah says of foreigners who *join themselves to the LORD*, *these I will bring to My holy mountain* (Isaiah 56:6–7). The difference is the heart: the ones shut out here are *uncircumcised in heart*. |
+| Ezekiel 43:27 | And it shall come to pass from the eighth day on, that the priests will offer | From the eighth day on, the priests will offer |
+
+**Choices for you:** none new.
+
 ## Spot-check loop, Ezekiel 17 (Bible 2, 6:24 PM CST, 2026-12-25)
 
 **Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. V15 had *he* and *him* for two kings, and no note said who the eagles are. (Two doubled verbs in chapter 18, and a note in Exodus 15 that misquoted 17:13, are fixed here too.)

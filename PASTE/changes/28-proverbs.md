@@ -2,6 +2,16 @@
 
 Changes to chapters already rendered, newest at the top. Format: CLAUDE.md, section 5.
 
+## Spot-check loop, Proverbs 22 (Bible 2, 5:01 AM CST, 2026-12-26)
+
+**Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. Paul's *cheerful giver* comes from the Greek of this chapter, and no note said so.
+
+| Where | Before | After |
+|---|---|---|
+| Proverbs 22, note on vv8–9 | - **v17 "the words of the wise"** — a new collection begins (22:17–24:22), addressed to "you"; much of 22:17–23:11 is close to an Egyptian teaching, the Instruction of Amenemope, in thirty chapters. | - **vv8–9 "Whoever sows injustice… Whoever has a generous eye"** — the Greek has a line here that the Hebrew lacks: *God blesses a cheerful man and a giver*. Paul, writing of sowing and reaping, has it as *God loves a cheerful giver* (2 Corinthians 9:7). / - **v17 "the words of the wise"** — a new collection begins (22:17–24:22), addressed to "you"; much of 22:17–23:11 is close to an Egyptian teaching, the Instruction of Amenemope, in thirty chapters. |
+
+**Choices for you:** none new.
+
 ## Spot-check loop, Proverbs 4 (Bible 2, 4:47 AM CST, 2026-12-26)
 
 **Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. 3:8 had *navel*, word for word; the Greek has *body*, which is what is meant.

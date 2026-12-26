@@ -2,6 +2,16 @@
 
 Changes to chapters already rendered, newest at the top. Format: CLAUDE.md, section 5.
 
+## Spot-check loop, Micah 1 (Bible 2, 5:01 AM CST, 2026-12-26)
+
+**Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. *Heights* and *high places* are one word, and no note said so.
+
+| Where | Before | After |
+|---|---|---|
+| Micah 1, note on vv3 and 5 | - **vv10–12 "Tell it not in Gath… Beth-leaphrah… Shaphir… Zaanan… Beth-ezel… Maroth"** — *Tell it not in Gath* is David's lament for Saul (2 Samuel 1:20). Then each town hears its name turned against it: *Beit le-Afrah*, **house of dust**, rolls in *afar*, **dust** (the read form, *roll yourself*; written, *I have rolled*); *Shafir*, **beautiful**, goes in shameful nakedness; *Tsa'anan* sounds like *yatsa*, **come out**, and does not come out; *Marot*, **bitterness**, waits for good. V11's last line is obscure: *Beit ha-Etsel*, **house beside**, takes its *emdah*, **standing place**, away. The Greek reads several names as words. | - **vv3, 5 "the heights of the earth… the high places of Judah"** — one word, *bamot*. The LORD comes down to tread on the *bamot*, and Judah's *bamot*, its hilltop shrines, turn out to be Jerusalem, the city of His temple. / - **vv10–12 "Tell it not in Gath… Beth-leaphrah… Shaphir… Zaanan… Beth-ezel… Maroth"** — *Tell it not in Gath* is David's lament for Saul (2 Samuel 1:20). Then each town hears its name turned against it: *Beit le-Afrah*, **house of dust**, rolls in *afar*, **dust** (the read form, *roll yourself*; written, *I have rolled*); *Shafir*, **beautiful**, goes in shameful nakedness; *Tsa'anan* sounds like *yatsa*, **come out**, and does not come out; *Marot*, **bitterness**, waits for good. V11's last line is obscure: *Beit ha-Etsel*, **house beside**, takes its *emdah*, **standing place**, away. The Greek reads several names as words. |
+
+**Choices for you:** none new.
+
 ## Spot-check loop, Micah 7 (Bible 2, 1:10 PM CST, 2026-12-25)
 
 **Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. V12 had a *they* and v15 a *him* with no one to point to. The three notes had grown into lists of small finds; they are cut to what opens the passage, and Jesus' use of v6, which had no note, is added. (Jeremiah 8:13 had a semicolon that broke its sentence.)
