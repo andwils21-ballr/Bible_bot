@@ -2,6 +2,18 @@
 
 Changes to chapters already rendered, newest at the top. Format: CLAUDE.md, section 5.
 
+## Spot-check loop, 1 Corinthians 1 (Bible 2, 6:49 PM CST, 2026-12-25)
+
+**Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. The last verse is a quotation, and no note said from where. *Into the name* is the baptism formula.
+
+| Where | Before | After |
+|---|---|---|
+| 1 Corinthians 1, note on vv26–31 | - **vv19–20 "I will destroy the wisdom of the wise… Where is the wise man? Where is the scribe?"** — Isaiah 29:14 in the Greek, *I will destroy the wisdom of the wise*, where the Hebrew has *the wisdom of their wise men will perish*. Its last word in both is *hidden*; Paul has *I will set aside*. *Where is the scribe?* answers the Greek of Isaiah 33:18, *Where are the scribes?*, spoken over the fall of the Assyrian. | - **vv19–20 "I will destroy the wisdom of the wise… Where is the wise man? Where is the scribe?"** — Isaiah 29:14 in the Greek, *I will destroy the wisdom of the wise*, where the Hebrew has *the wisdom of their wise men will perish*. Its last word in both is *hidden*; Paul has *I will set aside*. *Where is the scribe?* answers the Greek of Isaiah 33:18, *Where are the scribes?*, spoken over the fall of the Assyrian. / - **vv26–31 "not many of you were wise… Let him who boasts boast in the Lord"** — Jeremiah names three men who boast, the wise, the mighty and the rich, and says *let him who boasts boast in this, that he understands and knows Me* (Jeremiah 9:23–24). Paul has three of his own, the wise, the powerful and the well born, and quotes the ending with *the Lord* for the LORD: Christ, who is *wisdom from God* (v30). |
+| 1 Corinthians 1:13 | Or were you baptized in the name of Paul? | Or were you baptized into the name of Paul? |
+| 1 Corinthians 1:15 | that you were baptized in my name. | that you were baptized into my name. |
+
+**Choices for you:** none new.
+
 ## Spot-check loop, 1 Corinthians 2 (Bible 2, 12:56 PM CST, 2026-12-25)
 
 **Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. V16 rests on a difference between the Hebrew and the Greek that no note told.

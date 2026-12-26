@@ -2,6 +2,16 @@
 
 Changes to chapters already rendered, filed under the book the request started in (a word decision can reach into other books; its table lists every verse). Newest at the top. Each entry: the request, the options, and a `Where | Before | After` table.
 
+## Spot-check loop, Acts 8 (Bible 2, 6:49 PM CST, 2026-12-25)
+
+**Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. The Greek is *into the name*, as at 19:5 and Matthew 28:19.
+
+| Where | Before | After |
+|---|---|---|
+| Acts 8:16 | baptized in the name of the Lord Jesus. | baptized into the name of the Lord Jesus. |
+
+**Choices for you:** none new.
+
 ## Spot-check loop, Acts 6 (Bible 2, 6:40 PM CST, 2026-12-25)
 
 **Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. Stephen's trial is told as Jesus' was, and no note said so.

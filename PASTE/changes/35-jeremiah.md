@@ -2,6 +2,16 @@
 
 Changes to chapters already rendered, newest at the top. Format: CLAUDE.md, section 5.
 
+## Spot-check loop, Jeremiah 37 (Bible 2, 6:49 PM CST, 2026-12-25)
+
+**Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. The word for Jeremiah's errand can also mean *slip away*, and no note said so.
+
+| Where | Before | After |
+|---|---|---|
+| Jeremiah 37, note on vv11–12 | The Greek has *to buy*. | The Greek has *to buy*. The same letters are also **smooth**, and the word can mean *to slip away from there*. Then the officer in v13 is half right; and Jeremiah had told the whole city that whoever goes out to the Chaldeans will live (21:9). |
+
+**Choices for you:** none new.
+
 ## Spot-check loop, Jeremiah 28 (Bible 2, 6:29 PM CST, 2026-12-25)
 
 **Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. The play on *send*, and the two months, were not noted.

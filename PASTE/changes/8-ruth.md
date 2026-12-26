@@ -2,6 +2,18 @@
 
 Changes to chapters already rendered, newest at the top. Format: CLAUDE.md, section 5.
 
+## Spot-check loop, Ruth 1 (Bible 2, 6:49 PM CST, 2026-12-25)
+
+**Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. The verb the chapter is built on had no note. *Vessels* to drink from are jars.
+
+| Where | Before | After |
+|---|---|---|
+| Ruth 1, note on v14 | - **v14 "Ruth clung to her"** — *davqah*, the verb of Genesis 2:24, *a man leaves his father and his mother and clings to his woman*. Ruth leaves her mother's house (v8) and clings to her mother-in-law. | - **v14 "Ruth clung to her"** — *davqah*, the verb of Genesis 2:24, *a man leaves his father and his mother and clings to his woman*. Ruth leaves her mother's house (v8) and clings to her mother-in-law. *Leave* in v16, *Do not press me to leave you*, is the other verb of that same verse. |
+| Ruth 1, note on v22 | - **v20 "call me Mara"** — *Mara*, **bitter**, against *Naomi*, **pleasant**. *The Almighty*, *Shaddai*, as in Numbers 24:4. She uses the old name for God twice, with *the LORD* twice between. | - **v20 "call me Mara"** — *Mara*, **bitter**, against *Naomi*, **pleasant**. *The Almighty*, *Shaddai*, as in Numbers 24:4. She uses the old name for God twice, with *the LORD* twice between. / - **v22 "who returned from the country of Moab"** — *shuv*, **return, turn back**, runs through the chapter: Naomi returns, Orpah returns, and both are going home. The last time it is said of Ruth, who has never been in Bethlehem. |
+| Ruth 2:9 | go to the vessels and drink | go to the jars and drink |
+
+**Choices for you:** none new.
+
 ## Spot-check loop, Ruth 4 (Bible 2, 6:33 PM CST, 2026-12-25)
 
 **Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. *Blessed be he by the LORD* is stiff; 3:10 already has *May you be blessed*. (4:1 is a choice, below.)
