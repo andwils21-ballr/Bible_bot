@@ -2,6 +2,17 @@
 
 Changes to chapters already rendered, newest at the top. Format: CLAUDE.md, section 5.
 
+## Spot-check loop, Revelation 7 (Bible 2, 9:21 AM CST, 2026-12-27)
+
+**Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. *Answered, saying to me* is the Greek idiom, and no one had asked. Whether the 144,000 and the multitude are one people is a main question of the book.
+
+| Where | Before | After |
+|---|---|---|
+| Revelation 7:13 | **13** Then one of the elders answered, saying to me, | **13** Then one of the elders asked me, |
+| Revelation 7, note on vv4 and 9 | - **vv5–8 the twelve tribes** — the list begins with Judah, the tribe of the Lion (5:5), not with Reuben the firstborn. Dan is not named. Joseph is, and so is his son Manasseh, while Joseph's other son, Ephraim, is not; with Levi counted, the number still comes to twelve. | - **vv4, 9 "I heard the number… a great multitude that no one could count"** — John *hears* a number, from the tribes of Israel, and then *looks* and sees a crowd past counting, from every nation. In chapter 5 he hears of *the Lion of the tribe of Judah* and sees *a Lamb* (5:5–6), and the two are one. The two groups here can be read the same way, as one people heard and seen, or as two. / - **vv5–8 the twelve tribes** — the list begins with Judah, the tribe of the Lion (5:5), not with Reuben the firstborn. Dan is not named. Joseph is, and so is his son Manasseh, while Joseph's other son, Ephraim, is not; with Levi counted, the number still comes to twelve. |
+
+**Choices for you:** none new.
+
 ## Spot-check loop, Revelation 16 (Bible 2, 12:49 PM CST, 2026-12-26)
 
 **Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. *They gathered them* left both words open.

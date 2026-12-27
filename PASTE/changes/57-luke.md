@@ -2,6 +2,17 @@
 
 Changes to chapters already rendered, newest at the top. Format: CLAUDE.md, section 5.
 
+## Spot-check loop, Luke 7 (Bible 2, 9:21 AM CST, 2026-12-27)
+
+**Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. Two *who*s in a row in v2, and v43 did not say who speaks.
+
+| Where | Before | After |
+|---|---|---|
+| Luke 7:2 | had a slave who was dear to him, who was sick and about to die. | had a slave who was dear to him, and the slave was sick and about to die. |
+| Luke 7:43 | for whom he forgave more." He said to him, | for whom he forgave more." Jesus said to him, |
+
+**Choices for you:** none new.
+
 ## Spot-check loop, Luke 13 and 14 (Bible 2, 9:20 AM CST, 2026-12-27)
 
 **Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. The chapter had no notes: *untie* is the point of the healing, and vv24–25 and v32 have a second honest reading. The title of chapter 14 now matches its own v16.

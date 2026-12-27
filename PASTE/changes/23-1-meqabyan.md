@@ -2,6 +2,20 @@
 
 Changes to chapters already rendered, newest at the top. Format: CLAUDE.md, section 5.
 
+## Spot-check loop, 1 Meqabyan 24 (Bible 2, 9:21 AM CST, 2026-12-27)
+
+**Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. Four words did not match the Ge'ez: *calf*, *hear of*, *the sick* (*zəlgusān*, people with sores) and *den*; *with their mouths* had been dropped. The guess in v13 had no note.
+
+| Where | Before | After |
+|---|---|---|
+| 1 Meqabyan 24:12 | they think they have swallowed them already, for there is | they think they have swallowed them already with their mouths, for there is |
+| 1 Meqabyan 24:16 | do not spare the kid with its mother or the bird with its chicks; for their way is harsh, and all they see and taste they make their own. | do not spare the calf with its mother or the bird with its chicks; for their way is harsh, and all they see and hear of they make their own. |
+| 1 Meqabyan 24:17 | **17** They do not pity the poor and the old, | **17** They do not pity the poor and the sick, |
+| 1 Meqabyan 24:18 | like one who went out from his house and whose trace is not found, | like one who went out from his den and whose trace is not found, |
+| 1 Meqabyan 24, notes on vv9–12 and 13 | - **v7 "as His prophets told… Ezekiel and Enoch… and the word of Asaph"** — the Ge'ez has *wa-nagafa*, read as *wa-nagara*, **and the word**. Moses: *A people you have not known will eat the fruit of your ground and all your labor* (Deuteronomy 28:33). Enoch is counted among the prophets, as in Jude 14. | - **v7 "as His prophets told… Ezekiel and Enoch… and the word of Asaph"** — the Ge'ez has *wa-nagafa*, read as *wa-nagara*, **and the word**. Moses: *A people you have not known will eat the fruit of your ground and all your labor* (Deuteronomy 28:33). Enoch is counted among the prophets, as in Jude 14. / - **vv9–12 "no way of peace… no fear of God before their eyes"** — *The way of peace they do not know* (Isaiah 59:8), and *there is no fear of God before his eyes* (Psalm 36:1). Paul joins the same two lines (Romans 3:17–18). / - **vv13, 16 "eaters of bribes… see and hear of"** — *māʿkot* is a word not known, and *bribes* is a guess from what these rulers do. In v16 the printed Ge'ez has *lamʿu*, which makes no sense here, read as *samʿu*, **they heard**, as in v12. |
+
+**Choices for you:** none new.
+
 ## Spot-check loop, 1 Meqabyan 30 (Bible 2, 1:13 PM CST, 2026-12-26)
 
 **Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. 30:4 was hard to follow. Two of the creatures can be named: *qwarnanʿāt* are the frogs of the plague in Jubilees 48:5. 7:30 has the verb that is *punishes* in 21:24 and 21:26. Chapter 25 left gaps and unknown words with no note.
