@@ -2,6 +2,16 @@
 
 Changes to chapters already rendered, newest at the top. Format: CLAUDE.md, section 5.
 
+## Spot-check loop, 1 Thessalonians 2 (Bible 2, 9:34 AM CST, 2026-12-27)
+
+**Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. The Greek is *once and twice*, which is *more than once* in Philippians 4:16.
+
+| Where | Before | After |
+|---|---|---|
+| 1 Thessalonians 2:18 | I, Paul, again and again, but Satan | I, Paul, more than once, but Satan |
+
+**Choices for you:** none new.
+
 ## Notes added: double meanings and lost connections, 1 Thessalonians (Bible Main, 2026-12-24)
 
 **Request:** “provide INTERESTING notes about how the books translations may have alternate meanings … or connections that may be lost after translation (like Able and Vapor...)” (Andrew, 2026-12-24)

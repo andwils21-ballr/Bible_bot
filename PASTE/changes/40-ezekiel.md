@@ -2,6 +2,16 @@
 
 Changes to chapters already rendered, newest at the top. Format: CLAUDE.md, section 5.
 
+## Spot-check loop, Ezekiel 34 (Bible 2, 9:34 AM CST, 2026-12-27)
+
+**Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. The word opens up what the shepherds had become.
+
+| Where | Before | After |
+|---|---|---|
+| Ezekiel 34, note on v4 | - **vv11–16 "I Myself will search for My sheep"** — the LORD takes back the work He had given to the kings, item by item: the lost, the strays, the injured and the sick of v4, in reverse order. *I Myself will make them lie down* (v15) is the verb of the psalm: *He makes me lie down in green pastures* (Psalm 23:2). At the end of v16, *I will destroy the fat and the strong*, *ashmid*, the Greek has *I will guard* (*phylaxō*), as if reading *ashmor*; in the Hebrew script *d* and *r* look almost alike. The Hebrew fits what follows: vv17–22 are judgment on the fat sheep that push the weak aside. | - **v4 "with crushing harshness"** — the word for what Egypt did to Israel (Exodus 1:13), and what the law forbade between brothers: *You shall not rule over him with crushing harshness* (Leviticus 25:43). Israel's own shepherds have become Egypt. / - **vv11–16 "I Myself will search for My sheep"** — the LORD takes back the work He had given to the kings, item by item: the lost, the strays, the injured and the sick of v4, in reverse order. *I Myself will make them lie down* (v15) is the verb of the psalm: *He makes me lie down in green pastures* (Psalm 23:2). At the end of v16, *I will destroy the fat and the strong*, *ashmid*, the Greek has *I will guard* (*phylaxō*), as if reading *ashmor*; in the Hebrew script *d* and *r* look almost alike. The Hebrew fits what follows: vv17–22 are judgment on the fat sheep that push the weak aside. |
+
+**Choices for you:** none new.
+
 ## Spot-check loop, Ezekiel 23 (Bible 2, 9:07 AM CST, 2026-12-27)
 
 **Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. Two places where the Hebrew is uncertain had no note.

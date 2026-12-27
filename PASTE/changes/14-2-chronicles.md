@@ -2,6 +2,19 @@
 
 Changes to chapters already rendered, newest at the top. Format: CLAUDE.md, section 5.
 
+## Spot-check loop, 2 Chronicles 12, 28, 33 and 36 (Bible 2, 9:34 AM CST, 2026-12-27)
+
+**Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. *Know My service* is the Hebrew word for word. *Detestable things* is the fixed term for the plural of *to'evah* (spec, 2026-09-23).
+
+| Where | Before | After |
+|---|---|---|
+| 2 Chronicles 28:3 | **3** He burned incense in the Valley of the Son of Hinnom and burned his sons in the fire, according to the detestable practices of the nations whom the LORD had driven out before the sons of Israel. | **3** He burned incense in the Valley of the Son of Hinnom and burned his sons in the fire, according to the detestable things of the nations whom the LORD had driven out before the sons of Israel. |
+| 2 Chronicles 33:2 | **2** He did what was evil in the eyes of the LORD, according to the detestable practices of the nations whom the LORD had driven out before the sons of Israel. | **2** He did what was evil in the eyes of the LORD, according to the detestable things of the nations whom the LORD had driven out before the sons of Israel. |
+| 2 Chronicles 36:14 | **14** All the chiefs of the priests and the people also broke faith more and more, according to all the detestable practices of the nations, and they defiled the house of the LORD that He had consecrated in Jerusalem. | **14** All the chiefs of the priests and the people also broke faith more and more, according to all the detestable things of the nations, and they defiled the house of the LORD that He had consecrated in Jerusalem. |
+| 2 Chronicles 12:8 | so that they may know My service and the service of the kingdoms of the lands." | so that they may know what it is to serve Me, and what it is to serve the kingdoms of the lands." |
+
+**Choices for you:** none new.
+
 ## Spot-check loop, 2 Chronicles 35 (Bible 2, 9:27 AM CST, 2026-12-27)
 
 **Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. Chronicles tells Josiah's death in the words of Ahab's.

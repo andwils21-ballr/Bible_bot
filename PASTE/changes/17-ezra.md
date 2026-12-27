@@ -2,6 +2,17 @@
 
 Changes to chapters already rendered, newest at the top. Format: CLAUDE.md, section 5.
 
+## Spot-check loop, Ezra 9 (Bible 2, 9:34 AM CST, 2026-12-27)
+
+**Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. *Detestable things* is the fixed term for the plural of *to'evah* (spec, 2026-09-23).
+
+| Where | Before | After |
+|---|---|---|
+| Ezra 9:1 | **1** When these things were done, the officials came to me and said, "The people of Israel, the priests and the Levites have not separated themselves from the peoples of the lands, with their detestable practices, from the Canaanites, the Hittites, the Perizzites, the Jebusites, the Ammonites, the Moabites, the Egyptians and the Amorites. | **1** When these things were done, the officials came to me and said, "The people of Israel, the priests and the Levites have not separated themselves from the peoples of the lands, with their detestable things, from the Canaanites, the Hittites, the Perizzites, the Jebusites, the Ammonites, the Moabites, the Egyptians and the Amorites. |
+| Ezra 9:11 | **11** which You commanded by Your servants the prophets, saying, 'The land that you are entering to possess is a land unclean with the uncleanness of the peoples of the lands, with their detestable practices, which have filled it from one end to the other with their impurity. | **11** which You commanded by Your servants the prophets, saying, 'The land that you are entering to possess is a land unclean with the uncleanness of the peoples of the lands, with their detestable things, which have filled it from one end to the other with their impurity. |
+
+**Choices for you:** none new.
+
 ## Spot-check loop, Ezra 10 (Bible 2, 12:42 PM CST, 2026-12-26)
 
 **Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. In v16 the Hebrew has Ezra and the men set apart together, with no one selecting. In v3 the text leaves the Hebrew vowels, and no note said so.

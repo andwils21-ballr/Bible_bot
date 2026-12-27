@@ -2,6 +2,20 @@
 
 Changes to chapters already rendered, newest at the top. Format: CLAUDE.md, section 5.
 
+## Spot-check loop, Isaiah 57 (Bible 2, 9:34 AM CST, 2026-12-27)
+
+**Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. Vv17–19 have *him* with no one named; it is *My people* of v14. V1 has two honest readings, and v15 joins the throne and the servant.
+
+| Where | Before | After |
+|---|---|---|
+| Isaiah 57:17 | **17** Because of the iniquity of his gain I was angry, / and I struck him; / I hid My face and was angry; / but he went on turning away / in the way of his own heart. | **17** Because of the iniquity of My people's gain I was angry, / and I struck them; / I hid My face and was angry; / but they went on turning away / in the way of their own heart. |
+| Isaiah 57:18 | **18** I have seen his ways, but I will heal him; / I will lead him and restore comfort to him / and to his mourners, | **18** I have seen their ways, but I will heal them; / I will lead them and restore comfort to them / and to those among them who mourn, |
+| Isaiah 57:19 | "and I will heal him." | "and I will heal them." |
+| Isaiah 57, note on v1 | - **v5 "you who burn with lust among the oaks"** — *ba-elim*, the *oaks* of 1:29, *the oaks that you desired*; the same letters are *elim*, "gods," and the Greek has *who call on idols under leafy trees*. "Who slaughter the children in the valleys" — the sacrifice of children that the law forbids, *You shall not hand over any of your children to Molech* (Leviticus 18:21). | - **v1 "taken away from the evil to come"** — the Hebrew has only *from the face of the evil*. It can say what the righteous man is spared, as the LORD promised Josiah that his eyes would *not see all the evil* (2 Kings 22:20), or what takes him: **taken away because of evil**, a death no one asks about. / - **v5 "you who burn with lust among the oaks"** — *ba-elim*, the *oaks* of 1:29, *the oaks that you desired*; the same letters are *elim*, "gods," and the Greek has *who call on idols under leafy trees*. "Who slaughter the children in the valleys" — the sacrifice of children that the law forbids, *You shall not hand over any of your children to Molech* (Leviticus 18:21). |
+| Isaiah 57, note on v15 | - **v9 "You journeyed to Molech with oil"** — the letters are *mlk*. The Hebrew vowels read them *la-melekh*, "to the king"; the same letters spell *Molekh*, the god of child sacrifice (*You shall not hand over any of your children to Molech*, Leviticus 18:21), and the text reads them so: the children slaughtered in v5, and the envoys sent *down even to Sheol* in the next line. The Greek has no king or god here. | - **v9 "You journeyed to Molech with oil"** — the letters are *mlk*. The Hebrew vowels read them *la-melekh*, "to the king"; the same letters spell *Molekh*, the god of child sacrifice (*You shall not hand over any of your children to Molech*, Leviticus 18:21), and the text reads them so: the children slaughtered in v5, and the envoys sent *down even to Sheol* in the next line. The Greek has no king or god here. / - **v15 "high and lifted up… the one who is crushed"** — *high and lifted up* is the LORD on His throne (6:1). *Crushed* is the word of the servant, *he was crushed for our iniquities* (53:5). The One on the throne says that He lives with the crushed. |
+
+**Choices for you:** none new.
+
 ## Spot-check loop, Isaiah 7 (Bible 2, 9:32 AM CST, 2026-12-27)
 
 **Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. V2 did not say whose heart, and v24 kept the Hebrew word order.

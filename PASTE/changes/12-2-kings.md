@@ -2,6 +2,17 @@
 
 Changes to chapters already rendered, newest at the top. Format: CLAUDE.md, section 5.
 
+## Spot-check loop, 2 Kings 16 and 21 (Bible 2, 9:34 AM CST, 2026-12-27)
+
+**Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. *Detestable things* is the fixed term for the plural of *to'evah* (spec, 2026-09-23).
+
+| Where | Before | After |
+|---|---|---|
+| 2 Kings 16:3 | **3** He walked in the way of the kings of Israel. He even made his son pass through the fire, according to the detestable practices of the nations whom the LORD had driven out before the sons of Israel. | **3** He walked in the way of the kings of Israel. He even made his son pass through the fire, according to the detestable things of the nations whom the LORD had driven out before the sons of Israel. |
+| 2 Kings 21:2 | **2** He did what was evil in the eyes of the LORD, according to the detestable practices of the nations whom the LORD had driven out before the sons of Israel. | **2** He did what was evil in the eyes of the LORD, according to the detestable things of the nations whom the LORD had driven out before the sons of Israel. |
+
+**Choices for you:** none new.
+
 ## Spot-check loop, 2 Kings (Bible 2, 8:57 AM CST, 2026-12-27)
 
 **Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. The Hebrew has the Law's own words (*matsevot*, *asherim*), which are *standing stones* and *sacred poles* in Exodus 34:13, Deuteronomy 7:5 and 12:3. With one wording the reader sees the kings breaking the command, and Hezekiah and Josiah carrying it out. *Asherah* stays where the goddess or her image is meant.
