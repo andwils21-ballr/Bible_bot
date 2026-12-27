@@ -2,6 +2,16 @@
 
 Changes to chapters already rendered, newest at the top. Format: CLAUDE.md, section 5.
 
+## Spot-check loop, Micah (Bible 2, 8:57 AM CST, 2026-12-27)
+
+**Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. The name is spelled one way.
+
+| Where | Before | After |
+|---|---|---|
+| Micah 4, note on v8 | *Migdal Eder*, **Tower | *Migdal-eder*, **Tower |
+
+**Choices for you:** none new.
+
 ## Spot-check loop, Micah 5 (Bible 2, 8:56 AM CST, 2026-12-27)
 
 **Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. The echo in Ephesians matters more than the trench.

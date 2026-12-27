@@ -2,6 +2,18 @@
 
 Changes to chapters already rendered, newest at the top. Format: CLAUDE.md, section 5.
 
+## Spot-check loop, 1 Kings (Bible 2, 8:57 AM CST, 2026-12-27)
+
+**Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. The Hebrew has the Law's own words (*matsevot*, *asherim*), which are *standing stones* and *sacred poles* in Exodus 34:13, Deuteronomy 7:5 and 12:3. With one wording the reader sees the kings breaking the command, and Hezekiah and Josiah carrying it out. *Asherah* stays where the goddess or her image is meant.
+
+| Where | Before | After |
+|---|---|---|
+| 1 Kings 14:15 | **15** The LORD will strike Israel, as a reed is shaken in the water, and root up Israel out of this good land that He gave to their fathers, and scatter them beyond the River, because they have made their Asherim, provoking the LORD to anger. | **15** The LORD will strike Israel, as a reed is shaken in the water, and root up Israel out of this good land that He gave to their fathers, and scatter them beyond the River, because they have made their sacred poles, provoking the LORD to anger. |
+| 1 Kings 14:23 | **23** For they also built for themselves high places, pillars and Asherim on every high hill and under every leafy tree. | **23** For they also built for themselves high places, standing stones and sacred poles on every high hill and under every leafy tree. |
+| 1 Kings 14, note on vv15 and 23 | - **v14 "this day — and what? even now"** — *zeh ha-yom u-meh gam attah*, a broken phrase whose sense is uncertain. The Greek has no text here to compare. | - **v14 "this day — and what? even now"** — *zeh ha-yom u-meh gam attah*, a broken phrase whose sense is uncertain. The Greek has no text here to compare. / - **vv15, 23 "standing stones and sacred poles"** — *matsevot* and *asherim*, wooden objects named for the goddess Asherah: the two things Israel was told to shatter and cut down when it entered the land (Deuteronomy 7:5). |
+
+**Choices for you:** none new.
+
 ## Spot-check loop, 1 Kings 19 (Bible 2, 12:49 PM CST, 2026-12-26)
 
 **Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. *I, even I only* is old English; Paul's quotation has *I alone am left* (Romans 11:3). *Boiled with the oxen's gear* did not say that the gear was the firewood.

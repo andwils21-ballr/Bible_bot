@@ -2,6 +2,21 @@
 
 Changes to chapters already rendered, newest at the top. Format: CLAUDE.md, section 5.
 
+## Spot-check loop, 2 Kings (Bible 2, 8:57 AM CST, 2026-12-27)
+
+**Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. The Hebrew has the Law's own words (*matsevot*, *asherim*), which are *standing stones* and *sacred poles* in Exodus 34:13, Deuteronomy 7:5 and 12:3. With one wording the reader sees the kings breaking the command, and Hezekiah and Josiah carrying it out. *Asherah* stays where the goddess or her image is meant.
+
+| Where | Before | After |
+|---|---|---|
+| 2 Kings 3:2 | **2** He did what was evil in the eyes of the LORD, though not like his father and his mother, for he removed the pillar of Baal that his father had made. | **2** He did what was evil in the eyes of the LORD, though not like his father and his mother, for he removed the standing stone of Baal that his father had made. |
+| 2 Kings 10:26 | **26** They brought out the pillars of the house of Baal and burned them. | **26** They brought out the standing stones of the house of Baal and burned them. |
+| 2 Kings 10:27 | **27** They broke down the pillar of Baal, and broke down the house of Baal, and made it a latrine to this day. | **27** They broke down the standing stone of Baal, and broke down the house of Baal, and made it a latrine to this day. |
+| 2 Kings 17:10 | **10** They set up for themselves pillars and Asherim on every high hill and under every leafy tree, | **10** They set up for themselves standing stones and sacred poles on every high hill and under every leafy tree, |
+| 2 Kings 18:4 | **4** He removed the high places, broke the pillars and cut down the Asherah. He broke in pieces the bronze serpent that Moses had made, for until those days the sons of Israel had been burning incense to it; it was called Nehushtan. | **4** He removed the high places, broke the standing stones and cut down the sacred pole. He broke in pieces the bronze serpent that Moses had made, for until those days the sons of Israel had been burning incense to it; it was called Nehushtan. |
+| 2 Kings 23:14 | **14** He broke the pillars in pieces, cut down the Asherim and filled their places with human bones. | **14** He broke the standing stones in pieces, cut down the sacred poles and filled their places with human bones. |
+
+**Choices for you:** none new.
+
 ## Spot-check loop, 2 Kings 7 (Bible 2, 12:55 PM CST, 2026-12-26)
 
 **Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. *He* in v2 is Elisha. *Arubbot* is *lattices* in Genesis 7:11, 8:2 and Isaiah 24:18, and Malachi 3:10 had *windows*, which hid the link with the flood. The note at 6:32–33 left out what 7:17 says.

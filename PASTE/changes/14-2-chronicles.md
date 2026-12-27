@@ -2,6 +2,23 @@
 
 Changes to chapters already rendered, newest at the top. Format: CLAUDE.md, section 5.
 
+## Spot-check loop, 2 Chronicles (Bible 2, 8:57 AM CST, 2026-12-27)
+
+**Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. The Hebrew has the Law's own words (*matsevot*, *asherim*), which are *standing stones* and *sacred poles* in Exodus 34:13, Deuteronomy 7:5 and 12:3. With one wording the reader sees the kings breaking the command, and Hezekiah and Josiah carrying it out. *Asherah* stays where the goddess or her image is meant.
+
+| Where | Before | After |
+|---|---|---|
+| 2 Chronicles 14:3 | **3** He removed the foreign altars and the high places, broke down the pillars and cut down the Asherim. | **3** He removed the foreign altars and the high places, broke down the standing stones and cut down the sacred poles. |
+| 2 Chronicles 17:6 | **6** His heart was lifted up in the ways of the LORD, and he again removed the high places and the Asherim from Judah. | **6** His heart was lifted up in the ways of the LORD, and he again removed the high places and the sacred poles from Judah. |
+| 2 Chronicles 24:18 | **18** They forsook the house of the LORD, the God of their fathers, and served the Asherim and the idols. Wrath came on Judah and Jerusalem for this guilt of theirs. | **18** They forsook the house of the LORD, the God of their fathers, and served the sacred poles and the idols. Wrath came on Judah and Jerusalem for this guilt of theirs. |
+| 2 Chronicles 31:1 | **1** When all this was finished, all Israel who were present went out to the cities of Judah and broke the pillars, cut down the Asherim, and tore down the high places and the altars throughout all Judah and Benjamin, and in Ephraim and Manasseh, until they had destroyed them all. Then all the sons of Israel returned, every man to his possession, to their cities. | **1** When all this was finished, all Israel who were present went out to the cities of Judah and broke the standing stones, cut down the sacred poles, and tore down the high places and the altars throughout all Judah and Benjamin, and in Ephraim and Manasseh, until they had destroyed them all. Then all the sons of Israel returned, every man to his possession, to their cities. |
+| 2 Chronicles 33:19 | **19** His prayer, and how God was moved by it, all his sin and his unfaithfulness, and the sites on which he built high places and set up the Asherim and the carved images before he humbled himself, are written in the records of Hozai. | **19** His prayer, and how God was moved by it, all his sin and his unfaithfulness, and the sites on which he built high places and set up the sacred poles and the carved images before he humbled himself, are written in the records of Hozai. |
+| 2 Chronicles 34:3 | **3** In the eighth year of his reign, while he was still a youth, he began to seek the God of David his father, and in the twelfth year he began to cleanse Judah and Jerusalem of the high places, the Asherim, the carved images and the cast images. | **3** In the eighth year of his reign, while he was still a youth, he began to seek the God of David his father, and in the twelfth year he began to cleanse Judah and Jerusalem of the high places, the sacred poles, the carved images and the cast images. |
+| 2 Chronicles 34:4 | **4** They tore down the altars of the Baals in his presence, and he cut down the incense altars that stood above them. He broke the Asherim, the carved images and the cast images, crushed them to dust and scattered it over the graves of those who had sacrificed to them. | **4** They tore down the altars of the Baals in his presence, and he cut down the incense altars that stood above them. He broke the sacred poles, the carved images and the cast images, crushed them to dust and scattered it over the graves of those who had sacrificed to them. |
+| 2 Chronicles 34:7 | **7** he tore down the altars, beat the Asherim and the carved images into dust, and cut down all the incense altars throughout all the land of Israel. Then he returned to Jerusalem. | **7** he tore down the altars, beat the sacred poles and the carved images into dust, and cut down all the incense altars throughout all the land of Israel. Then he returned to Jerusalem. |
+
+**Choices for you:** none new.
+
 ## Spot-check loop, 2 Chronicles 29 (Bible 2, 1:01 PM CST, 2026-12-26)
 
 **Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. *An object of horror, of astonishment and of hissing* is Bible English; Jeremiah 19:8 and 25:18 already have *a thing to be hissed at*. *All Israel* is the point of the chapter, which had no notes.

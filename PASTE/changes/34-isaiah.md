@@ -2,6 +2,17 @@
 
 Changes to chapters already rendered, newest at the top. Format: CLAUDE.md, section 5.
 
+## Spot-check loop, Isaiah (Bible 2, 8:57 AM CST, 2026-12-27)
+
+**Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. The Hebrew has the Law's own words (*matsevot*, *asherim*), which are *standing stones* and *sacred poles* in Exodus 34:13, Deuteronomy 7:5 and 12:3. With one wording the reader sees the kings breaking the command, and Hezekiah and Josiah carrying it out. *Asherah* stays where the goddess or her image is meant.
+
+| Where | Before | After |
+|---|---|---|
+| Isaiah 17:8 | the Asherim and the incense altars. | the sacred poles and the incense altars. |
+| Isaiah 27:9 | no Asherim or incense altars | no sacred poles or incense altars |
+
+**Choices for you:** none new.
+
 ## Spot-check loop, Isaiah 48 (Bible 2, 1:13 PM CST, 2026-12-26)
 
 **Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. A reader cannot tell who *him* is in v14.

@@ -2,6 +2,16 @@
 
 Changes to chapters already rendered, newest at the top. Format: CLAUDE.md, section 5.
 
+## Spot-check loop, Jeremiah (Bible 2, 8:57 AM CST, 2026-12-27)
+
+**Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. The Hebrew has the Law's own words (*matsevot*, *asherim*), which are *standing stones* and *sacred poles* in Exodus 34:13, Deuteronomy 7:5 and 12:3. With one wording the reader sees the kings breaking the command, and Hezekiah and Josiah carrying it out. *Asherah* stays where the goddess or her image is meant.
+
+| Where | Before | After |
+|---|---|---|
+| Jeremiah 17:2 | and their Asherim beside | and their sacred poles beside |
+
+**Choices for you:** none new.
+
 ## Spot-check loop, Jeremiah 6 (Bible 2, 12:47 PM CST, 2026-12-26)
 
 **Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. *My law, they have rejected it* follows the Hebrew order, not English. *Drawn up like a man for battle* makes a reader stop; the man is a fighting man, each one of them. 50:42 repeats the lines and changed with them.
