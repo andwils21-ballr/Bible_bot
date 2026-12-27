@@ -2,6 +2,17 @@
 
 Changes to chapters already rendered, newest at the top. Format: CLAUDE.md, section 5.
 
+## Spot-check loop, Hosea 5 (Bible 2, 9:14 AM CST, 2026-12-27)
+
+**Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. *Go after rule* does not read as English. V1 has two honest meanings.
+
+| Where | Before | After |
+|---|---|---|
+| Hosea 5:11 | because he was determined to go after rule. | because he was determined to go after a command. |
+| Hosea 5, notes on vv1 and 11 | - **v2 "They have gone deep in slaughter at Shittim"** — *ve-shachatah setim he'emiqu*, three words that are hard to put together. *Setim* can be the place Shittim, where Israel *began to whore with the daughters of Moab* and ate at *the sacrifices of their gods* (Numbers 25:1–2), set beside Mizpah and Tabor; or the word for those who *turn aside*, *rebels*. *Shachatah* is **slaughter**, the killing of animals for sacrifice. The Greek reads the line differently: *which those who hunt the prey have fixed*. | - **v1 "the judgment is for you"** — *mishpat* is both **judgment**, the sentence passed on them, and **justice**, the duty of those who rule: Micah asks the rulers, *Is it not for you to know justice?* (Micah 3:1). Both fit here. / - **v2 "They have gone deep in slaughter at Shittim"** — *ve-shachatah setim he'emiqu*, three words that are hard to put together. *Setim* can be the place Shittim, where Israel *began to whore with the daughters of Moab* and ate at *the sacrifices of their gods* (Numbers 25:1–2), set beside Mizpah and Tabor; or the word for those who *turn aside*, *rebels*. *Shachatah* is **slaughter**, the killing of animals for sacrifice. The Greek reads the line differently: *which those who hunt the prey have fixed*. / - **v11 "to go after a command"** — *tsav*, a rare word; the one in Isaiah's mocking *rule upon rule* (Isaiah 28:10). Hosea does not say whose command it is. The Greek has **worthless things**. |
+
+**Choices for you:** none new.
+
 ## Spot-check loop, Hosea 2 (Bible 2, 5:49 AM CST, 2026-12-26)
 
 **Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. The LORD is the husband speaking (v8, *it was I who gave her the grain*), so *My*. Prophecy has *in that day* (spec).

@@ -2,6 +2,18 @@
 
 Changes to chapters already rendered, newest at the top. Format: CLAUDE.md, section 5.
 
+## Spot-check loop, Matthew 10 (Bible 2, 9:14 AM CST, 2026-12-27)
+
+**Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. *The One* is God in both verses. The two notes are on a hard saying and on one word that English splits in two.
+
+| Where | Before | After |
+|---|---|---|
+| Matthew 10:28 | be afraid of the one who can destroy | be afraid of the One who can destroy |
+| Matthew 10:40 | receives the one who sent Me. | receives the One who sent Me. |
+| Matthew 10, notes on vv23, 28 and 39 | - **v25 "the master of the house Beelzebul"** — *oikodespotēs*, **master of the house**. *Baal* is **master**, and *zevul* is the word Solomon used for the temple, *an exalted house* (1 Kings 8:13). In Hebrew the insult says what Jesus has just called Himself. It also recalls *Baal-zebub, the god of Ekron* (2 Kings 1:2). | - **v23 "before the Son of Man comes"** — which coming is not said. It can be His coming after them on this same journey; the coming that *some standing here* will live to see (16:28); or His coming *on the clouds of heaven* (24:30), which would leave the mission to Israel open until the end. / - **v25 "the master of the house Beelzebul"** — *oikodespotēs*, **master of the house**. *Baal* is **master**, and *zevul* is the word Solomon used for the temple, *an exalted house* (1 Kings 8:13). In Hebrew the insult says what Jesus has just called Himself. It also recalls *Baal-zebub, the god of Ekron* (2 Kings 1:2). / - **vv28, 39 "cannot kill the soul… Whoever finds his life will lose it"** — one Greek word, *psychē*, is both **soul** and **life**, and *destroy* and *lose* are one word too. No one else can take it; only God can destroy it, and whoever holds on to it loses it himself. |
+
+**Choices for you:** none new.
+
 ## Spot-check loop, Matthew 22 (Bible 2, 12:42 PM CST, 2026-12-26)
 
 **Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. *Called* in v14 is the *invited* of the parable, and no note said so. The *nomikos* of 22:35 is *an expert in the Law*; in Luke the same word was *lawyer*, which today means an attorney.

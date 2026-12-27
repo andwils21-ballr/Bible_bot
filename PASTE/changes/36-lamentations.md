@@ -2,6 +2,17 @@
 
 Changes to chapters already rendered, newest at the top. Format: CLAUDE.md, section 5.
 
+## Spot-check loop, Lamentations 3 (Bible 2, 9:14 AM CST, 2026-12-27)
+
+**Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. V39 was hard to follow. V20 has a second honest reading that changes where the hope comes from.
+
+| Where | Before | After |
+|---|---|---|
+| Lamentations 3:39 | a man, about his sins? | any man, because of his sins? |
+| Lamentations 3, note on v20 | - **v22 "It is the LORD's loyal love that we are not finished"** — *ki lo tamnu*, "that we are not finished," as the Hebrew is pointed; the same letters read *tammu* would make it *The LORD's loyal love does not cease*, matching the next line, *His compassions do not fail*. | - **v20 "My soul surely remembers"** — the same Hebrew can be spoken to God, who has just been asked to *remember my affliction*: **You will surely remember**, though my soul is bowed down. Read that way, it is what gives him hope in v21. / - **v22 "It is the LORD's loyal love that we are not finished"** — *ki lo tamnu*, "that we are not finished," as the Hebrew is pointed; the same letters read *tammu* would make it *The LORD's loyal love does not cease*, matching the next line, *His compassions do not fail*. |
+
+**Choices for you:** none new.
+
 ## Spot-check loop, Lamentations 5 (Bible 2, 5:14 AM CST, 2026-12-26)
 
 **Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. V5 had a *yoke* that neither the Hebrew nor the Greek has: *on our necks we are pursued*. 1:15 and 4:13 had *in my midst*, *in her midst*. *Eikhah* was explained twice in chapter 1.
