@@ -2,6 +2,18 @@
 
 Changes to chapters already rendered, newest at the top. Format: CLAUDE.md, section 5.
 
+## Spot-check loop, Lamentations 3 and 4 (Bible 2, 9:38 AM CST, 2026-12-27)
+
+**Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. V6 has a second honest reading, and the Greek of v20 is echoed in Luke. The Lord takes a capital in the chapter 3 note.
+
+| Where | Before | After |
+|---|---|---|
+| Lamentations 4, note on vv6 and 22 | - **v7 "Her consecrated ones were purer than snow"** — *nezireha*, "her ones set apart": the word of the Nazirite's vow, and of Joseph, *the one set apart from his brothers* (Genesis 49:26). It can mean her princes or her Nazirites; the Greek has *her Nazirites*. | - **vv6, 22 "The iniquity of the daughter of my people… Your iniquity is ended"** — *avon* is both **iniquity** and the **punishment** for it, as in Cain's cry, *My guilt is greater than I can carry* (Genesis 4:13). So v6 can also say that Jerusalem's **punishment** is greater than Sodom's: Sodom was gone in a moment, and Jerusalem starved. / - **v7 "Her consecrated ones were purer than snow"** — *nezireha*, "her ones set apart": the word of the Nazirite's vow, and of Joseph, *the one set apart from his brothers* (Genesis 49:26). It can mean her princes or her Nazirites; the Greek has *her Nazirites*. |
+| Lamentations 4, note on v20 | was the hope that went with him. | was the hope that went with him. *Mashiach*, **anointed**, is the word *Messiah*, and the Greek has *christos Kyrios*, the two words the angel says over Bethlehem (Luke 2:11). |
+| Lamentations 3, note on v36 | (he does not look on it with favor) | (He does not look on it with favor) |
+
+**Choices for you:** none new.
+
 ## Spot-check loop, Lamentations 3 (Bible 2, 9:14 AM CST, 2026-12-27)
 
 **Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. V39 was hard to follow. V20 has a second honest reading that changes where the hope comes from.

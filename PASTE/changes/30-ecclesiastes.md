@@ -2,6 +2,17 @@
 
 Changes to chapters already rendered, newest at the top. Format: CLAUDE.md, section 5.
 
+## Spot-check loop, Ecclesiastes 7 (Bible 2, 9:38 AM CST, 2026-12-27)
+
+**Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. V18 was hard to follow. Vv26 and 28 will stop many readers, and the Hebrew has two honest readings.
+
+| Where | Before | After |
+|---|---|---|
+| Ecclesiastes 7:18 | **18** It is good that you take hold of this, and from that also do not withhold your hand, for | **18** It is good to take hold of the one and not to let go of the other, for |
+| Ecclesiastes 7, note on vv26 and 28 | - **v27 "says the Preacher"** — the verb is feminine only here. *Qohelet* is a feminine form, a title for an office ("one who assembles"), elsewhere used with masculine verbs. With the letters divided differently it reads "says the Preacher" with the article, as in 12:8. | - **vv26, 28 "the woman who is a snare… a woman among all these I have not found"** — the Hebrew can mean one kind of woman, as here, like the one in Proverbs 7, or all women: **woman, who is a snare**. The same Preacher says *Enjoy life with the wife whom you love* (9:9). In v28 he reports what he has not found, and v29 lays the blame on mankind, men and women alike. / - **v27 "says the Preacher"** — the verb is feminine only here. *Qohelet* is a feminine form, a title for an office ("one who assembles"), elsewhere used with masculine verbs. With the letters divided differently it reads "says the Preacher" with the article, as in 12:8. |
+
+**Choices for you:** none new.
+
 ## Spot-check loop, Ecclesiastes 8 (Bible 2, 8:56 AM CST, 2026-12-27)
 
 **Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. *As for me: keep* does not say who is doing what, *its masters* is the Hebrew idiom carried word for word, and v14 was hard to follow. The notes on vv3–4 and v10 give an echo and a second honest reading.

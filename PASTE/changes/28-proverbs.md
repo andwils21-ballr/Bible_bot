@@ -2,6 +2,19 @@
 
 Changes to chapters already rendered, newest at the top. Format: CLAUDE.md, section 5.
 
+## Spot-check loop, Proverbs 23 (Bible 2, 9:38 AM CST, 2026-12-27)
+
+**Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. The Hebrew is *bad of eye*, the opposite of the *generous eye* of 22:9, and it is *grudging eye* in Sirach 14:8. V7 is quoted everywhere for something it does not say, and v33 has a second honest reading.
+
+| Where | Before | After |
+|---|---|---|
+| Proverbs 23:6 | **6** Do not eat the bread of a stingy man; | **6** Do not eat the bread of a man with a grudging eye; |
+| Proverbs 23:29 | Who has complaining? | Who has complaints? |
+| Proverbs 23, note on v7 | - **v11 "their Redeemer is strong"** — *go'el*, the kinsman who defends a family's land and people (Leviticus 25:25; Ruth 4:4); here God Himself, as 22:23 says. | - **v7 "as he thinks within himself, so is he"** — the source of the saying *As a man thinks in his heart, so is he*. Here it is about one man, the grudging host: his mouth says *Eat and drink*, and he is counting the cost. / - **v11 "their Redeemer is strong"** — *go'el*, the kinsman who defends a family's land and people (Leviticus 25:25; Ruth 4:4); here God Himself, as 22:23 says. |
+| Proverbs 23, note on v33 | - **v26 "let your eyes observe my ways"** — the read form *titsornah*; the written form *tirtsenah*, "delight in my ways." | - **v26 "let your eyes observe my ways"** — the read form *titsornah*; the written form *tirtsenah*, "delight in my ways." / - **v33 "strange things"** — *zarot* can also be **strange women**, as in 22:14, and the Greek has *a strange woman*. The drinker sees what is not there, or his eyes go to the woman of vv27–28. |
+
+**Choices for you:** none new.
+
 ## Spot-check loop, Proverbs 7 (Bible 2, 9:20 AM CST, 2026-12-27)
 
 **Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. Most readers will not know that a peace offering means a feast at home.

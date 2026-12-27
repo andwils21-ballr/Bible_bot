@@ -2,6 +2,16 @@
 
 Changes to chapters already rendered, newest at the top. Format: CLAUDE.md, section 5.
 
+## Spot-check loop, Zechariah 1 (Bible 2, 9:38 AM CST, 2026-12-27)
+
+**Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. Two words carry the chapter, and neither had a note.
+
+| Where | Before | After |
+|---|---|---|
+| Zechariah 1, notes on vv3–6 and 16 | - **vv18–21 "four horns… four craftsmen… to throw down the horns of the nations"** — a horn is strength, as in *All the horns of the wicked I will cut off* (Psalm 75:10), and *He has raised the horn of your foes* (Lamentations 2:17); what the four stand for, the vision does not say. *Charashim*, **craftsmen**, are smiths and workers in wood and stone, as in *I have created the smith who blows the fire of coals* (Isaiah 54:16). *Le-hacharid*, **to terrify**, is the verb of *no one shall make them afraid* (Micah 4:4). In the Hebrew text vv18–21 are 2:1–4; the English numbering is followed, and the Greek follows it too. | - **vv3–6, 16 "Return to Me… and I will return to you… I have returned to Jerusalem"** — one Hebrew verb, *shuv*, is **turn back**, **return** and **repent**. The people are asked to make the turn their fathers put off, and in v16 God has already made His. / - **v16 "a measuring line will be stretched out over Jerusalem"** — the line once stretched over the city to tear it down (2 Kings 21:13; Lamentations 2:8) now marks it out for building. / - **vv18–21 "four horns… four craftsmen… to throw down the horns of the nations"** — a horn is strength, as in *All the horns of the wicked I will cut off* (Psalm 75:10), and *He has raised the horn of your foes* (Lamentations 2:17); what the four stand for, the vision does not say. *Charashim*, **craftsmen**, are smiths and workers in wood and stone, as in *I have created the smith who blows the fire of coals* (Isaiah 54:16). *Le-hacharid*, **to terrify**, is the verb of *no one shall make them afraid* (Micah 4:4). In the Hebrew text vv18–21 are 2:1–4; the English numbering is followed, and the Greek follows it too. |
+
+**Choices for you:** none new.
+
 ## Spot-check loop, Zechariah 9 (Bible 2, 6:24 PM CST, 2026-12-25)
 
 **Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. V7 did not say whose mouth. V1 and v17 have two honest readings. A bow is not *filled* with an arrow in English.
