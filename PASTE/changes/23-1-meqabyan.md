@@ -2,6 +2,22 @@
 
 Changes to chapters already rendered, newest at the top. Format: CLAUDE.md, section 5.
 
+## Spot-check loop, 1 Meqabyan 29 and 36 (Bible 2, 9:27 AM CST, 2026-12-27)
+
+**Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. 36:2 is something they do, not something done to them; vv3, 11 and 18 were hard to follow. In 29:12 the word is *plots*, as in the rest of the book. Two words were read against the printed Ge'ez with no note.
+
+| Where | Before | After |
+|---|---|---|
+| 1 Meqabyan 36:2 | **2** For you will be raised up to heaven, and you will go down to Sheol. | **2** For you raise yourselves up to heaven, and you will go down to Sheol. |
+| 1 Meqabyan 36:3 | "Do not boast; it is not fitting for you to bring reproach on God by reproaching Him." | "Do not boast, for it is not fitting for you to reproach God." |
+| 1 Meqabyan 36:11 | though I created you from where you were not. | though I created you when you were not. |
+| 1 Meqabyan 36:18 | refusing them in what was theirs, the carved images, while they dragged at him. | refusing them while they dragged him to their carved images. |
+| 1 Meqabyan 36, notes on vv17 and 39–42 | - **v43 "Abraham believed God, and because of this it was counted to him as righteousness"** — Genesis 15:6, quoted by Paul (Romans 4:3) and James (2:23). | - **v17 "when he struck down the kings"** — the printed Ge'ez has *nəgəśt*, **queen**; with other vowels it is *nagaśt*, **kings**, and it is kings that Abraham strikes down when he rescues Lot (Genesis 14:14–17). / - **vv39–42 "like the sand of the sea and like the stars of heaven"** — in Genesis both pictures are one blessing, a people past counting (Genesis 22:17). Here they are divided: the stars are the righteous, and the sand is the sinners. / - **v43 "Abraham believed God, and because of this it was counted to him as righteousness"** — Genesis 15:6, quoted by Paul (Romans 4:3) and James (2:23). |
+| 1 Meqabyan 29:12 | from the many trials his enemy brought on him, | from the many plots his enemy laid against him, |
+| 1 Meqabyan 29, note on v12 | - **v10 "Draw near to Me, and I will draw you near… Cleanse your hands, you sinners"** — *Draw near to God, and He will draw near to you. Cleanse your hands, you sinners, and purify your hearts, you double-minded* (James 4:8); *Return to Me, declares the LORD of hosts, and I will return to you* (Zechariah 1:3). | - **v10 "Draw near to Me, and I will draw you near… Cleanse your hands, you sinners"** — *Draw near to God, and He will draw near to you. Cleanse your hands, you sinners, and purify your hearts, you double-minded* (James 4:8); *Return to Me, declares the LORD of hosts, and I will return to you* (Zechariah 1:3). / - **v12 "plots his enemy laid"** — after *plots* the printed Ge'ez has *ḫaru*, a word not known, read here as *ḍaru*, **his enemy**. |
+
+**Choices for you:** none new.
+
 ## Spot-check loop, 1 Meqabyan 24 (Bible 2, 9:21 AM CST, 2026-12-27)
 
 **Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. Four words did not match the Ge'ez: *calf*, *hear of*, *the sick* (*zəlgusān*, people with sores) and *den*; *with their mouths* had been dropped. The guess in v13 had no note.

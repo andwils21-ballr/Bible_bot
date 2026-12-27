@@ -2,6 +2,16 @@
 
 Changes to chapters already rendered, newest at the top. Format: CLAUDE.md, section 5.
 
+## Spot-check loop, 2 Samuel 15 (Bible 2, 9:27 AM CST, 2026-12-27)
+
+**Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. A past habit with *ve-hayah*, which the spec renders *And it would come to pass*.
+
+| Where | Before | After |
+|---|---|---|
+| 2 Samuel 15:5 | **5** Whenever a man came up to pay homage to him, he would reach out, | **5** And it would come to pass, whenever a man came up to pay homage to him, that he would reach out, |
+
+**Choices for you:** none new.
+
 ## Spot-check loop, 2 Samuel 6 (Bible 2, 8:56 AM CST, 2026-12-27)
 
 **Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. v4 did not read as a sentence, and v10 named David twice.

@@ -2,6 +2,19 @@
 
 Changes to chapters already rendered, newest at the top. Format: CLAUDE.md, section 5.
 
+## Spot-check loop, 1 Samuel 16 (Bible 2, 9:27 AM CST, 2026-12-27)
+
+**Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. Samuel is named in v6. V23 is a past habit with *ve-hayah*, which the spec renders *And it would come to pass*. The v14 note is shorter, and v21 has a second honest reading.
+
+| Where | Before | After |
+|---|---|---|
+| 1 Samuel 16:6 | **6** When they came, he saw Eliab | **6** When they came, Samuel saw Eliab |
+| 1 Samuel 16:23 | **23** Whenever the spirit from God was on Saul, David would take | **23** And it would come to pass, whenever the spirit from God was on Saul, that David would take |
+| 1 Samuel 16, note on v14 | *Bi'atattu*, **terrified him**; the Greek has *choked him*. In v23 the Hebrew calls it only *the spirit of God*, and names it *the tormenting spirit* at the end of the verse; the Greek has *evil spirit* in both places. | (cut) |
+| 1 Samuel 16, note on v21 | - **v23 "the spirit… Saul would find relief"** — *ruach* and *ravach*. **Spirit** and **relief** are built on the same three letters; to find relief is to have room to breathe. When the *ruach* comes on Saul, the music gives him *ravach*. | - **v21 "Saul loved him greatly"** — the Hebrew has only *he loved him greatly*, and names no one. It can also be David who loved Saul. / - **v23 "the spirit… Saul would find relief"** — *ruach* and *ravach*. **Spirit** and **relief** are built on the same three letters; to find relief is to have room to breathe. When the *ruach* comes on Saul, the music gives him *ravach*. |
+
+**Choices for you:** none new.
+
 ## Spot-check loop, 1 Samuel 15 (Bible 2, 9:20 AM CST, 2026-12-27)
 
 **Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. *Insistence is wickedness and household gods* did not make sense, and vv7, 12 and 31 kept the Hebrew idiom.

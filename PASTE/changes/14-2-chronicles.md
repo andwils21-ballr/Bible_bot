@@ -2,6 +2,16 @@
 
 Changes to chapters already rendered, newest at the top. Format: CLAUDE.md, section 5.
 
+## Spot-check loop, 2 Chronicles 35 (Bible 2, 9:27 AM CST, 2026-12-27)
+
+**Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. Chronicles tells Josiah's death in the words of Ahab's.
+
+| Where | Before | After |
+|---|---|---|
+| 2 Chronicles 35, note on vv21–23 | - **v21 "God has told me to hurry. Stop opposing God, who is with me"** — words of a Pharaoh, and v22 calls them *the words of Neco from the mouth of God*. The book that says the LORD stirred the spirit of the Philistines and Arabs against Jehoram (21:16), and will say He stirred the spirit of Cyrus (36:22), here gives His word to the king of Egypt, and Josiah does not hear it. | - **v21 "God has told me to hurry. Stop opposing God, who is with me"** — words of a Pharaoh, and v22 calls them *the words of Neco from the mouth of God*. The book that says the LORD stirred the spirit of the Philistines and Arabs against Jehoram (21:16), and will say He stirred the spirit of Cyrus (36:22), here gives His word to the king of Egypt, and Josiah does not hear it. / - **vv22–23 "He disguised himself… I am badly wounded"** — Josiah dies as Ahab died. Ahab too was warned by the word of God, disguised himself for battle, was struck by an archer, and said *I am wounded* (18:29, 33). |
+
+**Choices for you:** none new.
+
 ## Spot-check loop, 2 Chronicles (Bible 2, 8:57 AM CST, 2026-12-27)
 
 **Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. The Hebrew has the Law's own words (*matsevot*, *asherim*), which are *standing stones* and *sacred poles* in Exodus 34:13, Deuteronomy 7:5 and 12:3. With one wording the reader sees the kings breaking the command, and Hezekiah and Josiah carrying it out. *Asherah* stays where the goddess or her image is meant.
