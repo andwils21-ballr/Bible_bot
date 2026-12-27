@@ -2,6 +2,16 @@
 
 Changes to chapters already rendered, newest at the top. Format: CLAUDE.md, section 5.
 
+## Spot-check loop, 2 Meqabyan 9 (Bible 2, 9:58 AM CST, 2026-12-27)
+
+**Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. The quote now matches Matthew 7:14.
+
+| Where | Before | After |
+|---|---|---|
+| 2 Meqabyan 9, note on vv22–23 | How narrow is the gate and hard the road | narrow is the gate and hard the road |
+
+**Choices for you:** none new.
+
 ## Spot-check loop, 2 Meqabyan 16 (Bible 2, 1:12 PM CST, 2026-12-26)
 
 **Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. Paul's seed is behind the chapter, used to a different point.

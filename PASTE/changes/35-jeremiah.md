@@ -2,6 +2,16 @@
 
 Changes to chapters already rendered, newest at the top. Format: CLAUDE.md, section 5.
 
+## Spot-check loop, Jeremiah 31 (Bible 2, 9:58 AM CST, 2026-12-27)
+
+**Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. The fact matters to the whole Bible.
+
+| Where | Before | After |
+|---|---|---|
+| Jeremiah 31, note on vv31–34 | the new one is written there. | the new one is written there. This is the only place where the Hebrew Bible says *new covenant*. |
+
+**Choices for you:** none new.
+
 ## Spot-check loop, Jeremiah 31 (Bible 2, 9:49 AM CST, 2026-12-27)
 
 **Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. The Kidron is the *Kidron Valley* everywhere else, for the same Hebrew.

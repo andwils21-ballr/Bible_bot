@@ -2,6 +2,16 @@
 
 Changes to chapters already rendered, newest at the top. Format: CLAUDE.md, section 5.
 
+## Spot-check loop, 2 Covenant 35 (Bible 2, 9:58 AM CST, 2026-12-27)
+
+**Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. The quote now matches Matthew 7:14.
+
+| Where | Before | After |
+|---|---|---|
+| 2 Covenant 35, note on v3 | and few are those who find it!* | and few are those who find it* |
+
+**Choices for you:** none new.
+
 ## Spot-check loop, 2 Covenant 35 (Bible 2, 9:56 AM CST, 2026-12-27)
 
 **Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. The Greek the project holds has *for* (*hoti*), not *how*.

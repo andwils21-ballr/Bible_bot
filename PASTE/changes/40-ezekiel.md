@@ -2,6 +2,16 @@
 
 Changes to chapters already rendered, newest at the top. Format: CLAUDE.md, section 5.
 
+## Spot-check loop, Ezekiel 31 (Bible 2, 9:58 AM CST, 2026-12-27)
+
+**Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. V11 follows the Greek with no witness named.
+
+| Where | Before | After |
+|---|---|---|
+| Ezekiel 31, note on v11 | - **v10 "Because you were so tall… and it set its crown"** — the Hebrew moves from *you* to *it* inside one sentence. The tree is Assyria; the one being spoken to is Pharaoh. | - **v10 "Because you were so tall… and it set its crown"** — the Hebrew moves from *you* to *it* inside one sentence. The tree is Assyria; the one being spoken to is Pharaoh. / - **v11 "I gave it… I drove it out"** — *I gave it* follows the Greek; the Hebrew as pointed can be **I will give it**. *I drove it out* is the verb of Genesis 3:24, where God drives the human out of Eden: the tree that all Eden envied (v9) loses its garden. |
+
+**Choices for you:** none new.
+
 ## Spot-check loop, Ezekiel 21 (Bible 2, 9:46 AM CST, 2026-12-27)
 
 **Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. *Terafim* is *household gods* everywhere else.

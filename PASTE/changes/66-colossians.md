@@ -2,6 +2,16 @@
 
 Changes to chapters already rendered, newest at the top. Format: CLAUDE.md, section 5.
 
+## Spot-check loop, Colossians 3 (Bible 2, 9:58 AM CST, 2026-12-27)
+
+**Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. The Greek word is from the games, and the picture explains the verse.
+
+| Where | Before | After |
+|---|---|---|
+| Colossians 3, note on v15 | - **v10 "renewed in knowledge after the image of its Creator"** — *kat' eikona tou ktisantos*, the words of the first making, *Let us make humankind in our image*, *kat' eikona* in the Greek (Genesis 1:26). The new self is the human being made again as God first made him, and in 1:15 Christ is *the image of the invisible God*. | - **v10 "renewed in knowledge after the image of its Creator"** — *kat' eikona tou ktisantos*, the words of the first making, *Let us make humankind in our image*, *kat' eikona* in the Greek (Genesis 1:26). The new self is the human being made again as God first made him, and in 1:15 Christ is *the image of the invisible God*. / - **v15 "Let the peace of Christ rule"** — *brabeuetō*, **be the umpire**, the one who judges a contest. Paul has just used its opposite, *Let no one disqualify you* (2:18). When there is a complaint (v13), the peace of Christ decides it. |
+
+**Choices for you:** none new.
+
 ## Spot-check loop, Colossians 2 (Bible 2, 1:07 PM CST, 2026-12-26)
 
 **Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. *In it* had nothing to point to. V23 has a second honest reading.
