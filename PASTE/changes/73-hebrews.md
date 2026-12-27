@@ -2,6 +2,16 @@
 
 Changes to chapters already rendered, newest at the top. Format: CLAUDE.md, section 5.
 
+## Spot-check loop, Hebrews 12 (Bible 2, 9:02 AM CST, 2026-12-27)
+
+**Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. Both lines have a second honest reading that matters to the letter: whether Esau sought repentance, and whether we give thanks or hold on to grace.
+
+| Where | Before | After |
+|---|---|---|
+| Hebrews 12, notes on vv17 and 28 | - **v24 "the sprinkled blood that speaks better than Abel"** — Abel *still speaks* (11:4), and in Genesis it is his blood that speaks: *The voice of your brother's bloods is crying out to Me from the ground* (Genesis 4:10). Abel's blood cried out, and a curse followed (Genesis 4:11); the sprinkled blood is the blood of the covenant, which cleanses the conscience (9:14, 20; 10:22). | - **v17 "though he sought it with tears"** — *it* can be **the blessing**, which Esau wept for (*Bless me — me also, my father!*, Genesis 27:38), or **repentance**, a change he could no longer find. The Greek word fits both. / - **v24 "the sprinkled blood that speaks better than Abel"** — Abel *still speaks* (11:4), and in Genesis it is his blood that speaks: *The voice of your brother's bloods is crying out to Me from the ground* (Genesis 4:10). Abel's blood cried out, and a curse followed (Genesis 4:11); the sprinkled blood is the blood of the covenant, which cleanses the conscience (9:14, 20; 10:22). / - **v28 "let us be grateful"** — *echōmen charin*, the usual Greek for giving thanks. Word for word it is **let us have grace**, and *charis* is the *grace of God* of v15: **let us hold on to grace**, and through it serve God. |
+
+**Choices for you:** none new.
+
 ## Spot-check loop, Hebrews 9 (Bible 2, 6:31 AM CST, 2026-12-26)
 
 **Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. V14 has two honest readings.

@@ -2,6 +2,20 @@
 
 Changes to chapters already rendered, filed under the book the request started in (a word decision can reach into other books; its table lists every verse). Newest at the top. Each entry: the request, the options, and a `Where | Before | After` table.
 
+## Spot-check loop, Acts 8 and 9 (Bible 2, 9:02 AM CST, 2026-12-27)
+
+**Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. Vv27–28 did not say who *he* was, and v36 was stiff. The two accounts of the voice seem to disagree, and the Greek explains it. A sentence in the chapter 8 note was garbled.
+
+| Where | Before | After |
+|---|---|---|
+| Acts 9:27 | told them how on the road he had seen the Lord, | told them how on the road Saul had seen the Lord, |
+| Acts 9:28 | **28** So he was with them, | **28** So Saul was with them, |
+| Acts 9:36 | named Tabitha, which translated means Dorcas. | named Tabitha, whose name in Greek is Dorcas. |
+| Acts 9, note on v7 | - **vv10–16 "Here I am, Lord… the street called Straight… a chosen instrument of Mine… how much he must suffer"** — *Idou egō*, **Here I am**, Samuel's answer, *Here I am* (1 Samuel 3:4). *Skeuos eklogēs*, **a chosen instrument**, word for word **a vessel of choosing**. *Before the nations and kings*: the servant is called *from the womb… a light for the nations* (Isaiah 49:1, 6), and Jeremiah *a prophet to the nations* (Jeremiah 1:5). | - **v7 "hearing the voice but seeing no one"** — when Paul tells the story himself, his companions *did not hear the voice of the One who was speaking to me* (22:9). *Akouō* is **hear** and also **understand** (*no one understands him*, 1 Corinthians 14:2), and *phōnē* is a **voice** or any **sound**: they heard a sound, and did not understand what was said. / - **vv10–16 "Here I am, Lord… the street called Straight… a chosen instrument of Mine… how much he must suffer"** — *Idou egō*, **Here I am**, Samuel's answer, *Here I am* (1 Samuel 3:4). *Skeuos eklogēs*, **a chosen instrument**, word for word **a vessel of choosing**. *Before the nations and kings*: the servant is called *from the womb… a light for the nations* (Isaiah 49:1, 6), and Jeremiah *a prophet to the nations* (Jeremiah 1:5). |
+| Acts 8, note on vv26–28 | Another *Ebed-melech the Cushite, a eunuch who was in the king's house* saved Jeremiah (Jeremiah 38:7), *ho Aithiops* in the Greek. | Another Ethiopian eunuch saved Jeremiah: *Ebed-melech the Cushite, a eunuch who was in the king's house* (Jeremiah 38:7), *ho Aithiops* in the Greek. |
+
+**Choices for you:** none new.
+
 ## Spot-check loop, Acts 7 (Bible 2, 12:49 PM CST, 2026-12-26)
 
 **Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. *Paroikos* is *guest* in Ephesians 2:19 and 1 Peter 2:11, and in the Genesis 15:13 that v6 quotes. The Greek used here has no *your* in v43. The shape of Stephen's speech is its argument, and no note said so.

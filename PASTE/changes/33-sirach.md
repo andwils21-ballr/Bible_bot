@@ -2,6 +2,19 @@
 
 Changes to chapters already rendered, newest at the top. Format: CLAUDE.md, section 5.
 
+## Spot-check loop, Sirach 38 (Bible 2, 9:02 AM CST, 2026-12-27)
+
+**Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. *Against the heart* and *the opportunity of leisure* were the Greek word for word. *The glaze* was not what the edition prints (*charisma*, grace). Vv8 and 34 have a second honest reading.
+
+| Where | Before | After |
+|---|---|---|
+| Sirach 38:19 | a poor man's life is against the heart. | a poor man's life weighs on the heart. |
+| Sirach 38:24 | comes through the opportunity of leisure, | comes when there is time and leisure, |
+| Sirach 38:30 | he sets his heart on finishing the glaze, | he sets his heart on perfecting its grace, |
+| Sirach 38, notes on vv8 and 34 | - **v15 "may he fall into the hands of the physician"** — *empesoi*, a wish: either sickness is the sinner's due, or the sinner too must be sent to the physician. The Greek leaves both. | - **v8 "His works will never come to an end"** — the Greek does not say whose works. They can be the perfumer's, or, as here, the Lord's: healing is His creation still going on. / - **v15 "may he fall into the hands of the physician"** — *empesoi*, a wish: either sickness is the sinner's due, or the sinner too must be sent to the physician. The Greek leaves both. / - **v34 "their prayer is in the work of their craft"** — the farmer, the smith and the potter do not sit with the judges, but they hold the world up. Their prayer can be **about** their work, or their work can itself be the prayer. |
+
+**Choices for you:** none new.
+
 ## Spot-check loop, Sirach 7 (Bible 2, 1:01 PM CST, 2026-12-26)
 
 **Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. *Plow a lie* hides a Hebrew play on words.

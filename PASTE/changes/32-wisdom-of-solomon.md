@@ -2,6 +2,18 @@
 
 Changes to chapters already rendered, newest at the top. Format: CLAUDE.md, section 5.
 
+## Spot-check loop, Wisdom of Solomon 17 (Bible 2, 9:02 AM CST, 2026-12-27)
+
+**Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. The English numbering ends v17 with the chain of darkness, and v21 was turned around.
+
+| Where | Before | After |
+|---|---|---|
+| Wisdom of Solomon 17:17–18 | the inescapable fate; / **18** for with one chain of darkness they were all bound. / Whether | the inescapable fate; / for with one chain of darkness they were all bound. / **18** Whether |
+| Wisdom of Solomon 17:21 | but heavier than darkness were they to themselves. | but they were heavier to themselves than the darkness. |
+| Wisdom of Solomon 17, note on v14 | - **vv1–21** — the ninth plague, the darkness over Egypt (Exodus 10:21–23), told from inside the darkness. From here to the end the book sets the plagues and the Exodus side by side, each punishment of Egypt matched by a mercy to Israel. | - **vv1–21** — the ninth plague, the darkness over Egypt (Exodus 10:21–23), told from inside the darkness. From here to the end the book sets the plagues and the Exodus side by side, each punishment of Egypt matched by a mercy to Israel. / - **v14 "truly powerless… powerless Hades"** — *adynatos* is **powerless** or **impossible**, here a night nothing could be done against. Read as **powerless**, it is the point of the chapter: the darkness had no strength of its own, and the terror came from inside them (vv11–13, 21). |
+
+**Choices for you:** none new.
+
 ## Spot-check loop, Wisdom of Solomon 9 (Bible 2, 12:30 PM CST, 2026-12-26)
 
 **Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. Paul uses the picture of v15, and no note said so.
