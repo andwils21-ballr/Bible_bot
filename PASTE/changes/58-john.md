@@ -2,6 +2,18 @@
 
 Changes to chapters already rendered, newest at the top. Format: CLAUDE.md, section 5.
 
+## Spot-check loop, John 11 (Bible 2, 9:27 AM CST, 2026-12-27)
+
+**Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. V6 did not say who was ill. V16 and vv33 and 38 have a second honest reading, and the second changes how the scene feels.
+
+| Where | Before | After |
+|---|---|---|
+| John 11:6 | **6** So when He heard that he was ill, He stayed | **6** So when He heard that Lazarus was ill, He stayed |
+| John 11, note on v16 | - **vv20–27 "Your brother will rise again… on the last day… I am the resurrection and the life… the Messiah, the Son of God, who is coming into the world"** — Martha holds the hope of Daniel, *Many of those who sleep in the dust of the earth will awake* (Daniel 12:2), and Isaiah, *Your dead will live; my dead ones will rise* (Isaiah 26:19). *Egō eimi hē anastasis kai hē zōē*, the fifth *I am* with a name (6:35; 8:12; 10:7, 11). Her confession is the one the book is written for (20:31). | - **v16 "that we may die with Him"** — the Greek has no capital to say which *him*. It can be Jesus, whom the Jews were just now seeking to stone (v8), or Lazarus, the last one named (v15); then Thomas is speaking out of grief. / - **vv20–27 "Your brother will rise again… on the last day… I am the resurrection and the life… the Messiah, the Son of God, who is coming into the world"** — Martha holds the hope of Daniel, *Many of those who sleep in the dust of the earth will awake* (Daniel 12:2), and Isaiah, *Your dead will live; my dead ones will rise* (Isaiah 26:19). *Egō eimi hē anastasis kai hē zōē*, the fifth *I am* with a name (6:35; 8:12; 10:7, 11). Her confession is the one the book is written for (20:31). |
+| John 11, note on vv28–38 | - **vv28–37 "deeply moved in spirit and greatly troubled… Jesus wept… See how He loved him!"** — *enebrimēsato*, **was deeply moved**, a word of strong feeling, the verb of Mark 1:43, *He sternly warned him*; *etaraxen heauton*, **was greatly troubled**, word for word **troubled Himself**. *Edakrysen*, **wept**, shed tears, a different word from the loud *klaiousan*, **weeping**, of Mary and the Jews (v33). *Ephilei*, **loved**, as v3. | - **vv33, 38 "He was deeply moved in spirit and greatly troubled"** — *enebrimēsato*. In the other Gospels this verb is always stern: Jesus *sternly warned* the men He healed (Matthew 9:30; Mark 1:43), and some at the table *scolded* the woman with the perfume (Mark 14:5). So it can be **He was stirred to anger in His spirit**, standing among the mourners in front of a tomb. John does not say at what. *Etaraxen heauton*, **was greatly troubled**, is word for word **troubled Himself**. |
+
+**Choices for you:** none new.
+
 ## Spot-check loop, John 13 and 14 (Bible 2, 9:15 AM CST, 2026-12-27)
 
 **Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. In vv25–30 *he* and *him* move between two disciples and Jesus. V23 answers 1:18, and a note in chapter 14 had its italics one word late.

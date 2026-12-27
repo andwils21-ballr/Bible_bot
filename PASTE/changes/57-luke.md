@@ -2,6 +2,17 @@
 
 Changes to chapters already rendered, newest at the top. Format: CLAUDE.md, section 5.
 
+## Spot-check loop, Luke 6 (Bible 2, 9:27 AM CST, 2026-12-27)
+
+**Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. V10 did not say who *him* is. V35 has a second honest reading.
+
+| Where | Before | After |
+|---|---|---|
+| Luke 6:10 | Looking around at them all, He said to him, "Stretch out your hand." | Looking around at them all, He said to the man, "Stretch out your hand." |
+| Luke 6, note on v35 | - **vv20–26 "Blessed are you who are poor… But woe to you who are rich"** — four blessings and four woes, spoken to *you*. Matthew has *the poor in spirit*, *those who hunger and thirst for righteousness* (Matthew 5:3, 6); Luke has *the poor*, *who are hungry now*. *Skirtēsate*, **leap for joy**, the word of the baby in Elizabeth's womb (1:41). *Apechete tēn paraklēsin hymōn*, **you have received your comfort**: paid in full, the word of a receipt; *paraklēsis* is the *consolation* Simeon waited for (2:25). | - **vv20–26 "Blessed are you who are poor… But woe to you who are rich"** — four blessings and four woes, spoken to *you*. Matthew has *the poor in spirit*, *those who hunger and thirst for righteousness* (Matthew 5:3, 6); Luke has *the poor*, *who are hungry now*. *Skirtēsate*, **leap for joy**, the word of the baby in Elizabeth's womb (1:41). *Apechete tēn paraklēsin hymōn*, **you have received your comfort**: paid in full, the word of a receipt; *paraklēsis* is the *consolation* Simeon waited for (2:25). / - **v35 "expecting nothing in return"** — *mēden apelpizontes*. In the Greek of Sirach the verb is **to give up hope**, *do not despair, for there is a way back* (Sirach 22:21). Read that way, the line is **lend, never despairing**: do not count the loan, or the borrower, as lost. The text follows v34, on lending *to those from whom you hope to receive*. |
+
+**Choices for you:** none new.
+
 ## Spot-check loop, Luke 7 (Bible 2, 9:21 AM CST, 2026-12-27)
 
 **Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. Two *who*s in a row in v2, and v43 did not say who speaks.

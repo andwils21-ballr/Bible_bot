@@ -2,6 +2,19 @@
 
 Changes to chapters already rendered, filed under the book the request started in (a word decision can reach into other books; its table lists every verse). Newest at the top. Each entry: the request, the options, and a `Where | Before | After` table.
 
+## Spot-check loop, Acts 4 and 5 (Bible 2, 9:27 AM CST, 2026-12-27)
+
+**Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. *Laid hands on* sounds like a blessing, as it is in 6:6 and 8:17. 4:16 was tangled. V34 fulfills a promise of the Law.
+
+| Where | Before | After |
+|---|---|---|
+| Acts 4:3 | **3** They laid hands on them and put them in custody | **3** They seized Peter and John and put them in custody |
+| Acts 4:16 | For that a notable sign has been done through them is plain to all who live in Jerusalem, and we cannot deny it. | It is plain to all who live in Jerusalem that a notable sign has been done through them, and we cannot deny it. |
+| Acts 4, note on v34 | - **vv23–28 "Sovereign Lord, You who made the heaven and the earth and the sea… Why did the nations rage… against the Lord and against His Anointed"** — *Despota*, **Sovereign Lord**, the master of a house. *The Maker of heaven and earth, the sea and everything in them* (Psalm 146:6). The Psalm is Psalm 2:1–2 in the words of its Greek, *Why do the nations rage, and the peoples plot in vain? The kings of the earth take their stand*, where the Greek has *synēchthēsan*, **gathered together**, for the Hebrew's *take counsel together*. *Christou*, **Anointed**, and *echrisas*, **You anointed** (v27): *the LORD has anointed me* (Isaiah 61:1), as Jesus read it in Nazareth (Luke 4:18). Herod and Pilate stand together, as in Luke 23:12. | - **vv23–28 "Sovereign Lord, You who made the heaven and the earth and the sea… Why did the nations rage… against the Lord and against His Anointed"** — *Despota*, **Sovereign Lord**, the master of a house. *The Maker of heaven and earth, the sea and everything in them* (Psalm 146:6). The Psalm is Psalm 2:1–2 in the words of its Greek, *Why do the nations rage, and the peoples plot in vain? The kings of the earth take their stand*, where the Greek has *synēchthēsan*, **gathered together**, for the Hebrew's *take counsel together*. *Christou*, **Anointed**, and *echrisas*, **You anointed** (v27): *the LORD has anointed me* (Isaiah 61:1), as Jesus read it in Nazareth (Luke 4:18). Herod and Pilate stand together, as in Luke 23:12. / - **v34 "There was no needy person among them"** — *endeēs*, the word of the Greek of Deuteronomy, where the law that releases debts promises, *there will be no needy among you* (Deuteronomy 15:4). What the Law held out to Israel in the land has come about among those who believe. |
+| Acts 5:18 | **18** They laid hands on the apostles and put them | **18** They seized the apostles and put them |
+
+**Choices for you:** none new.
+
 ## Spot-check loop, Acts 27 (Bible 2, 9:15 AM CST, 2026-12-27)
 
 **Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. *Being saved was being taken* doubled up, and most readers will not know what the Fast is.

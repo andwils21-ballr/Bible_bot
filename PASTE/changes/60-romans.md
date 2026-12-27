@@ -2,6 +2,17 @@
 
 Changes to chapters already rendered, newest at the top. Format: CLAUDE.md, section 5.
 
+## Spot-check loop, Romans 5 (Bible 2, 9:27 AM CST, 2026-12-27)
+
+**Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. Two words the letter's argument turns on had no note.
+
+| Where | Before | After |
+|---|---|---|
+| Romans 5, note on vv2, 3 and 11 | - **v12 "because all sinned"** — *eph' hō pantes hēmarton*. In Paul's other letters *eph' hō* means **because** or **for which** (2 Corinthians 5:4; Philippians 3:12; 4:10). The grammar also allows **in whom**, with *hō* pointing back to *the one man*: all sinned in Adam. On the first reading each sins and dies; on the second all sinned in the one. The sentence itself breaks off at the dash and does not finish its *just as*; v18 takes it up again: *So then, as one trespass…* | - **vv2, 3, 11 "we boast"** — *kauchōmetha*; other English Bibles have *we rejoice*. It is the word Paul has been arguing with since chapter 2: *you… boast in God* (2:17); *Where, then, is boasting? It is shut out* (3:27). Now it comes back, with its ground moved from what we have done to what God has done. / - **v12 "because all sinned"** — *eph' hō pantes hēmarton*. In Paul's other letters *eph' hō* means **because** or **for which** (2 Corinthians 5:4; Philippians 3:12; 4:10). The grammar also allows **in whom**, with *hō* pointing back to *the one man*: all sinned in Adam. On the first reading each sins and dies; on the second all sinned in the one. The sentence itself breaks off at the dash and does not finish its *just as*; v18 takes it up again: *So then, as one trespass…* |
+| Romans 5, note on vv15–19 | - **vv12–14 "through one man… from Adam to Moses… a pattern of the one who was to come"** — Genesis 2–3 read across the whole race: one man, one command, and death after it (*on the day you eat from it, dying you shall die*, Genesis 2:17). *Typos*, **pattern**, is the word for the *mark of the nails* (John 20:25), an impression struck into something: Adam is the first impression of Christ, and the chapter shows it by a pairing of *one* and *all*, *trespass* and *gift*, *death* and *life*. | - **vv12–14 "through one man… from Adam to Moses… a pattern of the one who was to come"** — Genesis 2–3 read across the whole race: one man, one command, and death after it (*on the day you eat from it, dying you shall die*, Genesis 2:17). *Typos*, **pattern**, is the word for the *mark of the nails* (John 20:25), an impression struck into something: Adam is the first impression of Christ, and the chapter shows it by a pairing of *one* and *all*, *trespass* and *gift*, *death* and *life*. / - **vv15–19 "the many"** — not *many* as against *all*: v18 says *all people* of the same thing. It is Isaiah's word for those the servant suffers for, *My servant, will make the many righteous* (Isaiah 53:11). |
+
+**Choices for you:** none new.
+
 ## Spot-check loop, Romans 1 (Bible 2, 8:56 AM CST, 2026-12-27)
 
 **Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. One heart for many people stumbles in English. The echo of the golden calf opens up the passage.
