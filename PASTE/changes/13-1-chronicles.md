@@ -2,6 +2,17 @@
 
 Changes to chapters already rendered, newest at the top. Format: CLAUDE.md, section 5.
 
+## Spot-check loop, 1 Chronicles 28 (Bible 2, 9:56 AM CST, 2026-12-27)
+
+**Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. V19 had words in quotation marks with no one named as speaking.
+
+| Where | Before | After |
+|---|---|---|
+| 1 Chronicles 28:19 | **19** "All this is in writing from the hand of the LORD upon me. He made me | **19** "All this," David said, "is in writing from the hand of the LORD upon me. He made me |
+| 1 Chronicles 28, note on v18 | - **vv11–12, 19 "the pattern… in writing from the hand of the LORD upon me"** — *tavnit*, the word of Exodus 25:9 and 40, where Moses is shown *the pattern of the dwelling* on the mountain. Moses was shown the dwelling; David gives Solomon the house in writing. *That he had in his spirit*, *ba-ruach immo*, **in the spirit with him**: the Greek has *en pneumati autou*, **in his spirit**. Whether the spirit is David's own or the LORD's, v19 says where the pattern came from. | - **vv11–12, 19 "the pattern… in writing from the hand of the LORD upon me"** — *tavnit*, the word of Exodus 25:9 and 40, where Moses is shown *the pattern of the dwelling* on the mountain. Moses was shown the dwelling; David gives Solomon the house in writing. *That he had in his spirit*, *ba-ruach immo*, **in the spirit with him**: the Greek has *en pneumati autou*, **in his spirit**. Whether the spirit is David's own or the LORD's, v19 says where the pattern came from. / - **v18 "the chariot, the cherubim"** — the golden cherubim over the ark are a chariot, and the One who rides it is the LORD: *He rode on a cherub and flew* (Psalm 18:10). Sirach calls what Ezekiel saw *the chariot of the cherubim* (Sirach 49:8). |
+
+**Choices for you:** none new.
+
 ## Spot-check loop, 1 Chronicles 26 and 29 (Bible 2, 9:52 AM CST, 2026-12-27)
 
 **Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. 26:6 kept the Hebrew word order. The two names in 26:1 and 26:5 need a word, and in chapter 29 David's prayer echoes Genesis and has a second honest reading.

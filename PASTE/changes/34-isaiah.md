@@ -2,6 +2,16 @@
 
 Changes to chapters already rendered, newest at the top. Format: CLAUDE.md, section 5.
 
+## Spot-check loop, Isaiah 34 (Bible 2, 9:56 AM CST, 2026-12-27)
+
+**Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. Two echoes a reader would want: Sodom behind it, and Revelation after it.
+
+| Where | Before | After |
+|---|---|---|
+| Isaiah 34, note on vv9–10 | - **v11 "the line of the wild and the stones of the waste"** — *qav tohu ve-avnei vohu*, the *tohu va-vohu* of Genesis 1:2, *wild and waste*, split across a builder's tools: the measuring line (*qav*, 28:17) and the plumb stones are used to unmake. "The pelican" — *qa'at*, the bird of Leviticus 11:18. "The hedgehog" — *qippod*, as in 14:23. | - **vv9–10 "into sulfur… its smoke will go up forever"** — the end of Sodom told again: *the LORD rained upon Sodom and upon Gomorrah sulfur and fire*, and Abraham saw *the smoke of the land going up* (Genesis 19:24, 28). Revelation takes the line for those who worship the beast: *The smoke of their torment goes up forever and ever* (Revelation 14:11). / - **v11 "the line of the wild and the stones of the waste"** — *qav tohu ve-avnei vohu*, the *tohu va-vohu* of Genesis 1:2, *wild and waste*, split across a builder's tools: the measuring line (*qav*, 28:17) and the plumb stones are used to unmake. "The pelican" — *qa'at*, the bird of Leviticus 11:18. "The hedgehog" — *qippod*, as in 14:23. |
+
+**Choices for you:** none new.
+
 ## Spot-check loop, Isaiah 44 (Bible 2, 9:44 AM CST, 2026-12-27)
 
 **Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. V12 read as if the smith forged his own tool. *Formed* carries the chapter.

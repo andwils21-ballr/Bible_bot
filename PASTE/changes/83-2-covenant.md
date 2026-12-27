@@ -2,6 +2,16 @@
 
 Changes to chapters already rendered, newest at the top. Format: CLAUDE.md, section 5.
 
+## Spot-check loop, 2 Covenant 35 (Bible 2, 9:56 AM CST, 2026-12-27)
+
+**Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. The Greek the project holds has *for* (*hoti*), not *how*.
+
+| Where | Before | After |
+|---|---|---|
+| 2 Covenant 35, note on v3 | *How narrow is the gate and hard the road that leads to life | *narrow is the gate and hard the road that leads to life |
+
+**Choices for you:** none new.
+
 ## Old words, 2nd Book of the Covenant (Bible Main, 2026-12-24)
 
 **Request:** part of Andrew's request of 2026-12-24, that the text be easier to read and lose nothing. Every word in the canon was checked against how common it is in English today; these were the ones left over from older Bibles. *Hungered* is old.

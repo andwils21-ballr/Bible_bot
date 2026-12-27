@@ -2,6 +2,18 @@
 
 Changes to chapters already rendered, newest at the top. Format: CLAUDE.md, section 5.
 
+## Spot-check loop, Matthew 7 (Bible 2, 9:56 AM CST, 2026-12-27)
+
+**Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. The Greek the project holds has *for* (*hoti*), not *how*. Vv14 and 23 have an echo and a second honest reading.
+
+| Where | Before | After |
+|---|---|---|
+| Matthew 7:14 | **14** How narrow is the gate and hard the road | **14** For narrow is the gate and hard the road |
+| Matthew 7:14, the end of the verse | and few are those who find it! | and few are those who find it. |
+| Matthew 7, notes on vv14 and 23 | - **v28 "And it came to pass, when Jesus had finished these words"** — *kai egeneto hote etelesen*, the formula that closes each of the five great speeches of the Gospel (11:1; 13:53; 19:1; 26:1). *And it came to pass* is kept here as in the Old Testament: *kai egeneto* is the Greek of *va-yehi*. | - **v14 "hard the road"** — *tethlimmenē*, **pressed**, from the root of *thlipsis*, **affliction** (24:9). It can be a road with no room at the sides, or a road on which the traveler is pressed and afflicted. / - **v23 "Depart from Me"** — words of a psalm, *Depart from me, all who do iniquity* (Psalm 6:8). There a suffering man says it to his enemies. Here Jesus says it as judge, to people who called Him *Lord*. / - **v28 "And it came to pass, when Jesus had finished these words"** — *kai egeneto hote etelesen*, the formula that closes each of the five great speeches of the Gospel (11:1; 13:53; 19:1; 26:1). *And it came to pass* is kept here as in the Old Testament: *kai egeneto* is the Greek of *va-yehi*. |
+
+**Choices for you:** none new.
+
 ## Spot-check loop, Matthew 10 (Bible 2, 9:14 AM CST, 2026-12-27)
 
 **Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. *The One* is God in both verses. The two notes are on a hard saying and on one word that English splits in two.

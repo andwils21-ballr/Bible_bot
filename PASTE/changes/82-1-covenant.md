@@ -2,6 +2,16 @@
 
 Changes to chapters already rendered, newest at the top. Format: CLAUDE.md, section 5.
 
+## Spot-check loop, 1 Covenant 8 (Bible 2, 9:56 AM CST, 2026-12-27)
+
+**Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. The Greek the project holds has *for* (*hoti*), not *how*.
+
+| Where | Before | After |
+|---|---|---|
+| 1 Covenant 8, note on v1 | *How narrow is the gate and hard the road that leads to life* | *narrow is the gate and hard the road that leads to life* |
+
+**Choices for you:** none new.
+
 ## Reading pass: common words in old senses, 1st Book of the Covenant (Bible Main, 8:13 AM CST, 2026-12-09)
 
 **Request:** Andrew, 2026-12-09, readability item 8 (`COUNCIL.md`, Review cursors): read each sentence as someone hearing it today; where they would pause on a common word used in an old sense, say it as they would. Never trade for a less common word.
