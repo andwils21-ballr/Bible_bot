@@ -2,6 +2,19 @@
 
 Changes to chapters already rendered, newest at the top. Format: CLAUDE.md, section 5.
 
+## Spot-check loop, Ezekiel 16 and 23 (Bible 2, 9:04 AM CST, 2026-12-27)
+
+**Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. *It was his* broke off. *Pass through the fire* is the wording of 20:26 and 20:31 for the same Hebrew verb. V6 has three honest readings.
+
+| Where | Before | After |
+|---|---|---|
+| Ezekiel 16:15 | on everyone who passed by; it was his. | on everyone who passed by; it was his for the taking. |
+| Ezekiel 16:21 | and gave them up to them as offerings? | and gave them up, making them pass through the fire to the images? |
+| Ezekiel 16, note on v6 | - **v8 "I spread My wing over you and covered your nakedness"** — *kenafi*, "My wing," the corner of the garment: Ruth's words to Boaz, *Spread your wing over your servant, for you are a redeemer* (Ruth 3:9). It is the act of taking a wife, and *I entered into a covenant with you… and you became Mine* says it outright. | - **v6 "I said to you in your blood, 'Live!'"** — *in your blood* can tell where she lay, as here, or be part of what God says: **"In your blood, live!"** or **"By your blood, live!"** / - **v8 "I spread My wing over you and covered your nakedness"** — *kenafi*, "My wing," the corner of the garment: Ruth's words to Boaz, *Spread your wing over your servant, for you are a redeemer* (Ruth 3:9). It is the act of taking a wife, and *I entered into a covenant with you… and you became Mine* says it outright. |
+| Ezekiel 23:37 | pass over to them to be devoured. | pass through the fire to them to be devoured. |
+
+**Choices for you:** none new.
+
 ## Spot-check loop, Ezekiel 20 and 22 (Bible 2, 8:56 AM CST, 2026-12-27)
 
 **Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. *Make gain of* is old English. The notes of chapter 20 were out of verse order.

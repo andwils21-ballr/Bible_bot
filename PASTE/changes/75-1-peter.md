@@ -2,6 +2,20 @@
 
 Changes to chapters already rendered, newest at the top. Format: CLAUDE.md, section 5.
 
+## Spot-check loop, 1 Peter 1 and 2 (Bible 2, 9:04 AM CST, 2026-12-27)
+
+**Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. *Abiding* is on the banned list, and v25 has *remains* for the same Greek. *This is grace* was the Greek word for word; *charis* here is favor.
+
+| Where | Before | After |
+|---|---|---|
+| 1 Peter 1:23 | through the living and abiding word of God. | through the living word of God, which remains. |
+| 1 Peter 2:19 | **19** For this is grace, when someone, | **19** For it finds favor when someone, |
+| 1 Peter 2:20 | and suffer for it and endure, this is grace before God. | and suffer for it and endure, this finds favor with God. |
+| 1 Peter 2, note on v2 | the *living and abiding word of God* that has just been named | the *living word of God* that has just been named |
+| 1 Peter 2, note on vv6–8 | - **vv6–8 "a stone… the cornerstone… a stone to strike against"** — three stones from three books: Isaiah 28:16 in the Greek, Psalm 118:22, and Isaiah 8:14. Isaiah's Hebrew ends *whoever believes will not be in haste*; the Greek, which Peter quotes, *will not be put to shame*. The stone that is a foundation for those who believe is the one others stumble over. | - **vv6–8 "a stone… the cornerstone… a stone to strike against"** — three stones from three books: Isaiah 28:16 in the Greek, Psalm 118:22, and Isaiah 8:14. Isaiah's Hebrew ends *whoever believes will not be in haste*; the Greek, which Peter quotes, *will not be put to shame*. The stone that is a foundation for those who believe is the one others stumble over. *They were appointed* (v8) is the verb of *I am laying in Zion a stone* (v6): God sets the stone, and *to this* can be the stumbling or the disobeying. |
+
+**Choices for you:** none new.
+
 ## Notes added: double meanings and lost connections, 1 Peter (Bible Main, 2026-12-24)
 
 **Request:** “provide INTERESTING notes about how the books translations may have alternate meanings … or connections that may be lost after translation (like Able and Vapor...)” (Andrew, 2026-12-24)

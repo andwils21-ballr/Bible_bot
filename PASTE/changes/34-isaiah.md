@@ -2,6 +2,19 @@
 
 Changes to chapters already rendered, newest at the top. Format: CLAUDE.md, section 5.
 
+## Spot-check loop, Isaiah 52 (Bible 2, 9:04 AM CST, 2026-12-27)
+
+**Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. *See eye to eye* means *agree* in English, *be very exalted* was stiff, and *so many nations* could be misread as a number.
+
+| Where | Before | After |
+|---|---|---|
+| Isaiah 52:8 | for eye to eye they see | for with their own eyes they see |
+| Isaiah 52:13 | and be very exalted. | and be greatly exalted. |
+| Isaiah 52:15 | **15** so many nations will marvel at him; | **15** so will many nations marvel at him; |
+| Isaiah 52, note on v15 | - **v15 "so many nations will marvel at him"** | - **v15 "so will many nations marvel at him"** |
+
+**Choices for you:** none new.
+
 ## Spot-check loop, Isaiah (Bible 2, 8:57 AM CST, 2026-12-27)
 
 **Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. The Hebrew has the Law's own words (*matsevot*, *asherim*), which are *standing stones* and *sacred poles* in Exodus 34:13, Deuteronomy 7:5 and 12:3. With one wording the reader sees the kings breaking the command, and Hezekiah and Josiah carrying it out. *Asherah* stays where the goddess or her image is meant.

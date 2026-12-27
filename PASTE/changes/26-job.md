@@ -2,6 +2,19 @@
 
 Changes to chapters already rendered, newest at the top. Format: CLAUDE.md, section 5.
 
+## Spot-check loop, Job 33 (Bible 2, 9:04 AM CST, 2026-12-27)
+
+**Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. V26 and v28 ran *he* and *He* together. Vv13 and 24 each have a second honest reading.
+
+| Where | Before | After |
+|---|---|---|
+| Job 33:26 | then he prays to God, and He accepts him; / he sees His face with a shout of joy, / and He restores | then he prays to God, and God accepts him; / he sees God's face with a shout of joy, / and God restores |
+| Job 33:28 | **28** He has redeemed his soul | **28** God has redeemed his soul |
+| Job 33, notes on vv13 and 24 | - **v23 "a messenger, an advocate, one among a thousand"** — *mal'akh*, **messenger**; here a heavenly one. *Melits* is the **advocate** or **interpreter** of 16:20. Elihu answers Job's longing for an arbiter (9:33) and a witness in heaven (16:19). | - **v13 "saying He answers none of man's words"** — the Hebrew is *He does not answer all his words*. It can be Job's complaint, as here, or Elihu's rebuke: **for He gives no account of any of His doings**. / - **v23 "a messenger, an advocate, one among a thousand"** — *mal'akh*, **messenger**; here a heavenly one. *Melits* is the **advocate** or **interpreter** of 16:20. Elihu answers Job's longing for an arbiter (9:33) and a witness in heaven (16:19). / - **v24 "and he is gracious to him"** — the Hebrew does not name who speaks. It can be the messenger, pleading *I have found a ransom*, or God: **then God is gracious to him and says, "Spare him…"** |
+| Job 33, note on v28 | - **v28 "He has redeemed his soul… his life"** | - **v28 "God has redeemed his soul… his life"** |
+
+**Choices for you:** none new.
+
 ## Spot-check loop, Job 8 (Bible 2, 1:13 PM CST, 2026-12-26)
 
 **Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. The chapter has a second honest reading, and Bildad says more than he knows.
