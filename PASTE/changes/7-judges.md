@@ -2,6 +2,17 @@
 
 Changes to chapters already rendered, filed under the book the request started in (a word decision can reach into other books; its table lists every verse). Newest at the top. Each entry: the request, the options, and a `Where | Before | After` table.
 
+## Spot-check loop, Judges 2 (Bible 2, 9:07 AM CST, 2026-12-27)
+
+**Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. *They did not do so* was hard to follow. The echo of Exodus 1 opens up the book.
+
+| Where | Before | After |
+|---|---|---|
+| Judges 2:17 | They turned aside quickly from the way their fathers had walked, obeying the commandments of the LORD; they did not do so. | They turned aside quickly from the way their fathers had walked. Their fathers had obeyed the commandments of the LORD; they did not. |
+| Judges 2, note on v10 | - **v10 "who did not know the LORD"** — *lo yad'u*: not that they had never heard of Him, but that they had not seen what He did. v7 says the elders *had seen all the great work*. The work was not passed on. | - **v10 "who did not know the LORD"** — *lo yad'u*: not that they had never heard of Him, but that they had not seen what He did. v7 says the elders *had seen all the great work*. The work was not passed on. The words are the ones that open Exodus: *Joseph died, and all his brothers, and all that generation. A new king rose over Egypt, who did not know Joseph* (Exodus 1:6, 8). There it is Pharaoh who does not know; here it is Israel. |
+
+**Choices for you:** none new.
+
 ## Spot-check loop, Judges 12 (Bible 2, 6:13 AM CST, 2026-12-26)
 
 **Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. The insult in v4 was hard to follow, and the next verse turns its words around.

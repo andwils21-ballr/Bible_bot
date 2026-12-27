@@ -2,6 +2,16 @@
 
 Changes to chapters already rendered, newest at the top. Format: CLAUDE.md, section 5.
 
+## Spot-check loop, Ezekiel 23 (Bible 2, 9:07 AM CST, 2026-12-27)
+
+**Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. Two places where the Hebrew is uncertain had no note.
+
+| Where | Before | After |
+|---|---|---|
+| Ezekiel 23, notes on vv24 and 43 | - **v42 "drunkards were brought from the wilderness"** — the read form, *sava'im*, "drunkards"; the written form, *sova'im*, can be read as "Sabeans," the people of Sheba. The English follows the read form. | - **v24 "with weapons"** — *hotsen*, a word found nowhere else; *weapons* is the usual guess. The Greek has *from the north*, which is where the book brings this same king from against Tyre (26:7). / - **v42 "drunkards were brought from the wilderness"** — the read form, *sava'im*, "drunkards"; the written form, *sova'im*, can be read as "Sabeans," the people of Sheba. The English follows the read form. / - **v43 "Now they will prostitute themselves with her, even her"** — the Hebrew is broken here, and its sense is uncertain: men may still be using her, worn out as she is, or she herself may not stop. |
+
+**Choices for you:** none new.
+
 ## Spot-check loop, Ezekiel 16 and 23 (Bible 2, 9:04 AM CST, 2026-12-27)
 
 **Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. *It was his* broke off. *Pass through the fire* is the wording of 20:26 and 20:31 for the same Hebrew verb. V6 has three honest readings.

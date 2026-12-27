@@ -2,6 +2,18 @@
 
 Changes to chapters already rendered, filed under the book the request started in (a word decision can reach into other books; its table lists every verse). Newest at the top. Each entry: the request, the options, and a `Where | Before | After` table.
 
+## Spot-check loop, Leviticus 25 (Bible 2, 9:07 AM CST, 2026-12-27)
+
+**Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. *Send the horn* is not English. V33 said that a house is redeemed and then goes out, which makes no sense; it is the house a Levite has the right to redeem that goes out.
+
+| Where | Before | After |
+|---|---|---|
+| Leviticus 25:9 | **9** Then you shall send the horn's blast through the land, in the seventh month, on the tenth of the month. On the Day of Atonement you shall send the horn through all your land. | **9** Then you shall sound the blast of the horn in the seventh month, on the tenth of the month. On the Day of Atonement you shall sound the horn through all your land. |
+| Leviticus 25:33 | **33** If one of the Levites redeems it, then the house that was sold in the city he holds shall go out in the jubilee, | **33** Whatever one of the Levites may redeem, a house sold in the city he holds, shall go out in the jubilee, |
+| Leviticus 25:47 | or to an offshoot of the guest's family, | or to a member of the guest's family, |
+
+**Choices for you:** none new.
+
 ## Spot-check loop, Leviticus 4 (Bible 2, 1:07 PM CST, 2026-12-26)
 
 **Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. God's speeches run on from chapter to chapter, and their closing marks were missing or in the wrong place. Hebrews 13 stands on 4:12.

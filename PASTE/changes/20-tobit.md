@@ -2,6 +2,17 @@
 
 Changes to chapters already rendered, newest at the top. Format: CLAUDE.md, section 5.
 
+## Spot-check loop, Tobit 8 (Bible 2, 9:07 AM CST, 2026-12-27)
+
+**Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. The reader could not tell who *her* was, or whose property and whose words these are.
+
+| Where | Before | After |
+|---|---|---|
+| Tobit 8:1 | they brought Tobias in to her. | they brought Tobias in to Sarah. |
+| Tobit 8:21 | **21** and then to take half of his property and go back in health to his father; "and the rest," he said, "when my wife and I die." | **21** and then to take half of Raguel's property and go back in health to his father. "The rest," Raguel said, "will be yours when my wife and I die." |
+
+**Choices for you:** none new.
+
 ## Spot-check loop, Tobit 3 (Bible 2, 5:14 AM CST, 2026-12-26)
 
 **Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. Two echoes had no note.

@@ -2,6 +2,16 @@
 
 Changes to chapters already rendered, filed under the book the request started in (a word decision can reach into other books; its table lists every verse). Newest at the top. Each entry: the request, the options, and a `Where | Before | After` table.
 
+## Spot-check loop, Deuteronomy 15 (Bible 2, 9:07 AM CST, 2026-12-27)
+
+**Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. The same law in Exodus 21:6 has *for life* for the same Hebrew.
+
+| Where | Before | After |
+|---|---|---|
+| Deuteronomy 15:17 | he shall be your slave forever. | he shall be your slave for life. |
+
+**Choices for you:** none new.
+
 ## Spot-check loop, Deuteronomy 18 (Bible 2, 12:55 PM CST, 2026-12-26)
 
 **Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. *A prophet* has two honest readings.
