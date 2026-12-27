@@ -2,6 +2,17 @@
 
 Changes to chapters already rendered, filed under the book the request started in (a word decision can reach into other books; its table lists every verse). Newest at the top. Each entry: the request, the options, and a `Where | Before | After` table.
 
+## Spot-check loop, Acts 27 (Bible 2, 9:15 AM CST, 2026-12-27)
+
+**Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. *Being saved was being taken* doubled up, and most readers will not know what the Fast is.
+
+| Where | Before | After |
+|---|---|---|
+| Acts 27:20 | at last all hope of our being saved was being taken from us. | at last all hope that we would be saved was taken from us. |
+| Acts 27, note on v9 | - **vv18–19, 38 "throw the cargo overboard… lightened the ship"** — *ekbolēn epoiounto*, word for word **they made a throwing-out**, the words of the Greek Jonah, where the sailors in the storm *made a throwing-out of the gear that was in the ship into the sea, to lighten it* (Jonah 1:5, *ekbolēn epoiēsanto… tou kouphisthēnai*); v38's *ekouphizon*, **they lightened**, is the same verb. In Jonah the storm came because of the man of God on board (Jonah 1:12). Here the man of God on board is the reason everyone lives: *God has granted you all who are sailing with you* (v24). | - **v9 "the Fast"** — the Day of Atonement, the one yearly fast in the Law, *in the seventh month, on the tenth of the month* (Leviticus 16:29). It falls in early autumn, when the season of storms begins. / - **vv18–19, 38 "throw the cargo overboard… lightened the ship"** — *ekbolēn epoiounto*, word for word **they made a throwing-out**, the words of the Greek Jonah, where the sailors in the storm *made a throwing-out of the gear that was in the ship into the sea, to lighten it* (Jonah 1:5, *ekbolēn epoiēsanto… tou kouphisthēnai*); v38's *ekouphizon*, **they lightened**, is the same verb. In Jonah the storm came because of the man of God on board (Jonah 1:12). Here the man of God on board is the reason everyone lives: *God has granted you all who are sailing with you* (v24). |
+
+**Choices for you:** none new.
+
 ## Spot-check loop, Acts 8 and 9 (Bible 2, 9:02 AM CST, 2026-12-27)
 
 **Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. Vv27–28 did not say who *he* was, and v36 was stiff. The two accounts of the voice seem to disagree, and the Greek explains it. A sentence in the chapter 8 note was garbled.

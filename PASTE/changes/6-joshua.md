@@ -2,6 +2,23 @@
 
 Changes to chapters already rendered, filed under the book the request started in (a word decision can reach into other books; its table lists every verse). Newest at the top. Each entry: the request, the options, and a `Where | Before | After` table.
 
+## Spot-check loop, Joshua 6–8 (Bible 2, 9:15 AM CST, 2026-12-27)
+
+**Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. Five *alsos* in one verse, and four sentences that kept the Hebrew word order. *Praise* has a second honest meaning, and a reader will ask who *them* is in v25.
+
+| Where | Before | After |
+|---|---|---|
+| Joshua 7:11 | They have also transgressed My covenant that I commanded them. They have also taken some of what was devoted; they have also stolen, and also lied, and also put it among their own belongings. | They have transgressed My covenant that I commanded them. They have taken some of what was devoted; they have stolen, they have lied, and they have put it among their own belongings. |
+| Joshua 7, note on v19 | - **v21 "I saw… I coveted… I took"** — *va-ere… va-echmedem… va-eqqachem*. *Chamad* is the verb of the Ten Words, *You shall not covet* (Exodus 20:17). The order is Eve's in Genesis 3:6: she *saw*, it was *desirable*, she *took*. | - **v19 "give Him praise"** — *todah* is both **praise** and **confession**: the same words in Ezra 10:11 are *make confession to the LORD*. A guilty man who tells the truth gives God glory, because he says that God judged rightly. / - **v21 "I saw… I coveted… I took"** — *va-ere… va-echmedem… va-eqqachem*. *Chamad* is the verb of the Ten Words, *You shall not covet* (Exodus 20:17). The order is Eve's in Genesis 3:6: she *saw*, it was *desirable*, she *took*. |
+| Joshua 7, note on v25 | - **v25 "Why have you brought trouble on us? The LORD will bring trouble on you"** — *akhartanu… ya'kor'kha*, the verb of 6:18, *bring trouble on it*, and the root of *Achor*. 1 Chronicles 2:7 even calls him *Achar, the troubler of Israel, who broke faith over what was devoted to the LORD*. Hosea 2:15 turns the name around: *the Valley of Achor a door of hope*, *tiqvah*, the word of Rahab's cord (2:18). | - **v25 "Why have you brought trouble on us? The LORD will bring trouble on you"** — *akhartanu… ya'kor'kha*, the verb of 6:18, *bring trouble on it*, and the root of *Achor*. 1 Chronicles 2:7 even calls him *Achar, the troubler of Israel, who broke faith over what was devoted to the LORD*. Hosea 2:15 turns the name around: *the Valley of Achor a door of hope*, *tiqvah*, the word of Rahab's cord (2:18). / - **v25 "All Israel stoned him. They burned them with fire and stoned them"** — the Hebrew passes from *him* to *them* and does not say who *they* are: his sons and daughters, or only the animals and the goods. The Greek has only *all Israel stoned him*. The law says *sons shall not be put to death for fathers* (Deuteronomy 24:16). |
+| Joshua 6:22 | **22** To the two men who had spied out the land Joshua said, | **22** Joshua said to the two men who had spied out the land, |
+| Joshua 8:23 | **23** The king of Ai they took alive and brought him to Joshua. | **23** They took the king of Ai alive and brought him to Joshua. |
+| Joshua 8:27 | **27** Only the livestock and the spoil of that city Israel took as plunder for themselves, | **27** Israel took only the livestock and the spoil of that city as plunder for themselves, |
+| Joshua 8:29 | **29** The king of Ai he hanged on a tree until evening. | **29** Joshua hanged the king of Ai on a tree until evening. |
+| Joshua 8:29, the next sentence | At sunset Joshua commanded, and they took | At sunset he commanded, and they took |
+
+**Choices for you:** none new.
+
 ## Spot-check loop, Joshua 21 and 22 (Bible 2, 9:09 AM CST, 2026-12-27)
 
 **Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. The Hebrew is *achuzzah*, which is *holding* in Numbers 32 and 35, where these tribes ask for the land, and in Joshua 21:41.

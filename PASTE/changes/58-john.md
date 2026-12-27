@@ -2,6 +2,20 @@
 
 Changes to chapters already rendered, newest at the top. Format: CLAUDE.md, section 5.
 
+## Spot-check loop, John 13 and 14 (Bible 2, 9:15 AM CST, 2026-12-27)
+
+**Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. In vv25–30 *he* and *him* move between two disciples and Jesus. V23 answers 1:18, and a note in chapter 14 had its italics one word late.
+
+| Where | Before | After |
+|---|---|---|
+| John 13:25 | **25** Leaning back against Jesus' chest, he said to Him, | **25** So that disciple leaned back against Jesus' chest and said to Him, |
+| John 13:27 | **27** After the piece of bread, Satan entered into him. | **27** After Judas had received the piece of bread, Satan entered into him. |
+| John 13:30 | **30** So after receiving the piece of bread, he went out at once. | **30** So Judas took the piece of bread and went out at once. |
+| John 13, note on v23 | - **vv31–35 "Now the Son of Man has been glorified… Little children… A new commandment… that you love one another"** — *doxazō*, **glorify**, five times in two verses. *Teknia*, **little children**, its only use in this book. The law said *you shall love your neighbor as yourself* (Leviticus 19:18); what is new is the measure, *just as I have loved you*. | - **v23 "at Jesus' side"** — *en tō kolpō*, **in the bosom** of Jesus, next to Him at the table. John uses the word in one other place, of the Son *who is at the Father's side* and *has made Him known* (1:18). The disciple Jesus loved knows Him from there, and will make Him known. / - **vv31–35 "Now the Son of Man has been glorified… Little children… A new commandment… that you love one another"** — *doxazō*, **glorify**, five times in two verses. *Teknia*, **little children**, its only use in this book. The law said *you shall love your neighbor as yourself* (Leviticus 19:18); what is new is the measure, *just as I have loved you*. |
+| John 14, note on vv15–17 | I *will put My Spirit within you* | *I will put My Spirit within you* |
+
+**Choices for you:** none new.
+
 ## Spot-check loop, John 7 (Bible 2, 1:12 PM CST, 2026-12-26)
 
 **Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. Jesus says He is not going and then goes, and readers of the King James Version know *not yet*.

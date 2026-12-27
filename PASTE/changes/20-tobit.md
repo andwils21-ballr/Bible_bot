@@ -2,6 +2,16 @@
 
 Changes to chapters already rendered, newest at the top. Format: CLAUDE.md, section 5.
 
+## Spot-check loop, Tobit 7 (Bible 2, 9:15 AM CST, 2026-12-27)
+
+**Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. *Sister* for a wife stumbles a reader with no note.
+
+| Where | Before | After |
+|---|---|---|
+| Tobit 7, note on vv11 and 15 | ## Notes | ## Notes / - **vv11, 15 "her kinsman… Sister"** — *adelphos*, **brother**, is the word for any kinsman, and Tobias may marry Sarah because he is one (6:12). In this book it is also what husbands and wives call each other: Raguel calls Edna *Sister* here, Tobit says *my sister* to Anna (5:21), and Tobias will say it of Sarah on their wedding night (8:7). |
+
+**Choices for you:** none new.
+
 ## Spot-check loop, Tobit 8 (Bible 2, 9:07 AM CST, 2026-12-27)
 
 **Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. The reader could not tell who *her* was, or whose property and whose words these are.
