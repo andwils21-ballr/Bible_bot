@@ -2,6 +2,16 @@
 
 Changes to chapters already rendered, newest at the top. Format: CLAUDE.md, section 5.
 
+## Spot-check loop, Zechariah 11 (Bible 2, 9:46 AM CST, 2026-12-27)
+
+**Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. Who is priced at thirty pieces of silver matters to the Gospel that quotes it.
+
+| Where | Before | After |
+|---|---|---|
+| Zechariah 11, note on v10 | - **vv12–13 "they weighed out my wages, thirty pieces of silver… Throw it to the potter"** — thirty shekels was the price for a slave gored by an ox, *thirty shekels of silver to their master* (Exodus 21:32). *Eder ha-yeqar*, **the lordly price**, is said in scorn. *El ha-yotser*, **to the potter**, in *the house of the LORD*; the Greek has *Put them into the smelting furnace*. Matthew reads the thirty pieces of silver paid for Jesus by this verse, under Jeremiah's name (Matthew 26:15; 27:9–10). | - **v10 "my covenant that I had cut with all the peoples"** — the prophet plays the shepherd, but a covenant with all the peoples is God's to make and to break. So the *I* who is *priced* at thirty pieces of silver (v13) can be the prophet, or the LORD Himself. / - **vv12–13 "they weighed out my wages, thirty pieces of silver… Throw it to the potter"** — thirty shekels was the price for a slave gored by an ox, *thirty shekels of silver to their master* (Exodus 21:32). *Eder ha-yeqar*, **the lordly price**, is said in scorn. *El ha-yotser*, **to the potter**, in *the house of the LORD*; the Greek has *Put them into the smelting furnace*. Matthew reads the thirty pieces of silver paid for Jesus by this verse, under Jeremiah's name (Matthew 26:15; 27:9–10). |
+
+**Choices for you:** none new.
+
 ## Spot-check loop, Zechariah 1 (Bible 2, 9:38 AM CST, 2026-12-27)
 
 **Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. Two words carry the chapter, and neither had a note.

@@ -2,6 +2,16 @@
 
 Changes to chapters already rendered, newest at the top. Format: CLAUDE.md, section 5.
 
+## Spot-check loop, Ezekiel 21 (Bible 2, 9:46 AM CST, 2026-12-27)
+
+**Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. *Terafim* is *household gods* everywhere else.
+
+| Where | Before | After |
+|---|---|---|
+| Ezekiel 21:21 | he consults the teraphim, | he consults the household gods, |
+
+**Choices for you:** none new.
+
 ## Spot-check loop, Ezekiel 34 (Bible 2, 9:34 AM CST, 2026-12-27)
 
 **Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. The word opens up what the shepherds had become.

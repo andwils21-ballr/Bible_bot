@@ -2,6 +2,19 @@
 
 Changes to chapters already rendered, newest at the top. Format: CLAUDE.md, section 5.
 
+## Spot-check loop, 1 Meqabyan 26 and 27 (Bible 2, 9:46 AM CST, 2026-12-27)
+
+**Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. In 27:3 the printed Ge'ez, *the lower water*, makes sense as it stands: God lifts it up above the heaven. There was no need to change it. *The face of* in 26:5 is an idiom carried word for word.
+
+| Where | Before | After |
+|---|---|---|
+| 1 Meqabyan 27:3 | He raised the upper water above the heaven. | He raised the lower water up above the heaven. |
+| 1 Meqabyan 27, note on v1 (and the note on v3 taken out) | - **v3 "the upper water"** — the Ge'ez has *la-tāḥtāy māy*, **the lower water**, here and in v4. The waters raised above the heaven are the upper waters (*the waters that were above the expanse*, Genesis 1:7), and v4 places the lower water beneath the sea; v3 is read as *the upper*. | - **v1 "He created all the world from nothing"** — word for word **from where there is not**. Genesis opens with an earth that was *wild and waste* (Genesis 1:2) and does not say what was before it. This book says it outright, here and at 19:7. |
+| 1 Meqabyan 27, note on v20 | - **v10 "that live in the waters"** — the Ge'ez has *wəsta samāyāt*, **in the heavens**, read as *wəsta māyāt*, **in the waters**, a difference of one letter: the fifth day is the day of the creatures of the waters and the birds (Genesis 1:20–23). | - **v10 "that live in the waters"** — the Ge'ez has *wəsta samāyāt*, **in the heavens**, read as *wəsta māyāt*, **in the waters**, a difference of one letter: the fifth day is the day of the creatures of the waters and the birds (Genesis 1:20–23). / - **v20 "in toil and labor"** — the first of the two words, *guʿətyā*, is not known; *toil* is read from the one beside it. |
+| 1 Meqabyan 26:5 | He shows no favor to the face of the rich or of the poor; | He shows no favor to the rich or to the poor; |
+
+**Choices for you:** none new.
+
 ## Spot-check loop, 1 Meqabyan 29 and 36 (Bible 2, 9:27 AM CST, 2026-12-27)
 
 **Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. 36:2 is something they do, not something done to them; vv3, 11 and 18 were hard to follow. In 29:12 the word is *plots*, as in the rest of the book. Two words were read against the printed Ge'ez with no note.

@@ -2,6 +2,16 @@
 
 Changes to chapters already rendered, newest at the top. Format: CLAUDE.md, section 5.
 
+## Spot-check loop, Hosea 13 (Bible 2, 9:46 AM CST, 2026-12-27)
+
+**Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. A second honest reading that many readers know from older Bibles.
+
+| Where | Before | After |
+|---|---|---|
+| Hosea 13, note on vv9–11 | *Ehi*, **where**, is found only in v10 and v14. | *Ehi*, **where**, is found only in v10 and v14. The same letters are **I will be**, and older English Bibles read them so: **I will be your king** (v10), and **Death, I will be your plagues** (v14). |
+
+**Choices for you:** none new.
+
 ## Spot-check loop, Hosea 5 (Bible 2, 9:14 AM CST, 2026-12-27)
 
 **Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. *Go after rule* does not read as English. V1 has two honest meanings.

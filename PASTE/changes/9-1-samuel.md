@@ -2,6 +2,16 @@
 
 Changes to chapters already rendered, newest at the top. Format: CLAUDE.md, section 5.
 
+## Spot-check loop, 1 Samuel 19 (Bible 2, 9:46 AM CST, 2026-12-27)
+
+**Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. The scene answers chapter 10.
+
+| Where | Before | After |
+|---|---|---|
+| 1 Samuel 19, note on vv20–24 | - **vv13–17 "Michal took the household gods… Why have you deceived me like this?"** — *terafim*, the household gods Rachel stole from her father Laban and hid by sitting on them, telling him she could not rise (Genesis 31:34–35). Michal too hides the husband her father hunts, with household gods, and answers her father with a lie. *Kevir*, **net** or **quilt** of goats' hair, occurs only in vv13 and 16. The Greek has *the liver of goats*. | - **vv13–17 "Michal took the household gods… Why have you deceived me like this?"** — *terafim*, the household gods Rachel stole from her father Laban and hid by sitting on them, telling him she could not rise (Genesis 31:34–35). Michal too hides the husband her father hunts, with household gods, and answers her father with a lie. *Kevir*, **net** or **quilt** of goats' hair, occurs only in vv13 and 16. The Greek has *the liver of goats*. / - **vv20–24 "the Spirit of God came on him too"** — when Saul was first anointed the Spirit rushed on him, he prophesied, and people asked, *Is Saul also among the prophets?* (10:6, 11). Now the same Spirit stops his messengers three times and then stops him, and the question is asked again. |
+
+**Choices for you:** none new.
+
 ## Spot-check loop, 1 Samuel 24 (Bible 2, 9:32 AM CST, 2026-12-27)
 
 **Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. The formula in v5 broke a scene already running, and v11 stumbled. V4 has a second honest reading.
