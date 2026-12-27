@@ -2,6 +2,16 @@
 
 Changes to chapters already rendered, newest at the top. Format: CLAUDE.md, section 5.
 
+## Spot-check loop, 2 Chronicles 28 (Bible 2, 9:44 AM CST, 2026-12-27)
+
+**Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. The same Hebrew phrase is *every green tree* in Jeremiah, Isaiah and Ezekiel, where the prophets quote it against the people. One wording shows the link.
+
+| Where | Before | After |
+|---|---|---|
+| 2 Chronicles 28:4 | under every leafy tree | under every green tree |
+
+**Choices for you:** none new.
+
 ## Spot-check loop, 2 Chronicles 18 (Bible 2, 9:40 AM CST, 2026-12-27)
 
 **Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. V2 had *enticed*, the word of vv19–21, where the Hebrew is a different verb; its real echo is v31. *Micah* in v14 stumbles the reader, and the name is Micaiah everywhere else. Motion away is *take*.

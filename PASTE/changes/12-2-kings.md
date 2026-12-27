@@ -2,6 +2,18 @@
 
 Changes to chapters already rendered, newest at the top. Format: CLAUDE.md, section 5.
 
+## Spot-check loop, 2 Kings 10, 16 and 17 (Bible 2, 9:44 AM CST, 2026-12-27)
+
+**Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. The office is *over the household* everywhere else (15:5; 18:18). The same Hebrew phrase is *every green tree* in Jeremiah, Isaiah and Ezekiel, where the prophets quote it against the people. One wording shows the link.
+
+| Where | Before | After |
+|---|---|---|
+| 2 Kings 10:5 | So the one who was over the palace, | So the one who was over the household, |
+| 2 Kings 16:4 | under every leafy tree | under every green tree |
+| 2 Kings 17:10 | under every leafy tree | under every green tree |
+
+**Choices for you:** none new.
+
 ## Spot-check loop, 2 Kings 9 (Bible 2, 9:40 AM CST, 2026-12-27)
 
 **Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. V13 did not say under whom. V27 follows the Greek with no witness named, and v31 has two honest readings.

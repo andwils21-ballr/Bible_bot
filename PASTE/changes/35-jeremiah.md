@@ -2,6 +2,19 @@
 
 Changes to chapters already rendered, newest at the top. Format: CLAUDE.md, section 5.
 
+## Spot-check loop, Jeremiah 3 (Bible 2, 9:44 AM CST, 2026-12-27)
+
+**Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. *A prostitute's forehead* and *scattered your ways* are Hebrew idioms carried word for word. No reader will know who *the Shame* is.
+
+| Where | Before | After |
+|---|---|---|
+| Jeremiah 3:3 | yet you have a prostitute's forehead; | yet you have the brazen face of a prostitute; |
+| Jeremiah 3:13 | and scattered your ways to strangers | and scattered your favors among strangers |
+| Jeremiah 3:19 | 'You will call Me My Father, and will not turn back from following Me.' | 'You will call Me "My Father," and will not turn back from following Me.' |
+| Jeremiah 3, note on v24 | - **vv16–17 "The ark of the covenant of the LORD… will not be made again… the throne of the LORD"** — the only place Jeremiah names the ark. It was the seat of *the LORD of hosts, who is enthroned on the cherubim* (1 Samuel 4:4); here the throne is Jerusalem itself. | - **vv16–17 "The ark of the covenant of the LORD… will not be made again… the throne of the LORD"** — the only place Jeremiah names the ark. It was the seat of *the LORD of hosts, who is enthroned on the cherubim* (1 Samuel 4:4); here the throne is Jerusalem itself. / - **v24 "the Shame"** — *ha-boshet*, said with contempt in place of the name of Baal, as in *the altars you have set up to the Shame* (11:13). |
+
+**Choices for you:** none new.
+
 ## Spot-check loop, Jeremiah 42 (Bible 2, 9:32 AM CST, 2026-12-27)
 
 **Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. Whose God He is, and the way back to Egypt, are the point of the chapter.

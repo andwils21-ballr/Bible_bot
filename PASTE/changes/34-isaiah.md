@@ -2,6 +2,17 @@
 
 Changes to chapters already rendered, newest at the top. Format: CLAUDE.md, section 5.
 
+## Spot-check loop, Isaiah 44 (Bible 2, 9:44 AM CST, 2026-12-27)
+
+**Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. V12 read as if the smith forged his own tool. *Formed* carries the chapter.
+
+| Where | Before | After |
+|---|---|---|
+| Isaiah 44:12 | **12** The ironsmith takes a cutting tool / and works it over the coals; / he forms it with hammers | **12** The ironsmith takes a cutting tool / and works over the coals; / he forms the idol with hammers |
+| Isaiah 44, note on vv2–24 | - **vv22–24 "blotted out… I have redeemed you… your Redeemer"** — *machiti*, as in 43:25; *ge'altikha*, *go'alekha*: the kinsman who buys back (41:14). "By Myself" (v24) — the read form *me-itti*, "from with Me," is followed; the written form is *mi itti*, "who was with Me?" | - **vv2, 9, 10, 12, 21, 24 "who formed you… All who form idols… I formed you"** — one Hebrew verb, *yatsar*, the potter's word, used when God *shaped the human of dust* (Genesis 2:7). The LORD forms Israel, and men form a god. The whole mockery of the idol stands between the two: a man prays to what he has formed, and forgets the One who formed him. / - **vv22–24 "blotted out… I have redeemed you… your Redeemer"** — *machiti*, as in 43:25; *ge'altikha*, *go'alekha*: the kinsman who buys back (41:14). "By Myself" (v24) — the read form *me-itti*, "from with Me," is followed; the written form is *mi itti*, "who was with Me?" |
+
+**Choices for you:** none new.
+
 ## Spot-check loop, Isaiah 57 (Bible 2, 9:34 AM CST, 2026-12-27)
 
 **Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. Vv17–19 have *him* with no one named; it is *My people* of v14. V1 has two honest readings, and v15 joins the throne and the servant.

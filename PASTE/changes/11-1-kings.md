@@ -2,6 +2,20 @@
 
 Changes to chapters already rendered, newest at the top. Format: CLAUDE.md, section 5.
 
+## Spot-check loop, 1 Kings 14 and 16 (Bible 2, 9:44 AM CST, 2026-12-27)
+
+**Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. *When he was in Tirzah* did not say it was Elah, and *struck it down* did not say what. The same Hebrew phrase is *every green tree* in Jeremiah, Isaiah and Ezekiel, where the prophets quote it against the people. One wording shows the link.
+
+| Where | Before | After |
+|---|---|---|
+| 1 Kings 16:7 | and also because he struck it down. | and also because he struck that house down. |
+| 1 Kings 16:9 | When he was in Tirzah, getting drunk in the house of Arza, who was over the household in Tirzah, | Elah was in Tirzah, getting drunk in the house of Arza, who was over the household in Tirzah, |
+| 1 Kings 16:10 | **10** Zimri came in and struck him down | **10** and Zimri came in and struck him down |
+| 1 Kings 16, note on v7 | - **v24 "He bought the hill of Samaria from Shemer… Samaria"** — *Shomeron*, named after *Shemer*. From here to the end of the northern kingdom Samaria is its capital; earlier mentions, as in 13:32, use the name it came to have. | - **v7 "because he struck that house down"** — Baasha destroyed the house of Jeroboam *according to the word of the LORD* (15:29), and here it is counted against him. Carrying out God's sentence does not clear the man who did the killing. / - **v24 "He bought the hill of Samaria from Shemer… Samaria"** — *Shomeron*, named after *Shemer*. From here to the end of the northern kingdom Samaria is its capital; earlier mentions, as in 13:32, use the name it came to have. |
+| 1 Kings 14:23 | under every leafy tree | under every green tree |
+
+**Choices for you:** none new.
+
 ## Spot-check loop, 1 Kings 22 (Bible 2, 9:40 AM CST, 2026-12-27)
 
 **Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. Motion away from the speaker is *take*.
