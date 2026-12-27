@@ -2,6 +2,20 @@
 
 Changes to chapters already rendered, newest at the top. Format: CLAUDE.md, section 5.
 
+## Spot-check loop, 1 Samuel 15 (Bible 2, 9:20 AM CST, 2026-12-27)
+
+**Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. *Insistence is wickedness and household gods* did not make sense, and vv7, 12 and 31 kept the Hebrew idiom.
+
+| Where | Before | After |
+|---|---|---|
+| 1 Samuel 15:7 | from Havilah as you come to Shur, | from Havilah as far as Shur, |
+| 1 Samuel 15:12 | "Saul came to Carmel and set up a monument for himself there, and he has turned and passed on and gone down to Gilgal." | "Saul went to Carmel and set up a monument for himself there. Then he turned and went on down to Gilgal." |
+| 1 Samuel 15:23 | and insistence is wickedness and household gods. | and stubbornness is the evil of household gods. |
+| 1 Samuel 15, note on vv22–23 | *Haftsar*, **insistence**, is the verb of Lot, | *Haftsar*, **stubbornness**, word for word **pressing**, is the verb of Lot, |
+| 1 Samuel 15:31 | **31** So Samuel returned after Saul, | **31** So Samuel returned, following Saul, |
+
+**Choices for you:** none new.
+
 ## Spot-check loop, 1 Samuel 30 (Bible 2, 5:49 AM CST, 2026-12-26)
 
 **Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. The chapter had no notes, and it is where David does what Saul would not. V8 *you will rescue* had no object; v18 answers it with the same verb. 27:11 was not a sentence.

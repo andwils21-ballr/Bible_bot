@@ -2,6 +2,17 @@
 
 Changes to chapters already rendered, newest at the top. Format: CLAUDE.md, section 5.
 
+## Spot-check loop, Jeremiah 38 (Bible 2, 9:20 AM CST, 2026-12-27)
+
+**Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. The chapter broke off in the middle of a sentence; the same Hebrew reads *he was there when Jerusalem was taken*. Two notes on the king's part in it.
+
+| Where | Before | After |
+|---|---|---|
+| Jeremiah 38:28 | And it came to pass, when Jerusalem was taken — | He was there when Jerusalem was taken. |
+| Jeremiah 38, notes on vv6, 22 and 23 | - **vv7–13 "Ebed-melech the Cushite, a eunuch who was in the king's house"** — *Ebed-melech* means "servant of the king." The Greek calls him *the Ethiopian*, its word for the Cushite of 13:23. The king was sitting in the Benjamin Gate, where Jeremiah had been seized (37:13). The princes put the prophet into the mud, and a Cushite of the king's house brings him out; his reward is told at 39:15–18. | - **vv6, 22 "Jeremiah sank in the mud… your feet are sunk in the mire"** — one Hebrew verb for the prophet and for the king. Zedekiah handed Jeremiah over to be sunk in the mud; the women's song says that he is the one sinking. / - **vv7–13 "Ebed-melech the Cushite, a eunuch who was in the king's house"** — *Ebed-melech* means "servant of the king." The Greek calls him *the Ethiopian*, its word for the Cushite of 13:23. The king was sitting in the Benjamin Gate, where Jeremiah had been seized (37:13). The princes put the prophet into the mud, and a Cushite of the king's house brings him out; his reward is told at 39:15–18. / - **v23 "you will burn this city with fire"** — the Chaldeans will set the fire (v18), but the Hebrew lays it on the king, who could have saved the city by going out (v17). The Greek has *this city will be burned*. |
+
+**Choices for you:** none new.
+
 ## Spot-check loop, Jeremiah (Bible 2, 8:57 AM CST, 2026-12-27)
 
 **Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. The Hebrew has the Law's own words (*matsevot*, *asherim*), which are *standing stones* and *sacred poles* in Exodus 34:13, Deuteronomy 7:5 and 12:3. With one wording the reader sees the kings breaking the command, and Hezekiah and Josiah carrying it out. *Asherah* stays where the goddess or her image is meant.

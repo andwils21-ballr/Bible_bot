@@ -2,6 +2,16 @@
 
 Changes to chapters already rendered, newest at the top. Format: CLAUDE.md, section 5.
 
+## Spot-check loop, Proverbs 7 (Bible 2, 9:20 AM CST, 2026-12-27)
+
+**Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. Most readers will not know that a peace offering means a feast at home.
+
+| Where | Before | After |
+|---|---|---|
+| Proverbs 7, note on v14 | - **v22 "or as a fool to the stocks for discipline"** — the Hebrew is obscure, *ukhe'ekhes el musar evil*; *ekhes* is an anklet or fetter (Isaiah 3:18). The Greek reads "as a dog to bonds." | - **v14 "I had peace offerings to make"** — most of the meat of a peace offering went home with the one who brought it, to be eaten that day or the next (Leviticus 7:16). She is telling him that there is a feast in the house. / - **v22 "or as a fool to the stocks for discipline"** — the Hebrew is obscure, *ukhe'ekhes el musar evil*; *ekhes* is an anklet or fetter (Isaiah 3:18). The Greek reads "as a dog to bonds." |
+
+**Choices for you:** none new.
+
 ## Spot-check loop, Proverbs 1 (Bible 2, 1:01 PM CST, 2026-12-26)
 
 **Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. *Would have none of* is old English. Malachi 3:10 names the openings of the flood, and a short note now says so.

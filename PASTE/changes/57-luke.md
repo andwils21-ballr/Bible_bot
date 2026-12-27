@@ -2,6 +2,17 @@
 
 Changes to chapters already rendered, newest at the top. Format: CLAUDE.md, section 5.
 
+## Spot-check loop, Luke 13 and 14 (Bible 2, 9:20 AM CST, 2026-12-27)
+
+**Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. The chapter had no notes: *untie* is the point of the healing, and vv24–25 and v32 have a second honest reading. The title of chapter 14 now matches its own v16.
+
+| Where | Before | After |
+|---|---|---|
+| Luke 13, notes on vv12–16, 24–25 and 32 | ## Notes | ## Notes / - **vv12–16 "you are set free… untie his ox… ought she not to be set free"** — one Greek verb, *lyō*, **to untie**. An ox is untied on the sabbath so that it can drink; a daughter of Abraham, *bound* for eighteen years, may be untied on it too. / - **vv24–25 "will seek to enter and will not be able"** — the sentence can also run on into the next: **will not be able once the master of the house has got up and shut the door**. Then they fail because they come too late. / - **v32 "on the third day I reach My goal"** — *teleioumai*, **I am brought to completion**. Hebrews says it of Him with the same verb, *make the founder of their salvation perfect through sufferings* (Hebrews 2:10). |
+| Luke 14, the title | title: The Great Banquet | title: The Great Dinner |
+
+**Choices for you:** none new.
+
 ## Spot-check loop, Luke 18 (Bible 2, 8:56 AM CST, 2026-12-27)
 
 **Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. *By coming to me in the end* is the Greek word for word and hard to follow, *He asked him* did not say who, and *our own things* and *what this might be* were stiff. Two verses have a second honest reading.
