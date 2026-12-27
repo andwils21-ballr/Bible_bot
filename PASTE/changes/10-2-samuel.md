@@ -2,6 +2,17 @@
 
 Changes to chapters already rendered, newest at the top. Format: CLAUDE.md, section 5.
 
+## Spot-check loop, 2 Samuel 2 and 5 (Bible 2, 9:49 AM CST, 2026-12-27)
+
+**Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. 2:27 has two honest readings, and they lay the blame differently. *Called the name of that place X* is *called that place X* (spec, readability item 4).
+
+| Where | Before | After |
+|---|---|---|
+| 2 Samuel 2, note on v27 | - **v29 "the whole Bithron"** — *ha-bitron*, from *batar*, **to cut in two**: a ravine or cleft, or a region so named. What exactly it was is not known. | - **v27 "if you had not spoken"** — it can be about the truce Abner has just asked for, as here, or about his words in v14, *Let the young men get up*: **if you had not spoken, the people would have gone home this morning**, and the day's deaths are his doing. / - **v29 "the whole Bithron"** — *ha-bitron*, from *batar*, **to cut in two**: a ravine or cleft, or a region so named. What exactly it was is not known. |
+| 2 Samuel 5:20 | So he called the name of that place Baal-perazim. | So he called that place Baal-perazim. |
+
+**Choices for you:** none new.
+
 ## Spot-check loop, 2 Samuel 15 (Bible 2, 9:27 AM CST, 2026-12-27)
 
 **Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. A past habit with *ve-hayah*, which the spec renders *And it would come to pass*.

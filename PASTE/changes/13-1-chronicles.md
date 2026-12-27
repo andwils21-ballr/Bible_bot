@@ -2,6 +2,19 @@
 
 Changes to chapters already rendered, newest at the top. Format: CLAUDE.md, section 5.
 
+## Spot-check loop, 1 Chronicles 3 and 14 (Bible 2, 9:49 AM CST, 2026-12-27)
+
+**Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. Most readers will not know that Bath-shua is Bathsheba. In 14:12 *they* was not named. *Called the name of that place X* is *called that place X* (spec, readability item 4).
+
+| Where | Before | After |
+|---|---|---|
+| 1 Chronicles 3, note on v5 | ## Notes / | ## Notes / - **v5 "Bath-shua daughter of Ammiel"** — Bathsheba. Samuel calls her *Bathsheba daughter of Eliam* (2 Samuel 11:3), and the Greek has *Bathsheba* here too. *Ammi-el* and *Eli-am* are the same two words, **people** and **God**, in opposite order. |
+| 1 Chronicles 14:11 | So they called the name of that place Baal-perazim. | So they called that place Baal-perazim. |
+| 1 Chronicles 14:12 | **12** They left their gods there, | **12** The Philistines left their gods there, |
+| 1 Chronicles 14, note on v17 | - **v1 "Hiram king of Tyre"** — written *Chiram*, read *Churam*. The text keeps **Hiram**, the name as written here and as Kings has it (1 Kings 5:1); Chronicles spells it *Huram* elsewhere (2 Chronicles 2:3). | - **v1 "Hiram king of Tyre"** — written *Chiram*, read *Churam*. The text keeps **Hiram**, the name as written here and as Kings has it (1 Kings 5:1); Chronicles spells it *Huram* elsewhere (2 Chronicles 2:3). / - **v17 "the fear of him"** — of David, or of the LORD. The Hebrew has only *his fear*; the same word is the fear of God elsewhere in Chronicles (2 Chronicles 17:10; 20:29). |
+
+**Choices for you:** none new.
+
 ## Spot-check loop, 1 Chronicles 7 (Bible 2, 6:02 AM CST, 2026-12-26)
 
 **Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. The name *Beriah* is a wordplay, and no note said so. *Pasture lands* is the spelling everywhere else.

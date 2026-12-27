@@ -2,6 +2,20 @@
 
 Changes to chapters already rendered, newest at the top. Format: CLAUDE.md, section 5.
 
+## Spot-check loop, 1 Kings 15 and 16 (Bible 2, 9:49 AM CST, 2026-12-27)
+
+**Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. The Hebrew word in 15:19 is *bribe*, as in 2 Kings 16:8, and Asa says it himself. 15:15 followed the written form with no note. 16:19 doubled its own word. *Called the name of that place X* is *called that place X* (spec, readability item 4).
+
+| Where | Before | After |
+|---|---|---|
+| 1 Kings 15:15 | He brought into the house of the LORD the things that his father had dedicated and his own dedicated things, silver, gold and vessels. | He brought into the house of the LORD the things that his father had dedicated and the things that he himself had dedicated, silver, gold and vessels. |
+| 1 Kings 15:19 | I am sending you a present of silver and gold. | I am sending you a bribe of silver and gold. |
+| 1 Kings 15, note on vv2 and 10 | The Greek names Asa's mother *Ana*. | The Greek names Asa's mother *Ana*. *Em*, **mother**, can also be a grandmother, as David is called Asa's *father* in v11. / - **v15 "the things that he himself had dedicated"** — the written form, as in 2 Chronicles 15:18; the read form is *the dedicated things of the house of the LORD*. / - **v19 "a bribe of silver and gold"** — *shochad*, the word of the law, *You shall not take a bribe* (Exodus 23:8). Asa takes the money from the LORD's own house to buy a broken covenant. Chronicles tells the same story and leaves the word out (2 Chronicles 16:3). |
+| 1 Kings 16:19 | because of the sins that he sinned, | because of the sins that he committed, |
+| 1 Kings 16:24 | and called the name of the city that he built Samaria, | and called the city that he built Samaria, |
+
+**Choices for you:** none new.
+
 ## Spot-check loop, 1 Kings 14 and 16 (Bible 2, 9:44 AM CST, 2026-12-27)
 
 **Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. *When he was in Tirzah* did not say it was Elah, and *struck it down* did not say what. The same Hebrew phrase is *every green tree* in Jeremiah, Isaiah and Ezekiel, where the prophets quote it against the people. One wording shows the link.

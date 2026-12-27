@@ -2,6 +2,17 @@
 
 Changes to chapters already rendered, newest at the top. Format: CLAUDE.md, section 5.
 
+## Spot-check loop, 2 Kings 23 (Bible 2, 9:49 AM CST, 2026-12-27)
+
+**Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. The Kidron is the *Kidron Valley* everywhere else, for the same Hebrew.
+
+| Where | Before | After |
+|---|---|---|
+| 2 Kings 23:6 | to the Brook Kidron, and burned it at the Brook Kidron and | to the Kidron Valley, and burned it at the Kidron Valley and |
+| 2 Kings 23:12 | threw their dust into the Brook Kidron. | threw their dust into the Kidron Valley. |
+
+**Choices for you:** none new.
+
 ## Spot-check loop, 2 Kings 10, 16 and 17 (Bible 2, 9:44 AM CST, 2026-12-27)
 
 **Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. The office is *over the household* everywhere else (15:5; 18:18). The same Hebrew phrase is *every green tree* in Jeremiah, Isaiah and Ezekiel, where the prophets quote it against the people. One wording shows the link.

@@ -2,6 +2,16 @@
 
 Changes to chapters already rendered, newest at the top. Format: CLAUDE.md, section 5.
 
+## Spot-check loop, Job 42 (Bible 2, 9:49 AM CST, 2026-12-27)
+
+**Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. *Called the name of that place X* is *called that place X* (spec, readability item 4).
+
+| Where | Before | After |
+|---|---|---|
+| Job 42:14 | **14** He called the name of the first Jemimah, the name of the second Keziah, and the name of the third Keren-happuch. | **14** He called the first Jemimah, the second Keziah, and the third Keren-happuch. |
+
+**Choices for you:** none new.
+
 ## Spot-check loop, Job 5 (Bible 2, 9:09 AM CST, 2026-12-27)
 
 **Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. V11 hung from the verses before it and then changed direction. Two echoes show what is wrong with Eliphaz's speech.

@@ -2,6 +2,17 @@
 
 Changes to chapters already rendered, filed under the book the request started in (a word decision can reach into other books; its table lists every verse). Newest at the top. Each entry: the request, the options, and a `Where | Before | After` table.
 
+## Spot-check loop, Judges 2 and 18 (Bible 2, 9:49 AM CST, 2026-12-27)
+
+**Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. *Called the name of that place X* is *called that place X* (spec, readability item 4).
+
+| Where | Before | After |
+|---|---|---|
+| Judges 2:5 | They called the name of that place Bochim, | They called that place Bochim, |
+| Judges 18:29 | They called the name of the city Dan, | They called the city Dan, |
+
+**Choices for you:** none new.
+
 ## Spot-check loop, Judges 2 (Bible 2, 9:07 AM CST, 2026-12-27)
 
 **Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. *They did not do so* was hard to follow. The echo of Exodus 1 opens up the book.

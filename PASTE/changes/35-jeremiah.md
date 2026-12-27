@@ -2,6 +2,16 @@
 
 Changes to chapters already rendered, newest at the top. Format: CLAUDE.md, section 5.
 
+## Spot-check loop, Jeremiah 31 (Bible 2, 9:49 AM CST, 2026-12-27)
+
+**Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. The Kidron is the *Kidron Valley* everywhere else, for the same Hebrew.
+
+| Where | Before | After |
+|---|---|---|
+| Jeremiah 31:40 | as far as the Brook Kidron, | as far as the Kidron Valley, |
+
+**Choices for you:** none new.
+
 ## Spot-check loop, Jeremiah 3 (Bible 2, 9:44 AM CST, 2026-12-27)
 
 **Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. *A prostitute's forehead* and *scattered your ways* are Hebrew idioms carried word for word. No reader will know who *the Shame* is.

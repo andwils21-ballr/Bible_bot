@@ -4,6 +4,20 @@ Changes to chapters already rendered, newest at the top. Format: CLAUDE.md, sect
 
 **Asmara repair progress** (JUBILEES_REPAIR_LOOP.md): done: 1–50. Complete.
 
+## Spot-check loop, Jubilees 16, 24, 27 and 32 (Bible 2, 9:49 AM CST, 2026-12-27)
+
+**Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. *Called the name of that place X* is *called that place X* (spec, readability item 4).
+
+| Where | Before | After |
+|---|---|---|
+| Jubilees 16:27 | he called the name of this festival the festival of the Lord, | he called this festival the festival of the Lord, |
+| Jubilees 24:19 | Isaac called the name of the well Hardship, | Isaac called the well Hardship, |
+| Jubilees 24:26 | He called the name of that place the Well of the Oath, | He called that place the Well of the Oath, |
+| Jubilees 27:26 | he called the name of that place Bethel, | he called that place Bethel, |
+| Jubilees 32:30 | he called the name of that place the River of Deborah, | he called that place the River of Deborah, |
+
+**Choices for you:** none new.
+
 ## Old words, Jubilees (Bible Main, 2026-12-24)
 
 **Request:** part of Andrew's request of 2026-12-24, that the text be easier to read and lose nothing. Every word in the canon was checked against how common it is in English today; these were the ones left over from older Bibles. *Torpor* and *hallowing* are words most readers will not know.
