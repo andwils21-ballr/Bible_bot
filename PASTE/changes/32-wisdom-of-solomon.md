@@ -2,6 +2,16 @@
 
 Changes to chapters already rendered, newest at the top. Format: CLAUDE.md, section 5.
 
+## Spot-check loop, Wisdom of Solomon 3 (Bible 2, 9:40 AM CST, 2026-12-27)
+
+**Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. The two examples come from Isaiah.
+
+| Where | Before | After |
+|---|---|---|
+| Wisdom of Solomon 3, note on vv13–14 | - **vv5–6 "disciplined… tested… like gold in the furnace"** — *paideuthentes*, from *paideia*, "discipline" (1:5); the refining of Proverbs 17:3, *the crucible is for silver and the furnace for gold, but the LORD tests hearts*. | - **vv5–6 "disciplined… tested… like gold in the furnace"** — *paideuthentes*, from *paideia*, "discipline" (1:5); the refining of Proverbs 17:3, *the crucible is for silver and the furnace for gold, but the LORD tests hearts*. / - **vv13–14 "the barren woman… the eunuch"** — the two people who could leave no children, and Isaiah's two: *Sing, barren one, who did not bear* (Isaiah 54:1), and the eunuch who is promised *a monument and a name better than sons and daughters* (Isaiah 56:5). |
+
+**Choices for you:** none new.
+
 ## Spot-check loop, Wisdom of Solomon 17 (Bible 2, 9:02 AM CST, 2026-12-27)
 
 **Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. The English numbering ends v17 with the chain of darkness, and v21 was turned around.

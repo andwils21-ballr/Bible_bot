@@ -2,6 +2,17 @@
 
 Changes to chapters already rendered, newest at the top. Format: CLAUDE.md, section 5.
 
+## Spot-check loop, 2 Kings 9 (Bible 2, 9:40 AM CST, 2026-12-27)
+
+**Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. V13 did not say under whom. V27 follows the Greek with no witness named, and v31 has two honest readings.
+
+| Where | Before | After |
+|---|---|---|
+| 2 Kings 9:13 | took his garment and put it under him on the bare steps, | took his garment and put it under Jehu on the bare steps, |
+| 2 Kings 9, note on v27 | - **vv27–29 "He fled to Megiddo and died there… In the eleventh year of Joram"** — Chronicles has Ahaziah found hiding in Samaria and brought to Jehu (2 Chronicles 22:9). 8:25 dates Ahaziah's accession to *the twelfth year* of Joram; here it is *the eleventh*. The text keeps both. | - **v27 "They struck him"** — the Hebrew has the order, *Strike him too!*, and no word that it was done. The Greek has *and he struck him*, and the text takes the blow from there. / - **vv27–29 "He fled to Megiddo and died there… In the eleventh year of Joram"** — Chronicles has Ahaziah found hiding in Samaria and brought to Jehu (2 Chronicles 22:9). 8:25 dates Ahaziah's accession to *the twelfth year* of Joram; here it is *the eleventh*. The text keeps both. / - **v31 "Is it peace, Zimri, murderer of your master?"** — Zimri, an officer of chariots like Jehu, killed his king and took the throne, and reigned seven days (1 Kings 16:9–15). It is a taunt that calls Jehu by his name, or a warning: **Did it go well with Zimri, who murdered his master?** |
+
+**Choices for you:** none new.
+
 ## Spot-check loop, 2 Kings 16 and 21 (Bible 2, 9:34 AM CST, 2026-12-27)
 
 **Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. *Detestable things* is the fixed term for the plural of *to'evah* (spec, 2026-09-23).

@@ -2,6 +2,20 @@
 
 Changes to chapters already rendered, newest at the top. Format: CLAUDE.md, section 5.
 
+## Spot-check loop, 2 Chronicles 18 (Bible 2, 9:40 AM CST, 2026-12-27)
+
+**Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. V2 had *enticed*, the word of vv19–21, where the Hebrew is a different verb; its real echo is v31. *Micah* in v14 stumbles the reader, and the name is Micaiah everywhere else. Motion away is *take*.
+
+| Where | Before | After |
+|---|---|---|
+| 2 Chronicles 18, the heading at v6 | ## Micaiah Son of Imlah | ## Micaiah Son of Imla |
+| 2 Chronicles 18:2 | and he enticed him to go up against Ramoth-gilead. | and he drew him into going up against Ramoth-gilead. |
+| 2 Chronicles 18:14 | "Micah, shall we go to battle | "Micaiah, shall we go to battle |
+| 2 Chronicles 18:25 | "Take Micaiah and bring him back to Amon | "Take Micaiah back to Amon |
+| 2 Chronicles 18, note on vv2 and 31 | ## Notes | ## Notes / - **vv2, 31 "drew him into going up… God drew them away from him"** — one Hebrew verb, *hesit*, to stir someone up or lead him on; it is most often used for harm, as when Satan *incited David* (1 Chronicles 21:1). Ahab draws Jehoshaphat into the war, and God draws his attackers off him. Kings does not have either line. |
+
+**Choices for you:** none new.
+
 ## Spot-check loop, 2 Chronicles 12, 28, 33 and 36 (Bible 2, 9:34 AM CST, 2026-12-27)
 
 **Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. *Know My service* is the Hebrew word for word. *Detestable things* is the fixed term for the plural of *to'evah* (spec, 2026-09-23).

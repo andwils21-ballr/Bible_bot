@@ -2,6 +2,16 @@
 
 Changes to chapters already rendered, newest at the top. Format: CLAUDE.md, section 5.
 
+## Spot-check loop, 1 Kings 22 (Bible 2, 9:40 AM CST, 2026-12-27)
+
+**Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. Motion away from the speaker is *take*.
+
+| Where | Before | After |
+|---|---|---|
+| 1 Kings 22:26 | "Take Micaiah and bring him back to Amon | "Take Micaiah back to Amon |
+
+**Choices for you:** none new.
+
 ## Spot-check loop, 1 Kings (Bible 2, 8:57 AM CST, 2026-12-27)
 
 **Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. The Hebrew has the Law's own words (*matsevot*, *asherim*), which are *standing stones* and *sacred poles* in Exodus 34:13, Deuteronomy 7:5 and 12:3. With one wording the reader sees the kings breaking the command, and Hezekiah and Josiah carrying it out. *Asherah* stays where the goddess or her image is meant.

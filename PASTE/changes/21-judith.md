@@ -2,6 +2,16 @@
 
 Changes to chapters already rendered, newest at the top. Format: CLAUDE.md, section 5.
 
+## Spot-check loop, Judith 5 (Bible 2, 9:40 AM CST, 2026-12-27)
+
+**Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. Achior's claim is what the rest of the book turns on.
+
+| Where | Before | After |
+|---|---|---|
+| Judith 5, note on vv17–21 | find out whether they have sinned. | find out whether they have sinned. Judith will tell Holofernes that it is true (11:10), and use it to trap him. |
+
+**Choices for you:** none new.
+
 ## Spot-check loop, Judith 8 (Bible 2, 6:37 AM CST, 2026-12-26)
 
 **Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. V33 is *visit* in the Greek, God's word for coming to help; *deliver* had hidden it. 2 Chronicles 6:13 *knelt on his knees* is a doubled word.
