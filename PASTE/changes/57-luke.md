@@ -2,6 +2,19 @@
 
 Changes to chapters already rendered, newest at the top. Format: CLAUDE.md, section 5.
 
+## Spot-check loop, Luke 14 (Bible 2, 9:52 AM CST, 2026-12-27)
+
+**Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. Vv8–9 ran on, and v33 had two negatives. The chapter had no notes: *hate* in v26 will stop every reader, and in v24 it may be Jesus who speaks.
+
+| Where | Before | After |
+|---|---|---|
+| Luke 14:8 | do not recline in the place of honor, in case someone more distinguished than you has been invited by him, | do not recline in the place of honor. Someone more distinguished than you may have been invited by him, |
+| Luke 14:9 | **9** and the one who invited you both comes and says to you, 'Give this man your place,' and then in shame you begin to take the lowest place. | **9** and the one who invited you both will come and say to you, 'Give this man your place,' and then in shame you will begin to take the lowest place. |
+| Luke 14:33 | So then, none of you who does not renounce all that he has can be My disciple. | So then, none of you can be My disciple unless he renounces all that he has. |
+| Luke 14, notes on vv24 and 26 | ## Notes | ## Notes / - **v24 "For I tell you… my dinner"** — the master has been speaking to one slave, but this *you* is plural. Either he turns to everyone in earshot, or the story has ended and Jesus is speaking to the guests at the table: **none of those men who were invited will taste My dinner**. / - **v26 "does not hate his own father and mother"** — *misei*, the plain word for **hate**. The Greek of Genesis uses it of Leah: Jacob *loved Rachel also, more than Leah*, and the next verse says *Leah was hated* (Genesis 29:30–31). Matthew has the saying that way: *Whoever loves father or mother more than Me is not worthy of Me* (Matthew 10:37). |
+
+**Choices for you:** none new.
+
 ## Spot-check loop, Luke 6 (Bible 2, 9:27 AM CST, 2026-12-27)
 
 **Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. V10 did not say who *him* is. V35 has a second honest reading.

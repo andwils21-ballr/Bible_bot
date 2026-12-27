@@ -2,6 +2,21 @@
 
 Changes to chapters already rendered, newest at the top. Format: CLAUDE.md, section 5.
 
+## Spot-check loop, 2 Kings 6 and 7 (Bible 2, 9:52 AM CST, 2026-12-27)
+
+**Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. In 6:33 the messenger seemed to say the king's words. *Not once or twice* can be heard as *never*. 6:27 has a second honest reading, and the formula in 7:18 broke a sentence already running.
+
+| Where | Before | After |
+|---|---|---|
+| 2 Kings 6:10 | and the king was on his guard there, not once or twice. | and the king was on his guard there, more than once or twice. |
+| 2 Kings 6:31 | if the head of Elisha son of Shaphat remains on him today." | if the head of Elisha son of Shaphat remains on his shoulders today." |
+| 2 Kings 6:33 | the messenger came down to him and said, "This evil | the messenger came down to him, and the king said, "This evil |
+| 2 Kings 6, note on vv32–33 | - **vv32–33 "the messenger came down to him and said, 'This evil is from the LORD!'"** — *ha-mal'akh*, **the messenger**. *Ha-melekh*, **the king**, differs by one letter, and in the next verse it is the king's officer who answers Elisha (7:2). At 7:17 the Hebrew has *when the king came down to him*, and the Greek *the messenger*. Here both have *messenger*, and the text keeps it. | - **v33 "and the king said"** — the Hebrew has only **he said**, straight after *the messenger*. Elisha has just heard his master's feet behind him (v32), and 7:17 says *when the king came down to him*; the words are a king's, and it is his officer who answers Elisha next (7:2). |
+| 2 Kings 6, note on v27 | - **vv28–29 "So we boiled my son and ate him"** — the curse of the covenant: *You will eat the fruit of your womb, the flesh of your sons and your daughters… in the siege* (Deuteronomy 28:53). | - **v27 "If the LORD does not help you"** — word for word **let the LORD not save you**. It can be *if He does not, how can I?*, or a bitter curse, **May the LORD not save you!**, as the Greek has it. / - **vv28–29 "So we boiled my son and ate him"** — the curse of the covenant: *You will eat the fruit of your womb, the flesh of your sons and your daughters… in the siege* (Deuteronomy 28:53). |
+| 2 Kings 7:18 | **18** For it came to pass, as the man of God had said to the king, "Two seahs | **18** When the man of God had said to the king, "Two seahs |
+
+**Choices for you:** none new.
+
 ## Spot-check loop, 2 Kings 23 (Bible 2, 9:49 AM CST, 2026-12-27)
 
 **Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. The Kidron is the *Kidron Valley* everywhere else, for the same Hebrew.

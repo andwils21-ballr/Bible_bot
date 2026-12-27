@@ -2,6 +2,18 @@
 
 Changes to chapters already rendered, newest at the top. Format: CLAUDE.md, section 5.
 
+## Spot-check loop, 1 Chronicles 26 and 29 (Bible 2, 9:52 AM CST, 2026-12-27)
+
+**Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. 26:6 kept the Hebrew word order. The two names in 26:1 and 26:5 need a word, and in chapter 29 David's prayer echoes Genesis and has a second honest reading.
+
+| Where | Before | After |
+|---|---|---|
+| 1 Chronicles 26:6 | **6** To Shemaiah his son also were sons born, who ruled over their father's house, | **6** Sons were also born to Shemaiah his son, and they ruled over their father's house, |
+| 1 Chronicles 26, notes on vv1 and 5 | - **v16 "For Shuppim and Hosah"** — *le-Shuppim*. The name comes right after *ha-asuppim*, **the storehouse**, at the end of v15, and the Greek has only *Hosah*. The word may have been copied twice; the text keeps the Hebrew. | - **v1 "of the sons of Asaph"** — not Asaph the singer. The gatekeeper Kore is *son of Ebiasaph, son of Korah* (9:19), and *Asaph* here is short for that name. / - **v5 "for God had blessed him"** — Obed-edom took the ark into his house when David was afraid to bring it home, *and the LORD blessed the household of Obed-edom* (13:14). Now his sons keep the gates of its house. / - **v16 "For Shuppim and Hosah"** — *le-Shuppim*. The name comes right after *ha-asuppim*, **the storehouse**, at the end of v15, and the Greek has only *Hosah*. The word may have been copied twice; the text keeps the Hebrew. |
+| 1 Chronicles 29, notes on vv10 and 18 | - **v15 "we are guests before You, and residents"** — *gerim… ve-toshavim*, Abraham's words to the Hittites, *A guest and a resident I am among you* (Genesis 23:4), and the law's word to all Israel, *you are guests and residents with Me* (Leviticus 25:23). The king who gives the gold calls himself a guest. | - **v10 "the God of Israel our father"** — *our father* can be Israel, that is Jacob, as in v18; or God: **LORD, God of Israel, our Father**, as the Greek has it. / - **v15 "we are guests before You, and residents"** — *gerim… ve-toshavim*, Abraham's words to the Hittites, *A guest and a resident I am among you* (Genesis 23:4), and the law's word to all Israel, *you are guests and residents with Me* (Leviticus 25:23). The king who gives the gold calls himself a guest. / - **v18 "the shaping of the thoughts of the heart"** — the words of Genesis before the flood, *every shaping of the thoughts of his heart was only evil all the day* (Genesis 6:5). Here the heart's shaping is a people giving gladly, and David asks God to keep it so. |
+
+**Choices for you:** none new.
+
 ## Spot-check loop, 1 Chronicles 3 and 14 (Bible 2, 9:49 AM CST, 2026-12-27)
 
 **Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. Most readers will not know that Bath-shua is Bathsheba. In 14:12 *they* was not named. *Called the name of that place X* is *called that place X* (spec, readability item 4).
