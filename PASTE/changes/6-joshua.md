@@ -2,6 +2,16 @@
 
 Changes to chapters already rendered, filed under the book the request started in (a word decision can reach into other books; its table lists every verse). Newest at the top. Each entry: the request, the options, and a `Where | Before | After` table.
 
+## Spot-check loop, Joshua 18 (Bible 2, 9:32 AM CST, 2026-12-27)
+
+**Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. *Went out between* is the Hebrew idiom.
+
+| Where | Before | After |
+|---|---|---|
+| Joshua 18:11 | and the territory of their lot went out between | and the territory of their lot lay between |
+
+**Choices for you:** none new.
+
 ## Spot-check loop, Joshua 6–8 (Bible 2, 9:15 AM CST, 2026-12-27)
 
 **Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. Five *alsos* in one verse, and four sentences that kept the Hebrew word order. *Praise* has a second honest meaning, and a reader will ask who *them* is in v25.

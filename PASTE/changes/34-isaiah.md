@@ -2,6 +2,17 @@
 
 Changes to chapters already rendered, newest at the top. Format: CLAUDE.md, section 5.
 
+## Spot-check loop, Isaiah 7 (Bible 2, 9:32 AM CST, 2026-12-27)
+
+**Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. V2 did not say whose heart, and v24 kept the Hebrew word order.
+
+| Where | Before | After |
+|---|---|---|
+| Isaiah 7:2 | his heart and the heart of his people shook | the heart of Ahaz and the heart of his people shook |
+| Isaiah 7:24 | **24** With arrows and bow one will go there, | **24** Men will go there with arrows and bow, |
+
+**Choices for you:** none new.
+
 ## Spot-check loop, Isaiah 52 (Bible 2, 9:04 AM CST, 2026-12-27)
 
 **Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. *See eye to eye* means *agree* in English, *be very exalted* was stiff, and *so many nations* could be misread as a number.

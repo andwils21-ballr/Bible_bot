@@ -2,6 +2,18 @@
 
 Changes to chapters already rendered, newest at the top. Format: CLAUDE.md, section 5.
 
+## Spot-check loop, 1 Samuel 24 (Bible 2, 9:32 AM CST, 2026-12-27)
+
+**Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. The formula in v5 broke a scene already running, and v11 stumbled. V4 has a second honest reading.
+
+| Where | Before | After |
+|---|---|---|
+| 1 Samuel 24:5 | **5** And it came to pass afterward that David's conscience troubled him because | **5** Afterward David's conscience troubled him because |
+| 1 Samuel 24:11 | **11** My father, see, yes, see the edge of your robe in my hand. | **11** See, my father, see the edge of your robe in my hand! |
+| 1 Samuel 24, note on v4 | - **vv4–5 "cut off the edge of Saul's robe… David's conscience troubled him"** — *kenaf ha-me'il*, the edge Saul tore from Samuel's robe when Samuel said, *The LORD has torn the kingdom of Israel from you today* (15:27–28). David cuts it from Saul's robe, and his own heart strikes him for it. | - **v4 "This is the day of which the LORD said to you"** — it can be a promise David had already been given, or **the day on which the LORD says to you**: Saul alone in the dark is itself the LORD's message. His men read the chance as a command, and David does not. / - **vv4–5 "cut off the edge of Saul's robe… David's conscience troubled him"** — *kenaf ha-me'il*, the edge Saul tore from Samuel's robe when Samuel said, *The LORD has torn the kingdom of Israel from you today* (15:27–28). David cuts it from Saul's robe, and his own heart strikes him for it. |
+
+**Choices for you:** none new.
+
 ## Spot-check loop, 1 Samuel 16 (Bible 2, 9:27 AM CST, 2026-12-27)
 
 **Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. Samuel is named in v6. V23 is a past habit with *ve-hayah*, which the spec renders *And it would come to pass*. The v14 note is shorter, and v21 has a second honest reading.

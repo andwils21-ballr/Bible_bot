@@ -2,6 +2,16 @@
 
 Changes to chapters already rendered, newest at the top. Format: CLAUDE.md, section 5.
 
+## Spot-check loop, Jeremiah 42 (Bible 2, 9:32 AM CST, 2026-12-27)
+
+**Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. Whose God He is, and the way back to Egypt, are the point of the chapter.
+
+| Where | Before | After |
+|---|---|---|
+| Jeremiah 42, notes on vv2–6 and 14–18 | - **v20 "you have gone astray at the cost of your lives"** — *be-nafshoteikhem*, "with your lives," as in Solomon's oath that *Adonijah has not spoken this word at the cost of his own life* (1 Kings 2:23). It can also be read *you have deceived yourselves*, with *nefesh* as the self; the Greek has *you acted wickedly in your souls*. | - **vv2–6 "the LORD your God… the LORD our God"** — the people ask Jeremiah to pray to *your* God. He answers with *the LORD your God*, meaning theirs (v4). Only when they swear to obey do they say *our God* (v6). / - **vv14–18 "we will go to the land of Egypt… you will not see this place again"** — the exodus undone. At the sea Moses told them they would never again see the Egyptians (Exodus 14:13), and the last curse of Deuteronomy 28 is to be taken back there (28:68). / - **v20 "you have gone astray at the cost of your lives"** — *be-nafshoteikhem*, "with your lives," as in Solomon's oath that *Adonijah has not spoken this word at the cost of his own life* (1 Kings 2:23). It can also be read *you have deceived yourselves*, with *nefesh* as the self; the Greek has *you acted wickedly in your souls*. |
+
+**Choices for you:** none new.
+
 ## Spot-check loop, Jeremiah 38 (Bible 2, 9:20 AM CST, 2026-12-27)
 
 **Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. The chapter broke off in the middle of a sentence; the same Hebrew reads *he was there when Jerusalem was taken*. Two notes on the king's part in it.
