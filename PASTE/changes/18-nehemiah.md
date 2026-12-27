@@ -2,6 +2,16 @@
 
 Changes to chapters already rendered, filed under the book the request started in (a word decision can reach into other books; its table lists every verse). Newest at the top. Each entry: the request, the options, and a `Where | Before | After` table.
 
+## Spot-check loop, Nehemiah 10 (Bible 2, 8:56 AM CST, 2026-12-27)
+
+**Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. The oath answers the prayer of chapter 9 in its own word.
+
+| Where | Before | After |
+|---|---|---|
+| Nehemiah 10, note on v39 | the same verb. | the same verb. It is also the verb of the prayer they have just heard, where God *did not forsake them* (9:17, 19): they promise His house what He had done for them. |
+
+**Choices for you:** none new.
+
 ## Spot-check loop, Nehemiah 12 (Bible 2, 1:05 PM CST, 2026-12-26)
 
 **Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. *Watch answering watch* and *at the king's hand* are the Hebrew word for word; 11:3 said *towns* twice. Chapter 12 had no notes.

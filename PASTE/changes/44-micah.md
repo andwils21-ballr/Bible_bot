@@ -2,6 +2,16 @@
 
 Changes to chapters already rendered, newest at the top. Format: CLAUDE.md, section 5.
 
+## Spot-check loop, Micah 5 (Bible 2, 8:56 AM CST, 2026-12-27)
+
+**Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. The echo in Ephesians matters more than the trench.
+
+| Where | Before | After |
+|---|---|---|
+| Micah 5, note on vv5–6 | *Shepherd… with the sword* is the shepherd's word turned to war. *Bi-ftacheha*, **at its gates**; the Greek has *in its trench*. | Paul says the same of Christ: *He Himself is our peace* (Ephesians 2:14). |
+
+**Choices for you:** none new.
+
 ## Spot-check loop, Micah 1 (Bible 2, 5:01 AM CST, 2026-12-26)
 
 **Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. *Heights* and *high places* are one word, and no note said so.

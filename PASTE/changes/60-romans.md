@@ -2,6 +2,17 @@
 
 Changes to chapters already rendered, newest at the top. Format: CLAUDE.md, section 5.
 
+## Spot-check loop, Romans 1 (Bible 2, 8:56 AM CST, 2026-12-27)
+
+**Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. One heart for many people stumbles in English. The echo of the golden calf opens up the passage.
+
+| Where | Before | After |
+|---|---|---|
+| Romans 1:21 | their senseless heart was darkened. | their senseless hearts were darkened. |
+| Romans 1, note on vv23–28 | - **v17 "The righteous will live by faith"** — Habakkuk 2:4. The Hebrew has *the righteous will live by his faithfulness*, the righteous man's own; the Greek has *ek pisteōs mou*, **by My faithfulness**, God's. Paul quotes neither pronoun, and his three words can be read **the righteous will live by faith** or **the one who is righteous by faith will live**. In Galatians 3:11–12 he sets it beside *the person who does them shall live by them* (Leviticus 18:5), where *by* goes with *live*. | - **v17 "The righteous will live by faith"** — Habakkuk 2:4. The Hebrew has *the righteous will live by his faithfulness*, the righteous man's own; the Greek has *ek pisteōs mou*, **by My faithfulness**, God's. Paul quotes neither pronoun, and his three words can be read **the righteous will live by faith** or **the one who is righteous by faith will live**. In Galatians 3:11–12 he sets it beside *the person who does them shall live by them* (Leviticus 18:5), where *by* goes with *live*. / - **vv23–28 "exchanged… handed them over"** — three times they *exchanged* (vv23, 25, 26), and three times *God handed them over* (vv24, 26, 28). The first exchange is in the words of the psalm about the golden calf, *They exchanged their Glory for the image of an ox* (Psalm 106:20). Paul describes the nations with a verse about Israel, and in the next chapter he turns to the one who judges them. |
+
+**Choices for you:** none new.
+
 ## Spot-check loop, Romans 2 (Bible 2, 3:03 AM CST, 2026-12-25)
 
 **Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. The other reading of *physei* was settled by the council (item 112) but never told to the reader.

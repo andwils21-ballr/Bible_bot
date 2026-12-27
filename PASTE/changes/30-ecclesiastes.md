@@ -2,6 +2,20 @@
 
 Changes to chapters already rendered, newest at the top. Format: CLAUDE.md, section 5.
 
+## Spot-check loop, Ecclesiastes 8 (Bible 2, 8:56 AM CST, 2026-12-27)
+
+**Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. *As for me: keep* does not say who is doing what, *its masters* is the Hebrew idiom carried word for word, and v14 was hard to follow. The notes on vv3–4 and v10 give an echo and a second honest reading.
+
+| Where | Before | After |
+|---|---|---|
+| Ecclesiastes 8:2 | **2** As for me: keep | **2** I say: keep |
+| Ecclesiastes 8:8 | wickedness will not rescue its masters. | wickedness will not rescue those who practice it. |
+| Ecclesiastes 8:14 | there are righteous people to whom it happens according to the deeds of the wicked, and there are wicked people to whom it happens according to the deeds of the righteous. | there are righteous people who get what the deeds of the wicked deserve, and there are wicked people who get what the deeds of the righteous deserve. |
+| Ecclesiastes 8, notes on vv2–4 | - **v2 "As for me"** — *ani*, "I," stands alone at the head of the verse; many supply "I say." "The oath of God" — an oath of loyalty to the king sworn before God (2 Kings 11:17; 1 Chronicles 29:24). | - **v2 "the oath of God"** — an oath of loyalty to the king sworn before God (2 Kings 11:17; 1 Chronicles 29:24). / - **vv3–4 "he does whatever he pleases… What are you doing?"** — both lines are said of God elsewhere: *He does whatever He pleases* (Psalm 115:3), and *Who will say to Him, "What are You doing?"* (Job 9:12). The king is given words that belong to God, and then v8 says what no man has power over. |
+| Ecclesiastes 8, note on v10 | - **v10** — the Hebrew is hard. "Forgotten" is *yishtakkechu*; the Greek reads "praised" (*epēnethēsan*, as from Hebrew *yishtabbechu*): the wicked were honored in the city where they had done such things. | - **v10** — the Hebrew is hard. "Forgotten" is *yishtakkechu*; the Greek reads "praised" (*epēnethēsan*, as from Hebrew *yishtabbechu*): the wicked were honored in the city where they had done such things. The last words, *asher ken asu*, can also be **who had done right** (*ken* is *right* in Numbers 27:7). Then there are two groups: the wicked are buried with honor, and those who did right are forgotten. |
+
+**Choices for you:** none new.
+
 ## Spot-check loop, Ecclesiastes 4 (Bible 2, 5:00 AM CST, 2026-12-26)
 
 **Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. *That second youth* puzzles every reader, and no note helped. V4 has two readings.

@@ -2,6 +2,17 @@
 
 Changes to chapters already rendered, newest at the top. Format: CLAUDE.md, section 5.
 
+## Spot-check loop, 2 Samuel 6 (Bible 2, 8:56 AM CST, 2026-12-27)
+
+**Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. v4 did not read as a sentence, and v10 named David twice.
+
+| Where | Before | After |
+|---|---|---|
+| 2 Samuel 6:4 | **4** They carried it from the house of Abinadab, which was on the hill, with the ark of God, and Ahio was walking in front of the ark. | **4** They carried it from the house of Abinadab, which was on the hill, walking with the ark of God, and Ahio went in front of the ark. |
+| 2 Samuel 6:10 | into the City of David to be with him. David turned it aside to | into the City of David to be with him, but turned it aside to |
+
+**Choices for you:** none new.
+
 ## Spot-check loop, 2 Samuel 22 (Bible 2, 1:05 PM CST, 2026-12-26)
 
 **Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. A note on an uncertain word made way for one that ties the song to the story before it.

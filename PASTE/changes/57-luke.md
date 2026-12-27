@@ -2,6 +2,20 @@
 
 Changes to chapters already rendered, newest at the top. Format: CLAUDE.md, section 5.
 
+## Spot-check loop, Luke 18 (Bible 2, 8:56 AM CST, 2026-12-27)
+
+**Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. *By coming to me in the end* is the Greek word for word and hard to follow, *He asked him* did not say who, and *our own things* and *what this might be* were stiff. Two verses have a second honest reading.
+
+| Where | Before | After |
+|---|---|---|
+| Luke 18:5 | so that she will not wear me out by coming to me in the end. | so that she will not wear me out with her endless coming. |
+| Luke 18:28 | "We have left our own things and followed You." | "We have left what was ours and followed You." |
+| Luke 18:36 | he asked what this might be. | he asked what was happening. |
+| Luke 18:40 | When he came up, He asked him, | When he came up, Jesus asked him, |
+| Luke 18, notes on vv7 and 11 | - **vv13–14 "standing far off… beat his breast… God, be merciful to me, the sinner… justified"** — *hilasthēti*, **be merciful**, is the verb of atonement, the word the Greek has in *atone for our sins for Your name's sake* (Psalm 79:9; 78:9 in the Greek numbering). *Tō hamartōlō*, **the sinner**, with the article. *Dedikaiōmenos*, **justified**, declared righteous by God, the word of v9's *righteous*. The last line is 14:11. | - **v7 "Will He delay long over them?"** — *makrothymei ep' autois*, from the verb **to be patient**. It can also be read **and He is patient with them**, God bearing with His chosen ones while they cry. Sirach has the same words in a passage about a judge and a widow's tears: *The Lord will not delay, nor will He be patient with them* (Sirach 35:18). / - **v11 "stood and prayed these things to himself"** — *to himself* can go with the praying, or with *stood*: **standing by himself**, apart from the others, while the tax collector stands *far off* (v13). / - **vv13–14 "standing far off… beat his breast… God, be merciful to me, the sinner… justified"** — *hilasthēti*, **be merciful**, is the verb of atonement, the word the Greek has in *atone for our sins for Your name's sake* (Psalm 79:9; 78:9 in the Greek numbering). *Tō hamartōlō*, **the sinner**, with the article. *Dedikaiōmenos*, **justified**, declared righteous by God, the word of v9's *righteous*. The last line is 14:11. |
+
+**Choices for you:** none new.
+
 ## Spot-check loop, Luke 22 (Bible 2, 1:00 PM CST, 2026-12-26)
 
 **Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. *The edge of the sword* is a Hebrew phrase (*mouth of the sword*), and the spec's own example says *with the sword*; ten verses still had it. *Confer* in v29 belongs with *covenant* in v20.
