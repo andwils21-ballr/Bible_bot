@@ -2,6 +2,16 @@
 
 Changes to chapters already rendered, newest at the top. Format: CLAUDE.md, section 5.
 
+## Spot-check loop, Numbers 34 (Bible 2, 9:09 AM CST, 2026-12-27)
+
+**Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. The border at the Jordan matters to the story in Joshua.
+
+| Where | Before | After |
+|---|---|---|
+| Numbers 34, note on v12 | ## Notes | ## Notes / - **v12 "This shall be your land"** — the land God marks out stops at the Jordan. Reuben, Gad and half of Manasseh have theirs on the other side (vv14–15), outside these borders. In Joshua's day that line nearly brings Israel to war with itself (Joshua 22:19). |
+
+**Choices for you:** none new.
+
 ## Spot-check loop, Numbers 24 (Bible 2, 12:55 PM CST, 2026-12-26)
 
 **Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. A reader would not know that *Sheth* can be Seth.

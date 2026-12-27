@@ -2,6 +2,18 @@
 
 Changes to chapters already rendered, newest at the top. Format: CLAUDE.md, section 5.
 
+## Spot-check loop, Job 5 (Bible 2, 9:09 AM CST, 2026-12-27)
+
+**Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. V11 hung from the verses before it and then changed direction. Two echoes show what is wrong with Eliphaz's speech.
+
+| Where | Before | After |
+|---|---|---|
+| Job 5:11 | **11** to set the lowly on high, | **11** He sets the lowly on high, |
+| Job 5:10 | and sends water on the face of the fields, | and sends water on the face of the fields. |
+| Job 5, note on v17 | *My son, do not reject the discipline of the LORD* (Proverbs 3:11–12; Hebrews 12:5–6). | Eliphaz speaks almost in the words of Proverbs: *My son, do not reject the discipline of the LORD* (Proverbs 3:11–12; Hebrews 12:5–6). / - **vv9, 19–27 "beyond searching out… This we have searched out"** — one Hebrew root. Eliphaz begins by saying that what God does cannot be searched out, and ends by saying that he has searched it out. In between he promises that *no evil will touch* a man whom Satan has just been allowed to *touch* (2:5). |
+
+**Choices for you:** none new.
+
 ## Spot-check loop, Job 33 (Bible 2, 9:04 AM CST, 2026-12-27)
 
 **Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. V26 and v28 ran *he* and *He* together. Vv13 and 24 each have a second honest reading.

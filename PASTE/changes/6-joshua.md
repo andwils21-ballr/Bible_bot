@@ -2,6 +2,19 @@
 
 Changes to chapters already rendered, filed under the book the request started in (a word decision can reach into other books; its table lists every verse). Newest at the top. Each entry: the request, the options, and a `Where | Before | After` table.
 
+## Spot-check loop, Joshua 21 and 22 (Bible 2, 9:09 AM CST, 2026-12-27)
+
+**Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. The Hebrew is *achuzzah*, which is *holding* in Numbers 32 and 35, where these tribes ask for the land, and in Joshua 21:41.
+
+| Where | Before | After |
+|---|---|---|
+| Joshua 22:4 | to the land of your possession, which Moses | to the land of your holding, which Moses |
+| Joshua 22:9 | the land of their possession, which they had taken possession of at the command | the land of their holding, which they had taken hold of at the command |
+| Joshua 22:19 | But if the land of your possession is unclean, cross over into the land of the LORD's possession, where the LORD's dwelling stands, and take your possession among us. | But if the land of your holding is unclean, cross over into the land of the LORD's holding, where the LORD's dwelling stands, and take a holding among us. |
+| Joshua 21:12 | son of Jephunneh as his possession. | son of Jephunneh as his holding. |
+
+**Choices for you:** none new.
+
 ## Spot-check loop, Joshua 3 (Bible 2, 6:37 AM CST, 2026-12-26)
 
 **Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. *Dry ground* is the wording of the sea crossing and of 3:17; 4:18 and 4:22 had *dry land* and lost the link. 3:11 has a second honest reading. A note at 2 Kings 2 quoted the wrong verse of Exodus.
