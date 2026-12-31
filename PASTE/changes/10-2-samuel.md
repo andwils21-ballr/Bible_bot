@@ -2,6 +2,34 @@
 
 Changes to chapters already rendered, newest at the top. Format: CLAUDE.md, section 5.
 
+## 2 Samuel 14:29, *Then*, and the phrase *to the right or to the left* (Bible Main, 2026-12-31)
+
+**Request:** Andrew, 2026-12-31: (1) change *Then* in 14:29 to something like *One day*; (2) find a better way to say *to the right or to the left* in nearly every use, except where it is about following God's path.
+
+**14:29.** The Hebrew has only *and he sent*. *One day* is what this translation uses where the Hebrew says *one day* (1 Samuel 14:1; 2 Kings 4:8). *Finally* takes its meaning from the verse before: *Absalom lived two full years in Jerusalem without seeing the king's face.*
+
+**14:19.** The Hebrew is *there is no going right or going left from all that my lord the king has said*: he has named it exactly, and nobody can get around it.
+
+**The other uses.** Where the phrase means *either way* or *in every direction*, it now says so.
+
+| Where | Before | After |
+|---|---|---|
+| 2 Samuel 14:29 | Then Absalom sent for Joab, to send him to the king | Finally Absalom sent for Joab, to send him to the king |
+| 2 Samuel 14:19 | no one can turn to the right or to the left from anything my lord the king has said | there is no way around anything my lord the king has said |
+| 2 Samuel 2:19 | Asahel pursued Abner, and he did not turn to the right or to the left from following Abner. | Asahel pursued Abner and never turned aside from following him. |
+| Genesis 24:49 | If not, tell me, and I will turn to the right or to the left. | If not, tell me, and I will know which way to turn. |
+| Numbers 20:17 | We will not turn aside to the right or to the left until we have passed | We will not turn off to either side until we have passed |
+| Numbers 22:26 | where there was no way to turn to the right or to the left | where there was no way to turn to either side |
+| Isaiah 54:3 | For you will burst out to the right and to the left, | For you will burst out on every side, |
+| Zechariah 12:6 | they will devour all the peoples around, on the right and on the left, and | they will devour all the peoples around, on every side, and |
+
+**Kept as they are:**
+
+- **Following God's way**, where Andrew does not mind it: Deuteronomy 5:32; 17:11, 20; 28:14; Joshua 1:7; 23:6; 2 Kings 22:2; 2 Chronicles 34:2; Proverbs 4:27 (and Reproof 4:27); Isaiah 30:21; Jubilees 20:3; 23:16; 1 Meqabyan 7:7; 4 Baruch 7:11; Qalementos 39:11; 43:12, 54.
+- **Deuteronomy 2:27** (Israel keeping to the road) and **1 Samuel 6:12** (the cows drawing the ark): a real road, but the Hebrew words are the ones Deuteronomy 5:32 uses for keeping God's commands (*sur*, **turn aside**, with *yamin u-smol*, **right and left**), so the reader can hear the link.
+- **A real right and left**: hands, pillars, thrones, Lot's choice of land (Genesis 13:9), the men on each side of Asahel (2 Samuel 2:21), the sword's two strokes (Ezekiel 21:16), and 2 Meqabyan 20:8, which picks up the *right* of the psalm quoted just before it.
+- **Isaiah 9:20**, where right and left are split between two lines of the poem.
+
 ## Spot-check loop, 2 Samuel 2 and 5 (Bible 2, 9:49 AM CST, 2026-12-27)
 
 **Request:** Andrew, 2026-12-25: blind re-renders of random chapters, one after another, checking for drift and stumbling phrases. 2:27 has two honest readings, and they lay the blame differently. *Called the name of that place X* is *called that place X* (spec, readability item 4).
