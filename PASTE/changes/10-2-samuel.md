@@ -2,9 +2,9 @@
 
 Changes to chapters already rendered, newest at the top. Format: CLAUDE.md, section 5.
 
-## 2 Samuel 13:39, David and Absalom (Bible 2, 2027-01-01)
+## 2 Samuel 13:39, David and Absalom (Bible 2, 2026-12-31)
 
-**Request:** Andrew, 2027-01-01, on the choice raised 2026-12-25: (b). The options are in `PASTE/decided/10-2-samuel.md`. 14:1, *the king's heart was on Absalom*, stays as it is; its note gives both readings.
+**Request:** Andrew, 2026-12-31, on the choice raised 2026-12-25: (b). The options are in `PASTE/decided/10-2-samuel.md`. 14:1, *the king's heart was on Absalom*, stays as it is; its note gives both readings.
 
 | Where | Before | After |
 |---|---|---|
