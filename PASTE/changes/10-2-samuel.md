@@ -2,6 +2,15 @@
 
 Changes to chapters already rendered, newest at the top. Format: CLAUDE.md, section 5.
 
+## 2 Samuel 13:39, David and Absalom (Bible 2, 2027-01-01)
+
+**Request:** Andrew, 2027-01-01, on the choice raised 2026-12-25: (b). The options are in `PASTE/decided/10-2-samuel.md`. 14:1, *the king's heart was on Absalom*, stays as it is; its note gives both readings.
+
+| Where | Before | After |
+|---|---|---|
+| 2 Samuel 13:39 | **39** King David's heart longed to go out to Absalom, for he was comforted about Amnon, since he was dead. | **39** King David was done with going out against Absalom, for he was comforted about Amnon, since he was dead. |
+| 2 Samuel 13, note on v39 | - **v39 "King David's heart longed to go out to Absalom"** — *va-tekhal*. The verb is **to be finished, to be used up**. Most English Bibles take it as longing, as in *my soul longs, yes, faints* (Psalm 84:2), and supply *heart* or *spirit*. It can also be **King David was finished with going out against Absalom**: his anger was spent. The Greek reads it so, *ceased to go out against Absalom*. | - **v39 "King David was done with going out against Absalom"** — *va-tekhal*, **to be finished, to be used up**: his anger was spent. The Greek reads it so, *ceased to go out*. Most English Bibles take it as longing, as in *My soul longs, yes, faints* (Psalm 84:2): **King David's heart longed to go out to Absalom**. The verb is feminine and David is not, so either way a word such as *soul* or *spirit* is understood. |
+
 ## 2 Samuel 14:29, *Then*, and the phrase *to the right or to the left* (Bible Main, 2026-12-31)
 
 **Request:** Andrew, 2026-12-31: (1) change *Then* in 14:29 to something like *One day*; (2) find a better way to say *to the right or to the left* in nearly every use, except where it is about following God's path.

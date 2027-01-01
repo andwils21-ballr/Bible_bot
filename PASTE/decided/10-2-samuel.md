@@ -2,6 +2,13 @@
 
 Choices Andrew has ruled on, moved here from `PASTE/renders/10-2-samuel.md` once marked ✅, under the heading of the run that raised them. Newest at the top. Format: CLAUDE.md, section 5.
 
+## Spot-check loop, 2 Samuel 13 (Bible 2, 2026-12-25)
+
+- ✅ Decided 2027-01-01: (b), David was done with going out against Absalom; applied (`PASTE/changes/10-2-samuel.md`). **13:39, *va-tekhal… latset***
+  - (a) **King David's heart longed to go out to Absalom**: David misses his son, and Joab sees it in 14:1. The Hebrew has no word for *heart*.
+  - (b) **King David was done with going out against Absalom** (now): his anger was spent, but he does not send for him. The Greek reads it so, and v36 uses the same verb for *finished speaking*.
+  - Recommended (b): Joab needs a made-up story to move David in chapter 14, and when Absalom comes home David will not see his face for two years (14:24, 28). Corrected from the first report: (b) does not need less supplied than (a); the verb is feminine, so both have an unstated subject such as *soul* or *spirit*.
+
 ## Spot check, 2 Samuel 11 (Bible 2, 2026-12-25)
 
 - ✅ Decided 2026-12-25: (a), her monthly purification, as the text has it. **11:4, *ve-hi mitqaddeshet mi-tum'atah***
